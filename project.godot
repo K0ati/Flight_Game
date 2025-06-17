@@ -16,8 +16,8 @@ config/icon="res://icon.svg"
 
 [autoload]
 
-AeroUnits="*res://addons/godot_aerodynamic_physics/core/singletons/aero_units.gd"
+AeroUnits="*res://addons/godot_aerodynamics_physics/core/singletons/aero_units.gd"
 
 [editor_plugins]
 
-enabled=PackedStringArray("res://addons/godot_aerodynamic_physics/plugin.cfg")
+enabled=PackedStringArray("res://addons/godot_aerodynamics_physics/plugin.cfg")
