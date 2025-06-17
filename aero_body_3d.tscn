@@ -101,7 +101,6 @@ center_of_mass_mode = 1
 linear_damp_mode = 1
 angular_damp_mode = 1
 script = ExtResource("1_5vh1o")
-show_debug = true
 metadata/_custom_type_script = "uid://3iji867c81k5"
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="."]
@@ -151,3 +150,7 @@ metadata/_custom_type_script = "uid://d1725od371u4a"
 [node name="CSGBox3D" type="CSGBox3D" parent="ManualAeroSurface3D4"]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0.255354)
 size = Vector3(1.25, 0.05, 1)
+
+[node name="Camera3D" type="Camera3D" parent="."]
+transform = Transform3D(-1, 8.74228e-08, 0, 8.74228e-08, 1, 8.74228e-08, 7.64274e-15, 8.74228e-08, -1, 0, 1, -3.924)
+fov = 80.0
