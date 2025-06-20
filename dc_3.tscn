@@ -3335,6 +3335,7 @@ size = Vector3(20, 6.2, 29)
 script = ExtResource("1_tjq4o")
 
 [node name="DouglasDC3" type="Node3D" parent="."]
+transform = Transform3D(-4.37114e-08, 0, -1, 0, 1, 0, 1, 0, -4.37114e-08, 0, 0, 0)
 
 [node name="Sketchfab_model" type="Node3D" parent="DouglasDC3"]
 transform = Transform3D(1, 0, 0, 0, 2.22045e-16, 1, 0, -1, 2.22045e-16, 0, 0, 0)
@@ -3690,5 +3691,10 @@ mesh = SubResource("ArrayMesh_g55uy")
 skeleton = NodePath("")
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="."]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.5, 0)
+transform = Transform3D(-4.37114e-08, 0, -1, 0, 1, 0, 1, 0, -4.37114e-08, 0, -0.5, 0)
 shape = SubResource("BoxShape3D_1o4wy")
+
+[node name="CameraPivot" type="Node3D" parent="."]
+
+[node name="DC3MainCam" type="Camera3D" parent="CameraPivot"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 5, 20)

@@ -1,4 +1,4 @@
-[gd_scene load_steps=60 format=4 uid="uid://cnvt2pr5uygc6"]
+[gd_scene load_steps=64 format=4 uid="uid://cnvt2pr5uygc6"]
 
 [ext_resource type="Texture2D" uid="uid://df4htykuhrj0p" path="res://Assets/Models/Aircraft Hangar/aircraft_hangar_0.jpg" id="1_31urf"]
 [ext_resource type="Script" uid="uid://iuo4btutod6d" path="res://airplane_hangar.gd" id="1_dfknw"]
@@ -17,6 +17,7 @@
 [ext_resource type="Texture2D" uid="uid://bvt8gnurjj1to" path="res://Assets/Models/Aircraft Hangar/aircraft_hangar_14.png" id="14_smfqr"]
 [ext_resource type="PackedScene" uid="uid://dijd1yegteuxj" path="res://dc_3.tscn" id="15_ts1nk"]
 [ext_resource type="PackedScene" uid="uid://beruh0hg2r6rk" path="res://floor.tscn" id="17_r2y1c"]
+[ext_resource type="Script" uid="uid://cqhwwqgsok8pq" path="res://button.gd" id="18_airu5"]
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_p0n41"]
 resource_name = "Steel_Roughness"
@@ -541,101 +542,148 @@ _surfaces = [{
 blend_shape_mode = 0
 shadow_mesh = SubResource("ArrayMesh_rg0eb")
 
+[sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_airu5"]
+sky_top_color = Color(0.21652, 0.460004, 0.710248, 1)
+
+[sub_resource type="Sky" id="Sky_rj8ej"]
+sky_material = SubResource("ProceduralSkyMaterial_airu5")
+
+[sub_resource type="Environment" id="Environment_76366"]
+background_mode = 2
+sky = SubResource("Sky_rj8ej")
+
 [node name="AirplaneHangar" type="Node3D"]
 script = ExtResource("1_dfknw")
 
-[node name="Sketchfab_Scene" type="Node3D" parent="."]
+[node name="HangarRoom" type="Node3D" parent="."]
 transform = Transform3D(0.1, 0, 0, 0, 0.1, 0, 0, 0, 0.1, 0, 0, 0)
 
-[node name="Sketchfab_model" type="Node3D" parent="Sketchfab_Scene"]
+[node name="Sketchfab_model" type="Node3D" parent="HangarRoom"]
 transform = Transform3D(1, 0, 0, 0, 2.22045e-16, 1, 0, -1, 2.22045e-16, 0, 0, 0)
 
-[node name="Collada visual scene group" type="Node3D" parent="Sketchfab_Scene/Sketchfab_model"]
+[node name="Collada visual scene group" type="Node3D" parent="HangarRoom/Sketchfab_model"]
 
-[node name="Material2" type="MeshInstance3D" parent="Sketchfab_Scene/Sketchfab_model/Collada visual scene group"]
+[node name="Material2" type="MeshInstance3D" parent="HangarRoom/Sketchfab_model/Collada visual scene group"]
+cast_shadow = 0
 mesh = SubResource("ArrayMesh_7pnvr")
 skeleton = NodePath("")
 
-[node name="StaticBody3D" type="StaticBody3D" parent="Sketchfab_Scene/Sketchfab_model/Collada visual scene group/Material2"]
+[node name="StaticBody3D" type="StaticBody3D" parent="HangarRoom/Sketchfab_model/Collada visual scene group/Material2"]
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="Sketchfab_Scene/Sketchfab_model/Collada visual scene group/Material2/StaticBody3D"]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="HangarRoom/Sketchfab_model/Collada visual scene group/Material2/StaticBody3D"]
 shape = SubResource("ConcavePolygonShape3D_jbl64")
 
-[node name="Material22" type="MeshInstance3D" parent="Sketchfab_Scene/Sketchfab_model/Collada visual scene group"]
+[node name="Material22" type="MeshInstance3D" parent="HangarRoom/Sketchfab_model/Collada visual scene group"]
+cast_shadow = 0
 mesh = SubResource("ArrayMesh_e7ou1")
 skeleton = NodePath("")
 
-[node name="StaticBody3D" type="StaticBody3D" parent="Sketchfab_Scene/Sketchfab_model/Collada visual scene group/Material22"]
+[node name="StaticBody3D" type="StaticBody3D" parent="HangarRoom/Sketchfab_model/Collada visual scene group/Material22"]
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="Sketchfab_Scene/Sketchfab_model/Collada visual scene group/Material22/StaticBody3D"]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="HangarRoom/Sketchfab_model/Collada visual scene group/Material22/StaticBody3D"]
 shape = SubResource("ConcavePolygonShape3D_hny1r")
 
-[node name="Material23" type="MeshInstance3D" parent="Sketchfab_Scene/Sketchfab_model/Collada visual scene group"]
+[node name="Material23" type="MeshInstance3D" parent="HangarRoom/Sketchfab_model/Collada visual scene group"]
+cast_shadow = 0
 mesh = SubResource("ArrayMesh_t5jgq")
 skeleton = NodePath("")
 
-[node name="StaticBody3D" type="StaticBody3D" parent="Sketchfab_Scene/Sketchfab_model/Collada visual scene group/Material23"]
+[node name="StaticBody3D" type="StaticBody3D" parent="HangarRoom/Sketchfab_model/Collada visual scene group/Material23"]
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="Sketchfab_Scene/Sketchfab_model/Collada visual scene group/Material23/StaticBody3D"]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="HangarRoom/Sketchfab_model/Collada visual scene group/Material23/StaticBody3D"]
 shape = SubResource("ConcavePolygonShape3D_cmi2x")
 
-[node name="Material28" type="MeshInstance3D" parent="Sketchfab_Scene/Sketchfab_model/Collada visual scene group"]
+[node name="Material28" type="MeshInstance3D" parent="HangarRoom/Sketchfab_model/Collada visual scene group"]
+cast_shadow = 0
 mesh = SubResource("ArrayMesh_057fn")
 skeleton = NodePath("")
 
-[node name="Material29" type="MeshInstance3D" parent="Sketchfab_Scene/Sketchfab_model/Collada visual scene group"]
+[node name="Material29" type="MeshInstance3D" parent="HangarRoom/Sketchfab_model/Collada visual scene group"]
+cast_shadow = 0
 mesh = SubResource("ArrayMesh_6mdl6")
 skeleton = NodePath("")
 
-[node name="Material210" type="MeshInstance3D" parent="Sketchfab_Scene/Sketchfab_model/Collada visual scene group"]
+[node name="Material210" type="MeshInstance3D" parent="HangarRoom/Sketchfab_model/Collada visual scene group"]
+cast_shadow = 0
 mesh = SubResource("ArrayMesh_n3g4t")
 skeleton = NodePath("")
 
-[node name="Material211" type="MeshInstance3D" parent="Sketchfab_Scene/Sketchfab_model/Collada visual scene group"]
+[node name="Material211" type="MeshInstance3D" parent="HangarRoom/Sketchfab_model/Collada visual scene group"]
+cast_shadow = 0
 mesh = SubResource("ArrayMesh_35kpb")
 skeleton = NodePath("")
 
-[node name="Material212" type="MeshInstance3D" parent="Sketchfab_Scene/Sketchfab_model/Collada visual scene group"]
+[node name="Material212" type="MeshInstance3D" parent="HangarRoom/Sketchfab_model/Collada visual scene group"]
+cast_shadow = 0
 mesh = SubResource("ArrayMesh_hgw3l")
 skeleton = NodePath("")
 
-[node name="Material213" type="MeshInstance3D" parent="Sketchfab_Scene/Sketchfab_model/Collada visual scene group"]
+[node name="Material213" type="MeshInstance3D" parent="HangarRoom/Sketchfab_model/Collada visual scene group"]
+cast_shadow = 0
 mesh = SubResource("ArrayMesh_h1hy8")
 skeleton = NodePath("")
 
-[node name="Material3" type="MeshInstance3D" parent="Sketchfab_Scene/Sketchfab_model/Collada visual scene group"]
+[node name="Material3" type="MeshInstance3D" parent="HangarRoom/Sketchfab_model/Collada visual scene group"]
+cast_shadow = 0
 mesh = SubResource("ArrayMesh_bfg15")
 skeleton = NodePath("")
 
-[node name="Material214" type="MeshInstance3D" parent="Sketchfab_Scene/Sketchfab_model/Collada visual scene group"]
+[node name="Material214" type="MeshInstance3D" parent="HangarRoom/Sketchfab_model/Collada visual scene group"]
+cast_shadow = 0
 mesh = SubResource("ArrayMesh_7hqan")
 skeleton = NodePath("")
 
-[node name="Material215" type="MeshInstance3D" parent="Sketchfab_Scene/Sketchfab_model/Collada visual scene group"]
+[node name="Material215" type="MeshInstance3D" parent="HangarRoom/Sketchfab_model/Collada visual scene group"]
+cast_shadow = 0
 mesh = SubResource("ArrayMesh_bhiqh")
 skeleton = NodePath("")
 
-[node name="Material216" type="MeshInstance3D" parent="Sketchfab_Scene/Sketchfab_model/Collada visual scene group"]
+[node name="Material216" type="MeshInstance3D" parent="HangarRoom/Sketchfab_model/Collada visual scene group"]
+cast_shadow = 0
 mesh = SubResource("ArrayMesh_qorp4")
 skeleton = NodePath("")
 
-[node name="SketchUp" type="Node3D" parent="Sketchfab_Scene/Sketchfab_model/Collada visual scene group"]
+[node name="SketchUp" type="Node3D" parent="HangarRoom/Sketchfab_model/Collada visual scene group"]
 
-[node name="skp_camera_Last_Saved_SketchUp_View" type="Node3D" parent="Sketchfab_Scene/Sketchfab_model/Collada visual scene group/SketchUp"]
+[node name="skp_camera_Last_Saved_SketchUp_View" type="Node3D" parent="HangarRoom/Sketchfab_model/Collada visual scene group/SketchUp"]
 transform = Transform3D(-0.934229, 0.022477, 0.355965, 0.356674, 0.0588734, 0.932372, -3.46945e-18, 0.998012, -0.0630182, 265.145, 553.043, 81.873)
 
-[node name="ID1" type="Node3D" parent="Sketchfab_Scene/Sketchfab_model/Collada visual scene group/SketchUp/skp_camera_Last_Saved_SketchUp_View"]
+[node name="ID1" type="Node3D" parent="HangarRoom/Sketchfab_model/Collada visual scene group/SketchUp/skp_camera_Last_Saved_SketchUp_View"]
 
 [node name="Camera3D" type="Camera3D" parent="."]
 transform = Transform3D(-0.921832, -0.0400406, 0.385516, -0.0190207, 0.998125, 0.058186, -0.387122, 0.046305, -0.920865, 6.60253, 5.87871, -15.1965)
+current = true
 fov = 98.6
 
 [node name="DC3" parent="." instance=ExtResource("15_ts1nk")]
-transform = Transform3D(-4.37114e-08, 0, -1, 0, 1, 0, 1, 0, -4.37114e-08, 0, 5.28978, 0)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 5.28978, 0)
 
 [node name="DirectionalLight3D" type="DirectionalLight3D" parent="."]
-transform = Transform3D(-4.37114e-08, -1, 0, -4.37114e-08, 1.91069e-15, 1, -1, 4.37114e-08, -4.37114e-08, -0.305223, 19.7656, -3.73618)
+transform = Transform3D(-0.678768, -0.315736, 0.663012, 0.601157, 0.279635, 0.748609, -0.421764, 0.906706, -4.33819e-08, 46.215, 46.9958, -3.73618)
 light_energy = 0.75
+shadow_enabled = true
 
 [node name="Floor" parent="." instance=ExtResource("17_r2y1c")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.467566, 0)
+
+[node name="MainUI" type="Control" parent="."]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 1280.0
+offset_bottom = 720.0
+
+[node name="PlayButton" type="Button" parent="MainUI"]
+layout_mode = 0
+offset_left = 566.0
+offset_top = 625.0
+offset_right = 766.0
+offset_bottom = 678.0
+text = "Play"
+script = ExtResource("18_airu5")
+
+[node name="Environment" type="Node3D" parent="."]
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="Environment"]
+environment = SubResource("Environment_76366")
+
+[connection signal="pressed" from="MainUI/PlayButton" to="." method="_on_button_pressed"]
