@@ -11,6 +11,7 @@ radius = 0.787597
 size = Vector3(6.67882, 0.231211, 1)
 
 [node name="cartoon_plane" type="CharacterBody3D"]
+collision_mask = 15
 script = ExtResource("1_jd4jm")
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="."]

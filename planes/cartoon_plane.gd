@@ -13,7 +13,7 @@ var level_speed = 3.0
 # Throttle change speed
 var throttle_delta = 50
 # Acceleration/deceleration
-var acceleration = 6.0
+var acceleration = 8.0
 
 # Current speed
 var forward_speed = 0
@@ -70,7 +70,7 @@ func _physics_process(delta):
 	if grounded:
 		mesh.rotation.z = 0
 	else:
-		mesh.rotation.z = lerpf(mesh.rotation.z, -turn_input, level_speed * delta)
+		mesh.rotation.z = lerpf(mesh.rotation.z, -turn_input, level_speed * delta * .75)
 	
 	# Accelerate/decelerate
 	forward_speed = lerpf(forward_speed, target_speed, acceleration * delta)

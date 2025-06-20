@@ -1,11 +1,13 @@
-[gd_scene load_steps=13 format=3 uid="uid://bblpp4uwyhxyx"]
+[gd_scene load_steps=15 format=3 uid="uid://bblpp4uwyhxyx"]
 
 [ext_resource type="PackedScene" uid="uid://cnbeqfdyytsyw" path="res://planes/cartoon_plane.tscn" id="1_8f0wg"]
+[ext_resource type="Script" uid="uid://dss06axru46nm" path="res://world.gd" id="1_gbfbk"]
 [ext_resource type="Texture2D" uid="uid://b14mltgipglul" path="res://assets/styled_sky.hdr" id="1_ofd08"]
 [ext_resource type="Texture2D" uid="uid://2j1x34wpf6jr" path="res://assets/prototype_textures/Dark/texture_01.png" id="2_snrxp"]
 [ext_resource type="Script" uid="uid://b6i8blpuv754w" path="res://camera3d.gd" id="2_vsrm7"]
 [ext_resource type="PackedScene" uid="uid://ywngbksr0edx" path="res://instruments/instrument_panel.tscn" id="4_qos2w"]
 [ext_resource type="PackedScene" uid="uid://k4aibcnqbbeg" path="res://buildings/building_1.tscn" id="5_aihts"]
+[ext_resource type="PackedScene" uid="uid://cmudmd1fksrd" path="res://coin.tscn" id="7_pkg7o"]
 
 [sub_resource type="PanoramaSkyMaterial" id="PanoramaSkyMaterial_76liy"]
 panorama = ExtResource("1_ofd08")
@@ -28,21 +30,22 @@ glow_enabled = true
 glow_levels/1 = 1.0
 glow_blend_mode = 1
 
+[sub_resource type="BoxShape3D" id="BoxShape3D_pkg7o"]
+size = Vector3(250, 0.1, 250)
+
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_cnu0p"]
 albedo_texture = ExtResource("2_snrxp")
 uv1_scale = Vector3(10, 10, 10)
 
 [sub_resource type="PlaneMesh" id="PlaneMesh_5rhyj"]
 material = SubResource("StandardMaterial3D_cnu0p")
-size = Vector2(150, 150)
-
-[sub_resource type="ConcavePolygonShape3D" id="ConcavePolygonShape3D_ua7vj"]
-data = PackedVector3Array(75, 0, 75, -75, 0, 75, 75, 0, -75, -75, 0, 75, -75, 0, -75, 75, 0, -75)
+size = Vector2(250, 250)
 
 [node name="World" type="Node3D"]
+script = ExtResource("1_gbfbk")
 
 [node name="DirectionalLight3D" type="DirectionalLight3D" parent="."]
-transform = Transform3D(-0.866025, -0.433013, 0.25, 0, 0.5, 0.866025, -0.5, 0.75, -0.433013, 0, 0, 0)
+transform = Transform3D(-0.866025, -0.433013, 0.25, 0.449749, -0.456159, 0.767884, -0.218464, 0.777444, 0.589792, 0, 62.4437, 59.6125)
 light_energy = 2.0
 shadow_enabled = true
 
@@ -58,21 +61,54 @@ script = ExtResource("2_vsrm7")
 target_path = NodePath("../cartoon_plane")
 offset = Vector3(2.08165e-12, 4, 8)
 
-[node name="Ground" type="MeshInstance3D" parent="."]
+[node name="StaticBody3D" type="StaticBody3D" parent="."]
+collision_layer = 2
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="StaticBody3D"]
+shape = SubResource("BoxShape3D_pkg7o")
+
+[node name="Ground" type="MeshInstance3D" parent="StaticBody3D"]
 mesh = SubResource("PlaneMesh_5rhyj")
-
-[node name="StaticBody3D" type="StaticBody3D" parent="Ground"]
-
-[node name="CollisionShape3D" type="CollisionShape3D" parent="Ground/StaticBody3D"]
-shape = SubResource("ConcavePolygonShape3D_ua7vj")
+skeleton = NodePath("../..")
 
 [node name="CanvasLayer" type="CanvasLayer" parent="."]
 
 [node name="InstrumentPanel" parent="CanvasLayer" node_paths=PackedStringArray("plane") instance=ExtResource("4_qos2w")]
 plane = NodePath("../../cartoon_plane")
+metadata/_edit_use_anchors_ = true
 
 [node name="Building1" parent="." instance=ExtResource("5_aihts")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 38.8472, 0, 2.91623)
+collision_layer = 2
+collision_mask = 3
 
 [node name="Building2" parent="." instance=ExtResource("5_aihts")]
 transform = Transform3D(-4.37114e-08, 0, -1, 0, 1, 0, 1, 0, -4.37114e-08, -31.2859, 0, 20.9162)
+collision_layer = 2
+collision_mask = 3
+
+[node name="Coins" type="Node3D" parent="."]
+
+[node name="Coin" parent="Coins" instance=ExtResource("7_pkg7o")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.130928, 1.35787, 37.0527)
+
+[node name="Coin2" parent="Coins" instance=ExtResource("7_pkg7o")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.214405, 0.804506, 28.2875)
+
+[node name="Coin3" parent="Coins" instance=ExtResource("7_pkg7o")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.214405, 0.804506, 15.6217)
+
+[node name="Coin4" parent="Coins" instance=ExtResource("7_pkg7o")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.214405, 4.33177, -4.77116)
+
+[node name="Coin5" parent="Coins" instance=ExtResource("7_pkg7o")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.214405, 12.0193, -22.1605)
+
+[node name="Coin6" parent="Coins" instance=ExtResource("7_pkg7o")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 17.279, 26.4324, -32.0895)
+
+[node name="Coin7" parent="Coins" instance=ExtResource("7_pkg7o")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8.13749, 54.6632, 0.0251465)
+
+[node name="Coin8" parent="Coins" instance=ExtResource("7_pkg7o")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 26.3253, 37.7651, -10.3384)
