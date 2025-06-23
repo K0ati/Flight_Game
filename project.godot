@@ -23,7 +23,11 @@ Global="*res://scripts/global.gd"
 
 window/size/viewport_width=1280
 window/size/viewport_height=720
+window/stretch/mode="viewport"
+window/dpi/allow_hidpi=false
+
 [editor_plugins]
+
 enabled=PackedStringArray("res://addons/godot_aerodynamic_physics/plugin.cfg")
 window/dpi/allow_hidpi=false
 

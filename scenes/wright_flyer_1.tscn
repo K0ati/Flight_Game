@@ -1,7 +1,7 @@
 [gd_scene load_steps=5 format=3 uid="uid://bufpsss2nglm3"]
 
-[ext_resource type="PackedScene" uid="uid://bud4tw6qockv" path="res://Assets/Models/Wright Flyer/1903_wright_flyer.glb" id="1_cyp54"]
-[ext_resource type="Script" uid="uid://by5jlu6pmdy51" path="res://wright_flyer_1.gd" id="1_q638h"]
+[ext_resource type="PackedScene" uid="uid://bud4tw6qockv" path="res://assets/Models/Wright Flyer/1903_wright_flyer.glb" id="1_cyp54"]
+[ext_resource type="Script" uid="uid://by5jlu6pmdy51" path="res://scripts/wright_flyer_1.gd" id="1_q638h"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_q638h"]
 size = Vector3(2.5, 1.8, 4.75)

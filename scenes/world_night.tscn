@@ -2,10 +2,10 @@
 
 [ext_resource type="Texture2D" uid="uid://b14mltgipglul" path="res://assets/styled_sky.hdr" id="1_b6sht"]
 [ext_resource type="PackedScene" uid="uid://cnbeqfdyytsyw" path="res://planes/cartoon_plane.tscn" id="2_r3h1i"]
-[ext_resource type="Script" uid="uid://b6i8blpuv754w" path="res://Camera3D.gd" id="3_g7fxf"]
+[ext_resource type="Script" uid="uid://b6i8blpuv754w" path="res://scripts/camera3d.gd" id="3_g7fxf"]
 [ext_resource type="Texture2D" uid="uid://2j1x34wpf6jr" path="res://assets/prototype_textures/Dark/texture_01.png" id="4_w3tas"]
-[ext_resource type="PackedScene" uid="uid://ywngbksr0edx" path="res://instruments/instrument_panel.tscn" id="5_ot6d4"]
-[ext_resource type="PackedScene" uid="uid://k4aibcnqbbeg" path="res://buildings/building_1.tscn" id="6_b2i4l"]
+[ext_resource type="PackedScene" uid="uid://ywngbksr0edx" path="res://scenes/instrument_scenes/instrument_panel.tscn" id="5_ot6d4"]
+[ext_resource type="PackedScene" uid="uid://k4aibcnqbbeg" path="res://scenes/building_1.tscn" id="6_b2i4l"]
 
 [sub_resource type="PanoramaSkyMaterial" id="PanoramaSkyMaterial_me5ni"]
 panorama = ExtResource("1_b6sht")

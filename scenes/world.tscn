@@ -1,13 +1,35 @@
-[gd_scene load_steps=15 format=3 uid="uid://bblpp4uwyhxyx"]
+[gd_scene load_steps=15 format=3 uid="uid://7tbicgx57fhd"]
 
 [ext_resource type="Script" uid="uid://dss06axru46nm" path="res://scripts/world.gd" id="1_4mrxx"]
 [ext_resource type="Texture2D" uid="uid://b14mltgipglul" path="res://assets/styled_sky.hdr" id="2_7r4gi"]
 [ext_resource type="PackedScene" uid="uid://cnbeqfdyytsyw" path="res://scenes/plane.tscn" id="3_7r4gi"]
-[ext_resource type="Script" uid="uid://b6i8blpuv754w" path="res://scripts/camera3d.gd" id="4_e3hyu"]
 [ext_resource type="Texture2D" uid="uid://2j1x34wpf6jr" path="res://assets/prototype_textures/Dark/texture_01.png" id="5_q5onr"]
 [ext_resource type="PackedScene" uid="uid://ywngbksr0edx" path="res://scenes/instrument_scenes/instrument_panel.tscn" id="6_jhx03"]
 [ext_resource type="PackedScene" uid="uid://k4aibcnqbbeg" path="res://scenes/building_1.tscn" id="7_o8fc1"]
 [ext_resource type="PackedScene" uid="uid://dcp7tx58jfa2m" path="res://scenes/coin.tscn" id="8_xo05s"]
+
+[sub_resource type="GDScript" id="GDScript_i7141"]
+script/source = "extends Camera3D
+
+@export var lerp_speed = 3.0
+@export var target_path : NodePath
+@export var offset = Vector3.ZERO
+
+var target = null
+
+func _ready():
+	if target_path:
+		target = get_node(target_path)
+
+func _physics_process(delta):
+	if !target:
+		return
+
+	var target_xform = target.global_transform.translated_local(offset)
+	global_transform = global_transform.interpolate_with(target_xform, lerp_speed * delta)
+
+	look_at(target.global_position, target.transform.basis.y)
+"
 
 [sub_resource type="PanoramaSkyMaterial" id="PanoramaSkyMaterial_76liy"]
 panorama = ExtResource("2_7r4gi")
@@ -45,11 +67,10 @@ size = Vector2(250, 250)
 script = ExtResource("1_4mrxx")
 
 [node name="plane" parent="." instance=ExtResource("3_7r4gi")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.237626, 3.5882, 52.2304)
 
 [node name="Camera3D" type="Camera3D" parent="."]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.07984, 57.0147)
-script = ExtResource("4_e3hyu")
+script = SubResource("GDScript_i7141")
 target_path = NodePath("../plane")
 offset = Vector3(2.08165e-12, 4, 8)
 
