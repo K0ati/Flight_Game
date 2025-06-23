@@ -4,14 +4,14 @@ importer="wavefront_obj"
 importer_version=1
 type="Mesh"
 uid="uid://dhc8tk3t6ls2v"
-path="res://.godot/imported/star.obj-88c2f38acbd91fcfa0a30a23244812a8.mesh"
+path="res://.godot/imported/star.obj-acd736bf34c62b22f967faec2d1b609e.mesh"
 
 [deps]
 
-files=["res://.godot/imported/star.obj-88c2f38acbd91fcfa0a30a23244812a8.mesh"]
+files=["res://.godot/imported/star.obj-acd736bf34c62b22f967faec2d1b609e.mesh"]
 
-source_file="res://assets/plane_models/star.obj"
-dest_files=["res://.godot/imported/star.obj-88c2f38acbd91fcfa0a30a23244812a8.mesh", "res://.godot/imported/star.obj-88c2f38acbd91fcfa0a30a23244812a8.mesh"]
+source_file="res://assets/details/Images/plane_models/star.obj"
+dest_files=["res://.godot/imported/star.obj-acd736bf34c62b22f967faec2d1b609e.mesh", "res://.godot/imported/star.obj-acd736bf34c62b22f967faec2d1b609e.mesh"]
 
 [params]
 

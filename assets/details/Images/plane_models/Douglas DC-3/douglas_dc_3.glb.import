@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://cp08eeilvx8e1"
-path="res://.godot/imported/douglas_dc_3.glb-1659ff0cb59f93f77751ae58dae30a75.scn"
+path="res://.godot/imported/douglas_dc_3.glb-e8b8f57d490a2e889fb4afd8169ecee3.scn"
 
 [deps]
 
-source_file="res://assets/plane_models/Douglas DC-3/douglas_dc_3.glb"
-dest_files=["res://.godot/imported/douglas_dc_3.glb-1659ff0cb59f93f77751ae58dae30a75.scn"]
+source_file="res://assets/details/Images/plane_models/Douglas DC-3/douglas_dc_3.glb"
+dest_files=["res://.godot/imported/douglas_dc_3.glb-e8b8f57d490a2e889fb4afd8169ecee3.scn"]
 
 [params]
 

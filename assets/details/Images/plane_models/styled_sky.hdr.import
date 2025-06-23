@@ -2,8 +2,8 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://b14mltgipglul"
-path.bptc="res://.godot/imported/styled_sky.hdr-7b6a1a99dbfdffdd1310f4d3e50ad927.bptc.ctex"
+uid="uid://cxf60e6dk8jkn"
+path.bptc="res://.godot/imported/styled_sky.hdr-6c7c6eb9e387a38b5dfa639aa0be49a1.bptc.ctex"
 metadata={
 "imported_formats": ["s3tc_bptc"],
 "vram_texture": true
@@ -11,8 +11,8 @@ metadata={
 
 [deps]
 
-source_file="res://assets/plane_models/styled_sky.hdr"
-dest_files=["res://.godot/imported/styled_sky.hdr-7b6a1a99dbfdffdd1310f4d3e50ad927.bptc.ctex"]
+source_file="res://assets/details/Images/plane_models/styled_sky.hdr"
+dest_files=["res://.godot/imported/styled_sky.hdr-6c7c6eb9e387a38b5dfa639aa0be49a1.bptc.ctex"]
 
 [params]
 
