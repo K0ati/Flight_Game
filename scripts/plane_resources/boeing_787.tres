@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="Plane_Class" load_steps=3 format=3 uid="uid://brj6f7qarefx5"]
+
+[ext_resource type="PackedScene" uid="uid://2sfg04kasqje" path="res://assets/Models/Boeing-787/boeing_787.tscn" id="1_mf14s"]
+[ext_resource type="Script" uid="uid://vaxpv2y5ewro" path="res://scripts/plane_class.gd" id="2_pdjff"]
+
+[resource]
+script = ExtResource("2_pdjff")
+plane_name = "Boeing-787"
+description = "Boeing"
+speed = 400.0
+mesh = ExtResource("1_mf14s")
+collision_size = Vector2(0, 0)
+metadata/_custom_type_script = "uid://vaxpv2y5ewro"

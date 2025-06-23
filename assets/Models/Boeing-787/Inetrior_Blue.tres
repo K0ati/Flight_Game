@@ -1,0 +1,8 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://v5gs04dr04ql"]
+
+[resource]
+resource_name = "Inetrior_Blue"
+cull_mode = 2
+albedo_color = Color(0, 0.734513, 1, 1)
+metallic = 1.0
+roughness = 0.662919

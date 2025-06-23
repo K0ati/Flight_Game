@@ -1,62 +1,33 @@
 extends Node3D
 
-@onready var camera = $Camera3D
-@onready var target = $DC3
-# Called when the node enters the scene tree for the first time.
+@export var plane_options: Array[Plane_Class]  # Array of Plane resources
+@onready var plane_display_node: Node3D = $Plane_Display
+var plane_index := 0
+var current_plane: Node3D = null
 
-func _ready() -> void:
-	pass # Replace with function body.
+func update_plane_display():
+	if current_plane: #delete the previous plane on update
+		current_plane.queue_free()
 
-
-# Called every frame. 'delta' is the elapsed time since the previous frame.
-func _process(delta: float) -> void:
-	pass
-
-
-func _on_play_button_pressed() -> void:
-	$HangarRoom.hide()
-	$Camera3D.current = false
-	if $Planes/WrightFlyer1.visible == true:
-		$Planes/WrightFlyer1/CameraPivot/Camera3D.current = true
-	elif $Planes/DC3.visible == true:
-		$Planes/DC3/CameraPivot/DC3MainCam.current = true
-	elif $Planes/Boeing787.visible == true:
-		$Planes/Boeing787/CameraPivot/Camera3D.current = true
-	$MainUI.hide()
+	var selected_plane: Plane_Class = plane_options[plane_index]
+	current_plane = selected_plane.mesh.instantiate()
+	plane_display_node.add_child(current_plane)
 	
-	Input.set_mouse_mode(Input.MOUSE_MODE_CAPTURED)
+	$MainUI/PlaneLabel.text = selected_plane.plane_name
+	
+	print([
+		selected_plane.plane_name,
+		selected_plane.speed,
+		selected_plane.description
+	])
 
+func _on_play_button_pressed() -> void:	
+	get_tree().change_scene_to_file("res://scenes/world.tscn")
 
 func _on_right_arrow_pressed() -> void:
-	if $MainUI/PlaneLabel.text == "Wright Flyer":
-		$MainUI/PlaneLabel.text = "Douglas DC-3"
-		$Planes/WrightFlyer1.hide()
-		$Planes/WrightFlyer1/WrightCollision1.disabled = true
-		$Planes/WrightFlyer1/WrightCollision2.disabled = true
-		$Planes/DC3.show()
-		$Planes/DC3/DouglasCollision.disabled = false
-		$Planes/DC3.position = Vector3(0, 0, 0)
-	elif $MainUI/PlaneLabel.text == "Douglas DC-3":
-		$MainUI/PlaneLabel.text = "Boeing-787"
-		$Planes/DC3.hide()
-		$Planes/DC3/DouglasCollision.disabled = true
-		$Planes/Boeing787.show()
-		$Planes/Boeing787/BoeingCollision.disabled = false
-		$Planes/Boeing787.position = Vector3(0, 0, 0)
-	
+	plane_index = (plane_index + 1) % plane_options.size()
+	update_plane_display()
+
 func _on_left_arrow_pressed() -> void:
-	if $MainUI/PlaneLabel.text == "Douglas DC-3":
-		$MainUI/PlaneLabel.text = "Wright Flyer"
-		$Planes/WrightFlyer1.show()
-		$Planes/WrightFlyer1/WrightCollision1.disabled = false
-		$Planes/WrightFlyer1/WrightCollision2.disabled = false
-		$Planes/DC3.hide()
-		$Planes/DC3/DouglasCollision.disabled = true
-		$Planes/WrightFlyer1.position = Vector3(0, 0, 0)
-	elif $MainUI/PlaneLabel.text == "Boeing-787":
-		$MainUI/PlaneLabel.text = "Douglas DC-3"
-		$Planes/DC3.show()
-		$Planes/DC3/DouglasCollision.disabled = false
-		$Planes/Boeing787.hide()
-		$Planes/Boeing787/BoeingCollision.disabled = true
-		$Planes/DC3.position = Vector3(0, 0, 0)
+	plane_index = (plane_index - 1) % plane_options.size()
+	update_plane_display()

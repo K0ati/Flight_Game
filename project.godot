@@ -11,7 +11,7 @@ config_version=5
 [application]
 
 config/name="3d_airplane_demo"
-run/main_scene="res://scenes/world.tscn"
+run/main_scene="uid://b4bd7f3ukulmi"
 config/features=PackedStringArray("4.4", "Forward Plus")
 config/icon="res://assets/icon.svg"
 
@@ -28,7 +28,7 @@ window/dpi/allow_hidpi=false
 
 [editor_plugins]
 
-enabled=PackedStringArray("res://addons/godot_aerodynamic_physics/plugin.cfg")
+enabled=PackedStringArray()
 window/dpi/allow_hidpi=false
 
 [filesystem]

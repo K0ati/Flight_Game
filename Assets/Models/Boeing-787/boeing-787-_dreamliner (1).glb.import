@@ -32,6 +32,153 @@ animation/trimming=false
 animation/remove_immutable_tracks=true
 animation/import_rest_as_RESET=false
 import_script/path=""
-_subresources={}
+_subresources={
+"materials": {
+"BMD_Rubber_0004.002": {
+"use_external/enabled": true,
+"use_external/path": "res://assets/Models/Boeing-787/BMD_Rubber_0004.002.tres"
+},
+"BakedCycles": {
+"use_external/enabled": true,
+"use_external/path": "res://assets/Models/Boeing-787/BakedCycles.tres"
+},
+"COkpit_black": {
+"use_external/enabled": true,
+"use_external/path": "res://assets/Models/Boeing-787/COkpit_black.tres"
+},
+"Chair_black": {
+"use_external/enabled": true,
+"use_external/path": "res://assets/Models/Boeing-787/Chair_black.tres"
+},
+"Chair_blue": {
+"use_external/enabled": true,
+"use_external/path": "res://assets/Models/Boeing-787/Chair_blue.tres"
+},
+"Cjair_gray": {
+"use_external/enabled": true,
+"use_external/path": "res://assets/Models/Boeing-787/Cjair_gray.tres"
+},
+"Cockpit_black": {
+"use_external/enabled": true,
+"use_external/path": "res://assets/Models/Boeing-787/Cockpit_black.tres"
+},
+"Cockpit_blue": {
+"use_external/enabled": true,
+"use_external/path": "res://assets/Models/Boeing-787/Cockpit_blue.tres"
+},
+"Cockpit_chair_gray": {
+"use_external/enabled": true,
+"use_external/path": "res://assets/Models/Boeing-787/Cockpit_chair_gray.tres"
+},
+"Cockpit_gray": {
+"use_external/enabled": true,
+"use_external/path": "res://assets/Models/Boeing-787/Cockpit_gray.tres"
+},
+"Cockpit_gray.001": {
+"use_external/enabled": true,
+"use_external/path": "res://assets/Models/Boeing-787/Cockpit_gray.001.tres"
+},
+"Cockpit_texture": {
+"use_external/enabled": true,
+"use_external/path": "res://assets/Models/Boeing-787/Cockpit_texture.tres"
+},
+"Cockpit_texture.001": {
+"use_external/enabled": true,
+"use_external/path": "res://assets/Models/Boeing-787/Cockpit_texture.001.tres"
+},
+"Cockpit_texture.002": {
+"use_external/enabled": true,
+"use_external/path": "res://assets/Models/Boeing-787/Cockpit_texture.002.tres"
+},
+"Floor": {
+"use_external/enabled": true,
+"use_external/path": "res://assets/Models/Boeing-787/Floor.tres"
+},
+"Glass": {
+"use_external/enabled": true,
+"use_external/path": "res://assets/Models/Boeing-787/Glass.tres"
+},
+"Inetrior_Blue": {
+"use_external/enabled": true,
+"use_external/path": "res://assets/Models/Boeing-787/Inetrior_Blue.tres"
+},
+"Interior_gray": {
+"use_external/enabled": true,
+"use_external/path": "res://assets/Models/Boeing-787/Interior_gray.tres"
+},
+"Interior_wight": {
+"use_external/enabled": true,
+"use_external/path": "res://assets/Models/Boeing-787/Interior_wight.tres"
+},
+"Light_A": {
+"use_external/enabled": true,
+"use_external/path": "res://assets/Models/Boeing-787/Light_A.tres"
+},
+"Light_red": {
+"use_external/enabled": true,
+"use_external/path": "res://assets/Models/Boeing-787/Light_red.tres"
+},
+"Material.055": {
+"use_external/enabled": true,
+"use_external/path": "res://assets/Models/Boeing-787/Material.055.tres"
+},
+"Material.056": {
+"use_external/enabled": true,
+"use_external/path": "res://assets/Models/Boeing-787/Material.056.tres"
+},
+"Material.057": {
+"use_external/enabled": true,
+"use_external/path": "res://assets/Models/Boeing-787/Material.057.tres"
+},
+"Material.058": {
+"use_external/enabled": true,
+"use_external/path": "res://assets/Models/Boeing-787/Material.058.tres"
+},
+"Material.059": {
+"use_external/enabled": true,
+"use_external/path": "res://assets/Models/Boeing-787/Material.059.tres"
+},
+"Material.469": {
+"use_external/enabled": true,
+"use_external/path": "res://assets/Models/Boeing-787/Material.469.tres"
+},
+"Material.470": {
+"use_external/enabled": true,
+"use_external/path": "res://assets/Models/Boeing-787/Material.470.tres"
+},
+"Material.471": {
+"use_external/enabled": true,
+"use_external/path": "res://assets/Models/Boeing-787/Material.471.tres"
+},
+"Material.472": {
+"use_external/enabled": true,
+"use_external/path": "res://assets/Models/Boeing-787/Material.472.tres"
+},
+"Outside_Right": {
+"use_external/enabled": true,
+"use_external/path": "res://assets/Models/Boeing-787/Outside_Right.tres"
+},
+"Outsinde_left": {
+"use_external/enabled": true,
+"use_external/path": "res://assets/Models/Boeing-787/Outsinde_left.tres"
+},
+"Storage": {
+"use_external/enabled": true,
+"use_external/path": "res://assets/Models/Boeing-787/Storage.tres"
+},
+"light_green": {
+"use_external/enabled": true,
+"use_external/path": "res://assets/Models/Boeing-787/light_green.tres"
+},
+"outside_glossy": {
+"use_external/enabled": true,
+"use_external/path": "res://assets/Models/Boeing-787/outside_glossy.tres"
+},
+"white": {
+"use_external/enabled": true,
+"use_external/path": "res://assets/Models/Boeing-787/white.tres"
+}
+}
+}
 gltf/naming_version=1
 gltf/embedded_image_handling=1

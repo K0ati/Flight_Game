@@ -1,0 +1,10 @@
+[gd_resource type="StandardMaterial3D" load_steps=2 format=3 uid="uid://bunh5d01yh8yn"]
+
+[ext_resource type="Texture2D" uid="uid://d3tt5easkrtbx" path="res://assets/Models/Boeing-787/boeing-787-_dreamliner (1)_1.png" id="1_b8qec"]
+
+[resource]
+resource_name = "Outsinde_left"
+cull_mode = 2
+albedo_texture = ExtResource("1_b8qec")
+metallic = 0.03
+roughness = 0.0

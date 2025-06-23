@@ -1,0 +1,8 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://dsq2ps5qgus1e"]
+
+[resource]
+resource_name = "COkpit_black"
+cull_mode = 2
+albedo_color = Color(0.455752, 0.417437, 0.417437, 1)
+metallic = 1.0
+roughness = 0.6
