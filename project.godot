@@ -28,7 +28,7 @@ window/dpi/allow_hidpi=false
 
 [editor_plugins]
 
-enabled=PackedStringArray("res://addons/godot_aerodynamic_physics/plugin.cfg")
+enabled=PackedStringArray()
 window/dpi/allow_hidpi=false
 
 [filesystem]

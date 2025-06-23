@@ -33,16 +33,16 @@ scale = Vector2(0.248616, 0.248616)
 
 [node name="Compass" parent="." instance=ExtResource("4_2ohoa")]
 layout_mode = 2
-offset_left = 1023.0
+offset_left = 1140.0
 offset_top = 358.0
-offset_right = 1523.0
+offset_right = 1640.0
 offset_bottom = 858.0
 scale = Vector2(0.238844, 0.238844)
 
 [node name="Airspeed" parent="." instance=ExtResource("5_510qn")]
 layout_mode = 2
-offset_left = 995.0
+offset_left = 1110.0
 offset_top = 479.0
-offset_right = 1495.0
+offset_right = 1610.0
 offset_bottom = 979.0
 scale = Vector2(0.313297, 0.313297)
