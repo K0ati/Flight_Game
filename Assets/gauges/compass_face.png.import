@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://dbws50hsikwfp"
-path="res://.godot/imported/compass_face.png-73252e92f26ae1f0ed28ed9ee0e2904f.ctex"
+path="res://.godot/imported/compass_face.png-fed589a49f3d32bbcbc949244b63b3fd.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/gauges/compass_face.png"
-dest_files=["res://.godot/imported/compass_face.png-73252e92f26ae1f0ed28ed9ee0e2904f.ctex"]
+source_file="res://Assets/gauges/compass_face.png"
+dest_files=["res://.godot/imported/compass_face.png-fed589a49f3d32bbcbc949244b63b3fd.ctex"]
 
 [params]
 

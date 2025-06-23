@@ -1,6 +1,7 @@
-[gd_scene load_steps=98 format=4 uid="uid://b7jeq2261rjd1"]
+[gd_scene load_steps=99 format=4 uid="uid://b7jeq2261rjd1"]
 
 [ext_resource type="Texture2D" uid="uid://bjvcyrm706tpl" path="res://Assets/Models/Boeing-787/boeing-787-_dreamliner (1)_0.png" id="1_r5v2x"]
+[ext_resource type="Script" uid="uid://bky25qqtu7neo" path="res://boeing_787.gd" id="1_xy263"]
 [ext_resource type="Texture2D" uid="uid://d3tt5easkrtbx" path="res://Assets/Models/Boeing-787/boeing-787-_dreamliner (1)_1.png" id="2_xy263"]
 [ext_resource type="Texture2D" uid="uid://c8mgptwy1jbjk" path="res://Assets/Models/Boeing-787/boeing-787-_dreamliner (1)_2.jpg" id="3_d8fm0"]
 [ext_resource type="Texture2D" uid="uid://un5umeagildn" path="res://Assets/Models/Boeing-787/boeing-787-_dreamliner (1)_3.jpg" id="4_hsph2"]
@@ -3892,12 +3893,13 @@ _data = {
 }
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_jnavd"]
-size = Vector3(3, 3.4, 23)
+size = Vector3(3, 3.3, 23)
 
 [node name="Boeing-787" type="CharacterBody3D"]
+script = ExtResource("1_xy263")
 
 [node name="BoeingModel" type="Node3D" parent="."]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.6, 0, -2)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.6, 0, -3)
 
 [node name="Sketchfab_model" type="Node3D" parent="BoeingModel"]
 transform = Transform3D(2.89352, 0, 4.65313e-16, -4.65313e-16, 6.4249e-16, 2.89352, -1.0332e-31, -2.89352, 6.4249e-16, 0, 0, 0)
@@ -4475,11 +4477,11 @@ libraries = {
 &"": SubResource("AnimationLibrary_gi0k0")
 }
 
+[node name="BoeingCollision" type="CollisionShape3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.4, 1.735)
+shape = SubResource("BoxShape3D_jnavd")
+
 [node name="CameraPivot" type="Node3D" parent="."]
 
 [node name="Camera3D" type="Camera3D" parent="CameraPivot"]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 6.64221, 23.018)
-
-[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.4, 2.5)
-shape = SubResource("BoxShape3D_jnavd")

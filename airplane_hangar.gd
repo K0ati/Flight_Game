@@ -16,8 +16,12 @@ func _process(delta: float) -> void:
 func _on_play_button_pressed() -> void:
 	$HangarRoom.hide()
 	$Camera3D.current = false
-	$DC3/CameraPivot/DC3MainCam.current = true
-	$DC3.position.y += 1
+	if $Planes/WrightFlyer1.visible == true:
+		$Planes/WrightFlyer1/CameraPivot/Camera3D.current = true
+	elif $Planes/DC3.visible == true:
+		$Planes/DC3/CameraPivot/DC3MainCam.current = true
+	elif $Planes/Boeing787.visible == true:
+		$Planes/Boeing787/CameraPivot/Camera3D.current = true
 	$MainUI.hide()
 	
 	Input.set_mouse_mode(Input.MOUSE_MODE_CAPTURED)
@@ -26,29 +30,33 @@ func _on_play_button_pressed() -> void:
 func _on_right_arrow_pressed() -> void:
 	if $MainUI/PlaneLabel.text == "Wright Flyer":
 		$MainUI/PlaneLabel.text = "Douglas DC-3"
-		$DC3/WrightFlyer.hide()
-		$DC3/WrightCollision.disabled = true
-		$DC3/DouglasDC3.show()
-		$DC3/DouglasCollision.disabled = false
-	#elif $MainUI/PlaneLabel.text == "Douglas DC-3":
-		#$DC3.position.y = $DC3/BoeingCollision.shape.size.y/2 + $Floor.position.y
-		#$MainUI/PlaneLabel.text = "Boeing-787"
-		#$DC3/DouglasDC3.hide()
-		#$DC3/DouglasCollision.disabled = true
-		#$DC3/Boeing787.show()
-		#$DC3/BoeingCollision.disabled = false
+		$Planes/WrightFlyer1.hide()
+		$Planes/WrightFlyer1/WrightCollision1.disabled = true
+		$Planes/WrightFlyer1/WrightCollision2.disabled = true
+		$Planes/DC3.show()
+		$Planes/DC3/DouglasCollision.disabled = false
+		$Planes/DC3.position = Vector3(0, 0, 0)
+	elif $MainUI/PlaneLabel.text == "Douglas DC-3":
+		$MainUI/PlaneLabel.text = "Boeing-787"
+		$Planes/DC3.hide()
+		$Planes/DC3/DouglasCollision.disabled = true
+		$Planes/Boeing787.show()
+		$Planes/Boeing787/BoeingCollision.disabled = false
+		$Planes/Boeing787.position = Vector3(0, 0, 0)
 	
 func _on_left_arrow_pressed() -> void:
 	if $MainUI/PlaneLabel.text == "Douglas DC-3":
-		$DC3.position.y = $DC3/WrightCollision.shape.size.y/2 + $Floor.position.y
 		$MainUI/PlaneLabel.text = "Wright Flyer"
-		$DC3/WrightFlyer.show()
-		$DC3/WrightCollision.disabled = false
-		$DC3/DouglasDC3.hide()
-		$DC3/DouglasCollision.disabled = true
-	#elif $MainUI/PlaneLabel.text == "Boeing-787":
-		#$MainUI/PlaneLabel.text = "Douglas DC-3"
-		#$DC3/DouglasDC3.show()
-		#$DC3/DouglasCollision.disabled = false
-		#$DC3/Boeing787.hide()
-		#$DC3/BoeingCollision.disabled = true
+		$Planes/WrightFlyer1.show()
+		$Planes/WrightFlyer1/WrightCollision1.disabled = false
+		$Planes/WrightFlyer1/WrightCollision2.disabled = false
+		$Planes/DC3.hide()
+		$Planes/DC3/DouglasCollision.disabled = true
+		$Planes/WrightFlyer1.position = Vector3(0, 0, 0)
+	elif $MainUI/PlaneLabel.text == "Boeing-787":
+		$MainUI/PlaneLabel.text = "Douglas DC-3"
+		$Planes/DC3.show()
+		$Planes/DC3/DouglasCollision.disabled = false
+		$Planes/Boeing787.hide()
+		$Planes/Boeing787/BoeingCollision.disabled = true
+		$Planes/DC3.position = Vector3(0, 0, 0)
