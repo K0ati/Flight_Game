@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://dmy3tclwkolm8"
-path="res://.godot/imported/mask.png-b482741f137c67e85ec81f7a975f5e8c.ctex"
+path="res://.godot/imported/mask.png-e857696574ef2d2166bb8767d0464e15.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Assets/gauges/mask.png"
-dest_files=["res://.godot/imported/mask.png-b482741f137c67e85ec81f7a975f5e8c.ctex"]
+source_file="res://assets/gauges/mask.png"
+dest_files=["res://.godot/imported/mask.png-e857696574ef2d2166bb8767d0464e15.ctex"]
 
 [params]
 

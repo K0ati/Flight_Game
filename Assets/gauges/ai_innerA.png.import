@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://c6nec06ux1fgv"
-path="res://.godot/imported/ai_innerA.png-b6df9341f44d4369ddec4217a611c68e.ctex"
+path="res://.godot/imported/ai_innerA.png-7a62d2d83be7c3b71f6aa016c25a2627.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Assets/gauges/ai_innerA.png"
-dest_files=["res://.godot/imported/ai_innerA.png-b6df9341f44d4369ddec4217a611c68e.ctex"]
+source_file="res://assets/gauges/ai_innerA.png"
+dest_files=["res://.godot/imported/ai_innerA.png-7a62d2d83be7c3b71f6aa016c25a2627.ctex"]
 
 [params]
 
