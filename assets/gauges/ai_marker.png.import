@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://djy4gbu5jhbky"
-path="res://.godot/imported/ai_marker.png-e700f4e75c862c31abb90016d227cb74.ctex"
+path="res://.godot/imported/ai_marker.png-dbb3fd2e35477b69bd0148777aef325d.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/gauges/ai_marker.png"
-dest_files=["res://.godot/imported/ai_marker.png-e700f4e75c862c31abb90016d227cb74.ctex"]
+source_file="res://Assets/gauges/ai_marker.png"
+dest_files=["res://.godot/imported/ai_marker.png-dbb3fd2e35477b69bd0148777aef325d.ctex"]
 
 [params]
 

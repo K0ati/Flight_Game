@@ -3,7 +3,7 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://bblwj0xnsbu1"
-path.s3tc="res://.godot/imported/douglas_dc_3_9.png-40bece2620a180448db561856e3682f3.s3tc.ctex"
+path.s3tc="res://.godot/imported/douglas_dc_3_9.png-d56a5bddf4aa7755f51ed65695fe9057.s3tc.ctex"
 metadata={
 "imported_formats": ["s3tc_bptc"],
 "vram_texture": true
@@ -14,8 +14,8 @@ generator_parameters={
 
 [deps]
 
-source_file="res://assets/plane_models/Douglas DC-3/douglas_dc_3_9.png"
-dest_files=["res://.godot/imported/douglas_dc_3_9.png-40bece2620a180448db561856e3682f3.s3tc.ctex"]
+source_file="res://Assets/details/Images/plane_models/Douglas DC-3/douglas_dc_3_9.png"
+dest_files=["res://.godot/imported/douglas_dc_3_9.png-d56a5bddf4aa7755f51ed65695fe9057.s3tc.ctex"]
 
 [params]
 

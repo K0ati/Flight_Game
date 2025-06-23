@@ -4,14 +4,14 @@ importer="wavefront_obj"
 importer_version=1
 type="Mesh"
 uid="uid://fny2n3eg05oj"
-path="res://.godot/imported/4Story_Wide_2Doors.obj-38dbfb123705f75d7cc52b4deece4d5e.mesh"
+path="res://.godot/imported/4Story_Wide_2Doors.obj-2bf17fe18d0406bc5a8f421b22ef9869.mesh"
 
 [deps]
 
-files=["res://.godot/imported/4Story_Wide_2Doors.obj-38dbfb123705f75d7cc52b4deece4d5e.mesh"]
+files=["res://.godot/imported/4Story_Wide_2Doors.obj-2bf17fe18d0406bc5a8f421b22ef9869.mesh"]
 
-source_file="res://assets/details/building_meshes/4Story_Wide_2Doors.obj"
-dest_files=["res://.godot/imported/4Story_Wide_2Doors.obj-38dbfb123705f75d7cc52b4deece4d5e.mesh", "res://.godot/imported/4Story_Wide_2Doors.obj-38dbfb123705f75d7cc52b4deece4d5e.mesh"]
+source_file="res://Assets/details/building_meshes/4Story_Wide_2Doors.obj"
+dest_files=["res://.godot/imported/4Story_Wide_2Doors.obj-2bf17fe18d0406bc5a8f421b22ef9869.mesh", "res://.godot/imported/4Story_Wide_2Doors.obj-2bf17fe18d0406bc5a8f421b22ef9869.mesh"]
 
 [params]
 

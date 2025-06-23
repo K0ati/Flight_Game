@@ -4,14 +4,14 @@ importer="wavefront_obj"
 importer_version=1
 type="Mesh"
 uid="uid://ckblu0t0mleak"
-path="res://.godot/imported/Build_05.obj-d154aededdc8a2249f196d2313b40d60.mesh"
+path="res://.godot/imported/Build_05.obj-02396f3038b4bc17b347192b570cc81f.mesh"
 
 [deps]
 
-files=["res://.godot/imported/Build_05.obj-d154aededdc8a2249f196d2313b40d60.mesh"]
+files=["res://.godot/imported/Build_05.obj-02396f3038b4bc17b347192b570cc81f.mesh"]
 
-source_file="res://assets/details/building_meshes/Build_05.obj"
-dest_files=["res://.godot/imported/Build_05.obj-d154aededdc8a2249f196d2313b40d60.mesh", "res://.godot/imported/Build_05.obj-d154aededdc8a2249f196d2313b40d60.mesh"]
+source_file="res://Assets/details/building_meshes/Build_05.obj"
+dest_files=["res://.godot/imported/Build_05.obj-02396f3038b4bc17b347192b570cc81f.mesh", "res://.godot/imported/Build_05.obj-02396f3038b4bc17b347192b570cc81f.mesh"]
 
 [params]
 

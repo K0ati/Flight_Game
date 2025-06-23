@@ -4,14 +4,14 @@ importer="wavefront_obj"
 importer_version=1
 type="Mesh"
 uid="uid://blx0od35paqcc"
-path="res://.godot/imported/Build_04.obj-bce7469ef118766d78489551eda04b3e.mesh"
+path="res://.godot/imported/Build_04.obj-4179357590cea979d33bbac1dea42cf3.mesh"
 
 [deps]
 
-files=["res://.godot/imported/Build_04.obj-bce7469ef118766d78489551eda04b3e.mesh"]
+files=["res://.godot/imported/Build_04.obj-4179357590cea979d33bbac1dea42cf3.mesh"]
 
-source_file="res://assets/details/building_meshes/Build_04.obj"
-dest_files=["res://.godot/imported/Build_04.obj-bce7469ef118766d78489551eda04b3e.mesh", "res://.godot/imported/Build_04.obj-bce7469ef118766d78489551eda04b3e.mesh"]
+source_file="res://Assets/details/building_meshes/Build_04.obj"
+dest_files=["res://.godot/imported/Build_04.obj-4179357590cea979d33bbac1dea42cf3.mesh", "res://.godot/imported/Build_04.obj-4179357590cea979d33bbac1dea42cf3.mesh"]
 
 [params]
 

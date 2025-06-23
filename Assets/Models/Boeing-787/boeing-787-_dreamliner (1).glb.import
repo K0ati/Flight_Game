@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://d028a0vir3gsd"
-path="res://.godot/imported/boeing-787-_dreamliner (1).glb-3ce4f66655ffa8edc3630e8fd3be9509.scn"
+path="res://.godot/imported/boeing-787-_dreamliner (1).glb-bdc285cb2e5fbd287da6f36e59598ec6.scn"
 
 [deps]
 
-source_file="res://assets/Models/Boeing-787/boeing-787-_dreamliner (1).glb"
-dest_files=["res://.godot/imported/boeing-787-_dreamliner (1).glb-3ce4f66655ffa8edc3630e8fd3be9509.scn"]
+source_file="res://Assets/Models/Boeing-787/boeing-787-_dreamliner (1).glb"
+dest_files=["res://.godot/imported/boeing-787-_dreamliner (1).glb-bdc285cb2e5fbd287da6f36e59598ec6.scn"]
 
 [params]
 

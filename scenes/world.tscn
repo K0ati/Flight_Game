@@ -1,9 +1,9 @@
 [gd_scene load_steps=15 format=3 uid="uid://7tbicgx57fhd"]
 
 [ext_resource type="Script" uid="uid://dss06axru46nm" path="res://scripts/world.gd" id="1_4mrxx"]
-[ext_resource type="Texture2D" uid="uid://b14mltgipglul" path="res://assets/styled_sky.hdr" id="2_7r4gi"]
+[ext_resource type="Texture2D" uid="uid://b14mltgipglul" path="res://Assets/styled_sky.hdr" id="2_7r4gi"]
 [ext_resource type="PackedScene" uid="uid://cnbeqfdyytsyw" path="res://scenes/plane.tscn" id="3_7r4gi"]
-[ext_resource type="Texture2D" uid="uid://2j1x34wpf6jr" path="res://assets/prototype_textures/Dark/texture_01.png" id="5_q5onr"]
+[ext_resource type="Texture2D" uid="uid://2j1x34wpf6jr" path="res://Assets/prototype_textures/Dark/texture_01.png" id="5_q5onr"]
 [ext_resource type="PackedScene" uid="uid://ywngbksr0edx" path="res://scenes/instrument_scenes/instrument_panel.tscn" id="6_jhx03"]
 [ext_resource type="PackedScene" uid="uid://k4aibcnqbbeg" path="res://scenes/building_1.tscn" id="7_o8fc1"]
 [ext_resource type="PackedScene" uid="uid://dcp7tx58jfa2m" path="res://scenes/coin.tscn" id="8_xo05s"]
