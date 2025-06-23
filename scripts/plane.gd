@@ -25,6 +25,8 @@ var grounded = false
 var turn_input = 0
 var pitch_input = 0
 
+var tracer_scene = preload("res://scenes/tracer.tscn")
+#var can_shoot = true
 
 @onready var mesh = $Plane_Mesh
 
@@ -51,14 +53,8 @@ func get_input(delta):
 		pitch_input -= Input.get_action_strength("pitch_down")
 	if forward_speed >= min_flight_speed:
 		pitch_input += Input.get_action_strength("pitch_up")
-#	pitch_input =  Input.get_axis("pitch_down", "pitch_up")
-	
-	## shooting
-	#if Input.is_action_pressed("click") and can_shoot:
-		#can_shoot = false
-		#$GunCooldown.start()
-		#shoot()
-		
+
+
 func _physics_process(delta):
 	get_input(delta)
 	transform.basis = transform.basis.rotated(transform.basis.x, pitch_input * pitch_speed * delta)

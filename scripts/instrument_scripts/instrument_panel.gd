@@ -1,7 +1,5 @@
 extends Control
 
-#@export var plane_path : NodePath
-#@onready var plane = get_node(plane_path)
 @export var plane : CharacterBody3D
 
 @onready var attitude = $AttitudeIndicator
