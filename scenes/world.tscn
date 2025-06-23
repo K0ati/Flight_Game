@@ -1,4 +1,4 @@
-[gd_scene load_steps=15 format=3 uid="uid://7tbicgx57fhd"]
+[gd_scene load_steps=16 format=3 uid="uid://7tbicgx57fhd"]
 
 [ext_resource type="Script" uid="uid://dss06axru46nm" path="res://scripts/world.gd" id="1_4mrxx"]
 [ext_resource type="Texture2D" uid="uid://b14mltgipglul" path="res://Assets/styled_sky.hdr" id="2_7r4gi"]
@@ -30,6 +30,8 @@ func _physics_process(delta):
 
 	look_at(target.global_position, target.transform.basis.y)
 "
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_i7141"]
 
 [sub_resource type="PanoramaSkyMaterial" id="PanoramaSkyMaterial_76liy"]
 panorama = ExtResource("2_7r4gi")
@@ -80,6 +82,15 @@ offset = Vector3(2.08165e-12, 4, 8)
 [node name="InstrumentPanel" parent="CanvasLayer" node_paths=PackedStringArray("plane") instance=ExtResource("6_jhx03")]
 plane = NodePath("../../plane")
 metadata/_edit_use_anchors_ = true
+
+[node name="LivesUI" type="Control" parent="CanvasLayer"]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 1280.0
+offset_bottom = 720.0
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="CanvasLayer/LivesUI"]
+sprite_frames = SubResource("SpriteFrames_i7141")
 
 [node name="Environment" type="Node3D" parent="."]
 
