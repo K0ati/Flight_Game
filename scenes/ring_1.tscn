@@ -1,6 +1,6 @@
 [gd_scene load_steps=7 format=3 uid="uid://bxx2if5c2wj4y"]
 
-[ext_resource type="Shader" uid="uid://dnqg6a0xc1ibp" path="res://gds_energy2.gdshader" id="1_uasa6"]
+[ext_resource type="Shader" uid="uid://dnqg6a0xc1ibp" path="res://assets/shaders/gds_energy2.gdshader" id="1_uasa6"]
 
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_3ko0x"]
 render_priority = 0
@@ -80,6 +80,6 @@ mesh = SubResource("QuadMesh_gu320")
 
 [node name="AnimationPlayer" type="AnimationPlayer" parent="."]
 libraries = {
-"": SubResource("AnimationLibrary_rvi7l")
+&"": SubResource("AnimationLibrary_rvi7l")
 }
 autoplay = "New Anim"

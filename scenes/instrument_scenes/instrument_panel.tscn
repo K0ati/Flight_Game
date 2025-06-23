@@ -1,10 +1,10 @@
 [gd_scene load_steps=6 format=3 uid="uid://ywngbksr0edx"]
 
-[ext_resource type="PackedScene" uid="uid://dc8lsyclf7ca5" path="res://instruments/attitude_indicator.tscn" id="1_g08kb"]
-[ext_resource type="Script" uid="uid://chrghp0oumoyy" path="res://instruments/instrument_panel.gd" id="1_p4uhw"]
-[ext_resource type="PackedScene" uid="uid://doqkkyjmpnhxn" path="res://instruments/altimeter.tscn" id="3_xupr5"]
-[ext_resource type="PackedScene" uid="uid://c54jjkjwh2hsc" path="res://instruments/compass.tscn" id="4_2ohoa"]
-[ext_resource type="PackedScene" uid="uid://d38f66notlgoq" path="res://instruments/airspeed.tscn" id="5_510qn"]
+[ext_resource type="PackedScene" uid="uid://dc8lsyclf7ca5" path="res://scenes/instrument_scenes/attitude_indicator.tscn" id="1_g08kb"]
+[ext_resource type="Script" uid="uid://chrghp0oumoyy" path="res://scripts/instrument_scripts/instrument_panel.gd" id="1_p4uhw"]
+[ext_resource type="PackedScene" uid="uid://doqkkyjmpnhxn" path="res://scenes/instrument_scenes/altimeter.tscn" id="3_xupr5"]
+[ext_resource type="PackedScene" uid="uid://c54jjkjwh2hsc" path="res://scenes/instrument_scenes/compass.tscn" id="4_2ohoa"]
+[ext_resource type="PackedScene" uid="uid://d38f66notlgoq" path="res://scenes/instrument_scenes/airspeed.tscn" id="5_510qn"]
 
 [node name="InstrumentPanel" type="Control"]
 layout_mode = 3

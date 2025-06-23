@@ -1,6 +1,26 @@
-[gd_scene load_steps=5 format=3 uid="uid://dbqi23kfdrwdi"]
+[gd_scene load_steps=5 format=3 uid="uid://dqgiylmoemfts"]
 
-[ext_resource type="Script" uid="uid://3iis2udc0ovw" path="res://tracer.gd" id="1_ayc45"]
+[sub_resource type="GDScript" id="GDScript_jjn3q"]
+script/source = "extends Area3D
+
+var speed = 150
+var velocity = Vector3.ZERO
+
+func start(xform, _speed):
+	transform = xform
+	velocity = -transform.basis.z * (speed + _speed)
+
+func _physics_process(delta):
+	position += velocity * delta
+
+
+func _on_lifetime_timeout():
+	queue_free()
+
+
+func _on_body_entered(body):
+	queue_free()
+"
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_dp74q"]
 disable_ambient_light = true
@@ -18,7 +38,7 @@ size = Vector3(0.05, 0.05, 4)
 size = Vector3(0.05, 0.05, 2)
 
 [node name="Tracer" type="Area3D"]
-script = ExtResource("1_ayc45")
+script = SubResource("GDScript_jjn3q")
 
 [node name="MeshInstance3D" type="MeshInstance3D" parent="."]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -1.98195)

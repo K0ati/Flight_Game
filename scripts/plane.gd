@@ -25,8 +25,6 @@ var grounded = false
 var turn_input = 0
 var pitch_input = 0
 
-var tracer_scene = preload("res://tracer.tscn")
-#var can_shoot = true
 
 @onready var mesh = $Plane_Mesh
 
@@ -87,14 +85,3 @@ func _physics_process(delta):
 	else:
 		grounded = false
 	move_and_slide()
-	
-#func shoot():
-	#for n in [$LeftGun, $RightGun]:
-		#var t = tracer_scene.instantiate()
-		#get_tree().current_scene.add_child(t)
-		#t.start(n.global_transform, forward_speed)
-		#if n.is_colliding():
-			#print("hit, ", n.get_collider().name)
-#
-#func _on_gun_cooldown_timeout():
-	#can_shoot = true

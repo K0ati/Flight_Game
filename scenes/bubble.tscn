@@ -1,10 +1,10 @@
 [gd_scene load_steps=4 format=3 uid="uid://cm8opvaotogig"]
 
-[ext_resource type="Shader" uid="uid://duhr74784em5s" path="res://gds_energy.gdshader" id="1_xlnwx"]
+[ext_resource type="Shader" uid="uid://duhr74784em5s" path="res://assets/shaders/gds_energy.gdshader" id="1_2vdav"]
 
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_lwg2s"]
 render_priority = 0
-shader = ExtResource("1_xlnwx")
+shader = ExtResource("1_2vdav")
 shader_parameter/albedo = Color(1, 1, 0.164706, 1)
 shader_parameter/emission_color = Color(1, 0.976471, 0.188235, 1)
 shader_parameter/emission_amount = 5.0

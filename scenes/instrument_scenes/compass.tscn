@@ -1,7 +1,7 @@
 [gd_scene load_steps=5 format=3 uid="uid://c54jjkjwh2hsc"]
 
 [ext_resource type="Texture2D" uid="uid://c6snx2snaqagc" path="res://assets/gauges/alt_ring.png" id="1_5r2v1"]
-[ext_resource type="Script" uid="uid://dw26y2opuudh8" path="res://instruments/compass.gd" id="1_mte02"]
+[ext_resource type="Script" uid="uid://dw26y2opuudh8" path="res://scripts/instrument_scripts/compass.gd" id="1_mte02"]
 [ext_resource type="Texture2D" uid="uid://dbws50hsikwfp" path="res://assets/gauges/compass_face.png" id="2_im2hb"]
 [ext_resource type="Texture2D" uid="uid://c0wcaxdwcdgig" path="res://assets/gauges/compass_plane.png" id="3_g3ejy"]
 
