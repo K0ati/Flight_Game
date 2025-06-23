@@ -1,7 +1,8 @@
-[gd_scene load_steps=15 format=3 uid="uid://7tbicgx57fhd"]
+[gd_scene load_steps=16 format=3 uid="uid://7tbicgx57fhd"]
 
 [ext_resource type="Script" uid="uid://dss06axru46nm" path="res://scripts/world.gd" id="1_4mrxx"]
 [ext_resource type="Texture2D" uid="uid://b14mltgipglul" path="res://Assets/styled_sky.hdr" id="2_7r4gi"]
+[ext_resource type="PackedScene" uid="uid://dl3ciwr0b2vth" path="res://scenes/damage_area.tscn" id="3_4mrxx"]
 [ext_resource type="PackedScene" uid="uid://cnbeqfdyytsyw" path="res://scenes/plane.tscn" id="3_7r4gi"]
 [ext_resource type="Texture2D" uid="uid://2j1x34wpf6jr" path="res://Assets/prototype_textures/Dark/texture_01.png" id="5_q5onr"]
 [ext_resource type="PackedScene" uid="uid://ywngbksr0edx" path="res://scenes/instrument_scenes/instrument_panel.tscn" id="6_jhx03"]
@@ -68,6 +69,9 @@ script = ExtResource("1_4mrxx")
 
 [node name="plane" parent="." instance=ExtResource("3_7r4gi")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 42.1753)
+
+[node name="DamageArea" parent="." instance=ExtResource("3_4mrxx")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9.78098, 1, 33.5926)
 
 [node name="Camera3D" type="Camera3D" parent="."]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.07984, 57.0147)

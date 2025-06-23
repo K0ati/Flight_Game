@@ -1,10 +1,8 @@
-[gd_scene load_steps=10 format=3 uid="uid://cnbeqfdyytsyw"]
+[gd_scene load_steps=6 format=3 uid="uid://cnbeqfdyytsyw"]
 
 [ext_resource type="Script" uid="uid://dpg7cgugh1hh6" path="res://scripts/plane.gd" id="1_206p1"]
 [ext_resource type="ArrayMesh" uid="uid://cdx4w5tqgj6dg" path="res://Assets/plane_OBJ/plane_OBJ.obj" id="2_md2q8"]
-[ext_resource type="Script" uid="uid://crnmxromcricc" path="res://scripts/progress_bar.gd" id="3_ec1pi"]
-[ext_resource type="Script" uid="uid://5ftjgl8j0rl1" path="res://scripts/health_system.gd" id="3_md2q8"]
-[ext_resource type="Texture2D" uid="uid://cg1mr1emlmdfo" path="res://Assets/Images/128px-Heart-image.png" id="4_gvt5p"]
+[ext_resource type="PackedScene" uid="uid://fb8sdb5bwlun" path="res://scenes/health_ui.tscn" id="3_md2q8"]
 
 [sub_resource type="CylinderShape3D" id="CylinderShape3D_c3kof"]
 height = 5.45605
@@ -12,11 +10,6 @@ radius = 1.05713
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_cjru1"]
 size = Vector3(6.13574, 0.829714, 1)
-
-[sub_resource type="CanvasItemMaterial" id="CanvasItemMaterial_tahm4"]
-
-[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_qf0pb"]
-bg_color = Color(0.425512, 0.985462, 0, 1)
 
 [node name="plane" type="CharacterBody3D"]
 collision_mask = 15
@@ -34,34 +27,4 @@ shape = SubResource("BoxShape3D_cjru1")
 transform = Transform3D(-0.505034, 0, 4.41515e-08, 0, 0.393721, 0, -4.41515e-08, 0, -0.505034, 0.000617504, 0.268591, 0.00298166)
 mesh = ExtResource("2_md2q8")
 
-[node name="HealthUI" type="Control" parent="."]
-layout_mode = 3
-anchors_preset = 15
-anchor_right = 1.0
-anchor_bottom = 1.0
-grow_horizontal = 2
-grow_vertical = 2
-
-[node name="Health" type="Node" parent="HealthUI"]
-script = ExtResource("3_md2q8")
-max_health = 10
-metadata/_custom_type_script = "uid://5ftjgl8j0rl1"
-
-[node name="HealthBar" type="ProgressBar" parent="HealthUI"]
-material = SubResource("CanvasItemMaterial_tahm4")
-layout_mode = 0
-offset_left = 465.0
-offset_top = 658.0
-offset_right = 815.0
-offset_bottom = 693.0
-theme_override_styles/fill = SubResource("StyleBoxFlat_qf0pb")
-max_value = 3.0
-step = 1.0
-value = 1.0
-show_percentage = false
-script = ExtResource("3_ec1pi")
-
-[node name="HeartIcon" type="Sprite2D" parent="HealthUI"]
-position = Vector2(462, 674)
-scale = Vector2(0.5, 0.5)
-texture = ExtResource("4_gvt5p")
+[node name="HealthUI" parent="." instance=ExtResource("3_md2q8")]

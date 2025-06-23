@@ -1,4 +1,4 @@
-[gd_scene load_steps=6 format=3 uid="uid://fb8sdb5bwlun"]
+[gd_scene load_steps=8 format=3 uid="uid://fb8sdb5bwlun"]
 
 [ext_resource type="Script" uid="uid://crnmxromcricc" path="res://scripts/progress_bar.gd" id="1_t8hjw"]
 [ext_resource type="Script" uid="uid://5ftjgl8j0rl1" path="res://scripts/health_system.gd" id="2_nwlpg"]
@@ -6,8 +6,17 @@
 
 [sub_resource type="CanvasItemMaterial" id="CanvasItemMaterial_tahm4"]
 
-[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_qf0pb"]
-bg_color = Color(0.425512, 0.985462, 0, 1)
+[sub_resource type="Gradient" id="Gradient_dt0kf"]
+offsets = PackedFloat32Array(0, 0.229508, 0.532787, 1)
+colors = PackedColorArray(0.25, 0.25, 0.25, 1, 0.1275, 0.45, 0, 1, 0.17, 0.6, 0, 1, 0.287863, 0.988035, 0, 1)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_brnaw"]
+gradient = SubResource("Gradient_dt0kf")
+fill_from = Vector2(0.510753, 1)
+fill_to = Vector2(0.494624, 0)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_hcpoq"]
+texture = SubResource("GradientTexture2D_brnaw")
 
 [node name="HealthUI" type="Control"]
 layout_mode = 3
@@ -17,25 +26,36 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 
-[node name="Health" type="Node" parent="."]
-script = ExtResource("2_nwlpg")
-max_health = 5
-metadata/_custom_type_script = "uid://5ftjgl8j0rl1"
-
-[node name="HealthBar" type="ProgressBar" parent="."]
-material = SubResource("CanvasItemMaterial_tahm4")
+[node name="HealthContainer" type="Control" parent="."]
+anchors_preset = 0
 offset_left = 465.0
 offset_top = 658.0
 offset_right = 815.0
 offset_bottom = 693.0
-theme_override_styles/fill = SubResource("StyleBoxFlat_qf0pb")
+
+[node name="Health" type="Node" parent="HealthContainer"]
+script = ExtResource("2_nwlpg")
+max_health = 5
+metadata/_custom_type_script = "uid://5ftjgl8j0rl1"
+
+[node name="HealthBar" type="ProgressBar" parent="HealthContainer"]
+material = SubResource("CanvasItemMaterial_tahm4")
+layout_mode = 0
+offset_right = 350.0
+offset_bottom = 35.0
+theme_override_styles/fill = SubResource("StyleBoxTexture_hcpoq")
 max_value = 3.0
 step = 1.0
 value = 1.0
 show_percentage = false
 script = ExtResource("1_t8hjw")
 
+[node name="DividerContainer" type="Control" parent="HealthContainer/HealthBar"]
+anchors_preset = 0
+offset_right = 350.0
+offset_bottom = 16.0
+
 [node name="HeartIcon" type="Sprite2D" parent="."]
-position = Vector2(462, 674)
+position = Vector2(458, 674)
 scale = Vector2(0.5, 0.5)
 texture = ExtResource("3_u577o")
