@@ -3678,6 +3678,7 @@ transform = Transform3D(2.89352, 0, 4.65313e-16, -4.65313e-16, 6.4249e-16, 2.893
 transform = Transform3D(0.401, 0, 0, 0, 0.40104, 0, 0, 0, 0.40104, -0.2133, -1.63054, 0.0583)
 
 [node name="Boeing 787 Dreamliner_001_0" type="MeshInstance3D" parent="Sketchfab_model/Root/Boeing 787 Dreamliner_001"]
+transform = Transform3D(1, -2.93874e-39, 0, 0, 1, 1.32349e-23, 1.32349e-23, -1.32349e-23, 1, 0, 3.18693, 0)
 mesh = SubResource("ArrayMesh_b0fhy")
 skeleton = NodePath("")
 blend_shapes/morph_0 = 0.0
@@ -3696,6 +3697,7 @@ blend_shapes/morph_12 = 0.0
 blend_shapes/morph_13 = 0.0
 
 [node name="Boeing 787 Dreamliner_001_1" type="MeshInstance3D" parent="Sketchfab_model/Root/Boeing 787 Dreamliner_001"]
+transform = Transform3D(1, -2.93874e-39, 0, 0, 1, 1.32349e-23, 1.32349e-23, -1.32349e-23, 1, 0, 3.18693, 0)
 mesh = SubResource("ArrayMesh_xkad0")
 skeleton = NodePath("")
 blend_shapes/morph_0 = 0.0
@@ -3714,6 +3716,7 @@ blend_shapes/morph_12 = 0.0
 blend_shapes/morph_13 = 0.0
 
 [node name="Boeing 787 Dreamliner_001_2" type="MeshInstance3D" parent="Sketchfab_model/Root/Boeing 787 Dreamliner_001"]
+transform = Transform3D(1, -2.93874e-39, 0, 0, 1, 1.32349e-23, 1.32349e-23, -1.32349e-23, 1, 0, 3.18693, 0)
 mesh = SubResource("ArrayMesh_eh8kk")
 skeleton = NodePath("")
 blend_shapes/morph_0 = 0.0
@@ -3732,6 +3735,7 @@ blend_shapes/morph_12 = 0.0
 blend_shapes/morph_13 = 0.0
 
 [node name="Boeing 787 Dreamliner_001_3" type="MeshInstance3D" parent="Sketchfab_model/Root/Boeing 787 Dreamliner_001"]
+transform = Transform3D(1, -2.93874e-39, 0, 0, 1, 1.32349e-23, 1.32349e-23, -1.32349e-23, 1, 0, 3.18693, 0)
 mesh = SubResource("ArrayMesh_7orn5")
 skeleton = NodePath("")
 blend_shapes/morph_0 = 0.0
@@ -3750,6 +3754,7 @@ blend_shapes/morph_12 = 0.0
 blend_shapes/morph_13 = 0.0
 
 [node name="Boeing 787 Dreamliner_001_4" type="MeshInstance3D" parent="Sketchfab_model/Root/Boeing 787 Dreamliner_001"]
+transform = Transform3D(1, -2.93874e-39, 0, 0, 1, 1.32349e-23, 1.32349e-23, -1.32349e-23, 1, 0, 3.18693, 0)
 mesh = SubResource("ArrayMesh_o3lke")
 skeleton = NodePath("")
 blend_shapes/morph_0 = 0.0
@@ -3768,6 +3773,7 @@ blend_shapes/morph_12 = 0.0
 blend_shapes/morph_13 = 0.0
 
 [node name="Boeing 787 Dreamliner_001_5" type="MeshInstance3D" parent="Sketchfab_model/Root/Boeing 787 Dreamliner_001"]
+transform = Transform3D(1, -2.93874e-39, 0, 0, 1, 1.32349e-23, 1.32349e-23, -1.32349e-23, 1, 0, 3.18693, 0)
 mesh = SubResource("ArrayMesh_y26n4")
 skeleton = NodePath("")
 blend_shapes/morph_0 = 0.0
@@ -3786,6 +3792,7 @@ blend_shapes/morph_12 = 0.0
 blend_shapes/morph_13 = 0.0
 
 [node name="Boeing 787 Dreamliner_001_6" type="MeshInstance3D" parent="Sketchfab_model/Root/Boeing 787 Dreamliner_001"]
+transform = Transform3D(1, -2.93874e-39, 0, 0, 1, 1.32349e-23, 1.32349e-23, -1.32349e-23, 1, 0, 3.18693, 0)
 mesh = SubResource("ArrayMesh_ck3dl")
 skeleton = NodePath("")
 blend_shapes/morph_0 = 0.0
@@ -3804,6 +3811,7 @@ blend_shapes/morph_12 = 0.0
 blend_shapes/morph_13 = 0.0
 
 [node name="Boeing 787 Dreamliner_001_7" type="MeshInstance3D" parent="Sketchfab_model/Root/Boeing 787 Dreamliner_001"]
+transform = Transform3D(1, -2.93874e-39, 0, 0, 1, 1.32349e-23, 1.32349e-23, -1.32349e-23, 1, 0, 3.18693, 0)
 mesh = SubResource("ArrayMesh_tacmi")
 skeleton = NodePath("")
 blend_shapes/morph_0 = 0.0
@@ -3822,6 +3830,7 @@ blend_shapes/morph_12 = 0.0
 blend_shapes/morph_13 = 0.0
 
 [node name="Boeing 787 Dreamliner_001_8" type="MeshInstance3D" parent="Sketchfab_model/Root/Boeing 787 Dreamliner_001"]
+transform = Transform3D(1, -2.93874e-39, 0, 0, 1, 1.32349e-23, 1.32349e-23, -1.32349e-23, 1, 0, 3.18693, 0)
 mesh = SubResource("ArrayMesh_4hxyd")
 skeleton = NodePath("")
 blend_shapes/morph_0 = 0.0
@@ -3840,6 +3849,7 @@ blend_shapes/morph_12 = 0.0
 blend_shapes/morph_13 = 0.0
 
 [node name="Boeing 787 Dreamliner_001_9" type="MeshInstance3D" parent="Sketchfab_model/Root/Boeing 787 Dreamliner_001"]
+transform = Transform3D(1, -2.93874e-39, 0, 0, 1, 1.32349e-23, 1.32349e-23, -1.32349e-23, 1, 0, 3.18693, 0)
 mesh = SubResource("ArrayMesh_186xu")
 skeleton = NodePath("")
 blend_shapes/morph_0 = 0.0
@@ -3858,6 +3868,7 @@ blend_shapes/morph_12 = 0.0
 blend_shapes/morph_13 = 0.0
 
 [node name="Boeing 787 Dreamliner_001_10" type="MeshInstance3D" parent="Sketchfab_model/Root/Boeing 787 Dreamliner_001"]
+transform = Transform3D(1, -2.93874e-39, 0, 0, 1, 1.32349e-23, 1.32349e-23, -1.32349e-23, 1, 0, 3.18693, 0)
 mesh = SubResource("ArrayMesh_05rxw")
 skeleton = NodePath("")
 blend_shapes/morph_0 = 0.0
@@ -3876,6 +3887,7 @@ blend_shapes/morph_12 = 0.0
 blend_shapes/morph_13 = 0.0
 
 [node name="Boeing 787 Dreamliner_001_11" type="MeshInstance3D" parent="Sketchfab_model/Root/Boeing 787 Dreamliner_001"]
+transform = Transform3D(1, -2.93874e-39, 0, 0, 1, 1.32349e-23, 1.32349e-23, -1.32349e-23, 1, 0, 3.18693, 0)
 mesh = SubResource("ArrayMesh_jwfx3")
 skeleton = NodePath("")
 blend_shapes/morph_0 = 0.0
@@ -3894,6 +3906,7 @@ blend_shapes/morph_12 = 0.0
 blend_shapes/morph_13 = 0.0
 
 [node name="Boeing 787 Dreamliner_001_12" type="MeshInstance3D" parent="Sketchfab_model/Root/Boeing 787 Dreamliner_001"]
+transform = Transform3D(1, -2.93874e-39, 0, 0, 1, 1.32349e-23, 1.32349e-23, -1.32349e-23, 1, 0, 3.18693, 0)
 mesh = SubResource("ArrayMesh_sup7q")
 skeleton = NodePath("")
 blend_shapes/morph_0 = 0.0
@@ -3912,6 +3925,7 @@ blend_shapes/morph_12 = 0.0
 blend_shapes/morph_13 = 0.0
 
 [node name="Boeing 787 Dreamliner_001_13" type="MeshInstance3D" parent="Sketchfab_model/Root/Boeing 787 Dreamliner_001"]
+transform = Transform3D(1, -2.93874e-39, 0, 0, 1, 1.32349e-23, 1.32349e-23, -1.32349e-23, 1, 0, 3.18693, 0)
 mesh = SubResource("ArrayMesh_ghik6")
 skeleton = NodePath("")
 blend_shapes/morph_0 = 0.0
@@ -3930,6 +3944,7 @@ blend_shapes/morph_12 = 0.0
 blend_shapes/morph_13 = 0.0
 
 [node name="Boeing 787 Dreamliner_001_14" type="MeshInstance3D" parent="Sketchfab_model/Root/Boeing 787 Dreamliner_001"]
+transform = Transform3D(1, -2.93874e-39, 0, 0, 1, 1.32349e-23, 1.32349e-23, -1.32349e-23, 1, 0, 3.18693, 0)
 mesh = SubResource("ArrayMesh_0jrcg")
 skeleton = NodePath("")
 blend_shapes/morph_0 = 0.0
@@ -3948,6 +3963,7 @@ blend_shapes/morph_12 = 0.0
 blend_shapes/morph_13 = 0.0
 
 [node name="Boeing 787 Dreamliner_001_15" type="MeshInstance3D" parent="Sketchfab_model/Root/Boeing 787 Dreamliner_001"]
+transform = Transform3D(1, -2.93874e-39, 0, 0, 1, 1.32349e-23, 1.32349e-23, -1.32349e-23, 1, 0, 3.18693, 0)
 mesh = SubResource("ArrayMesh_iakld")
 skeleton = NodePath("")
 blend_shapes/morph_0 = 0.0
@@ -3966,6 +3982,7 @@ blend_shapes/morph_12 = 0.0
 blend_shapes/morph_13 = 0.0
 
 [node name="Boeing 787 Dreamliner_001_16" type="MeshInstance3D" parent="Sketchfab_model/Root/Boeing 787 Dreamliner_001"]
+transform = Transform3D(1, -2.93874e-39, 0, 0, 1, 1.32349e-23, 1.32349e-23, -1.32349e-23, 1, 0, 3.18693, 0)
 mesh = SubResource("ArrayMesh_wh8nj")
 skeleton = NodePath("")
 blend_shapes/morph_0 = 0.0
@@ -3984,6 +4001,7 @@ blend_shapes/morph_12 = 0.0
 blend_shapes/morph_13 = 0.0
 
 [node name="Boeing 787 Dreamliner_001_17" type="MeshInstance3D" parent="Sketchfab_model/Root/Boeing 787 Dreamliner_001"]
+transform = Transform3D(1, -2.93874e-39, 0, 0, 1, 1.32349e-23, 1.32349e-23, -1.32349e-23, 1, 0, 3.18693, 0)
 mesh = SubResource("ArrayMesh_01wgq")
 skeleton = NodePath("")
 blend_shapes/morph_0 = 0.0
@@ -4002,6 +4020,7 @@ blend_shapes/morph_12 = 0.0
 blend_shapes/morph_13 = 0.0
 
 [node name="Boeing 787 Dreamliner_001_18" type="MeshInstance3D" parent="Sketchfab_model/Root/Boeing 787 Dreamliner_001"]
+transform = Transform3D(1, -2.93874e-39, 0, 0, 1, 1.32349e-23, 1.32349e-23, -1.32349e-23, 1, 0, 3.18693, 0)
 mesh = SubResource("ArrayMesh_gafwn")
 skeleton = NodePath("")
 blend_shapes/morph_0 = 0.0
@@ -4020,6 +4039,7 @@ blend_shapes/morph_12 = 0.0
 blend_shapes/morph_13 = 0.0
 
 [node name="Boeing 787 Dreamliner_001_19" type="MeshInstance3D" parent="Sketchfab_model/Root/Boeing 787 Dreamliner_001"]
+transform = Transform3D(1, -2.93874e-39, 0, 0, 1, 1.32349e-23, 1.32349e-23, -1.32349e-23, 1, 0, 3.18693, 0)
 mesh = SubResource("ArrayMesh_gtcay")
 skeleton = NodePath("")
 blend_shapes/morph_0 = 0.0
@@ -4038,6 +4058,7 @@ blend_shapes/morph_12 = 0.0
 blend_shapes/morph_13 = 0.0
 
 [node name="Boeing 787 Dreamliner_001_20" type="MeshInstance3D" parent="Sketchfab_model/Root/Boeing 787 Dreamliner_001"]
+transform = Transform3D(1, -2.93874e-39, 0, 0, 1, 1.32349e-23, 1.32349e-23, -1.32349e-23, 1, 0, 3.18693, 0)
 mesh = SubResource("ArrayMesh_o1tft")
 skeleton = NodePath("")
 blend_shapes/morph_0 = 0.0
@@ -4056,6 +4077,7 @@ blend_shapes/morph_12 = 0.0
 blend_shapes/morph_13 = 0.0
 
 [node name="Boeing 787 Dreamliner_001_21" type="MeshInstance3D" parent="Sketchfab_model/Root/Boeing 787 Dreamliner_001"]
+transform = Transform3D(1, -2.93874e-39, 0, 0, 1, 1.32349e-23, 1.32349e-23, -1.32349e-23, 1, 0, 3.18693, 0)
 mesh = SubResource("ArrayMesh_cqk1o")
 skeleton = NodePath("")
 blend_shapes/morph_0 = 0.0
@@ -4074,6 +4096,7 @@ blend_shapes/morph_12 = 0.0
 blend_shapes/morph_13 = 0.0
 
 [node name="Boeing 787 Dreamliner_001_22" type="MeshInstance3D" parent="Sketchfab_model/Root/Boeing 787 Dreamliner_001"]
+transform = Transform3D(1, -2.93874e-39, 0, 0, 1, 1.32349e-23, 1.32349e-23, -1.32349e-23, 1, 0, 3.18693, 0)
 mesh = SubResource("ArrayMesh_n3lk5")
 skeleton = NodePath("")
 blend_shapes/morph_0 = 0.0
@@ -4092,6 +4115,7 @@ blend_shapes/morph_12 = 0.0
 blend_shapes/morph_13 = 0.0
 
 [node name="Boeing 787 Dreamliner_001_23" type="MeshInstance3D" parent="Sketchfab_model/Root/Boeing 787 Dreamliner_001"]
+transform = Transform3D(1, -2.93874e-39, 0, 0, 1, 1.32349e-23, 1.32349e-23, -1.32349e-23, 1, 0, 3.18693, 0)
 mesh = SubResource("ArrayMesh_q0eek")
 skeleton = NodePath("")
 blend_shapes/morph_0 = 0.0
@@ -4110,6 +4134,7 @@ blend_shapes/morph_12 = 0.0
 blend_shapes/morph_13 = 0.0
 
 [node name="Boeing 787 Dreamliner_001_24" type="MeshInstance3D" parent="Sketchfab_model/Root/Boeing 787 Dreamliner_001"]
+transform = Transform3D(1, -2.93874e-39, 0, 0, 1, 1.32349e-23, 1.32349e-23, -1.32349e-23, 1, 0, 3.18693, 0)
 mesh = SubResource("ArrayMesh_p6hdm")
 skeleton = NodePath("")
 blend_shapes/morph_0 = 0.0
@@ -4131,16 +4156,19 @@ blend_shapes/morph_13 = 0.0
 transform = Transform3D(-0.0175594, -0.0601117, 0.998037, 0.999774, -0.0130615, 0.0168033, -0.0120257, -0.998106, -0.0603274, 1.60849, -0.15714, -0.50614)
 
 [node name="Zylinder_001_0" type="MeshInstance3D" parent="Sketchfab_model/Root/Boeing 787 Dreamliner_001/Zylinder_001"]
+transform = Transform3D(1, -9.31323e-10, 1.86265e-09, 9.31323e-10, 1, 4.49654e-09, 1.86265e-09, 3.47791e-09, 1, 3.1862, -0.0416257, 0.0535507)
 mesh = SubResource("ArrayMesh_i5cde")
 skeleton = NodePath("")
 blend_shapes/morph_0 = 0.0
 
 [node name="Zylinder_001_1" type="MeshInstance3D" parent="Sketchfab_model/Root/Boeing 787 Dreamliner_001/Zylinder_001"]
+transform = Transform3D(1, -9.31323e-10, 1.86265e-09, 9.31323e-10, 1, 4.49654e-09, 1.86265e-09, 3.47791e-09, 1, 3.1862, -0.0416257, 0.0535507)
 mesh = SubResource("ArrayMesh_22ivj")
 skeleton = NodePath("")
 blend_shapes/morph_0 = 0.0
 
 [node name="Zylinder_001_2" type="MeshInstance3D" parent="Sketchfab_model/Root/Boeing 787 Dreamliner_001/Zylinder_001"]
+transform = Transform3D(1, -9.31323e-10, 1.86265e-09, 9.31323e-10, 1, 4.49654e-09, 1.86265e-09, 3.47791e-09, 1, 3.1862, -0.0416257, 0.0535507)
 mesh = SubResource("ArrayMesh_0mtul")
 skeleton = NodePath("")
 blend_shapes/morph_0 = 0.0
@@ -4149,18 +4177,22 @@ blend_shapes/morph_0 = 0.0
 transform = Transform3D(0.10982, 0, 0, 0, 0, -0.10982, 0, 0.10982, 0, -3.4556, 3.47945, -0.86772)
 
 [node name="Zylinder_000_0" type="MeshInstance3D" parent="Sketchfab_model/Root/Boeing 787 Dreamliner_001/Zylinder_000"]
+transform = Transform3D(1, 1.32349e-23, 0, 0, 1, 1.32349e-23, 2.93874e-39, -1.32349e-23, 1, 0, 0, -29.0195)
 mesh = SubResource("ArrayMesh_csj30")
 skeleton = NodePath("")
 
 [node name="Zylinder_000_1" type="MeshInstance3D" parent="Sketchfab_model/Root/Boeing 787 Dreamliner_001/Zylinder_000"]
+transform = Transform3D(1, 1.32349e-23, 0, 0, 1, 1.32349e-23, 2.93874e-39, -1.32349e-23, 1, 0, 0, -29.0195)
 mesh = SubResource("ArrayMesh_0e8hp")
 skeleton = NodePath("")
 
 [node name="Zylinder_000_2" type="MeshInstance3D" parent="Sketchfab_model/Root/Boeing 787 Dreamliner_001/Zylinder_000"]
+transform = Transform3D(1, 1.32349e-23, 0, 0, 1, 1.32349e-23, 2.93874e-39, -1.32349e-23, 1, 0, 0, -29.0195)
 mesh = SubResource("ArrayMesh_ktqsw")
 skeleton = NodePath("")
 
 [node name="Zylinder_000_3" type="MeshInstance3D" parent="Sketchfab_model/Root/Boeing 787 Dreamliner_001/Zylinder_000"]
+transform = Transform3D(1, 1.32349e-23, 0, 0, 1, 1.32349e-23, 2.93874e-39, -1.32349e-23, 1, 0, 0, -29.0195)
 mesh = SubResource("ArrayMesh_0woyp")
 skeleton = NodePath("")
 
@@ -4168,18 +4200,22 @@ skeleton = NodePath("")
 transform = Transform3D(0.10982, 0, 0, 0, 0, -0.10982, 0, 0.10982, 0, 3.45401, 3.47948, -0.85028)
 
 [node name="Zylinder_004_0" type="MeshInstance3D" parent="Sketchfab_model/Root/Boeing 787 Dreamliner_001/Zylinder_004"]
+transform = Transform3D(1, 1.32349e-23, 0, 0, 1, 1.32349e-23, 2.93874e-39, -1.32349e-23, 1, 0, 0, -29.0195)
 mesh = SubResource("ArrayMesh_tl2s2")
 skeleton = NodePath("")
 
 [node name="Zylinder_004_1" type="MeshInstance3D" parent="Sketchfab_model/Root/Boeing 787 Dreamliner_001/Zylinder_004"]
+transform = Transform3D(1, 1.32349e-23, 0, 0, 1, 1.32349e-23, 2.93874e-39, -1.32349e-23, 1, 0, 0, -29.0195)
 mesh = SubResource("ArrayMesh_vd8vw")
 skeleton = NodePath("")
 
 [node name="Zylinder_004_2" type="MeshInstance3D" parent="Sketchfab_model/Root/Boeing 787 Dreamliner_001/Zylinder_004"]
+transform = Transform3D(1, 1.32349e-23, 0, 0, 1, 1.32349e-23, 2.93874e-39, -1.32349e-23, 1, 0, 0, -29.0195)
 mesh = SubResource("ArrayMesh_7kyl2")
 skeleton = NodePath("")
 
 [node name="Zylinder_004_3" type="MeshInstance3D" parent="Sketchfab_model/Root/Boeing 787 Dreamliner_001/Zylinder_004"]
+transform = Transform3D(1, 1.32349e-23, 0, 0, 1, 1.32349e-23, 2.93874e-39, -1.32349e-23, 1, 0, 0, -29.0195)
 mesh = SubResource("ArrayMesh_kg538")
 skeleton = NodePath("")
 
@@ -4187,16 +4223,19 @@ skeleton = NodePath("")
 transform = Transform3D(0.0281861, -0.999076, 0.0324362, -0.0156695, -0.0328867, -0.999336, 0.99948, 0.0276592, -0.016582, -1.60402, -0.26289, -0.41722)
 
 [node name="Zylinder_005_0" type="MeshInstance3D" parent="Sketchfab_model/Root/Boeing 787 Dreamliner_001/Zylinder_005"]
+transform = Transform3D(1, -2.38651e-09, -1.86265e-09, 1.04774e-09, 1, 0, 0, 3.72529e-09, 1, -0.0499376, -0.104807, -3.18481)
 mesh = SubResource("ArrayMesh_crm1v")
 skeleton = NodePath("")
 blend_shapes/morph_0 = 0.0
 
 [node name="Zylinder_005_1" type="MeshInstance3D" parent="Sketchfab_model/Root/Boeing 787 Dreamliner_001/Zylinder_005"]
+transform = Transform3D(1, -2.38651e-09, -1.86265e-09, 1.04774e-09, 1, 0, 0, 3.72529e-09, 1, -0.0499376, -0.104807, -3.18481)
 mesh = SubResource("ArrayMesh_y4fli")
 skeleton = NodePath("")
 blend_shapes/morph_0 = 0.0
 
 [node name="Zylinder_005_2" type="MeshInstance3D" parent="Sketchfab_model/Root/Boeing 787 Dreamliner_001/Zylinder_005"]
+transform = Transform3D(1, -2.38651e-09, -1.86265e-09, 1.04774e-09, 1, 0, 0, 3.72529e-09, 1, -0.0499376, -0.104807, -3.18481)
 mesh = SubResource("ArrayMesh_g5hdl")
 skeleton = NodePath("")
 blend_shapes/morph_0 = 0.0
@@ -4205,18 +4244,21 @@ blend_shapes/morph_0 = 0.0
 transform = Transform3D(0, -1, 0, 0, 0, -1, 1, 0, 0, 0.00949, 4.81155, -0.08156)
 
 [node name="Zylinder_006_0" type="MeshInstance3D" parent="Sketchfab_model/Root/Boeing 787 Dreamliner_001/Zylinder_006"]
+transform = Transform3D(1, -1.32349e-23, 1.32349e-23, 0, 1, -2.93874e-39, -1.32349e-23, 0, 1, 0, 0, -3.18693)
 mesh = SubResource("ArrayMesh_vuyod")
 skeleton = NodePath("")
 blend_shapes/morph_0 = 0.0
 blend_shapes/morph_1 = 0.0
 
 [node name="Zylinder_006_1" type="MeshInstance3D" parent="Sketchfab_model/Root/Boeing 787 Dreamliner_001/Zylinder_006"]
+transform = Transform3D(1, -1.32349e-23, 1.32349e-23, 0, 1, -2.93874e-39, -1.32349e-23, 0, 1, 0, 0, -3.18693)
 mesh = SubResource("ArrayMesh_k8eq2")
 skeleton = NodePath("")
 blend_shapes/morph_0 = 0.0
 blend_shapes/morph_1 = 0.0
 
 [node name="Zylinder_006_2" type="MeshInstance3D" parent="Sketchfab_model/Root/Boeing 787 Dreamliner_001/Zylinder_006"]
+transform = Transform3D(1, -1.32349e-23, 1.32349e-23, 0, 1, -2.93874e-39, -1.32349e-23, 0, 1, 0, 0, -3.18693)
 mesh = SubResource("ArrayMesh_eabsw")
 skeleton = NodePath("")
 blend_shapes/morph_0 = 0.0
@@ -4226,16 +4268,19 @@ blend_shapes/morph_1 = 0.0
 transform = Transform3D(0, -1, 0, 0.0932383, 0, -0.995644, 0.995644, 0, 0.0932383, 0.0021, 7.89264, -0.65529)
 
 [node name="Zylinder_007_0" type="MeshInstance3D" parent="Sketchfab_model/Root/Boeing 787 Dreamliner_001/Zylinder_007"]
+transform = Transform3D(1, 1.32349e-23, -7.45058e-09, 0, 1, 0, 7.45058e-09, 1.65436e-24, 1, 0.297144, 0, -3.17304)
 mesh = SubResource("ArrayMesh_vjlex")
 skeleton = NodePath("")
 blend_shapes/morph_0 = 0.0
 
 [node name="Zylinder_007_1" type="MeshInstance3D" parent="Sketchfab_model/Root/Boeing 787 Dreamliner_001/Zylinder_007"]
+transform = Transform3D(1, 1.32349e-23, -7.45058e-09, 0, 1, 0, 7.45058e-09, 1.65436e-24, 1, 0.297144, 0, -3.17304)
 mesh = SubResource("ArrayMesh_bcm16")
 skeleton = NodePath("")
 blend_shapes/morph_0 = 0.0
 
 [node name="Zylinder_007_2" type="MeshInstance3D" parent="Sketchfab_model/Root/Boeing 787 Dreamliner_001/Zylinder_007"]
+transform = Transform3D(1, 1.32349e-23, -7.45058e-09, 0, 1, 0, 7.45058e-09, 1.65436e-24, 1, 0.297144, 0, -3.17304)
 mesh = SubResource("ArrayMesh_ppcy8")
 skeleton = NodePath("")
 blend_shapes/morph_0 = 0.0

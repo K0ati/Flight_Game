@@ -29,11 +29,19 @@ var tracer_scene = preload("res://scenes/tracer.tscn")
 #var can_shoot = true
 
 @onready var mesh = $Plane_Mesh
+@onready var mesh_holder: Node3D = $Plane_Mesh  # This is where you'll put the new mesh instance
 
 func _ready():
-	pass
-	#$cartoon_plane/AnimationPlayer.play("prop_spin")
-	
+	if Global.selected_plane:
+		# Swap mesh
+		if mesh_holder.get_child_count() > 0:
+			mesh_holder.get_child(0).queue_free()  # Remove old mesh
+
+		var new_mesh = Global.selected_plane.mesh.instantiate()
+		mesh_holder.add_child(new_mesh)
+		mesh = new_mesh
+
+
 func get_input(delta):
 	# Throttle input
 	if Input.is_action_pressed("throttle_up"):

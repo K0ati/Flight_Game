@@ -1,0 +1,25 @@
+[gd_scene load_steps=5 format=3 uid="uid://063mdy850qjf"]
+
+[ext_resource type="Texture2D" uid="uid://2j1x34wpf6jr" path="res://assets/details/prototype_textures/Dark/texture_01.png" id="1_oj3tl"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_cgngl"]
+size = Vector3(250, 0.1, 250)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_cnu0p"]
+albedo_texture = ExtResource("1_oj3tl")
+uv1_scale = Vector3(10, 10, 10)
+
+[sub_resource type="PlaneMesh" id="PlaneMesh_wd3ws"]
+material = SubResource("StandardMaterial3D_cnu0p")
+size = Vector2(250, 250)
+
+[node name="Floor" type="StaticBody3D"]
+visible = false
+collision_layer = 2
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+shape = SubResource("BoxShape3D_cgngl")
+
+[node name="Ground" type="MeshInstance3D" parent="."]
+mesh = SubResource("PlaneMesh_wd3ws")
+skeleton = NodePath("../../..")
