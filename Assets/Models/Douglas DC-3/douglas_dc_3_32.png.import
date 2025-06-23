@@ -2,20 +2,17 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bf0drfqd2lnwc"
-path.s3tc="res://.godot/imported/douglas_dc_3_32.png-1e4cfddc4efb552b0a7588de95a73df0.s3tc.ctex"
+uid="uid://cvgr4u6hkejtd"
+path.s3tc="res://.godot/imported/douglas_dc_3_32.png-42c79e0c8682e752a421b7e1d46ee892.s3tc.ctex"
 metadata={
 "imported_formats": ["s3tc_bptc"],
 "vram_texture": true
 }
-generator_parameters={
-"md5": "358f6ba3537371b0549e62c136a3ae3a"
-}
 
 [deps]
 
-source_file="res://Assets/Models/Douglas DC-3/douglas_dc_3_32.png"
-dest_files=["res://.godot/imported/douglas_dc_3_32.png-1e4cfddc4efb552b0a7588de95a73df0.s3tc.ctex"]
+source_file="res://assets/Models/Douglas DC-3/douglas_dc_3_32.png"
+dest_files=["res://.godot/imported/douglas_dc_3_32.png-42c79e0c8682e752a421b7e1d46ee892.s3tc.ctex"]
 
 [params]
 
