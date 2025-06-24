@@ -1,6 +1,9 @@
-[gd_scene load_steps=4 format=3 uid="uid://j2s3jh5d6uca"]
+[gd_scene load_steps=11 format=3 uid="uid://j2s3jh5d6uca"]
 
 [ext_resource type="Script" uid="uid://dpg7cgugh1hh6" path="res://scripts/plane.gd" id="1_206p1"]
+[ext_resource type="Script" path="res://scripts/health_system.gd" id="2_n0b6s"]
+[ext_resource type="Script" path="res://scripts/progress_bar.gd" id="3_ec1pi"]
+[ext_resource type="Texture2D" uid="uid://cg1mr1emlmdfo" path="res://assets/details/128px-Heart-image.png" id="4_gvt5p"]
 
 [sub_resource type="CylinderShape3D" id="CylinderShape3D_c3kof"]
 height = 5.45605
@@ -8,6 +11,20 @@ radius = 1.05713
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_cjru1"]
 size = Vector3(6.13574, 0.829714, 1)
+
+[sub_resource type="CanvasItemMaterial" id="CanvasItemMaterial_tahm4"]
+
+[sub_resource type="Gradient" id="Gradient_dt0kf"]
+offsets = PackedFloat32Array(0, 0.229508, 0.532787, 1)
+colors = PackedColorArray(0.25, 0.25, 0.25, 1, 0.1275, 0.45, 0, 1, 0.17, 0.6, 0, 1, 0.287863, 0.988035, 0, 1)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_brnaw"]
+gradient = SubResource("Gradient_dt0kf")
+fill_from = Vector2(0.510753, 1)
+fill_to = Vector2(0.494624, 0)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_hcpoq"]
+texture = SubResource("GradientTexture2D_brnaw")
 
 [node name="plane" type="CharacterBody3D"]
 collision_mask = 15
@@ -23,3 +40,44 @@ shape = SubResource("BoxShape3D_cjru1")
 
 [node name="Plane_Mesh" type="MeshInstance3D" parent="."]
 transform = Transform3D(-0.505034, 0, 4.41515e-08, 0, 0.393721, 0, -4.41515e-08, 0, -0.505034, 0.000617504, 0.268591, 0.00298166)
+
+[node name="HealthUI" type="Control" parent="."]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="HealthContainer" type="Control" parent="HealthUI"]
+anchors_preset = 0
+offset_left = 465.0
+offset_top = 658.0
+offset_right = 815.0
+offset_bottom = 693.0
+
+[node name="Health" type="Node" parent="HealthUI/HealthContainer"]
+script = ExtResource("2_n0b6s")
+max_health = 5
+
+[node name="HealthBar" type="ProgressBar" parent="HealthUI/HealthContainer"]
+material = SubResource("CanvasItemMaterial_tahm4")
+layout_mode = 0
+offset_right = 350.0
+offset_bottom = 35.0
+theme_override_styles/fill = SubResource("StyleBoxTexture_hcpoq")
+max_value = 3.0
+step = 1.0
+value = 1.0
+show_percentage = false
+script = ExtResource("3_ec1pi")
+
+[node name="DividerContainer" type="Control" parent="HealthUI/HealthContainer/HealthBar"]
+anchors_preset = 0
+offset_right = 350.0
+offset_bottom = 16.0
+
+[node name="HeartIcon" type="Sprite2D" parent="HealthUI"]
+position = Vector2(458, 674)
+scale = Vector2(0.5, 0.5)
+texture = ExtResource("4_gvt5p")
