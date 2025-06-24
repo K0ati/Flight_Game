@@ -25,9 +25,6 @@ var grounded = false
 var turn_input = 0
 var pitch_input = 0
 
-var tracer_scene = preload("res://scenes/tracer.tscn")
-#var can_shoot = true
-
 @onready var mesh = $Plane_Mesh
 @onready var mesh_holder: Node3D = $Plane_Mesh  # This is where you'll put the new mesh instance
 
