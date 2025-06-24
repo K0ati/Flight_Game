@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://dygiwrakirfla"
-path="res://.godot/imported/airspeed_face.png-cd3af7443a0889e4eb063f1694d73b2b.ctex"
+uid="uid://bpljthhnkltne"
+path="res://.godot/imported/alt_ring.png-825ec90e919d9d61c88e68480b1e791c.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/gauges/airspeed_face.png"
-dest_files=["res://.godot/imported/airspeed_face.png-cd3af7443a0889e4eb063f1694d73b2b.ctex"]
+source_file="res://assets/details/gauges (2)/alt_ring.png"
+dest_files=["res://.godot/imported/alt_ring.png-825ec90e919d9d61c88e68480b1e791c.ctex"]
 
 [params]
 

@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://dmh2gsqmnlkpd"
-path="res://.godot/imported/alt_hand_sm.png-db3610b51c561ad035e3dc158db66bd8.ctex"
+uid="uid://c6lnfu521o26g"
+path="res://.godot/imported/ai_inner.png-cd6616de2bd7e5d53800414233cf6f89.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/gauges/alt_hand_sm.png"
-dest_files=["res://.godot/imported/alt_hand_sm.png-db3610b51c561ad035e3dc158db66bd8.ctex"]
+source_file="res://assets/details/gauges (2)/ai_inner.png"
+dest_files=["res://.godot/imported/ai_inner.png-cd6616de2bd7e5d53800414233cf6f89.ctex"]
 
 [params]
 

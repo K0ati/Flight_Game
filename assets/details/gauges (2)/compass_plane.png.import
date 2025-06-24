@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://c6lnfu521o26g"
-path="res://.godot/imported/ai_inner.png-a6ee94459e37df923c5254470a0e8931.ctex"
+uid="uid://bljdbyn8b5awu"
+path="res://.godot/imported/compass_plane.png-fc5c1f53bc8279ffdb4e3acafa6d56e9.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/gauges/ai_inner.png"
-dest_files=["res://.godot/imported/ai_inner.png-a6ee94459e37df923c5254470a0e8931.ctex"]
+source_file="res://assets/details/gauges (2)/compass_plane.png"
+dest_files=["res://.godot/imported/compass_plane.png-fc5c1f53bc8279ffdb4e3acafa6d56e9.ctex"]
 
 [params]
 

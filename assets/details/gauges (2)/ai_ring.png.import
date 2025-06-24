@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bpljthhnkltne"
-path="res://.godot/imported/alt_ring.png-05ff6059afa7f4105c40cd0d68761974.ctex"
+uid="uid://bdffvx4y4ce4j"
+path="res://.godot/imported/ai_ring.png-3ddb1b91e79a8495fde19f32915b9ada.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/gauges/alt_ring.png"
-dest_files=["res://.godot/imported/alt_ring.png-05ff6059afa7f4105c40cd0d68761974.ctex"]
+source_file="res://assets/details/gauges (2)/ai_ring.png"
+dest_files=["res://.godot/imported/ai_ring.png-3ddb1b91e79a8495fde19f32915b9ada.ctex"]
 
 [params]
 

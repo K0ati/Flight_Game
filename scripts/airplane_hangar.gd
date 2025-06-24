@@ -1,12 +1,12 @@
 extends Node3D
 
-@export var plane_options: Array[Plane_Class]  # Array of Plane resources
+@export var plane_options: Array[Plane_Class]
 @onready var plane_display_node: Node3D = $Plane_Display
 var plane_index := 0
 var current_plane: Node3D = null
 
-#func _ready() -> void:
-	#plane_display_node.add_child(plane_options[plane_index].mesh.instantiate())
+func _ready() -> void:
+	update_plane_display()
 
 func update_plane_display():
 	if current_plane: #delete the previous plane on update

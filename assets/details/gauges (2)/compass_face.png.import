@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://dx1q7epy4g6vb"
-path="res://.godot/imported/ai_ring2.png-b30569435e72107ba01adbd039e4b560.ctex"
+uid="uid://1foldlltt76n"
+path="res://.godot/imported/compass_face.png-6c5fb1d7369c817fb8c2e40bc6744cc1.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/gauges/ai_ring2.png"
-dest_files=["res://.godot/imported/ai_ring2.png-b30569435e72107ba01adbd039e4b560.ctex"]
+source_file="res://assets/details/gauges (2)/compass_face.png"
+dest_files=["res://.godot/imported/compass_face.png-6c5fb1d7369c817fb8c2e40bc6744cc1.ctex"]
 
 [params]
 

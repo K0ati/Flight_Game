@@ -1,15 +1,15 @@
-[gd_scene load_steps=69 format=4 uid="uid://b4bd7f3ukulmi"]
+[gd_scene load_steps=72 format=4 uid="uid://b4bd7f3ukulmi"]
 
 [ext_resource type="Texture2D" uid="uid://df4htykuhrj0p" path="res://assets/Models/Aircraft Hangar/aircraft_hangar_0.jpg" id="1_31urf"]
 [ext_resource type="Script" uid="uid://iuo4btutod6d" path="res://scripts/airplane_hangar.gd" id="1_dfknw"]
 [ext_resource type="Script" uid="uid://vaxpv2y5ewro" path="res://scripts/plane_class.gd" id="2_e6e3s"]
 [ext_resource type="Texture2D" uid="uid://ce2ltmbavlqmh" path="res://assets/Models/Aircraft Hangar/aircraft_hangar_1.png" id="2_ts1nk"]
+[ext_resource type="PackedScene" uid="uid://bud4tw6qockv" path="res://assets/Models/Wright Flyer/1903_wright_flyer.glb" id="3_0mrey"]
 [ext_resource type="Texture2D" uid="uid://gol4udedri0y" path="res://assets/Models/Aircraft Hangar/aircraft_hangar_2.jpg" id="3_dfknw"]
-[ext_resource type="Resource" uid="uid://c28xjhmsxjsat" path="res://scripts/plane_resources/wright_flyer.tres" id="3_v0k7b"]
-[ext_resource type="Resource" uid="uid://cr85fmxy563yl" path="res://scripts/plane_resources/DC3.tres" id="4_0jpbf"]
 [ext_resource type="Texture2D" uid="uid://dhkkxxl44vx6c" path="res://assets/Models/Aircraft Hangar/aircraft_hangar_3.png" id="4_r2y1c"]
-[ext_resource type="Resource" uid="uid://brj6f7qarefx5" path="res://scripts/plane_resources/boeing_787.tres" id="5_a1egb"]
+[ext_resource type="PackedScene" uid="uid://cp08eeilvx8e1" path="res://assets/Models/Douglas DC-3/douglas_dc_3.glb" id="4_ubrxj"]
 [ext_resource type="Texture2D" uid="uid://widctx1ws7ty" path="res://assets/Models/Aircraft Hangar/aircraft_hangar_4.png" id="5_airu5"]
+[ext_resource type="PackedScene" uid="uid://2sfg04kasqje" path="res://assets/Models/Boeing-787/boeing_787.tscn" id="5_ubrxj"]
 [ext_resource type="Texture2D" uid="uid://u5r0eqr65uki" path="res://assets/Models/Aircraft Hangar/aircraft_hangar_5.jpg" id="6_rj8ej"]
 [ext_resource type="Texture2D" uid="uid://dm3xmp2lnenmx" path="res://assets/Models/Aircraft Hangar/aircraft_hangar_6.png" id="7_76366"]
 [ext_resource type="Texture2D" uid="uid://cowmb2s5hg0gy" path="res://assets/details/Images/plane_models/Aircraft Hangar/aircraft_hangar_7.png" id="8_p3q0n"]
@@ -22,6 +22,33 @@
 [ext_resource type="PackedScene" uid="uid://beruh0hg2r6rk" path="res://scenes/floor.tscn" id="17_r2y1c"]
 [ext_resource type="Script" uid="uid://cqhwwqgsok8pq" path="res://scripts/button.gd" id="18_airu5"]
 [ext_resource type="Texture2D" uid="uid://ddkggm28saa71" path="res://assets/Images/free-arrow-next-icon-2825-thumb.png" id="19_rj8ej"]
+
+[sub_resource type="Resource" id="Resource_tnky0"]
+script = ExtResource("2_e6e3s")
+plane_name = "Wright Flyer"
+description = "This plane flies wright"
+speed = 100.0
+mesh = ExtResource("3_0mrey")
+collision_size = Vector2(0, 0)
+metadata/_custom_type_script = "uid://vaxpv2y5ewro"
+
+[sub_resource type="Resource" id="Resource_2gcxx"]
+script = ExtResource("2_e6e3s")
+plane_name = "Douglas DC-3"
+description = "Doug"
+speed = 200.0
+mesh = ExtResource("4_ubrxj")
+collision_size = Vector2(0, 0)
+metadata/_custom_type_script = "uid://vaxpv2y5ewro"
+
+[sub_resource type="Resource" id="Resource_2srp1"]
+script = ExtResource("2_e6e3s")
+plane_name = "Boeing 787"
+description = "Lockheed Martin"
+speed = 400.0
+mesh = ExtResource("5_ubrxj")
+collision_size = Vector2(0, 0)
+metadata/_custom_type_script = "uid://vaxpv2y5ewro"
 
 [sub_resource type="LabelSettings" id="LabelSettings_rj8ej"]
 font_size = 25
@@ -561,7 +588,7 @@ sky = SubResource("Sky_hivfo")
 
 [node name="AirplaneHangar" type="Node3D"]
 script = ExtResource("1_dfknw")
-plane_options = Array[ExtResource("2_e6e3s")]([ExtResource("3_v0k7b"), ExtResource("4_0jpbf"), ExtResource("5_a1egb")])
+plane_options = Array[ExtResource("2_e6e3s")]([SubResource("Resource_tnky0"), SubResource("Resource_2gcxx"), SubResource("Resource_2srp1")])
 
 [node name="MainUI" type="Control" parent="."]
 layout_mode = 3
