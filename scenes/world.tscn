@@ -71,7 +71,7 @@ script = ExtResource("1_4mrxx")
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 42.1753)
 
 [node name="DamageArea" parent="." instance=ExtResource("3_4mrxx")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9.78098, 1, 33.5926)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9.78098, 2.30957, 33.5926)
 
 [node name="Camera3D" type="Camera3D" parent="."]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.07984, 57.0147)

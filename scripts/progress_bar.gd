@@ -48,8 +48,8 @@ func clear_dividers():
 		child.queue_free()
 
 # Testing
-func _process(delta):
-	if Input.is_action_just_pressed("ui_down"):
-		health_node.health -= 1
-	if Input.is_action_just_pressed("ui_up"):
-		health_node.health += 1
+#func _process(delta):
+	#if Input.is_action_just_pressed("ui_down"):
+		#health_node.health -= 1
+	#if Input.is_action_just_pressed("ui_up"):
+		#health_node.health += 1
