@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://bomm6cgvjwla5"
-path="res://.godot/imported/alt_hand_sm.png-b97db59d34459e4b69aca3ca1981495f.ctex"
+path="res://.godot/imported/alt_hand_sm.png-ed42801b99c65932d1b6135ac6b389f7.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Assets/details/gauges/alt_hand_sm.png"
-dest_files=["res://.godot/imported/alt_hand_sm.png-b97db59d34459e4b69aca3ca1981495f.ctex"]
+source_file="res://assets/details/gauges/alt_hand_sm.png"
+dest_files=["res://.godot/imported/alt_hand_sm.png-ed42801b99c65932d1b6135ac6b389f7.ctex"]
 
 [params]
 

@@ -8,8 +8,8 @@ extends Node3D
 func _ready() -> void:
 	Global.coins = 0 # Replace with function body.
 
-	var connected = damage.connect("damage_area_entered", self._on_damage_area_entered)
-	print("Connected: ", connected)
+	#var connected = damage.connect("damage_area_entered", self._on_damage_area_entered)
+	#print("Connected: ", connected)
 
 func _on_damage_area_entered():
 	health_node.health -= 1

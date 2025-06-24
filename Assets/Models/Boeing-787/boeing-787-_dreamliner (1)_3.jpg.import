@@ -3,7 +3,7 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://un5umeagildn"
-path.s3tc="res://.godot/imported/boeing-787-_dreamliner (1)_3.jpg-830c57de58f7ce66f5ad497bcf3c4fd3.s3tc.ctex"
+path.s3tc="res://.godot/imported/boeing-787-_dreamliner (1)_3.jpg-a008441effd6ee03ad1eef2c4f5e4e2d.s3tc.ctex"
 metadata={
 "imported_formats": ["s3tc_bptc"],
 "vram_texture": true
@@ -14,8 +14,8 @@ generator_parameters={
 
 [deps]
 
-source_file="res://Assets/Models/Boeing-787/boeing-787-_dreamliner (1)_3.jpg"
-dest_files=["res://.godot/imported/boeing-787-_dreamliner (1)_3.jpg-830c57de58f7ce66f5ad497bcf3c4fd3.s3tc.ctex"]
+source_file="res://assets/Models/Boeing-787/boeing-787-_dreamliner (1)_3.jpg"
+dest_files=["res://.godot/imported/boeing-787-_dreamliner (1)_3.jpg-a008441effd6ee03ad1eef2c4f5e4e2d.s3tc.ctex"]
 
 [params]
 

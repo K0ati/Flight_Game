@@ -3,7 +3,7 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://4hw1i3tkgoik"
-path.s3tc="res://.godot/imported/candy_spikes_0.jpg-962e9ec4830b598f18db1d36aba63da3.s3tc.ctex"
+path.s3tc="res://.godot/imported/candy_spikes_0.jpg-3b77e53af7d2c324fb152e87e961255b.s3tc.ctex"
 metadata={
 "imported_formats": ["s3tc_bptc"],
 "vram_texture": true
@@ -14,8 +14,8 @@ generator_parameters={
 
 [deps]
 
-source_file="res://Assets/Obstacles/candy_spikes_0.jpg"
-dest_files=["res://.godot/imported/candy_spikes_0.jpg-962e9ec4830b598f18db1d36aba63da3.s3tc.ctex"]
+source_file="res://assets/Obstacles/candy_spikes_0.jpg"
+dest_files=["res://.godot/imported/candy_spikes_0.jpg-3b77e53af7d2c324fb152e87e961255b.s3tc.ctex"]
 
 [params]
 

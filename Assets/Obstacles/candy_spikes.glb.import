@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://d3xrich2dc2r7"
-path="res://.godot/imported/candy_spikes.glb-6ae23455910857ae955bd6e2d9c665f6.scn"
+path="res://.godot/imported/candy_spikes.glb-9011e33ae20a582a00e10d1531cf9e20.scn"
 
 [deps]
 
-source_file="res://Assets/Obstacles/candy_spikes.glb"
-dest_files=["res://.godot/imported/candy_spikes.glb-6ae23455910857ae955bd6e2d9c665f6.scn"]
+source_file="res://assets/Obstacles/candy_spikes.glb"
+dest_files=["res://.godot/imported/candy_spikes.glb-9011e33ae20a582a00e10d1531cf9e20.scn"]
 
 [params]
 

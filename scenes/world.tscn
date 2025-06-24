@@ -2,7 +2,7 @@
 
 [ext_resource type="Script" uid="uid://dss06axru46nm" path="res://scripts/world.gd" id="1_4mrxx"]
 [ext_resource type="Texture2D" uid="uid://b14mltgipglul" path="res://assets/styled_sky.hdr" id="2_7r4gi"]
-[ext_resource type="PackedScene" path="res://scenes/plane.tscn" id="3_7r4gi"]
+[ext_resource type="PackedScene" uid="uid://j2s3jh5d6uca" path="res://scenes/plane.tscn" id="3_7r4gi"]
 [ext_resource type="Shader" uid="uid://cnkfe8uqxop0k" path="res://assets/shaders/terrain.gdshader" id="6_i7141"]
 [ext_resource type="PackedScene" uid="uid://ywngbksr0edx" path="res://scenes/instrument_scenes/instrument_panel.tscn" id="6_jhx03"]
 [ext_resource type="Script" uid="uid://sbabathx73gr" path="res://scripts/terrain.gd" id="7_4mrxx"]
