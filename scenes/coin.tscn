@@ -1,7 +1,7 @@
 [gd_scene load_steps=7 format=3 uid="uid://dcp7tx58jfa2m"]
 
 [ext_resource type="Script" uid="uid://c4tylrukcm0ke" path="res://scripts/coin.gd" id="1_0t63x"]
-[ext_resource type="ArrayMesh" uid="uid://dhc8tk3t6ls2v" path="res://assets/star.obj" id="2_v7riw"]
+[ext_resource type="ArrayMesh" uid="uid://dhc8tk3t6ls2v" path="res://Assets/star.obj" id="2_v7riw"]
 
 [sub_resource type="CylinderShape3D" id="CylinderShape3D_d5gmh"]
 height = 0.5

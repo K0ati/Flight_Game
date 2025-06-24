@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://4dfili8mncfk"
-path="res://.godot/imported/aircraft_hangar.glb-458f79395e9b6e769abfe9a0580b0352.scn"
+path="res://.godot/imported/aircraft_hangar.glb-b1a701e6bbf208ad688a0b62686613ae.scn"
 
 [deps]
 
-source_file="res://assets/Models/Aircraft Hangar/aircraft_hangar.glb"
-dest_files=["res://.godot/imported/aircraft_hangar.glb-458f79395e9b6e769abfe9a0580b0352.scn"]
+source_file="res://Assets/Models/Aircraft Hangar/aircraft_hangar.glb"
+dest_files=["res://.godot/imported/aircraft_hangar.glb-b1a701e6bbf208ad688a0b62686613ae.scn"]
 
 [params]
 

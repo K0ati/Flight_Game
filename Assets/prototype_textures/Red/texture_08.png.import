@@ -2,21 +2,20 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bqhearh6hsgiq"
-path.s3tc="res://.godot/imported/texture_08.png-0824715ef6951e68878cd50e8200946d.s3tc.ctex"
+uid="uid://vyytc0gn4pyt"
+path="res://.godot/imported/texture_08.png-0824715ef6951e68878cd50e8200946d.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
-"vram_texture": true
+"vram_texture": false
 }
 
 [deps]
 
 source_file="res://assets/prototype_textures/Red/texture_08.png"
-dest_files=["res://.godot/imported/texture_08.png-0824715ef6951e68878cd50e8200946d.s3tc.ctex"]
+dest_files=["res://.godot/imported/texture_08.png-0824715ef6951e68878cd50e8200946d.ctex"]
 
 [params]
 
-compress/mode=2
+compress/mode=0
 compress/high_quality=false
 compress/lossy_quality=0.7
 compress/hdr_compression=1
