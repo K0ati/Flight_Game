@@ -31,9 +31,7 @@ func _on_play_button_pressed() -> void:
 		$MainUI/PlayButton.text = "Play"
 		$MainUI/PlaneSelectionRoot.visible = false
 	else:
-		match $MainUI/MapSelectionRoot/MapLabel.text:
-			"Modern City": get_tree().change_scene_to_file("res://scenes/default_city.tscn")
-			"Cartoon City": get_tree().change_scene_to_file("res://scenes/low_poly_city.tscn")
+		Global.selected_map = $MainUI/MapSelectionRoot.selected_map
 
 func _on_right_arrow_pressed() -> void:
 	plane_index = (plane_index + 1) % plane_options.size()

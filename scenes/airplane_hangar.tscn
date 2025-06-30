@@ -1,4 +1,4 @@
-[gd_scene load_steps=76 format=4 uid="uid://b4bd7f3ukulmi"]
+[gd_scene load_steps=74 format=4 uid="uid://n828bus8toqy"]
 
 [ext_resource type="Texture2D" uid="uid://v3c1ydcqbq0q" path="res://Assets/plane_models/Aircraft Hangar/aircraft_hangar_0.jpg" id="1_31urf"]
 [ext_resource type="Script" uid="uid://iuo4btutod6d" path="res://scripts/airplane_hangar.gd" id="1_dfknw"]
@@ -11,7 +11,7 @@
 [ext_resource type="Resource" uid="uid://dngw7avk7v5bb" path="res://scripts/plane_resources/boeing_787.tres" id="5_a1egb"]
 [ext_resource type="Texture2D" uid="uid://8hhxkl2d2ofk" path="res://Assets/plane_models/Aircraft Hangar/aircraft_hangar_4.png" id="5_airu5"]
 [ext_resource type="Texture2D" uid="uid://6qj7ewtifdfk" path="res://Assets/plane_models/Aircraft Hangar/aircraft_hangar_5.jpg" id="6_rj8ej"]
-[ext_resource type="Script" uid="uid://dqc05ei1f88hn" path="res://scripts/plane_shell.gd" id="6_tnky0"]
+[ext_resource type="Script" path="res://scripts/plane_shell.gd" id="6_tnky0"]
 [ext_resource type="Texture2D" uid="uid://bu60suttubs1i" path="res://Assets/plane_models/Aircraft Hangar/aircraft_hangar_6.png" id="7_76366"]
 [ext_resource type="Texture2D" uid="uid://bmhomlqvo0tch" path="res://Assets/plane_models/Aircraft Hangar/aircraft_hangar_7.png" id="8_p3q0n"]
 [ext_resource type="Texture2D" uid="uid://outj24k5a4f8" path="res://Assets/plane_models/Aircraft Hangar/aircraft_hangar_9.jpg" id="9_0wmsk"]
@@ -24,10 +24,8 @@
 [ext_resource type="Texture2D" uid="uid://ddkggm28saa71" path="res://Assets/details/free-arrow-next-icon-2825-thumb.png" id="19_rj8ej"]
 [ext_resource type="Script" uid="uid://bm27fvs5gf21a" path="res://scripts/hangar_camera.gd" id="21_v0k7b"]
 [ext_resource type="Script" uid="uid://cna5la5wtq2an" path="res://scripts/map_selection_root.gd" id="24_yntvg"]
-[ext_resource type="Texture2D" uid="uid://cxq3kb8lxhyf2" path="res://Assets/Images/DC_Whitehouse_map.jpg" id="25_e6e3s"]
-[ext_resource type="Texture2D" uid="uid://bbutrk6po40s8" path="res://Assets/Images/DC_capitol_building.jpg" id="26_e6e3s"]
-[ext_resource type="Texture2D" uid="uid://bjp3awj2cnj00" path="res://Assets/Images/farmland_icon.png" id="27_0jpbf"]
-[ext_resource type="Script" uid="uid://cugt1rwhnj4x1" path="res://scripts/display_container.gd" id="28_a1egb"]
+[ext_resource type="Script" uid="uid://bw32q3kprive0" path="res://scripts/map_class.gd" id="25_e6e3s"]
+[ext_resource type="Resource" uid="uid://c3ob2rix4tt1w" path="res://scripts/plane_resources/map_1.tres" id="26_v0k7b"]
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_p0n41"]
 resource_name = "Steel_Roughness"
@@ -754,7 +752,7 @@ offset_top = 125.0
 offset_right = 1088.0
 offset_bottom = 558.0
 script = ExtResource("24_yntvg")
-options = Array[Texture2D]([ExtResource("25_e6e3s"), ExtResource("26_e6e3s"), ExtResource("27_0jpbf")])
+options = Array[ExtResource("25_e6e3s")]([ExtResource("26_v0k7b"), ExtResource("26_v0k7b"), ExtResource("26_v0k7b")])
 
 [node name="ColorRect" type="ColorRect" parent="MainUI/MapSelectionRoot"]
 layout_mode = 0
@@ -784,7 +782,6 @@ offset_left = 150.0
 offset_top = 30.0
 offset_right = 750.0
 offset_bottom = 405.0
-script = ExtResource("28_a1egb")
 
 [node name="MapLabel" type="Label" parent="MainUI/MapSelectionRoot"]
 layout_mode = 0

@@ -10,8 +10,8 @@ config_version=5
 
 [application]
 
-config/name="Temp_copy_main"
-run/main_scene="uid://b4bd7f3ukulmi"
+config/name="no-map"
+run/main_scene="uid://n828bus8toqy"
 config/features=PackedStringArray("4.4", "Forward Plus")
 config/icon="res://assets/details/icon.svg"
 

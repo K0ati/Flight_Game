@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="Map" load_steps=3 format=3 uid="uid://c3ob2rix4tt1w"]
+
+[ext_resource type="Texture2D" uid="uid://bbutrk6po40s8" path="res://Assets/Images/DC_capitol_building.jpg" id="1_sf7xg"]
+[ext_resource type="Script" uid="uid://bw32q3kprive0" path="res://scripts/map_class.gd" id="2_2281m"]
+
+[resource]
+script = ExtResource("2_2281m")
+name = "Map 1"
+description = "is a map"
+display_image = ExtResource("1_sf7xg")
+metadata/_custom_type_script = "uid://bw32q3kprive0"
