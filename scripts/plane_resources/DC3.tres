@@ -1,13 +1,13 @@
 [gd_resource type="Resource" script_class="Plane_Class" load_steps=3 format=3 uid="uid://cr85fmxy563yl"]
 
 [ext_resource type="Script" uid="uid://vaxpv2y5ewro" path="res://scripts/plane_class.gd" id="1_0vx1e"]
-[ext_resource type="PackedScene" uid="uid://cp08eeilvx8e1" path="res://assets/plane_models/Douglas DC-3/douglas_dc_3.glb" id="1_svlhq"]
+[ext_resource type="PackedScene" uid="uid://bvaoj0uu8nxcc" path="res://Assets/plane_models/douglas_dc_3/DC3_col.tscn" id="1_m5g4p"]
 
 [resource]
 script = ExtResource("1_0vx1e")
 plane_name = "DC3"
 description = "Douglass"
 speed = 300.0
-mesh = ExtResource("1_svlhq")
+mesh = ExtResource("1_m5g4p")
 collision_size = Vector2(0, 0)
 metadata/_custom_type_script = "uid://vaxpv2y5ewro"

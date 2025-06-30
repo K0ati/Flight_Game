@@ -1,0 +1,8 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://b8hro3bn46cx1"]
+
+[resource]
+resource_name = "Material.469"
+cull_mode = 2
+albedo_color = Color(0.600207, 0.600207, 0.600207, 1)
+metallic = 0.654154
+roughness = 0.272675

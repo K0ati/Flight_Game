@@ -1,0 +1,45 @@
+[gd_scene load_steps=4 format=3 uid="uid://dcdm2bcm20jgu"]
+
+[ext_resource type="Script" uid="uid://bl8hrwqkhlxq7" path="res://scripts/label.gd" id="1_hhwmf"]
+[ext_resource type="Texture2D" uid="uid://5v5y8v8yoy7w" path="res://Assets/Images/golden-star-clipart.png" id="2_ebs2d"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_jpwgu"]
+font_size = 50
+
+[node name="TotalStars" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="ColorRect" type="ColorRect" parent="."]
+layout_mode = 0
+offset_left = 69.0
+offset_top = 36.0
+offset_right = 210.0
+offset_bottom = 98.0
+color = Color(0.654902, 0.517647, 0, 0.592157)
+
+[node name="Label" type="Label" parent="ColorRect"]
+layout_mode = 0
+offset_left = 15.0
+offset_top = -10.0
+offset_right = 141.0
+offset_bottom = 70.0
+text = "0"
+label_settings = SubResource("LabelSettings_jpwgu")
+horizontal_alignment = 1
+vertical_alignment = 1
+script = ExtResource("1_hhwmf")
+
+[node name="TextureRect" type="TextureRect" parent="."]
+layout_mode = 0
+offset_left = 10.0
+offset_top = 10.0
+offset_right = 110.0
+offset_bottom = 110.0
+pivot_offset = Vector2(50, 50)
+texture = ExtResource("2_ebs2d")
+expand_mode = 1

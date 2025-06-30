@@ -1,7 +1,5 @@
 extends Node3D
 
-@onready var plane = $plane
-#@onready var damage = $DamageArea
 @onready var health_node: Health = $plane/HealthUI/HealthContainer/Health
 
 # Called when the node enters the scene tree for the first time.

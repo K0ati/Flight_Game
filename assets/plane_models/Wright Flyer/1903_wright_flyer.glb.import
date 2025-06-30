@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://bud4tw6qockv"
-path="res://.godot/imported/1903_wright_flyer.glb-6de2b0b769b8e2b0e340567898ff1f49.scn"
+path="res://.godot/imported/1903_wright_flyer.glb-0b88d65915badb35d2e8951a583070ef.scn"
 
 [deps]
 
-source_file="res://assets/plane_models/Wright Flyer/1903_wright_flyer.glb"
-dest_files=["res://.godot/imported/1903_wright_flyer.glb-6de2b0b769b8e2b0e340567898ff1f49.scn"]
+source_file="res://Assets/plane_models/Wright Flyer/1903_wright_flyer.glb"
+dest_files=["res://.godot/imported/1903_wright_flyer.glb-0b88d65915badb35d2e8951a583070ef.scn"]
 
 [params]
 

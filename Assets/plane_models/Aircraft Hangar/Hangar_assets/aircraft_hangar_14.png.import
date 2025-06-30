@@ -1,0 +1,38 @@
+[remap]
+
+importer="texture"
+type="CompressedTexture2D"
+uid="uid://bvt8gnurjj1to"
+path.s3tc="res://.godot/imported/aircraft_hangar_14.png-07c91bb68006467475ebb2eef1018c14.s3tc.ctex"
+metadata={
+"imported_formats": ["s3tc_bptc"],
+"vram_texture": true
+}
+generator_parameters={
+"md5": "35ec5b23bbbe706512a71c5b2edbd94d"
+}
+
+[deps]
+
+source_file="res://Assets/plane_models/Aircraft Hangar/Hangar_assets/aircraft_hangar_14.png"
+dest_files=["res://.godot/imported/aircraft_hangar_14.png-07c91bb68006467475ebb2eef1018c14.s3tc.ctex"]
+
+[params]
+
+compress/mode=2
+compress/high_quality=false
+compress/lossy_quality=0.7
+compress/hdr_compression=1
+compress/normal_map=1
+compress/channel_pack=0
+mipmaps/generate=true
+mipmaps/limit=-1
+roughness/mode=1
+roughness/src_normal="res://Assets/Models/Aircraft Hangar/aircraft_hangar_14.png"
+process/fix_alpha_border=true
+process/premult_alpha=false
+process/normal_map_invert_y=false
+process/hdr_as_srgb=false
+process/hdr_clamp_exposure=false
+process/size_limit=0
+detect_3d/compress_to=0

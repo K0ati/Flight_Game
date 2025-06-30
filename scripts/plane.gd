@@ -25,8 +25,9 @@ var grounded = false
 var turn_input = 0
 var pitch_input = 0
 
-@onready var mesh = $Plane_Mesh
-@onready var mesh_holder: Node3D = $Plane_Mesh  # This is where you'll put the new mesh instance
+@onready var mesh = $PlaneMesh
+@onready var mesh_holder: Node3D = $PlaneMesh  # This is where you'll put the new mesh instance
+
 
 func _ready():
 	if Global.selected_plane:
@@ -37,6 +38,13 @@ func _ready():
 		var new_mesh = Global.selected_plane.mesh.instantiate()
 		mesh_holder.add_child(new_mesh)
 		mesh = new_mesh
+		#var shape_node1 = new_mesh.get_node("CollisionShape3D")
+		#var target_shape_node1: CollisionShape3D = get_node("CollisionShape3D")
+		#var shape_node2 = new_mesh.get_node("CollisionShape3D2")
+		#var target_shape_node2: CollisionShape3D = get_node("CollisionShape3D")
+#
+		#target_shape_node1.shape = shape_node1.shape
+		#target_shape_node2.shape = shape_node2.shape
 
 
 func get_input(delta):

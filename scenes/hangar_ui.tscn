@@ -1,6 +1,4 @@
-[gd_scene load_steps=2 format=3 uid="uid://c1ffv7tvjexpo"]
-
-[ext_resource type="Script" uid="uid://cqhwwqgsok8pq" path="res://scripts/button.gd" id="1_uko3g"]
+[gd_scene format=3 uid="uid://c1ffv7tvjexpo"]
 
 [node name="HangarUI" type="Control"]
 layout_mode = 3
@@ -17,4 +15,3 @@ offset_top = 495.0
 offset_right = 694.0
 offset_bottom = 537.0
 text = "Play"
-script = ExtResource("1_uko3g")
