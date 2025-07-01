@@ -5,6 +5,7 @@ extends Node3D
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
 	Global.coins = 0 # Replace with function body.
+	$Environment.add_child(Global.selected_map.scene.instantiate())
 
 	#var connected = damage.connect("damage_area_entered", self._on_damage_area_entered)
 	#print("Connected: ", connected)

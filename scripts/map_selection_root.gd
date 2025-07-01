@@ -2,10 +2,10 @@ extends Control
 
 var current_index: int = 0
 
-@export var options: Array[Map] # or PackedScenes, strings, etc.
+@export var options: Array[Map_Class] # or PackedScenes, strings, etc.
 @onready var display = $DisplayContainer
-@onready var left_button = $LeftButton
-@onready var right_button = $RightButton
+@onready var left_button = $LeftMapNav
+@onready var right_button = $RightMapNav
 @onready var label = $MapLabel
 @onready var selected_map = options[current_index]
 

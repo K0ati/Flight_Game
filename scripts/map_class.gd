@@ -1,5 +1,5 @@
 extends Resource
-class_name Map
+class_name Map_Class
 
 @export var name: String
 @export var description: String

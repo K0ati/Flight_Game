@@ -2,8 +2,8 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://h68cek51vakm"
-path.bptc="res://.godot/imported/icon.png-ec880de02d5dab0aa15458af9d6c53ed.bptc.ctex"
+uid="uid://c88j3oj0lf6om"
+path.bptc="res://.godot/imported/rock023_alb_ht.png-3e020723bf454c80e786df01c0fc7a49.bptc.ctex"
 metadata={
 "imported_formats": ["s3tc_bptc"],
 "vram_texture": true
@@ -11,8 +11,8 @@ metadata={
 
 [deps]
 
-source_file="res://Assets/icon.png"
-dest_files=["res://.godot/imported/icon.png-ec880de02d5dab0aa15458af9d6c53ed.bptc.ctex"]
+source_file="res://addons/demo/assets/textures/rock023_alb_ht.png"
+dest_files=["res://.godot/imported/rock023_alb_ht.png-3e020723bf454c80e786df01c0fc7a49.bptc.ctex"]
 
 [params]
 
@@ -22,7 +22,7 @@ compress/lossy_quality=0.7
 compress/hdr_compression=1
 compress/normal_map=2
 compress/channel_pack=0
-mipmaps/generate=false
+mipmaps/generate=true
 mipmaps/limit=-1
 roughness/mode=0
 roughness/src_normal=""
@@ -32,4 +32,4 @@ process/normal_map_invert_y=false
 process/hdr_as_srgb=false
 process/hdr_clamp_exposure=false
 process/size_limit=0
-detect_3d/compress_to=1
+detect_3d/compress_to=0

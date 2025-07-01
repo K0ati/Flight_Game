@@ -1,4 +1,4 @@
-[gd_scene load_steps=74 format=4 uid="uid://n828bus8toqy"]
+[gd_scene load_steps=75 format=4 uid="uid://n828bus8toqy"]
 
 [ext_resource type="Texture2D" uid="uid://v3c1ydcqbq0q" path="res://Assets/plane_models/Aircraft Hangar/aircraft_hangar_0.jpg" id="1_31urf"]
 [ext_resource type="Script" uid="uid://iuo4btutod6d" path="res://scripts/airplane_hangar.gd" id="1_dfknw"]
@@ -12,6 +12,7 @@
 [ext_resource type="Texture2D" uid="uid://8hhxkl2d2ofk" path="res://Assets/plane_models/Aircraft Hangar/aircraft_hangar_4.png" id="5_airu5"]
 [ext_resource type="Texture2D" uid="uid://6qj7ewtifdfk" path="res://Assets/plane_models/Aircraft Hangar/aircraft_hangar_5.jpg" id="6_rj8ej"]
 [ext_resource type="Script" path="res://scripts/plane_shell.gd" id="6_tnky0"]
+[ext_resource type="Resource" uid="uid://0rl6cnblt5eg" path="res://scripts/map_resources/map_1.tres" id="7_2srp1"]
 [ext_resource type="Texture2D" uid="uid://bu60suttubs1i" path="res://Assets/plane_models/Aircraft Hangar/aircraft_hangar_6.png" id="7_76366"]
 [ext_resource type="Texture2D" uid="uid://bmhomlqvo0tch" path="res://Assets/plane_models/Aircraft Hangar/aircraft_hangar_7.png" id="8_p3q0n"]
 [ext_resource type="Texture2D" uid="uid://outj24k5a4f8" path="res://Assets/plane_models/Aircraft Hangar/aircraft_hangar_9.jpg" id="9_0wmsk"]
@@ -20,12 +21,10 @@
 [ext_resource type="Texture2D" uid="uid://b3knllsn772o" path="res://Assets/plane_models/Aircraft Hangar/aircraft_hangar_12.jpg" id="12_mr74m"]
 [ext_resource type="Texture2D" uid="uid://cqhlw48b6ej0l" path="res://Assets/plane_models/Aircraft Hangar/aircraft_hangar_13.png" id="13_lh55x"]
 [ext_resource type="Texture2D" uid="uid://0u0dcgalrtxa" path="res://Assets/plane_models/Aircraft Hangar/aircraft_hangar_14.png" id="14_smfqr"]
-[ext_resource type="PackedScene" uid="uid://b8w4xig1km128" path="res://scenes/floor.tscn" id="17_r2y1c"]
 [ext_resource type="Texture2D" uid="uid://ddkggm28saa71" path="res://Assets/details/free-arrow-next-icon-2825-thumb.png" id="19_rj8ej"]
 [ext_resource type="Script" uid="uid://bm27fvs5gf21a" path="res://scripts/hangar_camera.gd" id="21_v0k7b"]
-[ext_resource type="Script" uid="uid://cna5la5wtq2an" path="res://scripts/map_selection_root.gd" id="24_yntvg"]
+[ext_resource type="Texture2D" uid="uid://2j1x34wpf6jr" path="res://Assets/details/prototype_textures/Dark/texture_01.png" id="22_yntvg"]
 [ext_resource type="Script" uid="uid://bw32q3kprive0" path="res://scripts/map_class.gd" id="25_e6e3s"]
-[ext_resource type="Resource" uid="uid://c3ob2rix4tt1w" path="res://scripts/plane_resources/map_1.tres" id="26_v0k7b"]
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_p0n41"]
 resource_name = "Steel_Roughness"
@@ -550,25 +549,22 @@ _surfaces = [{
 blend_shape_mode = 0
 shadow_mesh = SubResource("ArrayMesh_rg0eb")
 
+[sub_resource type="BoxShape3D" id="BoxShape3D_e6e3s"]
+size = Vector3(250, 0.1, 250)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_cnu0p"]
+albedo_texture = ExtResource("22_yntvg")
+uv1_scale = Vector3(10, 10, 10)
+
+[sub_resource type="PlaneMesh" id="PlaneMesh_v0k7b"]
+material = SubResource("StandardMaterial3D_cnu0p")
+size = Vector2(250, 250)
+
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_0jpbf"]
 
 [sub_resource type="Theme" id="Theme_0jpbf"]
 Button/font_sizes/font_size = 24
 Button/styles/normal = SubResource("StyleBoxFlat_0jpbf")
-
-[sub_resource type="GDScript" id="GDScript_0jpbf"]
-script/source = "extends Button
-
-
-# Called when the node enters the scene tree for the first time.
-func _ready() -> void:
-	pass # Replace with function body.
-
-
-# Called every frame. 'delta' is the elapsed time since the previous frame.
-func _process(delta: float) -> void:
-	pass
-"
 
 [sub_resource type="LabelSettings" id="LabelSettings_rj8ej"]
 font_size = 25
@@ -579,6 +575,7 @@ font_size = 30
 [node name="AirplaneHangar" type="Node3D"]
 script = ExtResource("1_dfknw")
 plane_options = Array[ExtResource("2_e6e3s")]([ExtResource("3_v0k7b"), ExtResource("4_0jpbf"), ExtResource("5_a1egb")])
+map_options = Array[ExtResource("25_e6e3s")]([ExtResource("7_2srp1")])
 
 [node name="PlaneShell" type="Node3D" parent="."]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 41.8138, 0)
@@ -690,9 +687,15 @@ transform = Transform3D(-0.678768, -0.315736, 0.663012, 0.601157, 0.279635, 0.74
 light_energy = 0.75
 shadow_enabled = true
 
-[node name="Floor" parent="." instance=ExtResource("17_r2y1c")]
+[node name="Floor" type="StaticBody3D" parent="."]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 36.5376, 0)
-visible = true
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Floor"]
+shape = SubResource("BoxShape3D_e6e3s")
+
+[node name="Ground" type="MeshInstance3D" parent="Floor"]
+mesh = SubResource("PlaneMesh_v0k7b")
+skeleton = NodePath("../../..")
 
 [node name="MainUI" type="Control" parent="."]
 layout_mode = 3
@@ -707,8 +710,16 @@ offset_top = 610.0
 offset_right = 760.0
 offset_bottom = 670.0
 theme = SubResource("Theme_0jpbf")
-text = "Choose Map"
-script = SubResource("GDScript_0jpbf")
+text = "Play"
+
+[node name="SelectionSelector" type="Button" parent="MainUI"]
+layout_mode = 0
+offset_left = 12.0
+offset_top = 12.0
+offset_right = 163.0
+offset_bottom = 46.0
+theme = SubResource("Theme_0jpbf")
+text = "Map Selector"
 
 [node name="PlaneSelectionRoot" type="Control" parent="MainUI"]
 anchors_preset = 0
@@ -751,8 +762,6 @@ offset_left = 193.0
 offset_top = 125.0
 offset_right = 1088.0
 offset_bottom = 558.0
-script = ExtResource("24_yntvg")
-options = Array[ExtResource("25_e6e3s")]([ExtResource("26_v0k7b"), ExtResource("26_v0k7b"), ExtResource("26_v0k7b")])
 
 [node name="ColorRect" type="ColorRect" parent="MainUI/MapSelectionRoot"]
 layout_mode = 0
@@ -794,7 +803,8 @@ horizontal_alignment = 1
 vertical_alignment = 1
 
 [connection signal="pressed" from="MainUI/PlayButton" to="." method="_on_play_button_pressed"]
+[connection signal="pressed" from="MainUI/SelectionSelector" to="." method="_on_selection_selector_pressed"]
 [connection signal="pressed" from="MainUI/PlaneSelectionRoot/RightArrow" to="." method="_on_right_arrow_pressed"]
 [connection signal="pressed" from="MainUI/PlaneSelectionRoot/LeftArrow" to="." method="_on_left_arrow_pressed"]
-[connection signal="pressed" from="MainUI/MapSelectionRoot/LeftMapNav" to="MainUI/MapSelectionRoot" method="_on_left_map_nav_pressed"]
-[connection signal="pressed" from="MainUI/MapSelectionRoot/RightMapNav" to="MainUI/MapSelectionRoot" method="_on_right_map_nav_pressed"]
+[connection signal="pressed" from="MainUI/MapSelectionRoot/LeftMapNav" to="." method="_on_left_map_nav_pressed"]
+[connection signal="pressed" from="MainUI/MapSelectionRoot/RightMapNav" to="." method="_on_right_map_nav_pressed"]

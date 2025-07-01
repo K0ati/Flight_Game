@@ -1,0 +1,52 @@
+[gd_scene load_steps=11 format=3 uid="uid://uah7viu8atr"]
+
+[ext_resource type="Terrain3DMaterial" uid="uid://b6fvrqep12mih" path="res://addons/terrain_data/new_terrain_3d_material.res" id="1_c84oo"]
+[ext_resource type="Texture2D" uid="uid://ddprscrpsofah" path="res://addons/demo/assets/textures/ground037_alb_ht.png" id="2_m2yfg"]
+[ext_resource type="Texture2D" uid="uid://c1ots7w6i0i1q" path="res://addons/demo/assets/textures/ground037_nrm_rgh.png" id="3_h8h1r"]
+[ext_resource type="Texture2D" uid="uid://c88j3oj0lf6om" path="res://addons/demo/assets/textures/rock023_alb_ht.png" id="4_aqq2f"]
+[ext_resource type="Texture2D" uid="uid://c307hdmos4gtm" path="res://addons/demo/assets/textures/rock023_nrm_rgh.png" id="5_1xffd"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_sha1x"]
+transparency = 4
+cull_mode = 2
+vertex_color_use_as_albedo = true
+backlight_enabled = true
+backlight = Color(0.5, 0.5, 0.5, 1)
+distance_fade_mode = 1
+distance_fade_min_distance = 128.0
+distance_fade_max_distance = 96.0
+
+[sub_resource type="Terrain3DMeshAsset" id="Terrain3DMeshAsset_72ila"]
+generated_type = 1
+height_offset = 0.5
+material_override = SubResource("StandardMaterial3D_sha1x")
+last_lod = 0
+last_shadow_lod = 0
+lod0_range = 128.0
+
+[sub_resource type="Terrain3DTextureAsset" id="Terrain3DTextureAsset_4dp37"]
+name = "ground037_alb_ht"
+albedo_color = Color(0.342492, 0.481005, 0.199349, 1)
+albedo_texture = ExtResource("2_m2yfg")
+normal_texture = ExtResource("3_h8h1r")
+
+[sub_resource type="Terrain3DTextureAsset" id="Terrain3DTextureAsset_7i4sn"]
+name = "rock023_alb_ht"
+id = 1
+albedo_color = Color(1.32, 1.04, 0.89, 1)
+albedo_texture = ExtResource("4_aqq2f")
+normal_texture = ExtResource("5_1xffd")
+detiling_rotation = 0.1
+
+[sub_resource type="Terrain3DAssets" id="Terrain3DAssets_qkvve"]
+mesh_list = Array[Terrain3DMeshAsset]([SubResource("Terrain3DMeshAsset_72ila")])
+texture_list = Array[Terrain3DTextureAsset]([SubResource("Terrain3DTextureAsset_4dp37"), SubResource("Terrain3DTextureAsset_7i4sn")])
+
+[node name="Node3D" type="Node3D"]
+
+[node name="Terrain3D" type="Terrain3D" parent="."]
+data_directory = "res://addons/terrain_data"
+material = ExtResource("1_c84oo")
+assets = SubResource("Terrain3DAssets_qkvve")
+collision_layer = 2
+top_level = true
