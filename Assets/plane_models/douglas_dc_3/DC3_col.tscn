@@ -3335,6 +3335,7 @@ radius = 2.854
 size = Vector3(28.5784, 3.24846, 1.51782)
 
 [node name="DC3Col" type="CharacterBody3D"]
+transform = Transform3D(-1, 0, 8.74228e-08, 0, 1, 0, -8.74228e-08, 0, -1, 0, 0, 0)
 collision_mask = 3
 
 [node name="Sketchfab_Scene" type="Node3D" parent="."]
@@ -3697,5 +3698,5 @@ transform = Transform3D(1, 1.42109e-14, 3.59989e-21, 0, -4.37114e-08, 1, 1.42109
 shape = SubResource("CylinderShape3D_1xcb4")
 
 [node name="CollisionShape3D2" type="CollisionShape3D" parent="."]
-transform = Transform3D(1, 1.42109e-14, 3.59989e-21, 0, -4.37114e-08, 1, 1.42109e-14, -1, -4.37114e-08, 0.00925863, 2.1662, 1.65316)
+transform = Transform3D(1, 1.42109e-14, 3.81165e-21, 0, -4.37114e-08, 1, 1.42109e-14, -1, -4.37114e-08, 0.00925868, 2.1662, 2.23418)
 shape = SubResource("BoxShape3D_e4iwl")

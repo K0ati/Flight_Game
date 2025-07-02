@@ -65,7 +65,7 @@ func _physics_process(delta):
 	if grounded:
 		plane_scene.rotation.z = 0
 	else:
-		plane_scene.rotation.z = lerpf(rotation.z, -turn_input, level_speed * delta * .75)
+		plane_scene.rotation.z = lerpf(plane_scene.rotation.z, turn_input, level_speed * delta * .75)
 
 	# Accelerate/decelerate
 	forward_speed = lerpf(forward_speed, target_speed, acceleration * delta)
@@ -81,6 +81,8 @@ func _physics_process(delta):
 	else:
 		grounded = false
 	plane_scene.move_and_slide()
-
-	camera.position = lerp(camera.position, plane_scene.position + plane_scene.global_transform.basis.xform(offset), lerp_speed * delta)
-	camera.look_at(plane_scene.position)
+	
+	var target_position: Vector3 = plane_scene.global_transform.origin + plane_scene.global_transform.basis * offset
+	camera.global_position = camera.global_position.lerp(target_position, lerp_speed * delta)
+	camera.look_at(plane_scene.global_transform.origin, Vector3.UP)
+	

@@ -2,11 +2,8 @@ extends Node3D
 
 @onready var plane_display_node: Node3D = $PlaneShell
 @onready var selection_button = $MainUI/SelectionSelector
-@onready var play_button = $MainUI/PlayButton
 @onready var plane_label = $MainUI/PlaneSelectionRoot/PlaneLabel
 @onready var display = $MainUI/MapSelectionRoot/DisplayContainer
-@onready var left_button = $MainUI/MapSelectionRoot/LeftMapNav
-@onready var right_button = $MainUI/MapSelectionRoot/RightMapNav
 @onready var map_label = $MainUI/MapSelectionRoot/MapLabel
 
 @export var plane_options: Array[Plane_Class]

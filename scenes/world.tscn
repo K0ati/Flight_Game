@@ -49,14 +49,14 @@ environment = SubResource("Environment_k8bss")
 plane = NodePath("../../Plane")
 metadata/_edit_use_anchors_ = true
 
-[node name="Control" type="Control" parent="."]
+[node name="Control" type="Control" parent="HUD"]
 z_index = 6
 layout_mode = 3
 anchors_preset = 0
 offset_right = 40.0
 offset_bottom = 40.0
 
-[node name="ResetButton" type="Button" parent="Control"]
+[node name="ResetButton" type="Button" parent="HUD/Control"]
 layout_mode = 0
 offset_left = 2.0
 offset_top = 2.0
@@ -64,4 +64,4 @@ offset_right = 10.0
 offset_bottom = 10.0
 scale = Vector2(5.4396, 5.4396)
 
-[connection signal="pressed" from="Control/ResetButton" to="." method="_on_reset_button_pressed"]
+[connection signal="pressed" from="HUD/Control/ResetButton" to="." method="_on_reset_button_pressed"]

@@ -1,0 +1,38 @@
+[remap]
+
+importer="texture"
+type="CompressedTexture2D"
+uid="uid://bxg2qd4kifp4i"
+path.s3tc="res://.godot/imported/lafayette_Image_0_534.jpg-488b522c7e1489a8688b47ca4b498c0d.s3tc.ctex"
+metadata={
+"imported_formats": ["s3tc_bptc"],
+"vram_texture": true
+}
+generator_parameters={
+"md5": "8b9b66e4f60b22d29a444f0b79722bc7"
+}
+
+[deps]
+
+source_file="res://Assets/Terrain/Lafayette/lafayette_Image_0_534.jpg"
+dest_files=["res://.godot/imported/lafayette_Image_0_534.jpg-488b522c7e1489a8688b47ca4b498c0d.s3tc.ctex"]
+
+[params]
+
+compress/mode=2
+compress/high_quality=false
+compress/lossy_quality=0.7
+compress/hdr_compression=1
+compress/normal_map=0
+compress/channel_pack=0
+mipmaps/generate=true
+mipmaps/limit=-1
+roughness/mode=0
+roughness/src_normal=""
+process/fix_alpha_border=true
+process/premult_alpha=false
+process/normal_map_invert_y=false
+process/hdr_as_srgb=false
+process/hdr_clamp_exposure=false
+process/size_limit=0
+detect_3d/compress_to=0

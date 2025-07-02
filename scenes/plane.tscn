@@ -21,8 +21,6 @@ texture = SubResource("GradientTexture2D_e3hyu")
 
 [node name="Plane" type="Node3D"]
 script = ExtResource("1_206p1")
-lerp_speed = null
-offset = null
 
 [node name="HealthUI" type="Control" parent="."]
 layout_mode = 3
