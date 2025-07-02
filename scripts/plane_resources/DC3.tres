@@ -9,5 +9,4 @@ plane_name = "DC3"
 description = "Douglass"
 speed = 300.0
 mesh = ExtResource("1_m5g4p")
-collision_size = Vector2(0, 0)
 metadata/_custom_type_script = "uid://vaxpv2y5ewro"

@@ -1,34 +1,35 @@
 extends Node3D
 
 # Can't fly below this speed
-var min_flight_speed = 12
+var min_flight_speed := 12
 # Maximum airspeed
-var max_flight_speed = 80
+var max_flight_speed := 80
 # Turn rate
-var turn_speed = 0.75
+var turn_speed := 0.75
 # Climb/dive rate
-var pitch_speed = 0.7
+var pitch_speed := 0.7
 # Wings "autolevel" speed
-var level_speed = 3.0
+var level_speed := 3.0
 # Throttle change speed
-var throttle_delta = 50
+var throttle_delta := 50
 # Acceleration/deceleration
-var acceleration = 8.0
+var acceleration := 8.0
 
 # Current speed
-var forward_speed = 0
+var forward_speed := 0
 # Throttle input speed
-var target_speed = 0
+var target_speed := 0
 # Lets us change behavior when grounded
 var grounded = false
 
-var turn_input = 0
-var pitch_input = 0
+var turn_input := 0
+var pitch_input := 0
 var target = null
+var xform: Transform3D
 
+@onready var ray = $Ray
 @onready var camera = $Camera3D
 @onready var plane_scene: CharacterBody3D = null 
-
 @export var lerp_speed = 3.0
 @export var offset = Vector3.ZERO
 
@@ -57,13 +58,14 @@ func get_input(delta):
 		pitch_input += Input.get_action_strength("pitch_up")
 
 func _physics_process(delta):
+	ray.global_position = plane_scene.global_position
 	get_input(delta)
 	plane_scene.transform.basis = plane_scene.transform.basis.rotated(plane_scene.transform.basis.x, pitch_input * pitch_speed * delta)
 	plane_scene.transform.basis = plane_scene.transform.basis.rotated(Vector3.UP, turn_input * turn_speed * delta)
 	
 	# Bank when turning
 	if grounded:
-		plane_scene.rotation.z = 0
+		plane_scene.rotation.z = lerp(plane_scene.rotation.x, ray.get_collision_normal().z, lerp_speed * delta)
 	else:
 		plane_scene.rotation.z = lerpf(plane_scene.rotation.z, turn_input, level_speed * delta * .75)
 
@@ -74,15 +76,15 @@ func _physics_process(delta):
 	plane_scene.velocity = -plane_scene.transform.basis.z * forward_speed
 	
 	# Landing
-	if plane_scene.is_on_floor():
+	if ray.is_colliding():
+		plane_scene.rotation.x = lerp(plane_scene.rotation.x, ray.get_collision_normal().x, lerp_speed * delta)
 		if not grounded:
-			plane_scene.rotation.x = 0
-		grounded = true
+			grounded = true
 	else:
 		grounded = false
 	plane_scene.move_and_slide()
 	
-	var target_position: Vector3 = plane_scene.global_transform.origin + plane_scene.global_transform.basis * offset
-	camera.global_position = camera.global_position.lerp(target_position, lerp_speed * delta)
-	camera.look_at(plane_scene.global_transform.origin, Vector3.UP)
-	
+	# Camera alignment
+	var camera_target: Transform3D = plane_scene.global_transform.translated(plane_scene.global_transform.basis * offset)
+	camera.global_transform = camera.global_transform.interpolate_with(camera_target, lerp_speed * delta)
+	camera.look_at(plane_scene.global_transform.origin)

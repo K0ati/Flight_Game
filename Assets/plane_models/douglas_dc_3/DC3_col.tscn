@@ -3698,5 +3698,5 @@ transform = Transform3D(1, 1.42109e-14, 3.59989e-21, 0, -4.37114e-08, 1, 1.42109
 shape = SubResource("CylinderShape3D_1xcb4")
 
 [node name="CollisionShape3D2" type="CollisionShape3D" parent="."]
-transform = Transform3D(1, 1.42109e-14, 3.81165e-21, 0, -4.37114e-08, 1, 1.42109e-14, -1, -4.37114e-08, 0.00925868, 2.1662, 2.23418)
+transform = Transform3D(1, 1.42109e-14, 6.21176e-22, 0, -4.37114e-08, 1, 1.42109e-14, -1, -4.37114e-08, 0.00925868, 2.1662, 2.23418)
 shape = SubResource("BoxShape3D_e4iwl")

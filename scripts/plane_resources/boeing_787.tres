@@ -9,5 +9,4 @@ plane_name = "Boeing-787"
 description = "Boeing"
 speed = 400.0
 mesh = ExtResource("1_mf14s")
-collision_size = Vector2(0, 0)
 metadata/_custom_type_script = "uid://vaxpv2y5ewro"
