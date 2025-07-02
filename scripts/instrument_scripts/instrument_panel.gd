@@ -1,6 +1,6 @@
 extends Control
 
-@export var plane : CharacterBody3D
+@export var plane : Node3D
 
 @onready var attitude = $AttitudeIndicator
 @onready var altimeter = $Altimeter
@@ -8,8 +8,8 @@ extends Control
 @onready var airspeed = $Airspeed
 
 func _process(delta):
-	var pitch = plane.rotation.x
-	var roll = plane.mesh.rotation.z
+	var pitch = plane.plane_scene.rotation.x
+	var roll = plane.plane_scene.rotation.z
 	attitude.update_pitch(pitch)
 	attitude.update_roll(roll)
 	altimeter.update_altitude(plane.position.y)

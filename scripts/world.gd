@@ -12,7 +12,7 @@ func _ready() -> void:
 
 func _on_damage_area_entered():
 	health_node.health -= 1
-	
-# Called every frame. 'delta' is the elapsed time since the previous frame.
-func _process(delta: float) -> void:
-	pass
+
+func _on_reset_button_pressed() -> void:
+	print("presesd")
+	get_tree().change_scene_to_file("res://scenes/airplane_hangar.tscn")

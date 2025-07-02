@@ -3675,19 +3675,16 @@ _data = {
 &"Take 01": SubResource("Animation_ro0e5")
 }
 
-[node name="BoeingCol" type="RigidBody3D"]
+[node name="BoeingCol" type="CharacterBody3D"]
 collision_mask = 3
-gravity_scale = 0.0
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="."]
 transform = Transform3D(1, 0, 0, 0, -4.37114e-08, 1, 0, -1, -4.37114e-08, 0, 2, 0.92)
 shape = SubResource("CylinderShape3D_6u6d3")
-disabled = true
 
 [node name="CollisionShape3D2" type="CollisionShape3D" parent="."]
 transform = Transform3D(-1, 8.74228e-08, 3.82137e-15, 0, -4.37114e-08, 1, 8.74228e-08, 1, 4.37114e-08, 0, 2, 0.92)
 shape = SubResource("ConvexPolygonShape3D_sph4u")
-disabled = true
 
 [node name="Sketchfab_Scene" type="Node3D" parent="."]
 transform = Transform3D(1.00561, 0, 0, 0, 1.00561, 0, 0, 0, 1.00561, 0.67, 1.938, 1.865)

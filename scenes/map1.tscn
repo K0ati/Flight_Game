@@ -1,10 +1,10 @@
 [gd_scene load_steps=11 format=3 uid="uid://uah7viu8atr"]
 
-[ext_resource type="Terrain3DMaterial" uid="uid://b6fvrqep12mih" path="res://addons/terrain_data/new_terrain_3d_material.res" id="1_c84oo"]
-[ext_resource type="Texture2D" uid="uid://ddprscrpsofah" path="res://addons/demo/assets/textures/ground037_alb_ht.png" id="2_m2yfg"]
-[ext_resource type="Texture2D" uid="uid://c1ots7w6i0i1q" path="res://addons/demo/assets/textures/ground037_nrm_rgh.png" id="3_h8h1r"]
-[ext_resource type="Texture2D" uid="uid://c88j3oj0lf6om" path="res://addons/demo/assets/textures/rock023_alb_ht.png" id="4_aqq2f"]
-[ext_resource type="Texture2D" uid="uid://c307hdmos4gtm" path="res://addons/demo/assets/textures/rock023_nrm_rgh.png" id="5_1xffd"]
+[ext_resource type="Terrain3DMaterial" uid="uid://b6fvrqep12mih" path="res://addons/terrain_data/new_terrain_3d_material.res" id="1_wpo3d"]
+[ext_resource type="Texture2D" uid="uid://ddprscrpsofah" path="res://addons/demo/assets/textures/ground037_alb_ht.png" id="2_uyy6q"]
+[ext_resource type="Texture2D" uid="uid://c1ots7w6i0i1q" path="res://addons/demo/assets/textures/ground037_nrm_rgh.png" id="3_p7jwj"]
+[ext_resource type="Texture2D" uid="uid://c88j3oj0lf6om" path="res://addons/demo/assets/textures/rock023_alb_ht.png" id="4_2m3eu"]
+[ext_resource type="Texture2D" uid="uid://c307hdmos4gtm" path="res://addons/demo/assets/textures/rock023_nrm_rgh.png" id="5_raiux"]
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_sha1x"]
 transparency = 4
@@ -27,15 +27,15 @@ lod0_range = 128.0
 [sub_resource type="Terrain3DTextureAsset" id="Terrain3DTextureAsset_4dp37"]
 name = "ground037_alb_ht"
 albedo_color = Color(0.342492, 0.481005, 0.199349, 1)
-albedo_texture = ExtResource("2_m2yfg")
-normal_texture = ExtResource("3_h8h1r")
+albedo_texture = ExtResource("2_uyy6q")
+normal_texture = ExtResource("3_p7jwj")
 
 [sub_resource type="Terrain3DTextureAsset" id="Terrain3DTextureAsset_7i4sn"]
 name = "rock023_alb_ht"
 id = 1
 albedo_color = Color(1.32, 1.04, 0.89, 1)
-albedo_texture = ExtResource("4_aqq2f")
-normal_texture = ExtResource("5_1xffd")
+albedo_texture = ExtResource("4_2m3eu")
+normal_texture = ExtResource("5_raiux")
 detiling_rotation = 0.1
 
 [sub_resource type="Terrain3DAssets" id="Terrain3DAssets_qkvve"]
@@ -46,7 +46,8 @@ texture_list = Array[Terrain3DTextureAsset]([SubResource("Terrain3DTextureAsset_
 
 [node name="Terrain3D" type="Terrain3D" parent="."]
 data_directory = "res://addons/terrain_data"
-material = ExtResource("1_c84oo")
+material = ExtResource("1_wpo3d")
 assets = SubResource("Terrain3DAssets_qkvve")
 collision_layer = 2
 top_level = true
+metadata/_edit_lock_ = true

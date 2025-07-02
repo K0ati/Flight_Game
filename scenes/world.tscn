@@ -1,4 +1,4 @@
-[gd_scene load_steps=9 format=3 uid="uid://7tbicgx57fhd"]
+[gd_scene load_steps=8 format=3 uid="uid://7tbicgx57fhd"]
 
 [ext_resource type="Script" uid="uid://dss06axru46nm" path="res://scripts/world.gd" id="1_4mrxx"]
 [ext_resource type="Texture2D" uid="uid://b14mltgipglul" path="res://Assets/details/styled_sky.hdr" id="2_7r4gi"]
@@ -26,34 +26,12 @@ glow_enabled = true
 glow_levels/1 = 1.0
 glow_blend_mode = 1
 
-[sub_resource type="GDScript" id="GDScript_i7141"]
-script/source = "extends Camera3D
-
-@export var lerp_speed = 3.0
-@export var target_path : NodePath
-@export var offset = Vector3.ZERO
-
-var target = null
-
-func _ready():
-	if target_path:
-		target = get_node(target_path)
-
-func _physics_process(delta):
-	if !target:
-		return
-
-	var target_xform = target.global_transform.translated_local(offset)
-	global_transform = global_transform.interpolate_with(target_xform, lerp_speed * delta)
-
-	look_at(target.global_position, target.transform.basis.y)
-"
-
 [node name="World" type="Node3D"]
 script = ExtResource("1_4mrxx")
 
-[node name="plane" parent="." instance=ExtResource("3_7r4gi")]
+[node name="Plane" parent="." instance=ExtResource("3_7r4gi")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 64.2737, 172.551)
+offset = Vector3(0, 10, 20)
 
 [node name="Environment" type="Node3D" parent="."]
 
@@ -68,11 +46,22 @@ environment = SubResource("Environment_k8bss")
 [node name="HUD" type="CanvasLayer" parent="."]
 
 [node name="InstrumentPanel" parent="HUD" node_paths=PackedStringArray("plane") instance=ExtResource("6_jhx03")]
-plane = NodePath("../../plane")
+plane = NodePath("../../Plane")
 metadata/_edit_use_anchors_ = true
 
-[node name="Camera3D" type="Camera3D" parent="."]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -17.8171, 74.3077, 388.829)
-script = SubResource("GDScript_i7141")
-target_path = NodePath("../plane")
-offset = Vector3(2.08165e-12, 4, 8)
+[node name="Control" type="Control" parent="."]
+z_index = 6
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="ResetButton" type="Button" parent="Control"]
+layout_mode = 0
+offset_left = 2.0
+offset_top = 2.0
+offset_right = 10.0
+offset_bottom = 10.0
+scale = Vector2(5.4396, 5.4396)
+
+[connection signal="pressed" from="Control/ResetButton" to="." method="_on_reset_button_pressed"]

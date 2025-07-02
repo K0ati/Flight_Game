@@ -9,10 +9,8 @@ radius = 1.0
 [sub_resource type="BoxShape3D" id="BoxShape3D_xau7h"]
 size = Vector3(9.14233, 1.48187, 1.72949)
 
-[node name="FlyerCol" type="RigidBody3D"]
+[node name="FlyerCol" type="CharacterBody3D"]
 collision_mask = 3
-mass = 0.001
-gravity_scale = 0.0
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="."]
 transform = Transform3D(1, 0, 0, 0, -4.37114e-08, 1, 0, -1, -4.37114e-08, 0, 0.977953, -0.166242)

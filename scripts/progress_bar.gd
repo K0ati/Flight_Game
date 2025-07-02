@@ -2,7 +2,7 @@ extends ProgressBar
 
 @onready var health_node: Health = get_parent().get_node("Health")
 @onready var divider_container: Control = $DividerContainer
-@onready var bar: ProgressBar = get_node("HealthBar")
+#@onready var bar: ProgressBar = get_node("HealthBar")
 
 func _ready():
 	# Connect to health signals
