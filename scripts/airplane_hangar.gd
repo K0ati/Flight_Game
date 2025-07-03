@@ -21,7 +21,7 @@ var current_map: Node3D = null
 func _ready() -> void:
 	$MainUI/MapSelectionRoot.visible = false
 	$MainUI/PlaneSelectionRoot.visible = true
-	$HangarCamera.make_current()
+	$PlaneShell/HangarCamera.make_current()
 	update_plane_display()
 	update_map_display()
 

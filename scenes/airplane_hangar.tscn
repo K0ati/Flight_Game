@@ -1,4 +1,4 @@
-[gd_scene load_steps=75 format=4 uid="uid://n828bus8toqy"]
+[gd_scene load_steps=96 format=4 uid="uid://n828bus8toqy"]
 
 [ext_resource type="Texture2D" uid="uid://v3c1ydcqbq0q" path="res://Assets/plane_models/Aircraft Hangar/aircraft_hangar_0.jpg" id="1_31urf"]
 [ext_resource type="Script" uid="uid://iuo4btutod6d" path="res://scripts/airplane_hangar.gd" id="1_dfknw"]
@@ -25,6 +25,8 @@
 [ext_resource type="Texture2D" uid="uid://ddkggm28saa71" path="res://Assets/details/free-arrow-next-icon-2825-thumb.png" id="19_rj8ej"]
 [ext_resource type="Texture2D" uid="uid://2j1x34wpf6jr" path="res://Assets/details/prototype_textures/Dark/texture_01.png" id="22_yntvg"]
 [ext_resource type="Script" uid="uid://bw32q3kprive0" path="res://scripts/map_class.gd" id="25_e6e3s"]
+[ext_resource type="Texture2D" uid="uid://dpocflad1oqgg" path="res://Assets/Images/plane_icon.png" id="25_yntvg"]
+[ext_resource type="Texture2D" uid="uid://mk1yjglhvoyw" path="res://Assets/Images/back-angle-arrow-in-square-interface-button-svgrepo-com.png" id="27_0jpbf"]
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_p0n41"]
 resource_name = "Steel_Roughness"
@@ -560,11 +562,132 @@ uv1_scale = Vector3(10, 10, 10)
 material = SubResource("StandardMaterial3D_cnu0p")
 size = Vector2(250, 250)
 
-[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_0jpbf"]
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_e6e3s"]
+content_margin_left = 10.0
+content_margin_right = 30.0
+bg_color = Color(0.288634, 0.662869, 0.711369, 1)
+border_width_bottom = 8
+border_color = Color(0.0966374, 0.376498, 0.396891, 1)
+corner_radius_top_left = 8
+corner_radius_top_right = 8
+corner_radius_bottom_right = 8
+corner_radius_bottom_left = 8
+shadow_color = Color(0, 0, 0, 0.517647)
+shadow_size = 2
+shadow_offset = Vector2(3, 3)
 
-[sub_resource type="Theme" id="Theme_0jpbf"]
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_v0k7b"]
+content_margin_left = 10.0
+content_margin_right = 30.0
+bg_color = Color(0.288634, 0.662869, 0.711369, 1)
+border_width_bottom = 8
+border_color = Color(0.0966374, 0.376498, 0.396891, 1)
+corner_radius_top_left = 8
+corner_radius_top_right = 8
+corner_radius_bottom_right = 8
+corner_radius_bottom_left = 8
+shadow_color = Color(0, 0, 0, 0.517647)
+shadow_size = 2
+shadow_offset = Vector2(3, 3)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_0jpbf"]
+content_margin_left = 10.0
+content_margin_right = 30.0
+bg_color = Color(0.288634, 0.662869, 0.711369, 1)
+border_width_bottom = 4
+border_color = Color(0.0966374, 0.376498, 0.396891, 1)
+corner_radius_top_left = 8
+corner_radius_top_right = 8
+corner_radius_bottom_right = 8
+corner_radius_bottom_left = 8
+shadow_color = Color(0, 0, 0, 0.517647)
+shadow_size = 2
+shadow_offset = Vector2(3, 3)
+
+[sub_resource type="Theme" id="Theme_a1egb"]
 Button/font_sizes/font_size = 24
-Button/styles/normal = SubResource("StyleBoxFlat_0jpbf")
+Button/styles/hover = SubResource("StyleBoxFlat_e6e3s")
+Button/styles/normal = SubResource("StyleBoxFlat_v0k7b")
+Button/styles/pressed = SubResource("StyleBoxFlat_0jpbf")
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_ie1c1"]
+bg_color = Color(0.6, 0.6, 0.6, 0)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_yntvg"]
+bg_color = Color(0.290196, 0.662745, 0.709804, 1)
+border_width_left = 8
+border_color = Color(0.0980392, 0.376471, 0.396078, 1)
+corner_radius_top_left = 50
+corner_radius_top_right = 50
+corner_radius_bottom_right = 50
+corner_radius_bottom_left = 50
+shadow_size = 3
+shadow_offset = Vector2(-3, 3)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_a1egb"]
+bg_color = Color(0.290196, 0.662745, 0.709804, 1)
+border_width_left = 8
+border_color = Color(0.0980392, 0.376471, 0.396078, 1)
+corner_radius_top_left = 50
+corner_radius_top_right = 50
+corner_radius_bottom_right = 50
+corner_radius_bottom_left = 50
+shadow_size = 3
+shadow_offset = Vector2(-3, 3)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_2ajv4"]
+bg_color = Color(0.290196, 0.662745, 0.709804, 1)
+border_width_left = 4
+border_color = Color(0.0980392, 0.376471, 0.396078, 1)
+corner_radius_top_left = 50
+corner_radius_top_right = 50
+corner_radius_bottom_right = 50
+corner_radius_bottom_left = 50
+shadow_size = 3
+shadow_offset = Vector2(-3, 3)
+
+[sub_resource type="Theme" id="Theme_ry322"]
+Button/styles/hover = SubResource("StyleBoxFlat_yntvg")
+Button/styles/normal = SubResource("StyleBoxFlat_a1egb")
+Button/styles/pressed = SubResource("StyleBoxFlat_2ajv4")
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_xlbwi"]
+bg_color = Color(0.290196, 0.662745, 0.709804, 1)
+border_width_left = 8
+border_color = Color(0.0980392, 0.376471, 0.396078, 1)
+corner_radius_top_left = 50
+corner_radius_top_right = 50
+corner_radius_bottom_right = 50
+corner_radius_bottom_left = 50
+shadow_size = 3
+shadow_offset = Vector2(-3, -3)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_hivfo"]
+bg_color = Color(0.290196, 0.662745, 0.709804, 1)
+border_width_left = 8
+border_color = Color(0.0980392, 0.376471, 0.396078, 1)
+corner_radius_top_left = 50
+corner_radius_top_right = 50
+corner_radius_bottom_right = 50
+corner_radius_bottom_left = 50
+shadow_size = 3
+shadow_offset = Vector2(-3, -3)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_76yb8"]
+bg_color = Color(0.290196, 0.662745, 0.709804, 1)
+border_width_left = 4
+border_color = Color(0.0980392, 0.376471, 0.396078, 1)
+corner_radius_top_left = 50
+corner_radius_top_right = 50
+corner_radius_bottom_right = 50
+corner_radius_bottom_left = 50
+shadow_size = 3
+shadow_offset = Vector2(-3, -3)
+
+[sub_resource type="Theme" id="Theme_si8xp"]
+Button/styles/hover = SubResource("StyleBoxFlat_xlbwi")
+Button/styles/normal = SubResource("StyleBoxFlat_hivfo")
+Button/styles/pressed = SubResource("StyleBoxFlat_76yb8")
 
 [sub_resource type="LabelSettings" id="LabelSettings_rj8ej"]
 font_size = 25
@@ -572,129 +695,204 @@ font_size = 25
 [sub_resource type="LabelSettings" id="LabelSettings_yntvg"]
 font_size = 30
 
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_ry322"]
+bg_color = Color(1, 1, 1, 1)
+border_width_left = 5
+border_width_top = 5
+border_width_right = 5
+border_width_bottom = 5
+border_color = Color(1, 1, 1, 1)
+corner_radius_top_left = 3
+corner_radius_top_right = 3
+corner_radius_bottom_right = 3
+corner_radius_bottom_left = 3
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_si8xp"]
+bg_color = Color(1, 1, 1, 1)
+border_width_left = 5
+border_width_top = 5
+border_width_right = 5
+border_width_bottom = 5
+border_color = Color(1, 1, 1, 1)
+corner_radius_top_left = 3
+corner_radius_top_right = 3
+corner_radius_bottom_right = 3
+corner_radius_bottom_left = 3
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_oo6lh"]
+bg_color = Color(0.509286, 0.509286, 0.509286, 1)
+border_width_left = 5
+border_width_top = 5
+border_width_right = 5
+border_width_bottom = 5
+border_color = Color(1, 1, 1, 1)
+corner_radius_top_left = 3
+corner_radius_top_right = 3
+corner_radius_bottom_right = 3
+corner_radius_bottom_left = 3
+
+[sub_resource type="Theme" id="Theme_1sikr"]
+Button/styles/hover = SubResource("StyleBoxFlat_ry322")
+Button/styles/normal = SubResource("StyleBoxFlat_si8xp")
+Button/styles/pressed = SubResource("StyleBoxFlat_oo6lh")
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_yu71j"]
+bg_color = Color(1, 1, 1, 1)
+border_width_left = 5
+border_width_top = 5
+border_width_right = 5
+border_width_bottom = 5
+border_color = Color(1, 1, 1, 1)
+corner_radius_top_left = 3
+corner_radius_top_right = 3
+corner_radius_bottom_right = 3
+corner_radius_bottom_left = 3
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_fe13j"]
+bg_color = Color(1, 1, 1, 1)
+border_width_left = 5
+border_width_top = 5
+border_width_right = 5
+border_width_bottom = 5
+border_color = Color(1, 1, 1, 1)
+corner_radius_top_left = 3
+corner_radius_top_right = 3
+corner_radius_bottom_right = 3
+corner_radius_bottom_left = 3
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_m1rwt"]
+bg_color = Color(0.509286, 0.509286, 0.509286, 1)
+border_width_left = 5
+border_width_top = 5
+border_width_right = 5
+border_width_bottom = 5
+border_color = Color(1, 1, 1, 1)
+corner_radius_top_left = 3
+corner_radius_top_right = 3
+corner_radius_bottom_right = 3
+corner_radius_bottom_left = 3
+
+[sub_resource type="Theme" id="Theme_u2hwm"]
+Button/styles/hover = SubResource("StyleBoxFlat_yu71j")
+Button/styles/normal = SubResource("StyleBoxFlat_fe13j")
+Button/styles/pressed = SubResource("StyleBoxFlat_m1rwt")
+
 [node name="AirplaneHangar" type="Node3D"]
 script = ExtResource("1_dfknw")
 plane_options = Array[ExtResource("2_e6e3s")]([ExtResource("3_v0k7b"), ExtResource("4_0jpbf"), ExtResource("5_a1egb")])
 map_options = Array[ExtResource("25_e6e3s")]([ExtResource("7_2srp1"), ExtResource("8_2srp1")])
 
-[node name="PlaneShell" type="Node3D" parent="."]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 41.8138, 0)
-script = ExtResource("6_tnky0")
+[node name="Environment" type="Node" parent="."]
 
-[node name="HangarRoom" type="Node3D" parent="."]
+[node name="HangarRoom" type="Node3D" parent="Environment"]
 transform = Transform3D(0.1, 0, 0, 0, 0.1, 0, 0, 0, 0.1, 0, 36.07, 0)
 
-[node name="Sketchfab_model" type="Node3D" parent="HangarRoom"]
+[node name="Sketchfab_model" type="Node3D" parent="Environment/HangarRoom"]
 transform = Transform3D(1, 0, 0, 0, 2.22045e-16, 1, 0, -1, 2.22045e-16, 0, 0, 0)
 
-[node name="Collada visual scene group" type="Node3D" parent="HangarRoom/Sketchfab_model"]
+[node name="Collada visual scene group" type="Node3D" parent="Environment/HangarRoom/Sketchfab_model"]
 
-[node name="Material2" type="MeshInstance3D" parent="HangarRoom/Sketchfab_model/Collada visual scene group"]
+[node name="Material2" type="MeshInstance3D" parent="Environment/HangarRoom/Sketchfab_model/Collada visual scene group"]
 cast_shadow = 0
 mesh = SubResource("ArrayMesh_7pnvr")
 skeleton = NodePath("")
 
-[node name="StaticBody3D" type="StaticBody3D" parent="HangarRoom/Sketchfab_model/Collada visual scene group/Material2"]
+[node name="StaticBody3D" type="StaticBody3D" parent="Environment/HangarRoom/Sketchfab_model/Collada visual scene group/Material2"]
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="HangarRoom/Sketchfab_model/Collada visual scene group/Material2/StaticBody3D"]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Environment/HangarRoom/Sketchfab_model/Collada visual scene group/Material2/StaticBody3D"]
 shape = SubResource("ConcavePolygonShape3D_jbl64")
 
-[node name="Material22" type="MeshInstance3D" parent="HangarRoom/Sketchfab_model/Collada visual scene group"]
+[node name="Material22" type="MeshInstance3D" parent="Environment/HangarRoom/Sketchfab_model/Collada visual scene group"]
 cast_shadow = 0
 mesh = SubResource("ArrayMesh_e7ou1")
 skeleton = NodePath("")
 
-[node name="StaticBody3D" type="StaticBody3D" parent="HangarRoom/Sketchfab_model/Collada visual scene group/Material22"]
+[node name="StaticBody3D" type="StaticBody3D" parent="Environment/HangarRoom/Sketchfab_model/Collada visual scene group/Material22"]
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="HangarRoom/Sketchfab_model/Collada visual scene group/Material22/StaticBody3D"]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Environment/HangarRoom/Sketchfab_model/Collada visual scene group/Material22/StaticBody3D"]
 shape = SubResource("ConcavePolygonShape3D_hny1r")
 
-[node name="Material23" type="MeshInstance3D" parent="HangarRoom/Sketchfab_model/Collada visual scene group"]
+[node name="Material23" type="MeshInstance3D" parent="Environment/HangarRoom/Sketchfab_model/Collada visual scene group"]
 cast_shadow = 0
 mesh = SubResource("ArrayMesh_t5jgq")
 skeleton = NodePath("")
 
-[node name="StaticBody3D" type="StaticBody3D" parent="HangarRoom/Sketchfab_model/Collada visual scene group/Material23"]
+[node name="StaticBody3D" type="StaticBody3D" parent="Environment/HangarRoom/Sketchfab_model/Collada visual scene group/Material23"]
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="HangarRoom/Sketchfab_model/Collada visual scene group/Material23/StaticBody3D"]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Environment/HangarRoom/Sketchfab_model/Collada visual scene group/Material23/StaticBody3D"]
 shape = SubResource("ConcavePolygonShape3D_cmi2x")
 
-[node name="Material28" type="MeshInstance3D" parent="HangarRoom/Sketchfab_model/Collada visual scene group"]
+[node name="Material28" type="MeshInstance3D" parent="Environment/HangarRoom/Sketchfab_model/Collada visual scene group"]
 cast_shadow = 0
 mesh = SubResource("ArrayMesh_057fn")
 skeleton = NodePath("")
 
-[node name="Material29" type="MeshInstance3D" parent="HangarRoom/Sketchfab_model/Collada visual scene group"]
+[node name="Material29" type="MeshInstance3D" parent="Environment/HangarRoom/Sketchfab_model/Collada visual scene group"]
 cast_shadow = 0
 mesh = SubResource("ArrayMesh_6mdl6")
 skeleton = NodePath("")
 
-[node name="Material210" type="MeshInstance3D" parent="HangarRoom/Sketchfab_model/Collada visual scene group"]
+[node name="Material210" type="MeshInstance3D" parent="Environment/HangarRoom/Sketchfab_model/Collada visual scene group"]
 cast_shadow = 0
 mesh = SubResource("ArrayMesh_n3g4t")
 skeleton = NodePath("")
 
-[node name="Material211" type="MeshInstance3D" parent="HangarRoom/Sketchfab_model/Collada visual scene group"]
+[node name="Material211" type="MeshInstance3D" parent="Environment/HangarRoom/Sketchfab_model/Collada visual scene group"]
 cast_shadow = 0
 mesh = SubResource("ArrayMesh_35kpb")
 skeleton = NodePath("")
 
-[node name="Material212" type="MeshInstance3D" parent="HangarRoom/Sketchfab_model/Collada visual scene group"]
+[node name="Material212" type="MeshInstance3D" parent="Environment/HangarRoom/Sketchfab_model/Collada visual scene group"]
 cast_shadow = 0
 mesh = SubResource("ArrayMesh_hgw3l")
 skeleton = NodePath("")
 
-[node name="Material213" type="MeshInstance3D" parent="HangarRoom/Sketchfab_model/Collada visual scene group"]
+[node name="Material213" type="MeshInstance3D" parent="Environment/HangarRoom/Sketchfab_model/Collada visual scene group"]
 cast_shadow = 0
 mesh = SubResource("ArrayMesh_h1hy8")
 skeleton = NodePath("")
 
-[node name="Material3" type="MeshInstance3D" parent="HangarRoom/Sketchfab_model/Collada visual scene group"]
+[node name="Material3" type="MeshInstance3D" parent="Environment/HangarRoom/Sketchfab_model/Collada visual scene group"]
 cast_shadow = 0
 mesh = SubResource("ArrayMesh_bfg15")
 skeleton = NodePath("")
 
-[node name="Material214" type="MeshInstance3D" parent="HangarRoom/Sketchfab_model/Collada visual scene group"]
+[node name="Material214" type="MeshInstance3D" parent="Environment/HangarRoom/Sketchfab_model/Collada visual scene group"]
 cast_shadow = 0
 mesh = SubResource("ArrayMesh_7hqan")
 skeleton = NodePath("")
 
-[node name="Material215" type="MeshInstance3D" parent="HangarRoom/Sketchfab_model/Collada visual scene group"]
+[node name="Material215" type="MeshInstance3D" parent="Environment/HangarRoom/Sketchfab_model/Collada visual scene group"]
 cast_shadow = 0
 mesh = SubResource("ArrayMesh_bhiqh")
 skeleton = NodePath("")
 
-[node name="Material216" type="MeshInstance3D" parent="HangarRoom/Sketchfab_model/Collada visual scene group"]
+[node name="Material216" type="MeshInstance3D" parent="Environment/HangarRoom/Sketchfab_model/Collada visual scene group"]
 cast_shadow = 0
 mesh = SubResource("ArrayMesh_qorp4")
 skeleton = NodePath("")
 
-[node name="SketchUp" type="Node3D" parent="HangarRoom/Sketchfab_model/Collada visual scene group"]
+[node name="SketchUp" type="Node3D" parent="Environment/HangarRoom/Sketchfab_model/Collada visual scene group"]
 
-[node name="skp_camera_Last_Saved_SketchUp_View" type="Node3D" parent="HangarRoom/Sketchfab_model/Collada visual scene group/SketchUp"]
+[node name="skp_camera_Last_Saved_SketchUp_View" type="Node3D" parent="Environment/HangarRoom/Sketchfab_model/Collada visual scene group/SketchUp"]
 transform = Transform3D(-0.934229, 0.022477, 0.355965, 0.356674, 0.0588734, 0.932372, -3.46945e-18, 0.998012, -0.0630182, 265.145, 553.043, 81.873)
 
-[node name="ID1" type="Node3D" parent="HangarRoom/Sketchfab_model/Collada visual scene group/SketchUp/skp_camera_Last_Saved_SketchUp_View"]
+[node name="ID1" type="Node3D" parent="Environment/HangarRoom/Sketchfab_model/Collada visual scene group/SketchUp/skp_camera_Last_Saved_SketchUp_View"]
 
-[node name="HangarCamera" type="Camera3D" parent="."]
-transform = Transform3D(-0.921832, -0.0400406, 0.385515, -0.0190207, 0.998125, 0.058186, -0.387122, 0.046305, -0.920865, 7.66397, 48.896, -19.365)
-current = true
-fov = 98.6
-
-[node name="DirectionalLight3D" type="DirectionalLight3D" parent="."]
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="Environment"]
 transform = Transform3D(-0.678768, -0.315736, 0.663012, 0.601157, 0.279635, 0.748609, -0.421764, 0.906706, -3.99349e-07, 46.215, 83.0658, -3.73618)
 light_energy = 0.75
 shadow_enabled = true
 
-[node name="Floor" type="StaticBody3D" parent="."]
+[node name="Floor" type="StaticBody3D" parent="Environment"]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 36.5376, 0)
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="Floor"]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Environment/Floor"]
 shape = SubResource("BoxShape3D_e6e3s")
 
-[node name="Ground" type="MeshInstance3D" parent="Floor"]
+[node name="Ground" type="MeshInstance3D" parent="Environment/Floor"]
 mesh = SubResource("PlaneMesh_v0k7b")
-skeleton = NodePath("../../..")
+skeleton = NodePath("../../../..")
 
 [node name="MainUI" type="Control" parent="."]
 layout_mode = 3
@@ -703,21 +901,23 @@ offset_right = 1280.0
 offset_bottom = 720.0
 
 [node name="PlayButton" type="Button" parent="MainUI"]
-layout_mode = 0
-offset_left = 520.0
-offset_top = 610.0
-offset_right = 760.0
-offset_bottom = 670.0
-theme = SubResource("Theme_0jpbf")
+offset_left = 518.0
+offset_top = 607.0
+offset_right = 758.0
+offset_bottom = 667.0
+theme = SubResource("Theme_a1egb")
+theme_override_icons/icon = ExtResource("25_yntvg")
+theme_override_styles/focus = SubResource("StyleBoxFlat_ie1c1")
 text = "Play"
 
 [node name="SelectionSelector" type="Button" parent="MainUI"]
-layout_mode = 0
-offset_left = 12.0
-offset_top = 12.0
-offset_right = 163.0
-offset_bottom = 46.0
-theme = SubResource("Theme_0jpbf")
+offset_left = 18.0
+offset_top = 18.0
+offset_right = 278.0
+offset_bottom = 79.0
+theme = SubResource("Theme_a1egb")
+theme_override_icons/icon = ExtResource("25_yntvg")
+theme_override_styles/focus = SubResource("StyleBoxFlat_ie1c1")
 text = "Map Selector"
 
 [node name="PlaneSelectionRoot" type="Control" parent="MainUI"]
@@ -726,21 +926,23 @@ offset_right = 40.0
 offset_bottom = 40.0
 
 [node name="RightArrow" type="Button" parent="MainUI/PlaneSelectionRoot"]
-layout_mode = 0
 offset_left = 780.0
-offset_top = 596.0
+offset_top = 605.0
 offset_right = 868.0
-offset_bottom = 684.0
+offset_bottom = 685.0
+scale = Vector2(0.75, 0.75)
+theme = SubResource("Theme_ry322")
 icon = ExtResource("19_rj8ej")
 icon_alignment = 1
 
 [node name="LeftArrow" type="Button" parent="MainUI/PlaneSelectionRoot"]
-layout_mode = 0
-offset_left = 500.0
-offset_top = 684.0
-offset_right = 588.0
-offset_bottom = 772.0
+offset_left = 497.0
+offset_top = 665.0
+offset_right = 585.0
+offset_bottom = 745.0
 rotation = 3.14159
+scale = Vector2(0.75, 0.75)
+theme = SubResource("Theme_si8xp")
 icon = ExtResource("19_rj8ej")
 icon_alignment = 1
 
@@ -768,22 +970,6 @@ offset_right = 895.0
 offset_bottom = 433.0
 color = Color(0.219, 0.2892, 0.3, 0.392157)
 
-[node name="LeftMapNav" type="Button" parent="MainUI/MapSelectionRoot"]
-layout_mode = 0
-offset_left = 28.0
-offset_top = 185.0
-offset_right = 81.0
-offset_bottom = 238.0
-text = "LEFT"
-
-[node name="RightMapNav" type="Button" parent="MainUI/MapSelectionRoot"]
-layout_mode = 0
-offset_left = 809.0
-offset_top = 186.0
-offset_right = 856.0
-offset_bottom = 236.0
-text = "RIGHT"
-
 [node name="DisplayContainer" type="TextureRect" parent="MainUI/MapSelectionRoot"]
 layout_mode = 0
 offset_left = 150.0
@@ -800,6 +986,57 @@ offset_bottom = -21.0
 label_settings = SubResource("LabelSettings_yntvg")
 horizontal_alignment = 1
 vertical_alignment = 1
+
+[node name="LeftMapNav" type="Button" parent="MainUI/MapSelectionRoot"]
+offset_left = 28.0
+offset_top = 185.0
+offset_right = 102.0
+offset_bottom = 259.0
+pivot_offset = Vector2(37, 37)
+theme = SubResource("Theme_1sikr")
+icon = ExtResource("27_0jpbf")
+
+[node name="RightMapNav" type="Button" parent="MainUI/MapSelectionRoot"]
+offset_left = 790.0
+offset_top = 185.0
+offset_right = 864.0
+offset_bottom = 259.0
+rotation = 3.14159
+pivot_offset = Vector2(37, 37)
+theme = SubResource("Theme_u2hwm")
+icon = ExtResource("27_0jpbf")
+
+[node name="InfoDisplay" type="Control" parent="MainUI"]
+anchors_preset = 0
+offset_left = 29.0
+offset_top = 97.0
+offset_right = 274.0
+offset_bottom = 633.0
+
+[node name="VBoxContainer" type="VBoxContainer" parent="MainUI/InfoDisplay"]
+layout_mode = 0
+offset_right = 270.0
+offset_bottom = 479.0
+
+[node name="Specs" type="Label" parent="MainUI/InfoDisplay/VBoxContainer"]
+layout_mode = 2
+text = "Specs:"
+horizontal_alignment = 1
+
+[node name="Date" type="Label" parent="MainUI/InfoDisplay/VBoxContainer"]
+layout_mode = 2
+text = "Invented:"
+
+[node name="PlaneShell" type="Node3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 36.9624, 0)
+script = ExtResource("6_tnky0")
+offset = Vector3(10, 10, -20)
+
+[node name="HangarCamera" type="Camera3D" parent="PlaneShell"]
+transform = Transform3D(-0.921832, -0.0400406, 0.385515, -0.0190207, 0.998125, 0.058186, -0.387122, 0.046305, -0.920865, 7.66397, 48.896, -19.365)
+top_level = true
+current = true
+fov = 98.6
 
 [connection signal="pressed" from="MainUI/PlayButton" to="." method="_on_play_button_pressed"]
 [connection signal="pressed" from="MainUI/SelectionSelector" to="." method="_on_selection_selector_pressed"]

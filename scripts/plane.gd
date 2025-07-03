@@ -1,10 +1,7 @@
 extends Node3D
 
-# Can't fly below this speed
 var min_flight_speed := 12
-# Maximum airspeed
 var max_flight_speed := 80
-# Turn rate
 var turn_speed := 0.75
 # Climb/dive rate
 var pitch_speed := 0.7
@@ -17,9 +14,7 @@ var acceleration := 8.0
 
 # Current speed
 var forward_speed = 0
-# Throttle input speed
 var target_speed = 0
-# Lets us change behavior when grounded
 var grounded = false
 
 var turn_input = 0

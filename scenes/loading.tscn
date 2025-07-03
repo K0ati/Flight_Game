@@ -1,0 +1,128 @@
+[gd_scene load_steps=11 format=3 uid="uid://dk3stjydn76km"]
+
+[ext_resource type="Script" uid="uid://de74vt125yot4" path="res://scripts/loading.gd" id="1_ir5ef"]
+[ext_resource type="Texture2D" uid="uid://jd3ul2a5cs0h" path="res://Assets/Images/different_planes_graphic.jpg" id="2_yc7uc"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_yc7uc"]
+font_size = 30
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_yc7uc"]
+bg_color = Color(0.509804, 0.509804, 0.509804, 0)
+border_width_left = 8
+border_width_top = 8
+border_width_right = 8
+border_width_bottom = 8
+border_color = Color(1, 1, 1, 1)
+corner_radius_top_left = 50
+corner_radius_top_right = 50
+corner_radius_bottom_right = 50
+corner_radius_bottom_left = 50
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_dhqfv"]
+bg_color = Color(0.207843, 0.737255, 0.729412, 1)
+border_width_left = 13
+border_width_top = 13
+border_width_right = 13
+border_width_bottom = 13
+border_color = Color(0.8, 0.8, 0.8, 0)
+corner_radius_top_left = 30
+corner_radius_top_right = 30
+corner_radius_bottom_right = 30
+corner_radius_bottom_left = 30
+
+[sub_resource type="Theme" id="Theme_101rs"]
+ProgressBar/styles/background = SubResource("StyleBoxFlat_yc7uc")
+ProgressBar/styles/fill = SubResource("StyleBoxFlat_dhqfv")
+
+[sub_resource type="Animation" id="Animation_yc7uc"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("LoadingLabel:text")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": ["Loading..."]
+}
+
+[sub_resource type="Animation" id="Animation_ir5ef"]
+resource_name = "loading_anim"
+length = 0.6
+loop_mode = 1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("LoadingLabel:text")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.15, 0.3, 0.45),
+"transitions": PackedFloat32Array(1, 1, 1, 1),
+"update": 1,
+"values": ["Loading", "Loading.", "Loading..", "Loading..."]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_dhqfv"]
+_data = {
+&"RESET": SubResource("Animation_yc7uc"),
+&"loading_anim": SubResource("Animation_ir5ef")
+}
+
+[sub_resource type="LabelSettings" id="LabelSettings_dhqfv"]
+font_size = 20
+
+[node name="Loading" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_ir5ef")
+
+[node name="LoadingBG" type="TextureRect" parent="."]
+modulate = Color(0.67451, 0.67451, 0.67451, 1)
+layout_mode = 0
+offset_right = 1279.0
+offset_bottom = 721.0
+texture = ExtResource("2_yc7uc")
+
+[node name="LoadingLabel" type="Label" parent="."]
+layout_mode = 0
+offset_left = 245.0
+offset_top = 490.0
+offset_right = 849.0
+offset_bottom = 545.0
+text = "Loading..."
+label_settings = SubResource("LabelSettings_yc7uc")
+vertical_alignment = 2
+
+[node name="ProgressBar" type="ProgressBar" parent="."]
+layout_mode = 0
+offset_left = 240.0
+offset_top = 550.0
+offset_right = 1040.0
+offset_bottom = 596.0
+theme = SubResource("Theme_101rs")
+theme_override_font_sizes/font_size = 30
+step = 0.1
+value = 50.0
+
+[node name="LoadingAnimation" type="AnimationPlayer" parent="."]
+libraries = {
+&"": SubResource("AnimationLibrary_dhqfv")
+}
+
+[node name="FunFact" type="Label" parent="."]
+layout_mode = 0
+offset_left = 274.0
+offset_top = 612.0
+offset_right = 1018.0
+offset_bottom = 680.0
+text = "Fun Fact: Fun fact to read while loading"
+label_settings = SubResource("LabelSettings_dhqfv")
+horizontal_alignment = 1
