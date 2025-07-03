@@ -14,6 +14,7 @@ config/name="no-map"
 run/main_scene="uid://dhxi632nprq25"
 config/features=PackedStringArray("4.4", "Forward Plus")
 config/icon="res://assets/details/icon.svg"
+<<<<<<<HEADrun/main_scene="uid://n828bus8toqy"
 
 [autoload]
 

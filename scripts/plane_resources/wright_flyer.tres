@@ -7,7 +7,11 @@
 script = ExtResource("2_0cvmm")
 plane_name = "Wright Flyer"
 description = "WWWW"
-speed = 200.0
 mesh = ExtResource("1_jtxye")
 zoom = 1.0
+date = "December 17. 1903"
+inventor = "Wright Brothers"
+wingspan = "40 ft"
+speed = 200.0
+weight = 100.0
 metadata/_custom_type_script = "uid://vaxpv2y5ewro"
