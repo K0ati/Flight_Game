@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="Map_Class" load_steps=4 format=3 uid="uid://0rl6cnblt5eg"]
+
+[ext_resource type="Texture2D" uid="uid://bbutrk6po40s8" path="res://Assets/Images/DC_capitol_building.jpg" id="1_8yphr"]
+[ext_resource type="Script" uid="uid://bw32q3kprive0" path="res://scripts/map_class.gd" id="1_tsqg1"]
+[ext_resource type="PackedScene" uid="uid://uah7viu8atr" path="res://scenes/map1.tscn" id="2_8yphr"]
+
+[resource]
+script = ExtResource("1_tsqg1")
+name = "Hilly Map"
+description = "Hills"
+display_image = ExtResource("1_8yphr")
+scene = ExtResource("2_8yphr")
+metadata/_custom_type_script = "uid://bw32q3kprive0"

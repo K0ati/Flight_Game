@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://c6snx2snaqagc"
-path="res://.godot/imported/alt_ring.png-6b294f848f98da8bf7ec497ecd323c2b.ctex"
+path="res://.godot/imported/alt_ring.png-f951263d2e2979c8f68add33e3717ad5.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/details/gauges/alt_ring.png"
-dest_files=["res://.godot/imported/alt_ring.png-6b294f848f98da8bf7ec497ecd323c2b.ctex"]
+source_file="res://Assets/details/gauges/alt_ring.png"
+dest_files=["res://.godot/imported/alt_ring.png-f951263d2e2979c8f68add33e3717ad5.ctex"]
 
 [params]
 

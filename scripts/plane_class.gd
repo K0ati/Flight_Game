@@ -1,4 +1,3 @@
-# plane.gd
 extends Resource
 class_name Plane_Class
 
@@ -6,4 +5,3 @@ class_name Plane_Class
 @export var description: String
 @export var speed: float
 @export var mesh: PackedScene
-@export var collision_size: Vector2

@@ -1,6 +1,6 @@
 [gd_resource type="Resource" script_class="Plane_Class" load_steps=3 format=3 uid="uid://c28xjhmsxjsat"]
 
-[ext_resource type="PackedScene" uid="uid://bud4tw6qockv" path="res://assets/plane_models/Wright Flyer/1903_wright_flyer.glb" id="1_jtxye"]
+[ext_resource type="PackedScene" uid="uid://cr64k3shbiek4" path="res://scenes/flyer_col.tscn" id="1_jtxye"]
 [ext_resource type="Script" uid="uid://vaxpv2y5ewro" path="res://scripts/plane_class.gd" id="2_0cvmm"]
 
 [resource]

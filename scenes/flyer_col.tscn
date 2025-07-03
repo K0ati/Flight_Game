@@ -1,0 +1,24 @@
+[gd_scene load_steps=4 format=3 uid="uid://cr64k3shbiek4"]
+
+[ext_resource type="PackedScene" uid="uid://calpy646aqj1g" path="res://Assets/plane_models/Wright Flyer/wright_flyer_sketch.tscn" id="1_1i1pr"]
+
+[sub_resource type="CylinderShape3D" id="CylinderShape3D_qayl7"]
+height = 4.55627
+radius = 1.0
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_xau7h"]
+size = Vector3(9.14233, 1.48187, 1.72949)
+
+[node name="FlyerCol" type="CharacterBody3D"]
+collision_mask = 3
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, -4.37114e-08, 1, 0, -1, -4.37114e-08, 0, 0.977953, -0.166242)
+shape = SubResource("CylinderShape3D_qayl7")
+
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, -4.37114e-08, 1, 0, -1, -4.37114e-08, -0.0357767, 1.00024, -0.489459)
+shape = SubResource("BoxShape3D_xau7h")
+
+[node name="Sketchfab_Scene" parent="." instance=ExtResource("1_1i1pr")]
+transform = Transform3D(1.01248, 0, 0, 0, 1.01248, 0, 0, 0, 1.01248, 0, 0, 0)

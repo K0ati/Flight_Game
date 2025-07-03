@@ -2,8 +2,8 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://widctx1ws7ty"
-path.s3tc="res://.godot/imported/aircraft_hangar_4.png-1e8e26c8120cc6fbf5e0c668c4a269b5.s3tc.ctex"
+uid="uid://8hhxkl2d2ofk"
+path.s3tc="res://.godot/imported/aircraft_hangar_4.png-994d67667e7b1972339b03ccc529cf5a.s3tc.ctex"
 metadata={
 "imported_formats": ["s3tc_bptc"],
 "vram_texture": true
@@ -14,8 +14,8 @@ generator_parameters={
 
 [deps]
 
-source_file="res://assets/plane_models/Aircraft Hangar/aircraft_hangar_4.png"
-dest_files=["res://.godot/imported/aircraft_hangar_4.png-1e8e26c8120cc6fbf5e0c668c4a269b5.s3tc.ctex"]
+source_file="res://Assets/plane_models/Aircraft Hangar/aircraft_hangar_4.png"
+dest_files=["res://.godot/imported/aircraft_hangar_4.png-994d67667e7b1972339b03ccc529cf5a.s3tc.ctex"]
 
 [params]
 
@@ -28,7 +28,7 @@ compress/channel_pack=0
 mipmaps/generate=true
 mipmaps/limit=-1
 roughness/mode=1
-roughness/src_normal="res://Assets/Models/Aircraft Hangar/aircraft_hangar_4.png"
+roughness/src_normal="res://Assets/plane_models/Aircraft Hangar/aircraft_hangar_4.png"
 process/fix_alpha_border=true
 process/premult_alpha=false
 process/normal_map_invert_y=false
