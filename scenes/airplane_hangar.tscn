@@ -11,7 +11,7 @@
 [ext_resource type="Resource" uid="uid://dngw7avk7v5bb" path="res://scripts/plane_resources/boeing_787.tres" id="5_a1egb"]
 [ext_resource type="Texture2D" uid="uid://8hhxkl2d2ofk" path="res://Assets/plane_models/Aircraft Hangar/aircraft_hangar_4.png" id="5_airu5"]
 [ext_resource type="Texture2D" uid="uid://6qj7ewtifdfk" path="res://Assets/plane_models/Aircraft Hangar/aircraft_hangar_5.jpg" id="6_rj8ej"]
-[ext_resource type="Script" path="res://scripts/plane_shell.gd" id="6_tnky0"]
+[ext_resource type="Script" uid="uid://dqc05ei1f88hn" path="res://scripts/plane_shell.gd" id="6_tnky0"]
 [ext_resource type="Resource" uid="uid://0rl6cnblt5eg" path="res://scripts/map_resources/map_1.tres" id="7_2srp1"]
 [ext_resource type="Texture2D" uid="uid://bu60suttubs1i" path="res://Assets/plane_models/Aircraft Hangar/aircraft_hangar_6.png" id="7_76366"]
 [ext_resource type="Resource" uid="uid://dm2x4m14fy0dn" path="res://scripts/map_resources/map_2.tres" id="8_2srp1"]

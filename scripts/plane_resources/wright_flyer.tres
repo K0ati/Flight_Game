@@ -9,5 +9,4 @@ plane_name = "Wright Flyer"
 description = "WWWW"
 speed = 200.0
 mesh = ExtResource("1_jtxye")
-collision_size = Vector2(0, 0)
 metadata/_custom_type_script = "uid://vaxpv2y5ewro"
