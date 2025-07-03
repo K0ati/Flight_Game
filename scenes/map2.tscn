@@ -64,8 +64,12 @@ lod0_range = 128.0
 
 [sub_resource type="Terrain3DTextureAsset" id="Terrain3DTextureAsset_rqhdv"]
 name = "Ground080_1K-PNG_Color"
+albedo_color = Color(0.918267, 0.880991, 0.831549, 1)
 albedo_texture = ExtResource("1_57nv7")
 normal_texture = ExtResource("2_pq7rs")
+roughness = 0.348
+uv_scale = 0.001
+detiling_rotation = 0.096
 
 [sub_resource type="Terrain3DAssets" id="Terrain3DAssets_sgjlr"]
 mesh_list = Array[Terrain3DMeshAsset]([SubResource("Terrain3DMeshAsset_qxvhl")])
