@@ -1060,7 +1060,7 @@ theme = SubResource("Theme_u2hwm")
 icon = ExtResource("27_0jpbf")
 
 [node name="PlaneShell" type="Node3D" parent="."]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.1078, 1.86019, -17.9364)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.1078, 1.15102, -17.9364)
 script = ExtResource("6_tnky0")
 offset = Vector3(15, 10, 20)
 

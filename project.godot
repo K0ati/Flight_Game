@@ -92,3 +92,7 @@ Rotate={
 3d_physics/layer_2="ground"
 3d_physics/layer_3="item"
 3d_physics/layer_4="fallzone"
+
+[rendering]
+
+anti_aliasing/quality/msaa_2d=2
