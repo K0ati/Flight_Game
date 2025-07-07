@@ -17,4 +17,4 @@ func _process(delta: float) -> void:
 	label_5.text = "Weight: " + str(hangar.selected_plane.weight)
 	
 	#edit check
-	
+	# did ts work?
