@@ -7,7 +7,11 @@
 script = ExtResource("1_0vx1e")
 plane_name = "DC3"
 description = "Douglass"
-speed = 300.0
 mesh = ExtResource("1_m5g4p")
 zoom = 2.0
+date = ""
+inventor = ""
+wingspan = ""
+speed = 300.0
+weight = 0.0
 metadata/_custom_type_script = "uid://vaxpv2y5ewro"
