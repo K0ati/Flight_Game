@@ -54,8 +54,8 @@ func get_input(delta):
 func _physics_process(delta):
 	ray.global_position = plane_scene.global_position
 	get_input(delta)
-	plane_scene.transform.basis = plane_scene.transform.basis.rotated(plane_scene.transform.basis.x, pitch_input * pitch_speed * delta)
-	plane_scene.transform.basis = plane_scene.transform.basis.rotated(Vector3.UP, turn_input * turn_speed * delta)
+	plane_scene.basis = plane_scene.basis.rotated(plane_scene.basis.x.normalized(), pitch_input * pitch_speed * delta)
+	plane_scene.basis = plane_scene.basis.rotated(Vector3.UP, turn_input * turn_speed * delta)
 	plane_scene.rotation.z = lerpf(plane_scene.rotation.z, turn_input, level_speed * delta * .75)
 
 	# Bank when turning

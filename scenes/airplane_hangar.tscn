@@ -880,10 +880,33 @@ transform = Transform3D(-0.934229, 0.022477, 0.355965, 0.356674, 0.0588734, 0.93
 
 [node name="ID1" type="Node3D" parent="Environment/HangarRoom/Sketchfab_model/Collada visual scene group/SketchUp/skp_camera_Last_Saved_SketchUp_View"]
 
-[node name="DirectionalLight3D" type="DirectionalLight3D" parent="Environment"]
-transform = Transform3D(-0.678768, -0.315736, 0.663012, 0.601157, 0.279635, 0.748609, -0.421764, 0.906706, -3.99349e-07, 46.215, 83.0658, -3.73618)
-light_energy = 0.75
+[node name="DirectionalLight3D2" type="DirectionalLight3D" parent="Environment"]
+transform = Transform3D(0.748194, 0.64966, -0.134714, -0.181948, 0.396163, 0.899972, 0.638044, -0.648843, 0.414611, -11.1567, 57.1062, 37.9797)
+light_energy = 0.25
+light_indirect_energy = 2.0
 shadow_enabled = true
+shadow_opacity = 0.5
+
+[node name="DirectionalLight3D3" type="DirectionalLight3D" parent="Environment"]
+transform = Transform3D(0.916795, -0.378367, 0.127768, 0.0424373, 0.410425, 0.910906, -0.397096, -0.829692, 0.392333, 14.7195, 57.1062, 37.9797)
+light_energy = 0.25
+light_indirect_energy = 2.0
+shadow_enabled = true
+shadow_opacity = 0.5
+
+[node name="DirectionalLight3D4" type="DirectionalLight3D" parent="Environment"]
+transform = Transform3D(-0.385202, 0.813382, -0.435924, -0.181948, 0.396164, 0.899972, 0.904718, 0.425986, -0.00460968, -11.1567, 57.1062, -2.55233)
+light_energy = 0.25
+light_indirect_energy = 2.0
+shadow_enabled = true
+shadow_opacity = 0.5
+
+[node name="DirectionalLight3D5" type="DirectionalLight3D" parent="Environment"]
+transform = Transform3D(-0.28884, -0.896405, 0.336199, -0.181948, 0.396164, 0.899972, -0.939929, 0.198777, -0.277527, 16.1294, 57.1062, -2.55233)
+light_energy = 0.25
+light_indirect_energy = 2.0
+shadow_enabled = true
+shadow_opacity = 0.5
 
 [node name="Floor" type="StaticBody3D" parent="Environment"]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 36.5376, 0)
@@ -922,6 +945,51 @@ theme = SubResource("Theme_a1egb")
 theme_override_icons/icon = ExtResource("25_yntvg")
 theme_override_styles/focus = SubResource("StyleBoxFlat_ie1c1")
 text = "Map Selector"
+
+[node name="InfoDisplay" type="Control" parent="MainUI" node_paths=PackedStringArray("hangar", "specs_label", "label_1", "label_2", "label_3", "label_4", "label_5")]
+anchors_preset = 0
+offset_left = 29.0
+offset_top = 97.0
+offset_right = 274.0
+offset_bottom = 633.0
+script = ExtResource("27_v0k7b")
+hangar = NodePath("../..")
+specs_label = NodePath("VBoxContainer/Specs")
+label_1 = NodePath("VBoxContainer/Date")
+label_2 = NodePath("VBoxContainer/Inventor")
+label_3 = NodePath("VBoxContainer/Wingspan")
+label_4 = NodePath("VBoxContainer/Speed")
+label_5 = NodePath("VBoxContainer/Weight")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="MainUI/InfoDisplay"]
+layout_mode = 0
+offset_right = 270.0
+offset_bottom = 479.0
+
+[node name="Specs" type="Label" parent="MainUI/InfoDisplay/VBoxContainer"]
+layout_mode = 2
+text = "Specs:"
+horizontal_alignment = 1
+
+[node name="Date" type="Label" parent="MainUI/InfoDisplay/VBoxContainer"]
+layout_mode = 2
+text = "Stat:"
+
+[node name="Inventor" type="Label" parent="MainUI/InfoDisplay/VBoxContainer"]
+layout_mode = 2
+text = "Stat:"
+
+[node name="Wingspan" type="Label" parent="MainUI/InfoDisplay/VBoxContainer"]
+layout_mode = 2
+text = "Stat:"
+
+[node name="Speed" type="Label" parent="MainUI/InfoDisplay/VBoxContainer"]
+layout_mode = 2
+text = "Stat:"
+
+[node name="Weight" type="Label" parent="MainUI/InfoDisplay/VBoxContainer"]
+layout_mode = 2
+text = "Stat:"
 
 [node name="PlaneSelectionRoot" type="Control" parent="MainUI"]
 anchors_preset = 0
@@ -1012,51 +1080,6 @@ rotation = 3.14159
 pivot_offset = Vector2(37, 37)
 theme = SubResource("Theme_u2hwm")
 icon = ExtResource("27_0jpbf")
-
-[node name="InfoDisplay" type="Control" parent="MainUI" node_paths=PackedStringArray("hangar", "specs_label", "label_1", "label_2", "label_3", "label_4", "label_5")]
-anchors_preset = 0
-offset_left = 29.0
-offset_top = 97.0
-offset_right = 274.0
-offset_bottom = 633.0
-script = ExtResource("27_v0k7b")
-hangar = NodePath("../..")
-specs_label = NodePath("VBoxContainer/Specs")
-label_1 = NodePath("VBoxContainer/Date")
-label_2 = NodePath("VBoxContainer/Inventor")
-label_3 = NodePath("VBoxContainer/Wingspan")
-label_4 = NodePath("VBoxContainer/Speed")
-label_5 = NodePath("VBoxContainer/Weight")
-
-[node name="VBoxContainer" type="VBoxContainer" parent="MainUI/InfoDisplay"]
-layout_mode = 0
-offset_right = 270.0
-offset_bottom = 479.0
-
-[node name="Specs" type="Label" parent="MainUI/InfoDisplay/VBoxContainer"]
-layout_mode = 2
-text = "Specs:"
-horizontal_alignment = 1
-
-[node name="Date" type="Label" parent="MainUI/InfoDisplay/VBoxContainer"]
-layout_mode = 2
-text = "Stat:"
-
-[node name="Inventor" type="Label" parent="MainUI/InfoDisplay/VBoxContainer"]
-layout_mode = 2
-text = "Stat:"
-
-[node name="Wingspan" type="Label" parent="MainUI/InfoDisplay/VBoxContainer"]
-layout_mode = 2
-text = "Stat:"
-
-[node name="Speed" type="Label" parent="MainUI/InfoDisplay/VBoxContainer"]
-layout_mode = 2
-text = "Stat:"
-
-[node name="Weight" type="Label" parent="MainUI/InfoDisplay/VBoxContainer"]
-layout_mode = 2
-text = "Stat:"
 
 [node name="PlaneShell" type="Node3D" parent="."]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 36.9624, 0)
