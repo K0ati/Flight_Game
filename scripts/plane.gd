@@ -1,28 +1,20 @@
 extends Node3D
 
-var min_flight_speed := 12
+var min_flight_speed := 1 # To lift off
 var max_flight_speed := 80
 var turn_speed := 0.75
-# Climb/dive rate
 var pitch_speed := 0.7
-# Wings "autolevel" speed
 var level_speed := 3.0
-# Throttle change speed
-var throttle_delta = 50
-# Acceleration/deceleration
+var throttle_delta = 50 # Throttle change speed
 var acceleration := 8.0
-
-# Current speed
-var forward_speed = 0
+var forward_speed = 0 # Current
 var target_speed = 0
 var grounded = false
-
 var turn_input = 0
 var pitch_input = 0
-var target = null
-var xform: Transform3D
 
-@onready var ray = $Ray
+@onready var floor_ray = $FloorRay
+@onready var front_ray = $FrontRay
 @onready var camera = $Camera3D
 @onready var plane_scene: CharacterBody3D = null 
 @export var lerp_speed = 3.0
@@ -30,44 +22,45 @@ var xform: Transform3D
 
 func _ready():
 	plane_scene = Global.selected_plane.mesh.instantiate()
+	global_position = Global.selected_map.starting_coords
 	add_child(plane_scene)
 
 func get_input(delta):
 	# Throttle input
 	if Input.is_action_pressed("throttle_up"):
-		target_speed = min(forward_speed + throttle_delta * delta, max_flight_speed)	
+		target_speed = min(forward_speed + throttle_delta * delta, max_flight_speed)
+		
 	if Input.is_action_pressed("throttle_down"):
 		var limit = 0 if grounded else min_flight_speed
 		target_speed = max(forward_speed - throttle_delta * delta, limit)
-	# Turn (roll/yaw) input WHEN GROUNDED
+		
+	pitch_input = 0 # Default leveling
 	turn_input = Input.get_axis("roll_right", "roll_left")	
-	if forward_speed <= 0.5 :
-		turn_input = 0
 
-	# Pitch (climb/dive) input
-	pitch_input = 0
 	if not grounded:
 		pitch_input -= Input.get_action_strength("pitch_down")
+
 	if forward_speed >= min_flight_speed:
 		pitch_input += Input.get_action_strength("pitch_up")
 
 func _physics_process(delta):
-	ray.global_position = plane_scene.global_position
+	floor_ray.global_position = plane_scene.global_position
 	get_input(delta)
-	plane_scene.basis = plane_scene.basis.rotated(plane_scene.basis.x.normalized(), pitch_input * pitch_speed * delta)
-	plane_scene.basis = plane_scene.basis.rotated(Vector3.UP, turn_input * turn_speed * delta)
+	plane_scene.rotate(plane_scene.basis.x.normalized(), pitch_input * pitch_speed * delta)
+	plane_scene.rotate(Vector3.UP, turn_input * turn_speed * delta)
 	plane_scene.rotation.z = lerpf(plane_scene.rotation.z, turn_input, level_speed * delta * .75)
 
-	# Bank when turning
 	# Landing
-	if ray.is_colliding():
-		plane_scene.rotation.x = lerp(plane_scene.rotation.x, ray.get_collision_normal().x, lerp_speed * delta)
-		plane_scene.rotation.z = lerp(plane_scene.rotation.z, ray.get_collision_normal().z, lerp_speed * delta)
+	if front_ray.is_colliding():
+		print("colliding")
+	if floor_ray.is_colliding():
+		plane_scene.rotation.x = lerp(plane_scene.rotation.x, floor_ray.get_collision_normal().x, lerp_speed * delta)
+		plane_scene.rotation.z = lerp(plane_scene.rotation.z, floor_ray.get_collision_normal().z, lerp_speed * delta)
 		plane_scene.velocity.y -= 1
 		grounded = true
 	else:
 		grounded = false
-
+	
 	# Move
 	forward_speed = lerpf(forward_speed, target_speed, acceleration * delta)
 	plane_scene.velocity = -plane_scene.transform.basis.z * forward_speed

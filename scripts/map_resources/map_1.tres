@@ -10,4 +10,5 @@ name = "Hilly Map"
 description = "Hills"
 display_image = ExtResource("1_8yphr")
 scene = ExtResource("2_8yphr")
+starting_coords = Vector3(-40, 5, -10)
 metadata/_custom_type_script = "uid://bw32q3kprive0"

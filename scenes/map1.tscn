@@ -1,10 +1,70 @@
-[gd_scene load_steps=11 format=3 uid="uid://uah7viu8atr"]
+[gd_scene load_steps=14 format=3 uid="uid://uah7viu8atr"]
 
-[ext_resource type="Terrain3DMaterial" uid="uid://buw6cyo82t6oc" path="res://addons/demo/demoterrain.tres" id="1_wpo3d"]
 [ext_resource type="Texture2D" uid="uid://ddprscrpsofah" path="res://addons/demo/assets/textures/ground037_alb_ht.png" id="2_uyy6q"]
 [ext_resource type="Texture2D" uid="uid://c1ots7w6i0i1q" path="res://addons/demo/assets/textures/ground037_nrm_rgh.png" id="3_p7jwj"]
 [ext_resource type="Texture2D" uid="uid://c88j3oj0lf6om" path="res://addons/demo/assets/textures/rock023_alb_ht.png" id="4_2m3eu"]
 [ext_resource type="Texture2D" uid="uid://c307hdmos4gtm" path="res://addons/demo/assets/textures/rock023_nrm_rgh.png" id="5_raiux"]
+
+[sub_resource type="Gradient" id="Gradient_x0ugi"]
+offsets = PackedFloat32Array(0.2, 1)
+colors = PackedColorArray(1, 1, 1, 1, 0, 0, 0, 1)
+
+[sub_resource type="FastNoiseLite" id="FastNoiseLite_wpo3d"]
+noise_type = 2
+frequency = 0.03
+cellular_jitter = 3.0
+cellular_return_type = 0
+domain_warp_enabled = true
+domain_warp_type = 1
+domain_warp_amplitude = 50.0
+domain_warp_fractal_type = 2
+domain_warp_fractal_lacunarity = 1.5
+domain_warp_fractal_gain = 1.0
+
+[sub_resource type="NoiseTexture2D" id="NoiseTexture2D_uyy6q"]
+seamless = true
+color_ramp = SubResource("Gradient_x0ugi")
+noise = SubResource("FastNoiseLite_wpo3d")
+
+[sub_resource type="Terrain3DMaterial" id="Terrain3DMaterial_p7jwj"]
+_shader_parameters = {
+&"auto_base_texture": 0,
+&"auto_height_reduction": 0.1,
+&"auto_overlay_texture": 1,
+&"auto_slope": 0.8,
+&"bias_distance": 512.0,
+&"blend_sharpness": 0.5,
+&"depth_blur": 0.2,
+&"dual_scale_far": 170.0,
+&"dual_scale_near": 100.0,
+&"dual_scale_reduction": 0.3,
+&"dual_scale_texture": 0,
+&"enable_macro_variation": true,
+&"enable_projection": true,
+&"flat_terrain_normals": true,
+&"macro_variation1": Color(0.960351, 0.960351, 0.960351, 1),
+&"macro_variation2": Color(0.973535, 0.973535, 0.973535, 1),
+&"macro_variation_slope": 0.333,
+&"mipmap_bias": 1.0,
+&"noise1_angle": 0.0,
+&"noise1_offset": Vector2(0.5, 0.5),
+&"noise1_scale": 0.04,
+&"noise2_scale": 0.076,
+&"noise_texture": SubResource("NoiseTexture2D_uyy6q"),
+&"projection_threshold": 0.8,
+&"tri_scale_reduction": 0.3,
+&"world_noise_fragment_normals": false,
+&"world_noise_height": 20.0,
+&"world_noise_lod_distance": 7500.0,
+&"world_noise_max_octaves": 4,
+&"world_noise_min_octaves": 2,
+&"world_noise_offset": Vector3(0, -0.8, 0),
+&"world_noise_region_blend": 0.33,
+&"world_noise_scale": 15.0
+}
+world_background = 2
+auto_shader = true
+dual_scaling = true
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_sha1x"]
 transparency = 4
@@ -33,7 +93,7 @@ normal_texture = ExtResource("5_raiux")
 [sub_resource type="Terrain3DTextureAsset" id="Terrain3DTextureAsset_uyy6q"]
 name = "ground037_alb_ht"
 id = 1
-albedo_color = Color(0.435294, 0.545098, 0.431373, 1)
+albedo_color = Color(0.271817, 0.426511, 0.279994, 1)
 albedo_texture = ExtResource("2_uyy6q")
 normal_texture = ExtResource("3_p7jwj")
 
@@ -45,7 +105,7 @@ texture_list = Array[Terrain3DTextureAsset]([SubResource("Terrain3DTextureAsset_
 
 [node name="Terrain3D" type="Terrain3D" parent="."]
 data_directory = "res://addons/terrain_data"
-material = ExtResource("1_wpo3d")
+material = SubResource("Terrain3DMaterial_p7jwj")
 assets = SubResource("Terrain3DAssets_qkvve")
 collision_layer = 2
 top_level = true

@@ -10,4 +10,5 @@ name = "Sandy Map"
 description = "Sandy"
 display_image = ExtResource("1_4llf0")
 scene = ExtResource("2_axbqg")
+starting_coords = Vector3(0, 30, 0)
 metadata/_custom_type_script = "uid://bw32q3kprive0"

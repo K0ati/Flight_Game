@@ -11,7 +11,7 @@ config_version=5
 [application]
 
 config/name="no-map"
-run/main_scene="uid://dhxi632nprq25"
+run/main_scene="uid://n828bus8toqy"
 config/features=PackedStringArray("4.4", "Forward Plus")
 config/icon="res://assets/details/icon.svg"
 <<<<<<<HEADrun/main_scene="uid://n828bus8toqy"
