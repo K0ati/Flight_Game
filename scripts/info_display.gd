@@ -15,3 +15,6 @@ func _process(delta: float) -> void:
 	label_3.text = "Wingspan: " + hangar.selected_plane.wingspan
 	label_4.text = "Top Speed: " + str(hangar.selected_plane.speed)
 	label_5.text = "Weight: " + str(hangar.selected_plane.weight)
+	
+	#edit check
+	
