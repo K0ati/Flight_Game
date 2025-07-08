@@ -6,4 +6,4 @@ func _ready() -> void:
 	$StartAnim.play("start_menu_anim")
 
 func _on_start_button_pressed() -> void:
-	get_tree().change_scene_to_file("res://scenes/airplane_hangar.tscn")
+	Global.load_scene("res://scenes/airplane_hangar.tscn")
