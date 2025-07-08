@@ -1065,7 +1065,6 @@ script = ExtResource("6_tnky0")
 offset = Vector3(15, 10, 20)
 
 [node name="HangarCamera" type="Camera3D" parent="PlaneShell"]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
 top_level = true
 current = true
 fov = 98.6
