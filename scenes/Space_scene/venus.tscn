@@ -1,0 +1,17 @@
+[gd_scene load_steps=4 format=3 uid="uid://dsaic6sdbx3fo"]
+
+[ext_resource type="Texture2D" uid="uid://bq5qn58cxoeww" path="res://Assets/Images/2k_venus_surface.jpg" id="1_k3ydi"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_e8nof"]
+albedo_texture = ExtResource("1_k3ydi")
+emission_enabled = true
+emission_energy_multiplier = 0.25
+emission_texture = ExtResource("1_k3ydi")
+
+[sub_resource type="SphereMesh" id="SphereMesh_3v2cj"]
+material = SubResource("StandardMaterial3D_e8nof")
+radius = 95.0
+height = 190.0
+
+[node name="Venus" type="MeshInstance3D"]
+mesh = SubResource("SphereMesh_3v2cj")

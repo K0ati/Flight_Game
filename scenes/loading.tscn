@@ -1,4 +1,4 @@
-[gd_scene load_steps=11 format=3 uid="uid://dk3stjydn76km"]
+[gd_scene load_steps=11 format=3 uid="uid://dwxchlo18cps0"]
 
 [ext_resource type="Script" uid="uid://de74vt125yot4" path="res://scripts/loading.gd" id="1_ir5ef"]
 [ext_resource type="Texture2D" uid="uid://jd3ul2a5cs0h" path="res://Assets/Images/different_planes_graphic.jpg" id="2_yc7uc"]

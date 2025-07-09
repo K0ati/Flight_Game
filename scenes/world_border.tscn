@@ -1,6 +1,7 @@
-[gd_scene load_steps=15 format=3 uid="uid://dtwvl2he5hug2"]
+[gd_scene load_steps=16 format=3 uid="uid://dtwvl2he5hug2"]
 
 [ext_resource type="Script" uid="uid://b86xp57y5maeu" path="res://scenes/world_border.gd" id="1_gs6km"]
+[ext_resource type="Script" uid="uid://bysyepbu0ouxh" path="res://scenes/visual_neg_x.gd" id="2_sxw8n"]
 
 [sub_resource type="WorldBoundaryShape3D" id="WorldBoundaryShape3D_sxw8n"]
 
@@ -62,6 +63,7 @@ shape = SubResource("WorldBoundaryShape3D_r0wru")
 [node name="VisualNegX" type="MeshInstance3D" parent="WorldBorder/BorderNegX"]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1000, 500, 0)
 mesh = SubResource("BoxMesh_sxw8n")
+script = ExtResource("2_sxw8n")
 
 [node name="BorderPosX" type="CollisionShape3D" parent="WorldBorder"]
 shape = SubResource("WorldBoundaryShape3D_aw5b8")

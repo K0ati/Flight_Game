@@ -1,0 +1,41 @@
+[gd_scene load_steps=6 format=3 uid="uid://dktxmongyy6b4"]
+
+[ext_resource type="Environment" uid="uid://cq7bcuvlo3fcw" path="res://scenes/Space_scene/outer_space.tres" id="1_pf3v3"]
+[ext_resource type="PackedScene" uid="uid://c7jsgnpohfdtf" path="res://scenes/Space_scene/Earth.tscn" id="2_t8jdo"]
+[ext_resource type="PackedScene" uid="uid://dsaic6sdbx3fo" path="res://scenes/Space_scene/venus.tscn" id="3_bsf42"]
+[ext_resource type="PackedScene" uid="uid://cwiprpngmvwjo" path="res://scenes/Space_scene/sun.tscn" id="3_pf3v3"]
+[ext_resource type="PackedScene" uid="uid://87a8273sdg0u" path="res://scenes/Space_scene/Mercury.tscn" id="3_t8jdo"]
+
+[node name="OuterSpace" type="Node3D"]
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="."]
+environment = ExtResource("1_pf3v3")
+
+[node name="Earth" parent="." instance=ExtResource("2_t8jdo")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2927.78, 0, 0)
+cast_shadow = 0
+
+[node name="Venus" parent="." instance=ExtResource("3_bsf42")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2249.91, 0, 0)
+cast_shadow = 0
+
+[node name="Mercury" parent="." instance=ExtResource("3_t8jdo")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1587.9, 0, 0)
+cast_shadow = 0
+
+[node name="Sun" parent="." instance=ExtResource("3_pf3v3")]
+cast_shadow = 0
+
+[node name="Camera3D" type="Camera3D" parent="."]
+transform = Transform3D(0.935444, 0, 0.353475, 0, 1, 0, -0.353475, 0, 0.935444, -2613.14, -207.555, 6480.54)
+far = 80000.0
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="."]
+transform = Transform3D(-4.37114e-08, 0, 1, 0, 1, 0, -1, 0, -4.37114e-08, 0, 0, 0)
+light_color = Color(0.999623, 0.994967, 0.939644, 1)
+light_angular_distance = 2.0
+shadow_enabled = true
+shadow_opacity = 0.9
+shadow_blur = 0.4
+directional_shadow_mode = 0
+directional_shadow_max_distance = 100000.0

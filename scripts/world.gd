@@ -5,8 +5,11 @@ extends Node3D
 
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
+	var env_resource = load("res://scenes/Space_scene/outer_space.tres")
 	Global.coins = 0 # Replace with function body.
 	$Environment.add_child(Global.selected_map.scene.instantiate())
+	if Global.selected_map.name == "Outer Space":
+		$Environment/WorldEnvironment.environment = env_resource
 
 	#var connected = damage.connect("damage_area_entered", self._on_damage_area_entered)
 	#print("Connected: ", connected)

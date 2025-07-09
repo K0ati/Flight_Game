@@ -24,6 +24,7 @@ func _ready():
 	plane_scene = Global.selected_plane.mesh.instantiate()
 	global_position = Global.selected_map.starting_coords
 	add_child(plane_scene)
+	plane_scene.add_to_group("player")
 
 func get_input(delta):
 	# Throttle input

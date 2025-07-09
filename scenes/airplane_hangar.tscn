@@ -16,8 +16,8 @@
 [ext_resource type="Texture2D" uid="uid://bu60suttubs1i" path="res://Assets/plane_models/Aircraft Hangar/aircraft_hangar_6.png" id="7_76366"]
 [ext_resource type="Resource" uid="uid://dm2x4m14fy0dn" path="res://scripts/map_resources/map_2.tres" id="8_2srp1"]
 [ext_resource type="Texture2D" uid="uid://bmhomlqvo0tch" path="res://Assets/plane_models/Aircraft Hangar/aircraft_hangar_7.png" id="8_p3q0n"]
+[ext_resource type="PackedScene" uid="uid://dktxmongyy6b4" path="res://scenes/Space_scene/outer_space.tscn" id="9_0jpbf"]
 [ext_resource type="Texture2D" uid="uid://outj24k5a4f8" path="res://Assets/plane_models/Aircraft Hangar/aircraft_hangar_9.jpg" id="9_0wmsk"]
-[ext_resource type="PackedScene" uid="uid://dg4a8pxi6t2sy" path="res://scenes/snowy_mountains.tscn" id="9_v0k7b"]
 [ext_resource type="Texture2D" uid="uid://c6mwmtj8ttjov" path="res://Assets/plane_models/Aircraft Hangar/aircraft_hangar_10.png" id="10_wqii3"]
 [ext_resource type="Texture2D" uid="uid://crvd073ongy4l" path="res://Assets/plane_models/Aircraft Hangar/aircraft_hangar_11.jpg" id="11_q7ynt"]
 [ext_resource type="Texture2D" uid="uid://b3knllsn772o" path="res://Assets/plane_models/Aircraft Hangar/aircraft_hangar_12.jpg" id="12_mr74m"]
@@ -32,10 +32,10 @@
 
 [sub_resource type="Resource" id="Resource_0jpbf"]
 script = ExtResource("25_e6e3s")
-name = "Snowy Mountains"
-description = "Snow"
-scene = ExtResource("9_v0k7b")
-starting_coords = Vector3(0, 0, 0)
+name = "Outer Space"
+description = "Space"
+scene = ExtResource("9_0jpbf")
+starting_coords = Vector3(2000, 500, 0)
 metadata/_custom_type_script = "uid://bw32q3kprive0"
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_p0n41"]
