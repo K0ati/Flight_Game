@@ -1,9 +1,11 @@
-[gd_scene load_steps=8 format=3 uid="uid://7tbicgx57fhd"]
+[gd_scene load_steps=10 format=3 uid="uid://7tbicgx57fhd"]
 
 [ext_resource type="Script" uid="uid://dss06axru46nm" path="res://scripts/world.gd" id="1_4mrxx"]
-[ext_resource type="Texture2D" uid="uid://b14mltgipglul" path="res://Assets/details/styled_sky.hdr" id="2_7r4gi"]
+[ext_resource type="Texture2D" uid="uid://b14mltgipglul" path="res://Assets/Images/styled_sky.hdr" id="2_7r4gi"]
 [ext_resource type="PackedScene" uid="uid://j2s3jh5d6uca" path="res://scenes/plane.tscn" id="3_7r4gi"]
+[ext_resource type="PackedScene" uid="uid://vcx1my26ffmy" path="res://scripts/map_resources/map2.tscn" id="6_i7141"]
 [ext_resource type="PackedScene" uid="uid://ywngbksr0edx" path="res://scenes/instrument_scenes/instrument_panel.tscn" id="6_jhx03"]
+[ext_resource type="PackedScene" uid="uid://uah7viu8atr" path="res://scripts/map_resources/map1.tscn" id="7_4mrxx"]
 
 [sub_resource type="PanoramaSkyMaterial" id="PanoramaSkyMaterial_76liy"]
 panorama = ExtResource("2_7r4gi")
@@ -33,7 +35,7 @@ script = ExtResource("1_4mrxx")
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 30, 172.551)
 offset = Vector3(0, 10, 20)
 
-[node name="Environment" type="Node3D" parent="."]
+[node name="Environment" type="Node" parent="."]
 
 [node name="DirectionalLight3D" type="DirectionalLight3D" parent="Environment"]
 transform = Transform3D(-0.779456, -0.620234, 0.0880793, 0.449749, -0.456159, 0.767884, -0.436089, 0.638145, 0.634505, 138.32, 855.303, 1229.99)
@@ -57,11 +59,25 @@ offset_right = 40.0
 offset_bottom = 40.0
 
 [node name="ResetButton" type="Button" parent="HUD/Control"]
-layout_mode = 0
-offset_left = 2.0
-offset_top = 2.0
-offset_right = 10.0
-offset_bottom = 10.0
-scale = Vector2(5.4396, 5.4396)
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 32.019
+anchor_right = 32.019
+offset_left = -92.76
+offset_top = 13.0
+offset_right = 415.24
+offset_bottom = 521.0
+rotation = -0.00354666
+scale = Vector2(0.15, 0.15)
+tooltip_text = "Back to Hangar"
+flat = true
+metadata/_edit_use_anchors_ = true
+
+[node name="Maps" type="Node" parent="."]
+
+[node name="Map1" parent="Maps" instance=ExtResource("7_4mrxx")]
+
+[node name="Map2" parent="Maps" instance=ExtResource("6_i7141")]
+visible = false
 
 [connection signal="pressed" from="HUD/Control/ResetButton" to="." method="_on_reset_button_pressed"]
