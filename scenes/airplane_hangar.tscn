@@ -1,4 +1,4 @@
-[gd_scene load_steps=95 format=4 uid="uid://n828bus8toqy"]
+[gd_scene load_steps=96 format=4 uid="uid://n828bus8toqy"]
 
 [ext_resource type="Texture2D" uid="uid://v3c1ydcqbq0q" path="res://Assets/plane_models/Aircraft Hangar/aircraft_hangar_0.jpg" id="1_31urf"]
 [ext_resource type="Script" uid="uid://iuo4btutod6d" path="res://scripts/airplane_hangar.gd" id="1_dfknw"]
@@ -24,6 +24,7 @@
 [ext_resource type="Texture2D" uid="uid://cqhlw48b6ej0l" path="res://Assets/plane_models/Aircraft Hangar/aircraft_hangar_13.png" id="13_lh55x"]
 [ext_resource type="Texture2D" uid="uid://0u0dcgalrtxa" path="res://Assets/plane_models/Aircraft Hangar/aircraft_hangar_14.png" id="14_smfqr"]
 [ext_resource type="Texture2D" uid="uid://ddkggm28saa71" path="res://Assets/details/free-arrow-next-icon-2825-thumb.png" id="19_rj8ej"]
+[ext_resource type="Texture2D" uid="uid://dlspeyt6b6d22" path="res://Assets/Images/map_icon.png" id="25_0jpbf"]
 [ext_resource type="Script" uid="uid://bw32q3kprive0" path="res://scripts/map_class.gd" id="25_e6e3s"]
 [ext_resource type="Texture2D" uid="uid://dpocflad1oqgg" path="res://Assets/Images/plane_icon.png" id="25_yntvg"]
 [ext_resource type="Texture2D" uid="uid://mk1yjglhvoyw" path="res://Assets/Images/back-angle-arrow-in-square-interface-button-svgrepo-com.png" id="27_0jpbf"]
@@ -929,7 +930,7 @@ offset_top = 18.0
 offset_right = 278.0
 offset_bottom = 79.0
 theme = SubResource("Theme_a1egb")
-theme_override_icons/icon = ExtResource("25_yntvg")
+theme_override_icons/icon = ExtResource("25_0jpbf")
 theme_override_styles/focus = SubResource("StyleBoxFlat_ie1c1")
 text = "Map Selector"
 

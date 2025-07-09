@@ -85,7 +85,7 @@ grow_vertical = 2
 script = ExtResource("1_ir5ef")
 
 [node name="LoadingBG" type="TextureRect" parent="."]
-modulate = Color(0.67451, 0.67451, 0.67451, 1)
+modulate = Color(0.581033, 0.581033, 0.581033, 0.760784)
 layout_mode = 0
 offset_right = 1279.0
 offset_bottom = 721.0
@@ -123,6 +123,7 @@ offset_left = 274.0
 offset_top = 612.0
 offset_right = 1018.0
 offset_bottom = 680.0
-text = "Fun Fact: Fun fact to read while loading"
+text = "Fun Fact: Planes are struck by lightning frequently, but modern aircraft are 
+designed with electrical pathways that allow the current to pass through the 
+plane without affecting its systems or causing harm."
 label_settings = SubResource("LabelSettings_dhqfv")
-horizontal_alignment = 1
