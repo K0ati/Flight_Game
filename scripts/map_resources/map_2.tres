@@ -1,7 +1,7 @@
 [gd_resource type="Resource" script_class="Map_Class" load_steps=4 format=3 uid="uid://dm2x4m14fy0dn"]
 
 [ext_resource type="Texture2D" uid="uid://bjp3awj2cnj00" path="res://Assets/Images/farmland_icon.png" id="1_4llf0"]
-[ext_resource type="PackedScene" uid="uid://vcx1my26ffmy" path="res://scenes/map2.tscn" id="2_axbqg"]
+[ext_resource type="PackedScene" uid="uid://vcx1my26ffmy" path="res://scripts/map_resources/map2.tscn" id="2_axbqg"]
 [ext_resource type="Script" uid="uid://bw32q3kprive0" path="res://scripts/map_resources/map_class.gd" id="3_0jdgq"]
 
 [resource]

@@ -32,7 +32,7 @@ func update_plane_display():
 	selected_plane = plane_options[plane_index]
 	current_plane = selected_plane.mesh.instantiate()
 	plane_display_node.add_child(current_plane)
-	plane_display_node.rotation = Vector3(0, deg_to_rad(-20), 0)
+	plane_display_node.rotation = Vector3(0, deg_to_rad(160), 0)
 	plane_label.text = selected_plane.plane_name
 
 func update_map_display():

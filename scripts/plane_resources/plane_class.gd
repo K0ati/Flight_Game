@@ -8,5 +8,5 @@ class_name Plane_Class
 @export var date: String
 @export var inventor: String
 @export var wingspan: String
-@export var speed: float
-@export var weight: float
+@export var speed: String
+@export var weight: String

@@ -110,7 +110,6 @@ offset_bottom = 596.0
 theme = SubResource("Theme_101rs")
 theme_override_font_sizes/font_size = 30
 step = 0.1
-value = 50.0
 
 [node name="LoadingAnimation" type="AnimationPlayer" parent="."]
 libraries = {

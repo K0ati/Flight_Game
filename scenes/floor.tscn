@@ -1,5 +1,0 @@
-[gd_scene format=3 uid="uid://b8w4xig1km128"]
-
-[node name="Floor" type="StaticBody3D"]
-visible = false
-collision_layer = 2
