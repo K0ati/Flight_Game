@@ -19,8 +19,11 @@ var pitch_input = 0
 @onready var plane_scene: CharacterBody3D = null 
 @export var lerp_speed = 3.0
 @export var offset = Vector3.ZERO
+@onready var win = $Win
+
 
 func _ready():
+	win.hide()
 	global_position = Global.selected_map.starting_coords
 	plane_scene = Global.selected_plane.mesh.instantiate()
 	plane_scene.rotation.y = deg_to_rad(Global.selected_map.starting_rotation)
@@ -71,3 +74,8 @@ func _physics_process(delta):
 	var camera_target: Transform3D = plane_scene.global_transform.translated(plane_scene.global_transform.basis * offset)
 	camera.global_transform = camera.global_transform.interpolate_with(camera_target, lerp_speed * delta)
 	camera.look_at(plane_scene.global_transform.origin)
+	
+	# Conditions
+	if Global.plane_state == 2 and forward_speed < 0.2:
+		print("Landing", forward_speed)
+		win.show()

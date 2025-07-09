@@ -279,11 +279,12 @@ radius = 877.933
 
 [node name="Node3D" type="Node3D"]
 
-[node name="Sketchfab_Scene" parent="." instance=ExtResource("1_oht23")]
-transform = Transform3D(-8.20459e-09, 0, 0.187699, 0, 0.187699, 0, -0.187699, 0, -8.20459e-09, 519.977, 0.0244904, -234.635)
+[node name="LiftoffRunway" parent="." instance=ExtResource("1_oht23")]
+transform = Transform3D(-4.37114e-08, 0, 1, 0, 1, 0, -1, 0, -4.37114e-08, 519.977, 0.0244904, -234.635)
 
-[node name="Sketchfab_Scene2" parent="." instance=ExtResource("1_oht23")]
-transform = Transform3D(-0.265446, 0, -0.132723, 0, 0.187699, 0, 0.265447, 0, -0.132723, -430.979, 24.3295, -350.527)
+[node name="LandingRunway" parent="." instance=ExtResource("1_oht23")]
+transform = Transform3D(-0.707105, 0, -0.707108, 0, 1, 0, 0.707108, 0, -0.707105, -430.979, 24.3295, -350.527)
+runway_type = 1
 
 [node name="Terrain3D" type="Terrain3D" parent="."]
 data_directory = "res://addons/map1_data"
