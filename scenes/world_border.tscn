@@ -1,20 +1,85 @@
-[gd_scene load_steps=3 format=3 uid="uid://dtwvl2he5hug2"]
+[gd_scene load_steps=15 format=3 uid="uid://dtwvl2he5hug2"]
 
-[sub_resource type="BoxMesh" id="BoxMesh_36rkt"]
-size = Vector3(100, 1000, 1)
+[ext_resource type="Script" uid="uid://b86xp57y5maeu" path="res://scenes/world_border.gd" id="1_gs6km"]
 
-[sub_resource type="BoxShape3D" id="BoxShape3D_gs6km"]
-size = Vector3(100, 1000, 1)
+[sub_resource type="WorldBoundaryShape3D" id="WorldBoundaryShape3D_sxw8n"]
 
-[node name="World Border" type="Node3D"]
+[sub_resource type="WorldBoundaryShape3D" id="WorldBoundaryShape3D_r0wru"]
+plane = Plane(1, 0, 0, -1000)
 
-[node name="Area3D" type="Area3D" parent="."]
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_gs6km"]
+transparency = 1
+albedo_color = Color(0.921569, 0.145098, 0, 0.196078)
 
-[node name="MeshInstance3D" type="MeshInstance3D" parent="Area3D"]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 500, 0)
-mesh = SubResource("BoxMesh_36rkt")
-skeleton = NodePath("../..")
+[sub_resource type="BoxMesh" id="BoxMesh_sxw8n"]
+material = SubResource("StandardMaterial3D_gs6km")
+size = Vector3(0.5, 1000, 2000)
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="Area3D"]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 500, 0)
-shape = SubResource("BoxShape3D_gs6km")
+[sub_resource type="WorldBoundaryShape3D" id="WorldBoundaryShape3D_aw5b8"]
+plane = Plane(-1, 0, 0, -1000)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_r0wru"]
+transparency = 1
+albedo_color = Color(0.921569, 0.145098, 0, 0.196078)
+
+[sub_resource type="BoxMesh" id="BoxMesh_aw5b8"]
+material = SubResource("StandardMaterial3D_r0wru")
+size = Vector3(0.5, 1000, 2000)
+
+[sub_resource type="WorldBoundaryShape3D" id="WorldBoundaryShape3D_osol5"]
+plane = Plane(0, 0, -1, -1000)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_sxw8n"]
+transparency = 1
+albedo_color = Color(0.921569, 0.145098, 0, 0.196078)
+
+[sub_resource type="BoxMesh" id="BoxMesh_r0wru"]
+material = SubResource("StandardMaterial3D_sxw8n")
+size = Vector3(2000, 1000, 0.5)
+
+[sub_resource type="WorldBoundaryShape3D" id="WorldBoundaryShape3D_mslp3"]
+plane = Plane(0, 0, 1, -1000)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_aw5b8"]
+transparency = 1
+albedo_color = Color(0.921569, 0.145098, 0, 0.196078)
+
+[sub_resource type="BoxMesh" id="BoxMesh_osol5"]
+material = SubResource("StandardMaterial3D_aw5b8")
+size = Vector3(2000, 1000, 0.5)
+
+[node name="WorldBorderNode" type="Node3D"]
+script = ExtResource("1_gs6km")
+
+[node name="WorldBorder" type="StaticBody3D" parent="."]
+
+[node name="BorderFloor" type="CollisionShape3D" parent="WorldBorder"]
+shape = SubResource("WorldBoundaryShape3D_sxw8n")
+
+[node name="BorderNegX" type="CollisionShape3D" parent="WorldBorder"]
+shape = SubResource("WorldBoundaryShape3D_r0wru")
+
+[node name="VisualNegX" type="MeshInstance3D" parent="WorldBorder/BorderNegX"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1000, 500, 0)
+mesh = SubResource("BoxMesh_sxw8n")
+
+[node name="BorderPosX" type="CollisionShape3D" parent="WorldBorder"]
+shape = SubResource("WorldBoundaryShape3D_aw5b8")
+
+[node name="VisualPosX" type="MeshInstance3D" parent="WorldBorder/BorderPosX"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1000, 500, 0)
+mesh = SubResource("BoxMesh_aw5b8")
+
+[node name="BorderPosZ" type="CollisionShape3D" parent="WorldBorder"]
+shape = SubResource("WorldBoundaryShape3D_osol5")
+
+[node name="VisualPosZ" type="MeshInstance3D" parent="WorldBorder/BorderPosZ"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 500, 1000)
+mesh = SubResource("BoxMesh_r0wru")
+
+[node name="BorderNegZ" type="CollisionShape3D" parent="WorldBorder"]
+shape = SubResource("WorldBoundaryShape3D_mslp3")
+
+[node name="VisualNegZ" type="MeshInstance3D" parent="WorldBorder/BorderNegZ"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 500, -1000)
+mesh = SubResource("BoxMesh_osol5")

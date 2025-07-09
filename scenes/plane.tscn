@@ -67,7 +67,7 @@ texture = ExtResource("4_gvt5p")
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 10, 20)
 current = true
 near = 0.1
-far = 1000.0
+far = 1500.0
 
 [node name="FloorRay" type="RayCast3D" parent="."]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -3)
