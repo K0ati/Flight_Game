@@ -63,9 +63,11 @@ position = Vector2(458, 674)
 scale = Vector2(0.5, 0.5)
 texture = ExtResource("4_gvt5p")
 
-[node name="Camera3D" type="Camera3D" parent="."]
+[node name="PlaneCamera" type="Camera3D" parent="."]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 10, 20)
 current = true
+near = 0.1
+far = 1000.0
 
 [node name="FloorRay" type="RayCast3D" parent="."]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -3)

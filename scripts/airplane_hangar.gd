@@ -46,7 +46,7 @@ func update_map_display():
 func _on_play_button_pressed() -> void:
 	Global.selected_plane = selected_plane
 	Global.selected_map = selected_map
-	get_tree().change_scene_to_file("res://scenes/world.tscn")
+	Global.load_scene("res://scenes/world.tscn")
 
 func _on_right_arrow_pressed() -> void:
 	plane_index = (plane_index + 1) % plane_options.size()

@@ -15,7 +15,7 @@ var pitch_input = 0
 
 @onready var floor_ray = $FloorRay
 @onready var front_ray = $FrontRay
-@onready var camera = $Camera3D
+@onready var camera = $PlaneCamera
 @onready var plane_scene: CharacterBody3D = null 
 @export var lerp_speed = 3.0
 @export var offset = Vector3.ZERO
