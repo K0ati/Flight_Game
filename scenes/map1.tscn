@@ -1,5 +1,6 @@
-[gd_scene load_steps=42 format=3 uid="uid://uah7viu8atr"]
+[gd_scene load_steps=43 format=3 uid="uid://uah7viu8atr"]
 
+[ext_resource type="PackedScene" uid="uid://c5ncppguuio2c" path="res://scenes/runway.tscn" id="1_txtfr"]
 [ext_resource type="Texture2D" uid="uid://ddprscrpsofah" path="res://addons/demo/assets/textures/ground037_alb_ht.png" id="2_uyy6q"]
 [ext_resource type="Texture2D" uid="uid://c1ots7w6i0i1q" path="res://addons/demo/assets/textures/ground037_nrm_rgh.png" id="3_p7jwj"]
 [ext_resource type="Texture2D" uid="uid://c88j3oj0lf6om" path="res://addons/demo/assets/textures/rock023_alb_ht.png" id="4_2m3eu"]
@@ -111,7 +112,7 @@ normal_texture = ExtResource("3_p7jwj")
 mesh_list = Array[Terrain3DMeshAsset]([SubResource("Terrain3DMeshAsset_72ila")])
 texture_list = Array[Terrain3DTextureAsset]([SubResource("Terrain3DTextureAsset_wpo3d"), SubResource("Terrain3DTextureAsset_uyy6q")])
 
-[sub_resource type="Resource" id="Resource_tovi2"]
+[sub_resource type="Resource" id="Resource_txtfr"]
 script = ExtResource("8_rimy1")
 amount = 500
 enabled = true
@@ -120,7 +121,7 @@ custom_seed = 0
 restrict_height = true
 reference_frame = 1
 
-[sub_resource type="Resource" id="Resource_sslir"]
+[sub_resource type="Resource" id="Resource_x1kdh"]
 script = ExtResource("9_25n8o")
 position = Vector3(0.15, 0.15, 0.15)
 rotation = Vector3(20, 360, 20)
@@ -131,7 +132,7 @@ custom_seed = 0
 restrict_height = false
 reference_frame = 2
 
-[sub_resource type="Resource" id="Resource_f0y4q"]
+[sub_resource type="Resource" id="Resource_rimy1"]
 script = ExtResource("10_d7n0x")
 iterations = 3
 offset_step = 0.2
@@ -143,7 +144,7 @@ custom_seed = 0
 restrict_height = true
 reference_frame = 0
 
-[sub_resource type="Resource" id="Resource_574ci"]
+[sub_resource type="Resource" id="Resource_25n8o"]
 script = ExtResource("11_ol6j0")
 terrain_node = NodePath("../Terrain3D")
 align_with_collision_normal = false
@@ -158,15 +159,15 @@ custom_seed = 0
 restrict_height = false
 reference_frame = 0
 
-[sub_resource type="Resource" id="Resource_qwlrb"]
+[sub_resource type="Resource" id="Resource_ol6j0"]
 script = ExtResource("6_txtfr")
-stack = Array[ExtResource("7_x1kdh")]([SubResource("Resource_tovi2"), SubResource("Resource_sslir"), SubResource("Resource_f0y4q"), SubResource("Resource_574ci")])
+stack = Array[ExtResource("7_x1kdh")]([SubResource("Resource_txtfr"), SubResource("Resource_x1kdh"), SubResource("Resource_rimy1"), SubResource("Resource_25n8o")])
 
 [sub_resource type="Resource" id="Resource_g8bsm"]
 script = ExtResource("14_qtxlm")
 radius = 877.933
 
-[sub_resource type="Resource" id="Resource_bwvye"]
+[sub_resource type="Resource" id="Resource_1bs4p"]
 script = ExtResource("8_rimy1")
 amount = 200
 enabled = true
@@ -175,7 +176,7 @@ custom_seed = 1
 restrict_height = true
 reference_frame = 1
 
-[sub_resource type="Resource" id="Resource_txtfr"]
+[sub_resource type="Resource" id="Resource_pf8s5"]
 script = ExtResource("9_25n8o")
 position = Vector3(0.15, 0.15, 0.15)
 rotation = Vector3(20, 360, 20)
@@ -186,7 +187,7 @@ custom_seed = 0
 restrict_height = false
 reference_frame = 2
 
-[sub_resource type="Resource" id="Resource_x1kdh"]
+[sub_resource type="Resource" id="Resource_qtxlm"]
 script = ExtResource("10_d7n0x")
 iterations = 3
 offset_step = 0.2
@@ -198,7 +199,7 @@ custom_seed = 0
 restrict_height = true
 reference_frame = 0
 
-[sub_resource type="Resource" id="Resource_rimy1"]
+[sub_resource type="Resource" id="Resource_tovi2"]
 script = ExtResource("11_ol6j0")
 terrain_node = NodePath("../Terrain3D")
 align_with_collision_normal = false
@@ -213,15 +214,15 @@ custom_seed = 0
 restrict_height = false
 reference_frame = 0
 
-[sub_resource type="Resource" id="Resource_25n8o"]
+[sub_resource type="Resource" id="Resource_sslir"]
 script = ExtResource("6_txtfr")
-stack = Array[ExtResource("7_x1kdh")]([SubResource("Resource_bwvye"), SubResource("Resource_txtfr"), SubResource("Resource_x1kdh"), SubResource("Resource_rimy1")])
+stack = Array[ExtResource("7_x1kdh")]([SubResource("Resource_1bs4p"), SubResource("Resource_pf8s5"), SubResource("Resource_qtxlm"), SubResource("Resource_tovi2")])
 
 [sub_resource type="Resource" id="Resource_d7n0x"]
 script = ExtResource("14_qtxlm")
 radius = 877.933
 
-[sub_resource type="Resource" id="Resource_ol6j0"]
+[sub_resource type="Resource" id="Resource_f0y4q"]
 script = ExtResource("8_rimy1")
 amount = 200
 enabled = true
@@ -230,7 +231,7 @@ custom_seed = 2
 restrict_height = true
 reference_frame = 1
 
-[sub_resource type="Resource" id="Resource_1bs4p"]
+[sub_resource type="Resource" id="Resource_574ci"]
 script = ExtResource("9_25n8o")
 position = Vector3(0.15, 0.15, 0.15)
 rotation = Vector3(20, 360, 20)
@@ -241,7 +242,7 @@ custom_seed = 0
 restrict_height = false
 reference_frame = 2
 
-[sub_resource type="Resource" id="Resource_pf8s5"]
+[sub_resource type="Resource" id="Resource_qwlrb"]
 script = ExtResource("10_d7n0x")
 iterations = 3
 offset_step = 0.2
@@ -253,7 +254,7 @@ custom_seed = 0
 restrict_height = true
 reference_frame = 0
 
-[sub_resource type="Resource" id="Resource_qtxlm"]
+[sub_resource type="Resource" id="Resource_nok5a"]
 script = ExtResource("11_ol6j0")
 terrain_node = NodePath("../Terrain3D")
 align_with_collision_normal = false
@@ -268,9 +269,9 @@ custom_seed = 0
 restrict_height = false
 reference_frame = 0
 
-[sub_resource type="Resource" id="Resource_nok5a"]
+[sub_resource type="Resource" id="Resource_uoi5k"]
 script = ExtResource("6_txtfr")
-stack = Array[ExtResource("7_x1kdh")]([SubResource("Resource_ol6j0"), SubResource("Resource_1bs4p"), SubResource("Resource_pf8s5"), SubResource("Resource_qtxlm")])
+stack = Array[ExtResource("7_x1kdh")]([SubResource("Resource_f0y4q"), SubResource("Resource_574ci"), SubResource("Resource_qwlrb"), SubResource("Resource_nok5a")])
 
 [sub_resource type="Resource" id="Resource_0j1pt"]
 script = ExtResource("14_qtxlm")
@@ -278,8 +279,11 @@ radius = 877.933
 
 [node name="Node3D" type="Node3D"]
 
+[node name="Sketchfab_Scene" parent="." instance=ExtResource("1_txtfr")]
+transform = Transform3D(-8.20459e-09, 0, 0.187699, 0, 0.187699, 0, -0.187699, 0, -8.20459e-09, 520.494, 0.0244904, -234.231)
+
 [node name="Terrain3D" type="Terrain3D" parent="."]
-data_directory = "res://addons/terrain_data"
+data_directory = "res://addons/map1_data"
 material = SubResource("Terrain3DMaterial_p7jwj")
 assets = SubResource("Terrain3DAssets_qkvve")
 collision_layer = 2
@@ -288,7 +292,7 @@ metadata/_edit_lock_ = true
 
 [node name="ProtonScatter" type="Node3D" parent="."]
 script = ExtResource("5_bwvye")
-modifier_stack = SubResource("Resource_qwlrb")
+modifier_stack = SubResource("Resource_ol6j0")
 Performance/use_chunks = true
 Performance/chunk_dimensions = Vector3(15, 15, 15)
 metadata/_custom_type_script = "uid://cuivhe1ch7022"
@@ -305,7 +309,7 @@ shape = SubResource("Resource_g8bsm")
 
 [node name="ProtonScatter2" type="Node3D" parent="."]
 script = ExtResource("5_bwvye")
-modifier_stack = SubResource("Resource_25n8o")
+modifier_stack = SubResource("Resource_sslir")
 Performance/use_chunks = true
 Performance/chunk_dimensions = Vector3(15, 15, 15)
 metadata/_custom_type_script = "uid://cuivhe1ch7022"
@@ -323,7 +327,7 @@ shape = SubResource("Resource_d7n0x")
 
 [node name="ProtonScatter3" type="Node3D" parent="."]
 script = ExtResource("5_bwvye")
-modifier_stack = SubResource("Resource_nok5a")
+modifier_stack = SubResource("Resource_uoi5k")
 Performance/use_chunks = true
 Performance/chunk_dimensions = Vector3(15, 15, 15)
 metadata/_custom_type_script = "uid://cuivhe1ch7022"

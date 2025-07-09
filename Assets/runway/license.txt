@@ -1,0 +1,11 @@
+Model Information:
+* title:	Runway
+* source:	https://sketchfab.com/3d-models/runway-400256a376314ed3814e7059955d6de3
+* author:	feraustree (https://sketchfab.com/feraustree)
+
+Model License:
+* license type:	CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+* requirements:	Author must be credited. Commercial use is allowed.
+
+If you use this 3D model in your project be sure to copy paste this credit wherever you share it:
+This work is based on "Runway" (https://sketchfab.com/3d-models/runway-400256a376314ed3814e7059955d6de3) by feraustree (https://sketchfab.com/feraustree) licensed under CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)

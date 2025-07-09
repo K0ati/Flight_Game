@@ -23,7 +23,7 @@
 [ext_resource type="Texture2D" uid="uid://cqhlw48b6ej0l" path="res://Assets/plane_models/Aircraft Hangar/aircraft_hangar_13.png" id="13_lh55x"]
 [ext_resource type="Texture2D" uid="uid://0u0dcgalrtxa" path="res://Assets/plane_models/Aircraft Hangar/aircraft_hangar_14.png" id="14_smfqr"]
 [ext_resource type="Texture2D" uid="uid://ddkggm28saa71" path="res://Assets/details/free-arrow-next-icon-2825-thumb.png" id="19_rj8ej"]
-[ext_resource type="Script" uid="uid://bw32q3kprive0" path="res://scripts/map_class.gd" id="25_e6e3s"]
+[ext_resource type="Script" uid="uid://bw32q3kprive0" path="res://scripts/map_resources/map_class.gd" id="25_e6e3s"]
 [ext_resource type="Texture2D" uid="uid://dpocflad1oqgg" path="res://Assets/Images/plane_icon.png" id="25_yntvg"]
 [ext_resource type="Texture2D" uid="uid://mk1yjglhvoyw" path="res://Assets/Images/back-angle-arrow-in-square-interface-button-svgrepo-com.png" id="27_0jpbf"]
 [ext_resource type="Script" uid="uid://6e1tawp5wc24" path="res://scripts/info_display.gd" id="27_v0k7b"]

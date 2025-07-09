@@ -21,8 +21,9 @@ var pitch_input = 0
 @export var offset = Vector3.ZERO
 
 func _ready():
-	plane_scene = Global.selected_plane.mesh.instantiate()
 	global_position = Global.selected_map.starting_coords
+	plane_scene = Global.selected_plane.mesh.instantiate()
+	plane_scene.rotation.y = deg_to_rad(Global.selected_map.starting_rotation)
 	add_child(plane_scene)
 
 func get_input(delta):
