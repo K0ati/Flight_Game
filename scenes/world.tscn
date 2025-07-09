@@ -36,7 +36,7 @@ offset = Vector3(0, 10, 20)
 [node name="Environment" type="Node3D" parent="."]
 
 [node name="DirectionalLight3D" type="DirectionalLight3D" parent="Environment"]
-transform = Transform3D(-0.866025, -0.433013, 0.25, 0.449749, -0.456159, 0.767884, -0.218464, 0.777444, 0.589792, 0, 62.4437, 59.6125)
+transform = Transform3D(-0.779456, -0.620234, 0.0880793, 0.449749, -0.456159, 0.767884, -0.436089, 0.638145, 0.634505, 138.32, 855.303, 1229.99)
 light_energy = 2.0
 shadow_enabled = true
 

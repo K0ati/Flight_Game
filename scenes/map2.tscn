@@ -1,7 +1,7 @@
 [gd_scene load_steps=11 format=3 uid="uid://vcx1my26ffmy"]
 
-[ext_resource type="Texture2D" uid="uid://cvqva71oqmmhk" path="res://Assets/details/Ground080_1K-PNG/Ground080_1K-PNG_Color.png" id="1_57nv7"]
-[ext_resource type="Texture2D" uid="uid://bjni8yjgj3dbm" path="res://Assets/details/Ground080_1K-PNG/Ground080_1K-PNG_NormalDX.png" id="2_pq7rs"]
+[ext_resource type="Texture2D" uid="uid://b36ksa54m03gq" path="res://Assets/details/Ground080_1K-PNG/Ground080_1K-PNG_Color.png" id="1_57nv7"]
+[ext_resource type="Texture2D" uid="uid://d4jajix24vtwu" path="res://Assets/details/Ground080_1K-PNG/Ground080_1K-PNG_NormalDX.png" id="2_pq7rs"]
 
 [sub_resource type="Gradient" id="Gradient_4wl6s"]
 offsets = PackedFloat32Array(0.2, 1)
@@ -41,8 +41,17 @@ _shader_parameters = {
 &"noise1_scale": 0.04,
 &"noise2_scale": 0.076,
 &"noise_texture": SubResource("NoiseTexture2D_3fgsv"),
-&"projection_threshold": 0.8
+&"projection_threshold": 0.8,
+&"world_noise_fragment_normals": false,
+&"world_noise_height": 20.0,
+&"world_noise_lod_distance": 7500.0,
+&"world_noise_max_octaves": 4,
+&"world_noise_min_octaves": 2,
+&"world_noise_offset": Vector3(0, -1, 0),
+&"world_noise_region_blend": 0.33,
+&"world_noise_scale": 10.0
 }
+world_background = 2
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_fvyns"]
 transparency = 4
@@ -67,9 +76,7 @@ name = "Ground080_1K-PNG_Color"
 albedo_color = Color(0.918267, 0.880991, 0.831549, 1)
 albedo_texture = ExtResource("1_57nv7")
 normal_texture = ExtResource("2_pq7rs")
-roughness = 0.348
-uv_scale = 0.001
-detiling_rotation = 0.096
+normal_depth = 1.0
 
 [sub_resource type="Terrain3DAssets" id="Terrain3DAssets_sgjlr"]
 mesh_list = Array[Terrain3DMeshAsset]([SubResource("Terrain3DMeshAsset_qxvhl")])
@@ -78,7 +85,7 @@ texture_list = Array[Terrain3DTextureAsset]([SubResource("Terrain3DTextureAsset_
 [node name="Node3D" type="Node3D"]
 
 [node name="Terrain3D" type="Terrain3D" parent="."]
-data_directory = "res://addons/terrain_data"
+data_directory = "res://addons/map2_data"
 material = SubResource("Terrain3DMaterial_kasmr")
 assets = SubResource("Terrain3DAssets_sgjlr")
 top_level = true
