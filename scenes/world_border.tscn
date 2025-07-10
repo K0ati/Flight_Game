@@ -1,7 +1,10 @@
-[gd_scene load_steps=16 format=3 uid="uid://dtwvl2he5hug2"]
+[gd_scene load_steps=19 format=3 uid="uid://dtwvl2he5hug2"]
 
-[ext_resource type="Script" uid="uid://b86xp57y5maeu" path="res://scenes/world_border.gd" id="1_gs6km"]
-[ext_resource type="Script" uid="uid://bysyepbu0ouxh" path="res://scenes/visual_neg_x.gd" id="2_sxw8n"]
+[ext_resource type="Script" uid="uid://b86xp57y5maeu" path="res://scripts/world_border.gd" id="1_gs6km"]
+[ext_resource type="Script" uid="uid://bysyepbu0ouxh" path="res://scripts/visual_neg_x.gd" id="2_sxw8n"]
+[ext_resource type="Script" uid="uid://vds3p33p5brh" path="res://scripts/visual_pos_x.gd" id="3_r0wru"]
+[ext_resource type="Script" uid="uid://5c8ysvd10ujx" path="res://scripts/visual_pos_z.gd" id="4_aw5b8"]
+[ext_resource type="Script" uid="uid://blu1jccip7f0n" path="res://scripts/visual_neg_z.gd" id="5_osol5"]
 
 [sub_resource type="WorldBoundaryShape3D" id="WorldBoundaryShape3D_sxw8n"]
 
@@ -71,6 +74,7 @@ shape = SubResource("WorldBoundaryShape3D_aw5b8")
 [node name="VisualPosX" type="MeshInstance3D" parent="WorldBorder/BorderPosX"]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1000, 500, 0)
 mesh = SubResource("BoxMesh_aw5b8")
+script = ExtResource("3_r0wru")
 
 [node name="BorderPosZ" type="CollisionShape3D" parent="WorldBorder"]
 shape = SubResource("WorldBoundaryShape3D_osol5")
@@ -78,6 +82,7 @@ shape = SubResource("WorldBoundaryShape3D_osol5")
 [node name="VisualPosZ" type="MeshInstance3D" parent="WorldBorder/BorderPosZ"]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 500, 1000)
 mesh = SubResource("BoxMesh_r0wru")
+script = ExtResource("4_aw5b8")
 
 [node name="BorderNegZ" type="CollisionShape3D" parent="WorldBorder"]
 shape = SubResource("WorldBoundaryShape3D_mslp3")
@@ -85,3 +90,4 @@ shape = SubResource("WorldBoundaryShape3D_mslp3")
 [node name="VisualNegZ" type="MeshInstance3D" parent="WorldBorder/BorderNegZ"]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 500, -1000)
 mesh = SubResource("BoxMesh_osol5")
+script = ExtResource("5_osol5")
