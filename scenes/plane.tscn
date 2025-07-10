@@ -5,7 +5,7 @@
 [node name="Plane" type="Node3D"]
 script = ExtResource("1_206p1")
 
-[node name="Camera3D" type="Camera3D" parent="."]
+[node name="PlaneCamera" type="Camera3D" parent="."]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 10, 20)
 current = true
 

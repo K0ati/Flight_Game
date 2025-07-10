@@ -1,4 +1,4 @@
-[gd_scene load_steps=43 format=3 uid="uid://uah7viu8atr"]
+[gd_scene load_steps=44 format=3 uid="uid://uah7viu8atr"]
 
 [ext_resource type="PackedScene" uid="uid://c5ncppguuio2c" path="res://Assets/details/runway/runway.tscn" id="1_oht23"]
 [ext_resource type="Texture2D" uid="uid://c88j3oj0lf6om" path="res://addons/demo/assets/textures/rock023_alb_ht.png" id="2_2n2df"]
@@ -15,6 +15,7 @@
 [ext_resource type="Script" uid="uid://b18s0mhc3c8qb" path="res://addons/proton_scatter/src/scatter_item.gd" id="13_cw162"]
 [ext_resource type="Script" uid="uid://duyfeuhm8tgn8" path="res://addons/proton_scatter/src/scatter_shape.gd" id="14_squhd"]
 [ext_resource type="Script" uid="uid://cq0mtvq0pc3a3" path="res://addons/proton_scatter/src/shapes/sphere_shape.gd" id="15_kjbq5"]
+[ext_resource type="PackedScene" uid="uid://dtwvl2he5hug2" path="res://scenes/world_border.tscn" id="16_2n2df"]
 
 [sub_resource type="Gradient" id="Gradient_x0ugi"]
 offsets = PackedFloat32Array(0.2, 1)
@@ -355,3 +356,9 @@ transform = Transform3D(1, 0, -2.98023e-08, 0, 1, 0, 2.98023e-08, 0, 1, 0, 0, 0)
 visible = false
 script = ExtResource("14_squhd")
 shape = SubResource("Resource_0j1pt")
+
+[node name="WorldBorderNode" parent="." instance=ExtResource("16_2n2df")]
+PosXBorder = 750.0
+NegXBorder = 750.0
+PosZBorder = 750.0
+NegZBorder = 750.0
