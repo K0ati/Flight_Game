@@ -283,7 +283,7 @@ radius = 877.933
 transform = Transform3D(-4.37114e-08, 0, 1, 0, 1, 0, -1, 0, -4.37114e-08, 519.977, 0.0244904, -234.635)
 
 [node name="LandingRunway" parent="." instance=ExtResource("1_oht23")]
-transform = Transform3D(-0.707105, 0, -0.707108, 0, 1, 0, 0.707108, 0, -0.707105, -430.979, 24.3295, -350.527)
+transform = Transform3D(-0.707105, 0, -0.707108, 0, 1, 0, 0.707108, 0, -0.707105, 529.163, -0.0142593, -116.879)
 runway_type = 1
 
 [node name="Terrain3D" type="Terrain3D" parent="."]
@@ -303,12 +303,14 @@ Performance/chunk_dimensions = Vector3(15, 15, 15)
 metadata/_custom_type_script = "uid://cuivhe1ch7022"
 
 [node name="ScatterItem" type="Node3D" parent="ProtonScatter"]
+visible = false
 script = ExtResource("13_cw162")
 source_scale_multiplier = 4.0
 path = "uid://caqxfqurbp3ku"
 
 [node name="ScatterShape" type="Node3D" parent="ProtonScatter"]
 transform = Transform3D(1, 0, -2.98023e-08, 0, 1, 0, 2.98023e-08, 0, 1, 0, 0, 0)
+visible = false
 script = ExtResource("14_squhd")
 shape = SubResource("Resource_g8bsm")
 
@@ -321,6 +323,7 @@ Performance/chunk_dimensions = Vector3(15, 15, 15)
 metadata/_custom_type_script = "uid://cuivhe1ch7022"
 
 [node name="ScatterItem" type="Node3D" parent="ProtonScatter2"]
+visible = false
 script = ExtResource("13_cw162")
 source_scale_multiplier = 4.0
 visibility_range_end = 256.0
@@ -328,6 +331,7 @@ path = "uid://b8abs8me7ckgo"
 
 [node name="ScatterShape" type="Node3D" parent="ProtonScatter2"]
 transform = Transform3D(1, 0, -2.98023e-08, 0, 1, 0, 2.98023e-08, 0, 1, 0, 0, 0)
+visible = false
 script = ExtResource("14_squhd")
 shape = SubResource("Resource_d7n0x")
 
@@ -340,6 +344,7 @@ Performance/chunk_dimensions = Vector3(15, 15, 15)
 metadata/_custom_type_script = "uid://cuivhe1ch7022"
 
 [node name="ScatterItem" type="Node3D" parent="ProtonScatter3"]
+visible = false
 script = ExtResource("13_cw162")
 source_scale_multiplier = 4.0
 visibility_range_end = 256.0
@@ -347,5 +352,6 @@ path = "uid://8ay5rlrutcmx"
 
 [node name="ScatterShape" type="Node3D" parent="ProtonScatter3"]
 transform = Transform3D(1, 0, -2.98023e-08, 0, 1, 0, 2.98023e-08, 0, 1, 0, 0, 0)
+visible = false
 script = ExtResource("14_squhd")
 shape = SubResource("Resource_0j1pt")

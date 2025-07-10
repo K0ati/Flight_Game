@@ -6,7 +6,7 @@ func _on_area_3d_body_entered(body: Node3D) -> void:
 	if runway_type == 0: # Either taking off or landing
 		Global.plane_state = 0
 	if runway_type == 1:
-		Global.plane_state = 2
+		Global.plane_state = 2 # Landing
 
 func _on_area_3d_body_exited(body: Node3D) -> void:
 	Global.plane_state = 1 # In air

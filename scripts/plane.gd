@@ -12,18 +12,19 @@ var target_speed = 0
 var grounded = false
 var turn_input = 0
 var pitch_input = 0
+var flight_over = false
+var lerp_speed = 3.0
 
 @onready var floor_ray = $FloorRay
 @onready var front_ray = $FrontRay
 @onready var camera = $Camera3D
 @onready var plane_scene: CharacterBody3D = null 
-@export var lerp_speed = 3.0
-@export var offset = Vector3.ZERO
-@onready var win = $Win
 
+@export var offset = Vector3.ZERO
+
+signal win
 
 func _ready():
-	win.hide()
 	global_position = Global.selected_map.starting_coords
 	plane_scene = Global.selected_plane.mesh.instantiate()
 	plane_scene.rotation.y = deg_to_rad(Global.selected_map.starting_rotation)
@@ -76,6 +77,7 @@ func _physics_process(delta):
 	camera.look_at(plane_scene.global_transform.origin)
 	
 	# Conditions
-	if Global.plane_state == 2 and forward_speed < 0.2:
-		print("Landing", forward_speed)
-		win.show()
+	if Global.plane_state == 2 and forward_speed < 0.2 and not flight_over:
+		win.emit()
+		flight_over = true
+		
