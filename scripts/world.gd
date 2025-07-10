@@ -24,6 +24,8 @@ func _process(delta):
 	altimeter.update_altitude(plane_body.position.y)
 	compass.update_direction(plane_body.rotation.y)
 	airspeed.update_speed(plane.forward_speed, plane.min_flight_speed, plane.max_flight_speed)
+	if Global.plane_state == 2:
+		win_screen.show()
 
 func _on_reset_button_pressed() -> void:
 	Global.load_scene("res://scenes/airplane_hangar.tscn")

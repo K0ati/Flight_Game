@@ -1,11 +1,15 @@
-[gd_scene load_steps=12 format=3 uid="uid://7tbicgx57fhd"]
+[gd_scene load_steps=18 format=3 uid="uid://7tbicgx57fhd"]
 
 [ext_resource type="Script" uid="uid://dss06axru46nm" path="res://scripts/world.gd" id="1_4mrxx"]
 [ext_resource type="Texture2D" uid="uid://b14mltgipglul" path="res://Assets/Images/styled_sky.hdr" id="2_7r4gi"]
 [ext_resource type="PackedScene" uid="uid://j2s3jh5d6uca" path="res://scenes/plane.tscn" id="3_7r4gi"]
 [ext_resource type="Texture2D" uid="uid://dhefugj7qtqun" path="res://Assets/Images/exit_icon.png" id="4_71j4m"]
 [ext_resource type="PackedScene" uid="uid://dc8lsyclf7ca5" path="res://scenes/instrument_scenes/attitude_indicator.tscn" id="5_4mrxx"]
+[ext_resource type="Texture2D" uid="uid://bee7c477mddkl" path="res://Assets/Images/airforce_symbol_transparent.png" id="5_7r4gi"]
+[ext_resource type="Script" uid="uid://bu7kpg4immnu8" path="res://scenes/coin_counter.gd" id="5_q5onr"]
 [ext_resource type="PackedScene" uid="uid://doqkkyjmpnhxn" path="res://scenes/instrument_scenes/altimeter.tscn" id="6_7r4gi"]
+[ext_resource type="FontFile" uid="uid://c2nv1yyjus0i7" path="res://Assets/fonts/dpcomic.ttf" id="6_e3hyu"]
+[ext_resource type="FontFile" uid="uid://bb4bvo8ad3dkp" path="res://Assets/fonts/MotionControl-Bold.otf" id="7_q5onr"]
 [ext_resource type="PackedScene" uid="uid://c54jjkjwh2hsc" path="res://scenes/instrument_scenes/compass.tscn" id="7_w7kh3"]
 [ext_resource type="PackedScene" uid="uid://d38f66notlgoq" path="res://scenes/instrument_scenes/airspeed.tscn" id="8_e3hyu"]
 
@@ -37,6 +41,14 @@ fog_depth_begin = 1000.0
 fog_depth_end = 1000.0
 volumetric_fog_density = 0.1
 volumetric_fog_sky_affect = 0.0
+
+[sub_resource type="LabelSettings" id="LabelSettings_jhx03"]
+font = ExtResource("6_e3hyu")
+font_size = 50
+
+[sub_resource type="LabelSettings" id="LabelSettings_o8fc1"]
+font = ExtResource("7_q5onr")
+font_size = 20
 
 [node name="World" type="Node3D" node_paths=PackedStringArray("plane")]
 script = ExtResource("1_4mrxx")
@@ -138,6 +150,53 @@ scale = Vector2(0.957166, 0.957166)
 tooltip_text = "Back to Hangar"
 icon = ExtResource("4_71j4m")
 flat = true
+
+[node name="CoinCounter" type="Control" parent="HUD"]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+script = ExtResource("5_q5onr")
+
+[node name="BackgroundCounter" type="ColorRect" parent="HUD/CoinCounter"]
+layout_mode = 0
+offset_left = 95.0
+offset_top = 44.0
+offset_right = 232.0
+offset_bottom = 85.0
+color = Color(0.117647, 0.188235, 0.376471, 0.615686)
+
+[node name="ColorRect" type="ColorRect" parent="HUD/CoinCounter"]
+layout_mode = 0
+offset_left = 77.0
+offset_top = 37.0
+offset_right = 91.0
+offset_bottom = 47.0
+
+[node name="AirforceSymbolTransparent" type="Sprite2D" parent="HUD/CoinCounter"]
+position = Vector2(85.25, 66)
+scale = Vector2(0.048125, 0.0487711)
+texture = ExtResource("5_7r4gi")
+
+[node name="CoinLabel" type="Label" parent="HUD/CoinCounter"]
+layout_mode = 0
+offset_left = 145.0
+offset_top = 37.0
+offset_right = 216.0
+offset_bottom = 96.0
+text = "0"
+label_settings = SubResource("LabelSettings_jhx03")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Label" type="Label" parent="HUD/CoinCounter"]
+layout_mode = 0
+offset_left = 106.0
+offset_top = 24.0
+offset_right = 229.0
+offset_bottom = 48.0
+text = "Coins Collected:"
+label_settings = SubResource("LabelSettings_o8fc1")
 
 [node name="InstrumentPanel" type="Control" parent="."]
 layout_mode = 3

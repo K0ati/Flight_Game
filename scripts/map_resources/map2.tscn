@@ -1,7 +1,8 @@
-[gd_scene load_steps=11 format=3 uid="uid://vcx1my26ffmy"]
+[gd_scene load_steps=12 format=3 uid="uid://vcx1my26ffmy"]
 
 [ext_resource type="Texture2D" uid="uid://b36ksa54m03gq" path="res://Assets/details/Ground080_1K-PNG/Ground080_1K-PNG_Color.png" id="1_57nv7"]
 [ext_resource type="Texture2D" uid="uid://d4jajix24vtwu" path="res://Assets/details/Ground080_1K-PNG/Ground080_1K-PNG_NormalDX.png" id="2_pq7rs"]
+[ext_resource type="PackedScene" uid="uid://dnc36f043b8h0" path="res://scenes/coin.tscn" id="3_pq7rs"]
 
 [sub_resource type="Gradient" id="Gradient_4wl6s"]
 offsets = PackedFloat32Array(0.2, 1)
@@ -90,3 +91,6 @@ material = SubResource("Terrain3DMaterial_kasmr")
 assets = SubResource("Terrain3DAssets_sgjlr")
 top_level = true
 metadata/_edit_lock_ = true
+
+[node name="Coin" parent="." instance=ExtResource("3_pq7rs")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -9, 101, -107)
