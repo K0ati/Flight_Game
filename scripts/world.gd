@@ -26,7 +26,7 @@ func _process(delta):
 	airspeed.update_speed(plane.forward_speed, plane.min_flight_speed, plane.max_flight_speed)
 
 func _on_reset_button_pressed() -> void:
-	get_tree().change_scene_to_file("res://scenes/airplane_hangar.tscn")
+	Global.load_scene("res://scenes/airplane_hangar.tscn")
 
 func _on_plane_win() -> void:
 	win_screen.show()

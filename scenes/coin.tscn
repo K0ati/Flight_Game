@@ -1,4 +1,4 @@
-[gd_scene load_steps=14 format=4 uid="uid://dnc36f043b8h0"]
+[gd_scene load_steps=20 format=4 uid="uid://dnc36f043b8h0"]
 
 [ext_resource type="Script" uid="uid://c4tylrukcm0ke" path="res://scripts/coin.gd" id="1_0t63x"]
 
@@ -133,13 +133,37 @@ tracks/5/keys = {
 "update": 0,
 "values": [Vector3(1.85326, 0.0561594, 1.85326)]
 }
+tracks/6/type = "value"
+tracks/6/imported = false
+tracks/6/enabled = true
+tracks/6/path = NodePath(".:position")
+tracks/6/interp = 1
+tracks/6/loop_wrap = true
+tracks/6/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector3(0, 0, 0)]
+}
+tracks/7/type = "value"
+tracks/7/imported = false
+tracks/7/enabled = true
+tracks/7/path = NodePath(".:scale")
+tracks/7/interp = 1
+tracks/7/loop_wrap = true
+tracks/7/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector3(1, 1, 1)]
+}
 
 [sub_resource type="Animation" id="Animation_0t63x"]
 resource_name = "bounce"
 length = 0.5
 tracks/0/type = "value"
 tracks/0/imported = false
-tracks/0/enabled = true
+tracks/0/enabled = false
 tracks/0/path = NodePath("Circle:position")
 tracks/0/interp = 1
 tracks/0/loop_wrap = true
@@ -151,7 +175,7 @@ tracks/0/keys = {
 }
 tracks/1/type = "value"
 tracks/1/imported = false
-tracks/1/enabled = true
+tracks/1/enabled = false
 tracks/1/path = NodePath("MeshInstance3D:position")
 tracks/1/interp = 1
 tracks/1/loop_wrap = true
@@ -163,7 +187,7 @@ tracks/1/keys = {
 }
 tracks/2/type = "value"
 tracks/2/imported = false
-tracks/2/enabled = true
+tracks/2/enabled = false
 tracks/2/path = NodePath("MeshInstance3D2:position")
 tracks/2/interp = 1
 tracks/2/loop_wrap = true
@@ -175,7 +199,7 @@ tracks/2/keys = {
 }
 tracks/3/type = "value"
 tracks/3/imported = false
-tracks/3/enabled = true
+tracks/3/enabled = false
 tracks/3/path = NodePath("Circle:scale")
 tracks/3/interp = 1
 tracks/3/loop_wrap = true
@@ -187,7 +211,7 @@ tracks/3/keys = {
 }
 tracks/4/type = "value"
 tracks/4/imported = false
-tracks/4/enabled = true
+tracks/4/enabled = false
 tracks/4/path = NodePath("MeshInstance3D:scale")
 tracks/4/interp = 1
 tracks/4/loop_wrap = true
@@ -199,7 +223,7 @@ tracks/4/keys = {
 }
 tracks/5/type = "value"
 tracks/5/imported = false
-tracks/5/enabled = true
+tracks/5/enabled = false
 tracks/5/path = NodePath("MeshInstance3D2:scale")
 tracks/5/interp = 1
 tracks/5/loop_wrap = true
@@ -209,12 +233,56 @@ tracks/5/keys = {
 "update": 0,
 "values": [Vector3(1.85326, 0.0561594, 1.85326), Vector3(0, 0, 0)]
 }
+tracks/6/type = "value"
+tracks/6/imported = false
+tracks/6/enabled = true
+tracks/6/path = NodePath(".:position")
+tracks/6/interp = 1
+tracks/6/loop_wrap = true
+tracks/6/keys = {
+"times": PackedFloat32Array(0, 0.2, 0.5),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [Vector3(0, 0, 0), Vector3(0, 2, 0), Vector3(0, 0, -0.025)]
+}
+tracks/7/type = "value"
+tracks/7/imported = false
+tracks/7/enabled = true
+tracks/7/path = NodePath(".:scale")
+tracks/7/interp = 1
+tracks/7/loop_wrap = true
+tracks/7/keys = {
+"times": PackedFloat32Array(0.2, 0.5),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector3(0.7, 0.7, 0.7), Vector3(0, 0, 0)]
+}
 
 [sub_resource type="AnimationLibrary" id="AnimationLibrary_v7riw"]
 _data = {
 &"RESET": SubResource("Animation_v7riw"),
 &"bounce": SubResource("Animation_0t63x")
 }
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_rwqht"]
+albedo_color = Color(0, 0, 0.54902, 1)
+
+[sub_resource type="BoxMesh" id="BoxMesh_i64fm"]
+material = SubResource("StandardMaterial3D_rwqht")
+size = Vector3(1, 0.5, 0.1)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_11l1o"]
+albedo_color = Color(0.933333, 0, 0, 1)
+
+[sub_resource type="BoxMesh" id="BoxMesh_d14el"]
+material = SubResource("StandardMaterial3D_11l1o")
+size = Vector3(0.9, 0.1, 0.135)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_i64fm"]
+
+[sub_resource type="BoxMesh" id="BoxMesh_1ikuy"]
+material = SubResource("StandardMaterial3D_i64fm")
+size = Vector3(1, 0.35, 0.125)
 
 [node name="Coin" type="Area3D"]
 collision_layer = 4
@@ -231,7 +299,8 @@ transform = Transform3D(-0.77, -1.05697e-07, 5.08218e-15, 0, -3.0598e-08, -0.77,
 mesh = SubResource("CylinderMesh_11l1o")
 
 [node name="MeshInstance3D2" type="MeshInstance3D" parent="."]
-transform = Transform3D(-1.85326, -8.47983e-09, 1.2232e-14, 0, -2.4548e-09, -1.85326, 2.79834e-07, -0.0561594, 8.10086e-08, 0, 0, 0)
+transform = Transform3D(-1.85326, -8.47983e-09, 1.2232e-14, 0, -2.45481e-09, -1.85326, 2.79834e-07, -0.0561594, 8.10086e-08, 0, 0, 0)
+visible = false
 mesh = SubResource("CylinderMesh_d14el")
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="."]
@@ -242,6 +311,37 @@ shape = SubResource("CylinderShape3D_d5gmh")
 libraries = {
 &"": SubResource("AnimationLibrary_v7riw")
 }
+
+[node name="Right-side" type="Node3D" parent="."]
+
+[node name="BlueBar" type="MeshInstance3D" parent="Right-side"]
+transform = Transform3D(-1, 0, -8.74228e-08, 0, 1, 0, 8.74228e-08, 0, -1, -1.15, 0, 0)
+mesh = SubResource("BoxMesh_i64fm")
+
+[node name="RedBar" type="MeshInstance3D" parent="Right-side"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.1, 0, 0)
+mesh = SubResource("BoxMesh_d14el")
+
+[node name="WhiteBar" type="MeshInstance3D" parent="Right-side"]
+transform = Transform3D(-1, 0, -8.74228e-08, 0, 1, 0, 8.74228e-08, 0, -1, -1.05, 0, 0)
+mesh = SubResource("BoxMesh_1ikuy")
+
+[node name="Left-side" type="Node3D" parent="."]
+
+[node name="BlueBar" type="MeshInstance3D" parent="Left-side"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.15, 0, 0)
+mesh = SubResource("BoxMesh_i64fm")
+skeleton = NodePath("../..")
+
+[node name="RedBar" type="MeshInstance3D" parent="Left-side"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.1, 0, 0)
+mesh = SubResource("BoxMesh_d14el")
+skeleton = NodePath("../..")
+
+[node name="WhiteBar" type="MeshInstance3D" parent="Left-side"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.05, 0, 0)
+mesh = SubResource("BoxMesh_1ikuy")
+skeleton = NodePath("../..")
 
 [connection signal="body_entered" from="." to="." method="_on_body_entered"]
 [connection signal="animation_finished" from="AnimationPlayer" to="." method="_on_animation_player_animation_finished"]
