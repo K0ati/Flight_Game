@@ -29,6 +29,14 @@ ssao_intensity = 1.67
 glow_enabled = true
 glow_levels/1 = 1.0
 glow_blend_mode = 1
+fog_mode = 1
+fog_light_color = Color(0.624935, 0.657231, 0.707977, 1)
+fog_density = 1.0
+fog_sky_affect = 0.0
+fog_depth_begin = 1000.0
+fog_depth_end = 1000.0
+volumetric_fog_density = 0.1
+volumetric_fog_sky_affect = 0.0
 
 [node name="World" type="Node3D" node_paths=PackedStringArray("plane")]
 script = ExtResource("1_4mrxx")

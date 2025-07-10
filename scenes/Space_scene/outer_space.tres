@@ -1,0 +1,21 @@
+[gd_resource type="Environment" load_steps=4 format=3 uid="uid://cq7bcuvlo3fcw"]
+
+[ext_resource type="Texture2D" uid="uid://kp7jbc3plsc2" path="res://Assets/Images/2k_stars_milky_way.jpg" id="1_0scn0"]
+
+[sub_resource type="PanoramaSkyMaterial" id="PanoramaSkyMaterial_6gwg5"]
+panorama = ExtResource("1_0scn0")
+
+[sub_resource type="Sky" id="Sky_pm1m5"]
+sky_material = SubResource("PanoramaSkyMaterial_6gwg5")
+
+[resource]
+background_mode = 2
+background_energy_multiplier = 0.8
+sky = SubResource("Sky_pm1m5")
+glow_enabled = true
+glow_bloom = 0.15
+glow_blend_mode = 1
+adjustment_enabled = true
+adjustment_brightness = 1.1
+adjustment_contrast = 1.1
+adjustment_saturation = 1.5

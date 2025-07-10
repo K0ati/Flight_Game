@@ -17,7 +17,7 @@ var lerp_speed = 3.0
 
 @onready var floor_ray = $FloorRay
 @onready var front_ray = $FrontRay
-@onready var camera = $Camera3D
+@onready var camera = $PlaneCamera
 @onready var plane_scene: CharacterBody3D = null 
 
 @export var offset = Vector3.ZERO
@@ -29,6 +29,7 @@ func _ready():
 	plane_scene = Global.selected_plane.mesh.instantiate()
 	plane_scene.rotation.y = deg_to_rad(Global.selected_map.starting_rotation)
 	add_child(plane_scene)
+	plane_scene.add_to_group("player")
 
 func get_input(delta):
 	# Throttle input
