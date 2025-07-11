@@ -1,4 +1,4 @@
-[gd_scene load_steps=96 format=4 uid="uid://n828bus8toqy"]
+[gd_scene load_steps=98 format=4 uid="uid://n828bus8toqy"]
 
 [ext_resource type="Texture2D" uid="uid://v3c1ydcqbq0q" path="res://Assets/plane_models/Aircraft Hangar/aircraft_hangar_0.jpg" id="1_31urf"]
 [ext_resource type="Script" uid="uid://iuo4btutod6d" path="res://scripts/airplane_hangar.gd" id="1_dfknw"]
@@ -18,6 +18,7 @@
 [ext_resource type="Resource" uid="uid://dm2x4m14fy0dn" path="res://scripts/map_resources/map_2.tres" id="8_2srp1"]
 [ext_resource type="Texture2D" uid="uid://bmhomlqvo0tch" path="res://Assets/plane_models/Aircraft Hangar/aircraft_hangar_7.png" id="8_p3q0n"]
 [ext_resource type="Texture2D" uid="uid://outj24k5a4f8" path="res://Assets/plane_models/Aircraft Hangar/aircraft_hangar_9.jpg" id="9_0wmsk"]
+[ext_resource type="PackedScene" uid="uid://dpyax6cg1o3la" path="res://scenes/snowy_mountain.tscn" id="10_ie1c1"]
 [ext_resource type="Texture2D" uid="uid://c6mwmtj8ttjov" path="res://Assets/plane_models/Aircraft Hangar/aircraft_hangar_10.png" id="10_wqii3"]
 [ext_resource type="Texture2D" uid="uid://crvd073ongy4l" path="res://Assets/plane_models/Aircraft Hangar/aircraft_hangar_11.jpg" id="11_q7ynt"]
 [ext_resource type="Texture2D" uid="uid://b3knllsn772o" path="res://Assets/plane_models/Aircraft Hangar/aircraft_hangar_12.jpg" id="12_mr74m"]
@@ -30,6 +31,15 @@
 [ext_resource type="Texture2D" uid="uid://mk1yjglhvoyw" path="res://Assets/Images/back-angle-arrow-in-square-interface-button-svgrepo-com.png" id="27_0jpbf"]
 [ext_resource type="Script" uid="uid://6e1tawp5wc24" path="res://scripts/info_display.gd" id="27_v0k7b"]
 [ext_resource type="Texture2D" uid="uid://bohp2s5k8nd35" path="res://Assets/Images/note_take.png" id="30_a1egb"]
+
+[sub_resource type="Resource" id="Resource_2ajv4"]
+script = ExtResource("25_e6e3s")
+name = "Snowy Mountains"
+description = "Snowy Mountains"
+scene = ExtResource("10_ie1c1")
+starting_coords = Vector3(1056.76, 45, -892.694)
+starting_rotation = 125.0
+metadata/_custom_type_script = "uid://bw32q3kprive0"
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_p0n41"]
 resource_name = "Steel_Roughness"
@@ -772,7 +782,7 @@ font_size = 30
 [node name="AirplaneHangar" type="Node3D"]
 script = ExtResource("1_dfknw")
 plane_options = Array[ExtResource("2_e6e3s")]([ExtResource("3_v0k7b"), ExtResource("4_0jpbf"), ExtResource("5_v0k7b"), ExtResource("5_a1egb")])
-map_options = Array[ExtResource("25_e6e3s")]([ExtResource("7_2srp1"), ExtResource("8_2srp1")])
+map_options = Array[ExtResource("25_e6e3s")]([ExtResource("7_2srp1"), ExtResource("8_2srp1"), SubResource("Resource_2ajv4")])
 
 [node name="Environment" type="Node" parent="."]
 
