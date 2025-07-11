@@ -110,7 +110,7 @@ texture_list = Array[Terrain3DTextureAsset]([SubResource("Terrain3DTextureAsset_
 transform = Transform3D(-4.37114e-08, 0, 1, 0, 1, 0, -1, 0, -4.37114e-08, 519.977, 0.0244904, -234.635)
 
 [node name="LandingRunway" parent="." instance=ExtResource("1_oht23")]
-transform = Transform3D(0.520126, 0.0892973, -0.849408, -0.224904, 0.97374, -0.0353495, 0.823946, 0.209422, 0.52655, 142.034, 8.80928, -556.296)
+transform = Transform3D(0.707107, 0, 0.707106, 0, 1, 0, -0.707107, 0, 0.707106, -390.22, 24.2576, -388.379)
 runway_type = 1
 
 [node name="Terrain3D" type="Terrain3D" parent="."]
@@ -182,3 +182,9 @@ transform = Transform3D(7, 0, 0, 0, 7, 0, 0, 0, 7, 122.896, 46.5139, -403.86)
 
 [node name="Coin18" parent="Coins" instance=ExtResource("17_6fryi")]
 transform = Transform3D(7, 0, 0, 0, 7, 0, 0, 0, 7, 155.241, 27.5076, -506.588)
+
+[node name="Coin19" parent="Coins" instance=ExtResource("17_6fryi")]
+transform = Transform3D(7, 0, 0, 0, 7, 0, 0, 0, 7, 47.943, 54.4848, -601.379)
+
+[node name="Coin20" parent="Coins" instance=ExtResource("17_6fryi")]
+transform = Transform3D(7, 0, 0, 0, 7, 0, 0, 0, 7, -116.257, 100.098, -571.096)

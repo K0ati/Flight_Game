@@ -1,6 +1,6 @@
 extends Node3D
 
-var min_flight_speed := 1 # To lift off
+var min_flight_speed := 10 # To lift off
 var max_flight_speed := 80
 var turn_speed := 0.75
 var pitch_speed := 0.7
@@ -78,7 +78,7 @@ func _physics_process(delta):
 	camera.look_at(plane_scene.global_transform.origin)
 	
 	# Conditions
-	if Global.plane_state == 2 and forward_speed < 0.2 and not flight_over:
+	if Global.plane_state == 2 and forward_speed < 1 and not flight_over:
 		win.emit()
 		flight_over = true
 		
