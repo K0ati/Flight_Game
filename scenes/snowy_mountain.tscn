@@ -1,10 +1,11 @@
-[gd_scene load_steps=22 format=4 uid="uid://dpyax6cg1o3la"]
+[gd_scene load_steps=23 format=4 uid="uid://dpyax6cg1o3la"]
 
 [ext_resource type="PackedScene" uid="uid://dtwvl2he5hug2" path="res://scenes/world_border.tscn" id="1_ycski"]
 [ext_resource type="PackedScene" uid="uid://c5ncppguuio2c" path="res://Assets/details/runway/runway.tscn" id="2_ro1t6"]
 [ext_resource type="Texture2D" uid="uid://ds0rx46bhbggf" path="res://Assets/blender_terrain/snowy_mountains/mountain_glacier_0.jpg" id="2_vb14o"]
 [ext_resource type="Texture2D" uid="uid://dq312got4r1yc" path="res://Assets/blender_terrain/snowy_mountains/mountain_glacier_1.png" id="3_1k480"]
 [ext_resource type="Texture2D" uid="uid://carpyypfm2dq5" path="res://Assets/blender_terrain/snowy_mountains/mountain_glacier_2.png" id="4_3v465"]
+[ext_resource type="PackedScene" uid="uid://dnc36f043b8h0" path="res://scenes/coin.tscn" id="6_1k480"]
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_0ph6b"]
 resource_name = "Default_Material"
@@ -209,11 +210,10 @@ data = PackedVector3Array(-0.5303, 0.0176, 0.1734, -0.5343, 0.0215, 0.176, -0.53
 [node name="SnowyMountain" type="Node3D"]
 
 [node name="WorldBorderNode" parent="." instance=ExtResource("1_ycski")]
-visible = false
-PosXBorder = 1250.0
-NegXBorder = 1250.0
-PosZBorder = 1250.0
-NegZBorder = 1250.0
+PosXBorder = 1400.0
+NegXBorder = 1400.0
+PosZBorder = 1400.0
+NegZBorder = 1400.0
 
 [node name="mountain" type="Node3D" parent="."]
 transform = Transform3D(8, 0, 0, 0, 8, 0, 0, 0, 8, 1.51049, 0, -0.383263)
@@ -277,7 +277,58 @@ shape = SubResource("ConcavePolygonShape3D_yikqo")
 transform = Transform3D(-0.821253, -0.0248055, 0.570025, -0.0136917, 0.999624, 0.0237741, -0.5704, 0.0117199, -0.821283, 1056.76, 38.1316, -892.694)
 
 [node name="LandingRunway" parent="." instance=ExtResource("2_ro1t6")]
-transform = Transform3D(0.520126, 0.0892973, -0.849408, -0.224904, 0.97374, -0.0353495, 0.823946, 0.209422, 0.52655, -910.501, 81.9282, 806.139)
+transform = Transform3D(0.990396, -0.0188072, 0.136973, 0.0192242, 0.999815, -0.0017207, -0.136915, 0.00433746, 0.990573, -897.33, 77.165, 815.247)
 runway_type = 1
 
-[node name="Node3D" type="Node3D" parent="."]
+[node name="Coins" type="Node3D" parent="."]
+
+[node name="Coin" parent="Coins" instance=ExtResource("6_1k480")]
+transform = Transform3D(7, 0, 0, 0, 7, 0, 0, 0, 7, 967.769, 67.8914, -958.566)
+
+[node name="Coin2" parent="Coins" instance=ExtResource("6_1k480")]
+transform = Transform3D(7, 0, 0, 0, 7, 0, 0, 0, 7, 816.854, 110.643, -1098.31)
+
+[node name="Coin3" parent="Coins" instance=ExtResource("6_1k480")]
+transform = Transform3D(7, 0, 0, 0, 7, 0, 0, 0, 7, 679.937, 149.727, -1207.88)
+
+[node name="Coin4" parent="Coins" instance=ExtResource("6_1k480")]
+transform = Transform3D(7, 0, 0, 0, 7, 0, 0, 0, 7, 464.424, 111.624, -1207.88)
+
+[node name="Coin5" parent="Coins" instance=ExtResource("6_1k480")]
+transform = Transform3D(7, 0, 0, 0, 7, 0, 0, 0, 7, 221.507, 170.872, -1115.85)
+
+[node name="Coin6" parent="Coins" instance=ExtResource("6_1k480")]
+transform = Transform3D(7, 0, 0, 0, 7, 0, 0, 0, 7, 126.096, 231.078, -877.187)
+
+[node name="Coin7" parent="Coins" instance=ExtResource("6_1k480")]
+transform = Transform3D(7, 0, 0, 0, 7, 0, 0, 0, 7, 100.398, 294.973, -653.56)
+
+[node name="Coin8" parent="Coins" instance=ExtResource("6_1k480")]
+transform = Transform3D(7, 0, 0, 0, 7, 0, 0, 0, 7, 13.7397, 388.754, -394.56)
+
+[node name="Coin9" parent="Coins" instance=ExtResource("6_1k480")]
+transform = Transform3D(7, 0, 0, 0, 7, 0, 0, 0, 7, 13.7397, 477.276, -104.987)
+
+[node name="Coin10" parent="Coins" instance=ExtResource("6_1k480")]
+transform = Transform3D(7, 0, 0, 0, 7, 0, 0, 0, 7, -62.3729, 600.596, 172.956)
+
+[node name="Coin11" parent="Coins" instance=ExtResource("6_1k480")]
+transform = Transform3D(7, 0, 0, 0, 7, 0, 0, 0, 7, -62.3729, 577.551, 304.555)
+
+[node name="Coin12" parent="Coins" instance=ExtResource("6_1k480")]
+transform = Transform3D(7, 0, 0, 0, 7, 0, 0, 0, 7, -62.3729, 506.965, 517.105)
+
+[node name="Coin13" parent="Coins" instance=ExtResource("6_1k480")]
+transform = Transform3D(7, 0, 0, 0, 7, 0, 0, 0, 7, -62.3729, 412.532, 677.649)
+
+[node name="Coin14" parent="Coins" instance=ExtResource("6_1k480")]
+transform = Transform3D(7, 0, 0, 0, 7, 0, 0, 0, 7, -218.967, 372.394, 808.524)
+
+[node name="Coin15" parent="Coins" instance=ExtResource("6_1k480")]
+transform = Transform3D(7, 0, 0, 0, 7, 0, 0, 0, 7, -444.189, 283.051, 808.524)
+
+[node name="Coin16" parent="Coins" instance=ExtResource("6_1k480")]
+transform = Transform3D(7, 0, 0, 0, 7, 0, 0, 0, 7, -669.108, 219.032, 752.102)
+
+[node name="Coin17" parent="Coins" instance=ExtResource("6_1k480")]
+transform = Transform3D(7, 0, 0, 0, 7, 0, 0, 0, 7, -822.712, 136.828, 779.772)
