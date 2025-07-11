@@ -85,7 +85,7 @@ grow_vertical = 2
 script = ExtResource("1_ir5ef")
 
 [node name="LoadingBG" type="TextureRect" parent="."]
-modulate = Color(0.67451, 0.67451, 0.67451, 1)
+modulate = Color(0.601223, 0.601223, 0.601223, 1)
 layout_mode = 0
 offset_right = 1279.0
 offset_bottom = 721.0

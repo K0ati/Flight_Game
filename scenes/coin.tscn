@@ -59,6 +59,9 @@ material = SubResource("StandardMaterial3D_neplm")
 height = 0.367188
 radius = 0.912598
 
+[sub_resource type="Animation" id="Animation_rwqht"]
+length = 0.001
+
 [sub_resource type="Animation" id="Animation_0t63x"]
 resource_name = "bounce"
 length = 0.5
@@ -182,9 +185,6 @@ tracks/9/keys = {
 "update": 0,
 "values": [Vector3(1, 1, 1), Vector3(0, 0, 0)]
 }
-
-[sub_resource type="Animation" id="Animation_rwqht"]
-length = 0.001
 
 [sub_resource type="AnimationLibrary" id="AnimationLibrary_v7riw"]
 _data = {
