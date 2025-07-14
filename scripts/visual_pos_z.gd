@@ -11,7 +11,7 @@ func _ready() -> void:
 
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.
-func _process(delta: float) -> void:
+func _process(_delta: float) -> void:
 	if not player:
 		# Try to find the player once it's spawned
 		var players = get_tree().get_nodes_in_group("player")
