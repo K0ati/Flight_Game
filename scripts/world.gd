@@ -4,6 +4,7 @@ extends Node3D
 @export var plane : Node3D
 
 @onready var win_screen = $HUD/Win
+@onready var lose_screen = $HUD/Lose
 @onready var attitude = $InstrumentPanel/AttitudeIndicator
 @onready var altimeter = $InstrumentPanel/Altimeter
 @onready var compass = $InstrumentPanel/Compass
@@ -27,11 +28,12 @@ func _process(delta):
 		#win_screen.show()
 
 func _on_reset_button_pressed() -> void:
+	plane_body.visible = true
 	Global.load_scene("res://scenes/airplane_hangar.tscn")
 
 func _on_plane_win() -> void:
 	win_screen.show()
 
 func _on_plane_lose() -> void:
-	print("lost")
+	lose_screen.show()
 	plane_body.visible = false

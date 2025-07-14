@@ -4,7 +4,6 @@
 [ext_resource type="PackedScene" uid="uid://dhw4emqqpvyp0" path="res://scenes/explosion.tscn" id="2_206p1"]
 
 [node name="Plane" type="Node3D"]
-visible = false
 script = ExtResource("1_206p1")
 
 [node name="FloorRay" type="RayCast3D" parent="."]
@@ -33,7 +32,6 @@ wait_time = 2.0
 autostart = true
 
 [node name="Explosion" parent="." instance=ExtResource("2_206p1")]
-radius = 3.0
 
 [node name="PlaneCamera" type="Camera3D" parent="."]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 10, 20)

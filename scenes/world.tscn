@@ -1,4 +1,4 @@
-[gd_scene load_steps=19 format=3 uid="uid://7tbicgx57fhd"]
+[gd_scene load_steps=21 format=3 uid="uid://7tbicgx57fhd"]
 
 [ext_resource type="Script" uid="uid://dss06axru46nm" path="res://scripts/world.gd" id="1_4mrxx"]
 [ext_resource type="Texture2D" uid="uid://b14mltgipglul" path="res://Assets/Images/styled_sky.hdr" id="2_7r4gi"]
@@ -51,13 +51,18 @@ font_size = 50
 font = ExtResource("7_q5onr")
 font_size = 20
 
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_jhx03"]
+bg_color = Color(1, 0.0726743, 0.166635, 1)
+
+[sub_resource type="Theme" id="Theme_o8fc1"]
+Button/styles/normal = SubResource("StyleBoxFlat_jhx03")
+
 [node name="World" type="Node3D" node_paths=PackedStringArray("plane")]
 script = ExtResource("1_4mrxx")
 plane = NodePath("Plane")
 
 [node name="Plane" parent="." instance=ExtResource("3_7r4gi")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 30, 172.551)
-visible = true
 offset = Vector3(0, 10, 20)
 
 [node name="Environment" type="Node" parent="."]
@@ -205,6 +210,50 @@ offset_bottom = 48.0
 text = "Coins Collected:"
 label_settings = SubResource("LabelSettings_o8fc1")
 
+[node name="Lose" type="Control" parent="HUD"]
+visible = false
+layout_mode = 3
+anchors_preset = 0
+offset_left = 480.0
+offset_top = 257.0
+offset_right = 815.0
+offset_bottom = 526.0
+
+[node name="ColorRect" type="ColorRect" parent="HUD/Lose"]
+layout_mode = 0
+offset_right = 337.0
+offset_bottom = 225.0
+color = Color(1, 0, 0.0509804, 0.568627)
+
+[node name="VBoxContainer" type="VBoxContainer" parent="HUD/Lose/ColorRect"]
+layout_mode = 0
+offset_top = 39.0
+offset_right = 337.0
+offset_bottom = 89.0
+
+[node name="Label" type="Label" parent="HUD/Lose/ColorRect/VBoxContainer"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 30
+text = "Plane crashed..."
+horizontal_alignment = 1
+
+[node name="ResetButton" type="Button" parent="HUD/Lose/ColorRect"]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = -0.0504451
+anchor_top = -0.755556
+anchor_right = 0.0326409
+anchor_bottom = -0.755556
+offset_left = 111.0
+offset_top = 274.0
+offset_right = 237.0
+offset_bottom = 369.0
+tooltip_text = "Back to Hangar"
+theme = SubResource("Theme_o8fc1")
+text = "Back to Hangar"
+flat = true
+metadata/_edit_use_anchors_ = true
+
 [node name="InstrumentPanel" type="Control" parent="."]
 layout_mode = 3
 anchors_preset = 0
@@ -247,3 +296,4 @@ scale = Vector2(0.402205, 0.402205)
 [connection signal="win" from="Plane" to="." method="_on_plane_win"]
 [connection signal="pressed" from="HUD/Win/ColorRect/ResetButton" to="." method="_on_reset_button_pressed"]
 [connection signal="pressed" from="HUD/Control/ResetButton" to="." method="_on_reset_button_pressed"]
+[connection signal="pressed" from="HUD/Lose/ColorRect/ResetButton" to="." method="_on_reset_button_pressed"]

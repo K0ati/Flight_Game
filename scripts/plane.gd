@@ -21,8 +21,7 @@ var lerp_speed = 3.0
 @onready var left_ray = $DirectionalRays/LeftRay
 @onready var central_ray_node = $DirectionalRays
 @onready var camera = $PlaneCamera
-@onready var explode = $Explosion
-@onready var plane_scene: CharacterBody3D = null 
+@onready var plane_scene: CharacterBody3D = null
 
 @export var offset = Vector3.ZERO
 
@@ -33,6 +32,9 @@ signal lose
 @onready var explosion = $Explosion
 
 func _ready():
+	front_ray.target_position.z = -Global.front_ray_length
+	explosion.rad = Global.explosion_radius
+	explosion.update_explosion()
 	ray_timer.timeout.connect(_on_ray_timer_timeout)
 	global_position = Global.selected_map.starting_coords
 	plane_scene = Global.selected_plane.mesh.instantiate()
@@ -87,6 +89,7 @@ func _physics_process(delta):
 			print("Right hit")
 		set_physics_process(false)
 		lose.emit()
+		flight_over = true
 	if floor_ray.is_colliding():
 		plane_scene.rotation.x = lerp(plane_scene.rotation.x, floor_ray.get_collision_normal().x, lerp_speed * delta)
 		plane_scene.rotation.z = lerp(plane_scene.rotation.z, floor_ray.get_collision_normal().z, lerp_speed * delta)
