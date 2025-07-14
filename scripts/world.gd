@@ -8,13 +8,26 @@ extends Node3D
 @onready var altimeter = $HUD/InstrumentPanel/Altimeter
 @onready var compass = $HUD/InstrumentPanel/Compass
 @onready var airspeed = $HUD/InstrumentPanel/Airspeed
+@onready var min_label = $HUD/Timer/Min
+@onready var sec_label = $HUD/Timer/Sec
+@onready var fuel_bar = $HUD/FuelBar
 @onready var plane_body = plane.plane_scene
 
+var timer_running = true
+var time = 0.0
+var final_time = ""
 
 func _ready() -> void:
 	Global.coins = 0 
 	win_screen.hide()
 	$Environment.add_child(Global.selected_map.scene.instantiate()) # Map
+	
+
+func run_timer(delta):
+	time += delta
+	sec_label.text = "%02d" % int(fmod(time, 60))
+	min_label.text = "%02d:" % int(fmod(time, 3600))
+	final_time =   min_label.text + sec_label.text
 
 func _process(delta):
 	var pitch = plane_body.rotation.x
