@@ -11,6 +11,7 @@ extends Node3D
 @onready var min_label = $HUD/Timer/Min
 @onready var sec_label = $HUD/Timer/Sec
 @onready var fuel_bar = $HUD/FuelBar
+@onready var lose_screen = $HUD/Lose
 @onready var plane_body = plane.plane_scene
 
 var max_fuel = 100

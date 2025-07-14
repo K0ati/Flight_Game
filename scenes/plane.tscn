@@ -1,7 +1,7 @@
 [gd_scene load_steps=3 format=3 uid="uid://j2s3jh5d6uca"]
 
 [ext_resource type="Script" uid="uid://dpg7cgugh1hh6" path="res://scripts/plane.gd" id="1_206p1"]
-[ext_resource type="PackedScene" uid="uid://dhw4emqqpvyp0" path="res://scenes/explosion.tscn" id="2_206p1"]
+[ext_resource type="PackedScene" uid="uid://dog5v8qydekxq" path="res://scenes/explosion.tscn" id="2_206p1"]
 
 [node name="Plane" type="Node3D"]
 script = ExtResource("1_206p1")
