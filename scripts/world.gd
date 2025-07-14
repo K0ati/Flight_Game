@@ -10,25 +10,11 @@ extends Node3D
 @onready var airspeed = $HUD/InstrumentPanel/Airspeed
 @onready var plane_body = plane.plane_scene
 
-var time: float = 0.0
-var minutes: int = 0
-var seconds: int = 0
-var timer_running = true
-var final_time = ""
 
 func _ready() -> void:
 	Global.coins = 0 
 	win_screen.hide()
 	$Environment.add_child(Global.selected_map.scene.instantiate()) # Map
-
-func run_timer(delta):
-	# Timer Updates
-	time += delta
-	seconds = int(fmod(time, 60))
-	minutes = int(fmod(time, 3600) / 60)
-	$HUD/Timer/Min.text = "%02d:" % minutes
-	$HUD/Timer/Sec.text = "%02d" % seconds
-	final_time = ("%02d:" % minutes) + ("%02d" % seconds)
 
 func _process(delta):
 	var pitch = plane_body.rotation.x
