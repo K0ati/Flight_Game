@@ -117,6 +117,7 @@ transform = Transform3D(-4.37114e-08, 0, 1, 0, 1, 0, -1, 0, -4.37114e-08, 519.97
 data_directory = "res://addons/map1_data"
 material = SubResource("Terrain3DMaterial_p7jwj")
 assets = SubResource("Terrain3DAssets_qkvve")
+collision_layer = 2
 top_level = true
 metadata/_edit_lock_ = true
 
