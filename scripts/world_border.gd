@@ -18,9 +18,3 @@ func _ready() -> void:
 	$WorldBorder/BorderPosZ/VisualPosZ.mesh.size.x = PosZBorder * 2
 	$WorldBorder/BorderNegZ/VisualNegZ.position.z = -NegZBorder
 	$WorldBorder/BorderNegZ/VisualNegZ.mesh.size.x = NegZBorder * 2
-	pass # Replace with function body.
-
-
-# Called every frame. 'delta' is the elapsed time since the previous frame.
-func _process(delta: float) -> void:
-	pass

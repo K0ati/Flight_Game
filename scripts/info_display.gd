@@ -8,7 +8,7 @@ extends Control
 @export var label_4: Label # Speed
 @export var label_5: Label # Weight
 
-func _process(delta: float) -> void:
+func _process(_delta: float) -> void:
 	specs_label.text = hangar.selected_plane.plane_name + " Information"
 	label_1.text = "Date: " + hangar.selected_plane.date
 	label_2.text = "Inventor: " + hangar.selected_plane.inventor
