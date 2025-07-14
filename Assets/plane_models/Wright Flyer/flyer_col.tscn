@@ -1,6 +1,7 @@
-[gd_scene load_steps=4 format=3 uid="uid://cr64k3shbiek4"]
+[gd_scene load_steps=5 format=3 uid="uid://cr64k3shbiek4"]
 
 [ext_resource type="PackedScene" uid="uid://calpy646aqj1g" path="res://Assets/plane_models/Wright Flyer/wright_flyer_sketch.tscn" id="1_1i1pr"]
+[ext_resource type="Script" uid="uid://cy2w3d5vbmvra" path="res://Assets/plane_models/Wright Flyer/flyer_col.gd" id="1_elnkg"]
 
 [sub_resource type="CylinderShape3D" id="CylinderShape3D_qayl7"]
 height = 4.55627
@@ -10,7 +11,9 @@ radius = 1.0
 size = Vector3(9.14233, 1.48187, 1.72949)
 
 [node name="FlyerCol" type="CharacterBody3D"]
-collision_mask = 3
+collision_layer = 6
+collision_mask = 7
+script = ExtResource("1_elnkg")
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="."]
 transform = Transform3D(1, 0, 0, 0, -4.37114e-08, 1, 0, -1, -4.37114e-08, 0, 0.977953, -0.166242)

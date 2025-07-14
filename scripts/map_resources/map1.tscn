@@ -1,4 +1,4 @@
-[gd_scene load_steps=17 format=3 uid="uid://uah7viu8atr"]
+[gd_scene load_steps=19 format=3 uid="uid://uah7viu8atr"]
 
 [ext_resource type="PackedScene" uid="uid://c5ncppguuio2c" path="res://Assets/details/runway/runway.tscn" id="1_oht23"]
 [ext_resource type="Texture2D" uid="uid://c88j3oj0lf6om" path="res://addons/demo/assets/textures/rock023_alb_ht.png" id="2_2n2df"]
@@ -104,22 +104,25 @@ normal_texture = ExtResource("5_v0ve5")
 mesh_list = Array[Terrain3DMeshAsset]([SubResource("Terrain3DMeshAsset_72ila")])
 texture_list = Array[Terrain3DTextureAsset]([SubResource("Terrain3DTextureAsset_wpo3d"), SubResource("Terrain3DTextureAsset_uyy6q")])
 
+[sub_resource type="BoxMesh" id="BoxMesh_gnk7r"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_gnk7r"]
+
 [node name="Node3D" type="Node3D"]
 
 [node name="LiftoffRunway" parent="." instance=ExtResource("1_oht23")]
 transform = Transform3D(-4.37114e-08, 0, 1, 0, 1, 0, -1, 0, -4.37114e-08, 519.977, 0.0244904, -234.635)
 
-[node name="LandingRunway" parent="." instance=ExtResource("1_oht23")]
-transform = Transform3D(0.707107, 0, 0.707106, 0, 1, 0, -0.707107, 0, 0.707106, -390.22, 24.2576, -388.379)
-runway_type = 1
-
 [node name="Terrain3D" type="Terrain3D" parent="."]
 data_directory = "res://addons/map1_data"
 material = SubResource("Terrain3DMaterial_p7jwj")
 assets = SubResource("Terrain3DAssets_qkvve")
-collision_layer = 2
 top_level = true
 metadata/_edit_lock_ = true
+
+[node name="LandingRunway" parent="." instance=ExtResource("1_oht23")]
+transform = Transform3D(0.520126, 0.0892973, -0.849408, -0.224904, 0.97374, -0.0353495, 0.823946, 0.209422, 0.52655, 142.034, 8.80928, -556.296)
+runway_type = 1
 
 [node name="WorldBorderNode" parent="." instance=ExtResource("16_2n2df")]
 PosXBorder = 750.0
@@ -183,8 +186,12 @@ transform = Transform3D(7, 0, 0, 0, 7, 0, 0, 0, 7, 122.896, 46.5139, -403.86)
 [node name="Coin18" parent="Coins" instance=ExtResource("17_6fryi")]
 transform = Transform3D(7, 0, 0, 0, 7, 0, 0, 0, 7, 155.241, 27.5076, -506.588)
 
-[node name="Coin19" parent="Coins" instance=ExtResource("17_6fryi")]
-transform = Transform3D(7, 0, 0, 0, 7, 0, 0, 0, 7, 47.943, 54.4848, -601.379)
+[node name="TestBlock" type="StaticBody3D" parent="."]
 
-[node name="Coin20" parent="Coins" instance=ExtResource("17_6fryi")]
-transform = Transform3D(7, 0, 0, 0, 7, 0, 0, 0, 7, -116.257, 100.098, -571.096)
+[node name="MeshInstance3D" type="MeshInstance3D" parent="TestBlock"]
+transform = Transform3D(20, 0, 0, 0, 20, 0, 0, 0, 20, 505.328, 10.2317, -105.458)
+mesh = SubResource("BoxMesh_gnk7r")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="TestBlock"]
+transform = Transform3D(20, 0, 0, 0, 20, 0, 0, 0, 20, 505.328, 10.232, -105.458)
+shape = SubResource("BoxShape3D_gnk7r")

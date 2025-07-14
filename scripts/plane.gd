@@ -16,20 +16,37 @@ var flight_over = false
 var lerp_speed = 3.0
 
 @onready var floor_ray = $FloorRay
-@onready var front_ray = $FrontRay
+@onready var front_ray = $DirectionalRays/FrontRay
+@onready var right_ray = $DirectionalRays/RightRay
+@onready var left_ray = $DirectionalRays/LeftRay
+@onready var central_ray_node = $DirectionalRays
 @onready var camera = $PlaneCamera
+@onready var explode = $Explosion
 @onready var plane_scene: CharacterBody3D = null 
 
 @export var offset = Vector3.ZERO
 
 signal win
+signal lose
+
+@onready var ray_timer = $RayTimer
+@onready var explosion = $Explosion
 
 func _ready():
+	ray_timer.timeout.connect(_on_ray_timer_timeout)
 	global_position = Global.selected_map.starting_coords
 	plane_scene = Global.selected_plane.mesh.instantiate()
 	plane_scene.rotation.y = deg_to_rad(Global.selected_map.starting_rotation)
 	add_child(plane_scene)
 	plane_scene.add_to_group("player")
+
+func _on_ray_timer_timeout():
+	var origin = front_ray.global_transform.origin
+	var direction = -front_ray.global_transform.basis.z
+	var target = origin + direction * front_ray.target_position.length()
+	print("Ray origin: ", origin)
+	print("Ray target: ", target)
+	print("-------------------")
 
 func get_input(delta):
 	# Throttle input
@@ -55,10 +72,21 @@ func _physics_process(delta):
 	plane_scene.rotate(plane_scene.basis.x.normalized(), pitch_input * pitch_speed * delta)
 	plane_scene.rotate(Vector3.UP, turn_input * turn_speed * delta)
 	plane_scene.rotation.z = lerpf(plane_scene.rotation.z, turn_input, level_speed * delta * .75)
+	central_ray_node.position = plane_scene.position
+	central_ray_node.rotation.y = plane_scene.rotation.y
+	explosion.position = central_ray_node.position
 
 	# Landing
-	if front_ray.is_colliding():
-		print("colliding")
+	if front_ray.is_colliding() or right_ray.is_colliding() or left_ray.is_colliding():
+		explosion.explode()
+		if front_ray.is_colliding():
+			print("Front hit")
+		elif left_ray.is_colliding():
+			print("Left hit")
+		elif right_ray.is_colliding():
+			print("Right hit")
+		set_physics_process(false)
+		lose.emit()
 	if floor_ray.is_colliding():
 		plane_scene.rotation.x = lerp(plane_scene.rotation.x, floor_ray.get_collision_normal().x, lerp_speed * delta)
 		plane_scene.rotation.z = lerp(plane_scene.rotation.z, floor_ray.get_collision_normal().z, lerp_speed * delta)

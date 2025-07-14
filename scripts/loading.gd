@@ -1,10 +1,12 @@
 extends Control
 
+@export var fun_facts: Array[String]
 var progress = []
 var scene_path
 var scene_load_status = 0
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
+	$FunFact.text = fun_facts[0]
 	$LoadingAnimation.play("loading_anim")
 	scene_path = Global.scene_path_to_load
 	ResourceLoader.load_threaded_request(scene_path)

@@ -48,3 +48,7 @@ func _on_plane_win() -> void:
 	$HUD/WinScreen/ColorRect/VBoxContainer/Time.text = "Time Taken:\n" + final_time
 	timer_running = false
 	win_screen.show()
+
+func _on_plane_lose() -> void:
+	print("lost")
+	plane_body.visible = false
