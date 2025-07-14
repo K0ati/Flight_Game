@@ -13,6 +13,8 @@ extends Node3D
 @onready var fuel_bar = $HUD/FuelBar
 @onready var plane_body = plane.plane_scene
 
+var max_fuel = 100
+var current_fuel = max_fuel
 var timer_running = true
 var time = 0.0
 var final_time = ""
@@ -40,6 +42,8 @@ func _process(delta):
 
 	if (timer_running):
 		run_timer(delta)
+		current_fuel -= delta
+		fuel_bar.value = current_fuel / max_fuel * 100
 
 func _on_reset_button_pressed() -> void:
 	plane_body.visible = true

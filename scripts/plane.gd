@@ -15,6 +15,7 @@ var pitch_input = 0
 var flight_over = false
 var lerp_speed = 3.0
 
+
 @onready var floor_ray = $FloorRay
 @onready var front_ray = $DirectionalRays/FrontRay
 @onready var right_ray = $DirectionalRays/RightRay
@@ -36,7 +37,9 @@ func _ready():
 	explosion.rad = Global.explosion_radius
 	explosion.update_explosion()
 	ray_timer.timeout.connect(_on_ray_timer_timeout)
+
 	global_position = Global.selected_map.starting_coords
+
 	plane_scene = Global.selected_plane.mesh.instantiate()
 	plane_scene.rotation.y = deg_to_rad(Global.selected_map.starting_rotation)
 	add_child(plane_scene)
@@ -50,11 +53,11 @@ func _on_ray_timer_timeout():
 	print("Ray target: ", target)
 	print("-------------------")
 
-func get_input(delta):
+func get_input(delta): # Flight Controls
 	# Throttle input
 	if Input.is_action_pressed("throttle_up"):
 		target_speed = min(forward_speed + throttle_delta * delta, max_flight_speed)
-		
+
 	if Input.is_action_pressed("throttle_down"):
 		var limit = 0 if grounded else min_flight_speed
 		target_speed = max(forward_speed - throttle_delta * delta, limit)
@@ -68,7 +71,7 @@ func get_input(delta):
 	if forward_speed >= min_flight_speed:
 		pitch_input += Input.get_action_strength("pitch_up")
 
-func _physics_process(delta):
+func _physics_process(delta): # Flight Implementation
 	floor_ray.global_position = plane_scene.global_position
 	get_input(delta)
 	plane_scene.rotate(plane_scene.basis.x.normalized(), pitch_input * pitch_speed * delta)
