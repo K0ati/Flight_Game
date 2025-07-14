@@ -1,4 +1,4 @@
-[gd_scene load_steps=20 format=3 uid="uid://7tbicgx57fhd"]
+[gd_scene load_steps=22 format=3 uid="uid://7tbicgx57fhd"]
 
 [ext_resource type="Script" uid="uid://dss06axru46nm" path="res://scripts/world.gd" id="1_4mrxx"]
 [ext_resource type="Texture2D" uid="uid://b14mltgipglul" path="res://Assets/Images/styled_sky.hdr" id="2_7r4gi"]
@@ -13,6 +13,7 @@
 [ext_resource type="PackedScene" uid="uid://c54jjkjwh2hsc" path="res://scenes/instrument_scenes/compass.tscn" id="7_w7kh3"]
 [ext_resource type="PackedScene" uid="uid://d38f66notlgoq" path="res://scenes/instrument_scenes/airspeed.tscn" id="8_e3hyu"]
 [ext_resource type="PackedScene" uid="uid://c6whwjbniug0i" path="res://scenes/fuel_bar.tscn" id="12_q5onr"]
+[ext_resource type="PackedScene" uid="uid://dm6q0abakck7u" path="res://scenes/joystick.tscn" id="13_jhx03"]
 
 [sub_resource type="PanoramaSkyMaterial" id="PanoramaSkyMaterial_76liy"]
 panorama = ExtResource("2_7r4gi")
@@ -61,9 +62,11 @@ Button/styles/normal = SubResource("StyleBoxFlat_jhx03")
 script = ExtResource("1_4mrxx")
 plane = NodePath("Plane")
 
-[node name="Plane" parent="." instance=ExtResource("3_7r4gi")]
+[node name="Plane" parent="." node_paths=PackedStringArray("joystick", "throttle") instance=ExtResource("3_7r4gi")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 30, 172.551)
 offset = Vector3(0, 10, 20)
+joystick = NodePath("../HUD/Joystick")
+throttle = NodePath("../HUD/Throttle")
 
 [node name="Environment" type="Node" parent="."]
 
@@ -273,7 +276,7 @@ anchors_preset = 0
 offset_right = 40.0
 offset_bottom = 40.0
 
-[node name="AttitudeIndicator" parent="HUD/InstrumentPanel" instance=ExtResource("5_4mrxx")]
+[node name="AltitudeIndicator" parent="HUD/InstrumentPanel" instance=ExtResource("5_4mrxx")]
 layout_mode = 0
 offset_left = 8.0
 offset_top = 512.0
@@ -304,6 +307,12 @@ offset_top = 512.0
 offset_right = 1584.0
 offset_bottom = 1032.0
 scale = Vector2(0.402205, 0.402205)
+
+[node name="Joystick" parent="HUD" instance=ExtResource("13_jhx03")]
+position = Vector2(285, 616)
+
+[node name="Throttle" parent="HUD" instance=ExtResource("13_jhx03")]
+position = Vector2(986, 616)
 
 [connection signal="lose" from="Plane" to="." method="_on_plane_lose"]
 [connection signal="win" from="Plane" to="." method="_on_plane_win"]

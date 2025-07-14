@@ -24,6 +24,9 @@ func _ready() -> void:
 	Global.coins = 0 
 	win_screen.hide()
 	lose_screen.hide()
+	
+	$HUD/Joystick.visible = Global.joystick_mode
+	$HUD/Throttle.visible = Global.joystick_mode
 	$Environment.add_child(Global.selected_map.scene.instantiate()) # Map
 	
 

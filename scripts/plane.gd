@@ -25,6 +25,8 @@ var lerp_speed = 3.0
 @onready var plane_scene: CharacterBody3D = null
 
 @export var offset = Vector3.ZERO
+@export var joystick = Node2D
+@export var throttle = Node2D
 
 signal win
 signal lose
@@ -37,7 +39,6 @@ func _ready():
 	explosion.rad = Global.explosion_radius
 	explosion.update_explosion()
 	ray_timer.timeout.connect(_on_ray_timer_timeout)
-
 	global_position = Global.selected_map.starting_coords
 
 	plane_scene = Global.selected_plane.mesh.instantiate()
@@ -55,25 +56,37 @@ func _on_ray_timer_timeout():
 
 func get_input(delta): # Flight Controls
 	# Throttle input
-	if Input.is_action_pressed("throttle_up"):
-		target_speed = min(forward_speed + throttle_delta * delta, max_flight_speed)
+	if Global.joystick_mode == false:
+		if Input.is_action_pressed("throttle_up"):
+			target_speed = min(forward_speed + throttle_delta * delta, max_flight_speed)
+		if Input.is_action_pressed("throttle_down"):
+			var limit = 0 if grounded else min_flight_speed
+			target_speed = max(forward_speed - throttle_delta * delta, limit)
+		pitch_input = 0 # Default leveling
+		if not grounded:
+			pitch_input -= Input.get_action_strength("pitch_down")
+		if forward_speed >= min_flight_speed:
+			pitch_input += Input.get_action_strength("pitch_up")
+		turn_input = Input.get_axis("roll_right", "roll_left")	
+	else:
+		if throttle.posVector.y < -0.3:
+			target_speed = min(forward_speed + throttle_delta * delta, max_flight_speed)
+		if throttle.posVector.y > 0.3:
+			var limit = 0 if grounded else min_flight_speed
+			target_speed = max(forward_speed - throttle_delta * delta, limit)
 
-	if Input.is_action_pressed("throttle_down"):
-		var limit = 0 if grounded else min_flight_speed
-		target_speed = max(forward_speed - throttle_delta * delta, limit)
-
-	pitch_input = 0 # Default leveling
-	turn_input = Input.get_axis("roll_right", "roll_left")	
-
-	if not grounded:
-		pitch_input -= Input.get_action_strength("pitch_down")
-
-	if forward_speed >= min_flight_speed:
-		pitch_input += Input.get_action_strength("pitch_up")
+		pitch_input = 0 # Default leveling
+		if not grounded and joystick.posVector.y > 0.3:
+			pitch_input -= abs(joystick.posVector.y)
+		if forward_speed >= min_flight_speed and joystick.posVector.y < -0.3:
+			pitch_input += abs(joystick.posVector.y)
+		turn_input = -joystick.posVector.x
 
 func _physics_process(delta): # Flight Implementation
 	floor_ray.global_position = plane_scene.global_position
 	get_input(delta)
+
+
 	plane_scene.rotate(plane_scene.basis.x.normalized(), pitch_input * pitch_speed * delta)
 	plane_scene.rotate(Vector3.UP, turn_input * turn_speed * delta)
 	plane_scene.rotation.z = lerpf(plane_scene.rotation.z, turn_input, level_speed * delta * .75)
