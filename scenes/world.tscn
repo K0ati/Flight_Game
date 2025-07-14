@@ -8,7 +8,7 @@
 [ext_resource type="Texture2D" uid="uid://bee7c477mddkl" path="res://Assets/Images/airforce_symbol_transparent.png" id="5_7r4gi"]
 [ext_resource type="PackedScene" uid="uid://doqkkyjmpnhxn" path="res://scenes/instrument_scenes/altimeter.tscn" id="6_7r4gi"]
 [ext_resource type="FontFile" uid="uid://c2nv1yyjus0i7" path="res://Assets/fonts/dpcomic.ttf" id="6_e3hyu"]
-[ext_resource type="Script" uid="uid://df615nxg0irhl" path="res://scenes/coin_label.gd" id="7_jhx03"]
+[ext_resource type="Script" path="res://scenes/coin_label.gd" id="7_jhx03"]
 [ext_resource type="FontFile" uid="uid://bb4bvo8ad3dkp" path="res://Assets/fonts/MotionControl-Bold.otf" id="7_q5onr"]
 [ext_resource type="PackedScene" uid="uid://c54jjkjwh2hsc" path="res://scenes/instrument_scenes/compass.tscn" id="7_w7kh3"]
 [ext_resource type="PackedScene" uid="uid://d38f66notlgoq" path="res://scenes/instrument_scenes/airspeed.tscn" id="8_e3hyu"]

@@ -1,11 +1,21 @@
-[gd_scene load_steps=19 format=3 uid="uid://uah7viu8atr"]
+[gd_scene load_steps=51 format=3 uid="uid://uah7viu8atr"]
 
 [ext_resource type="PackedScene" uid="uid://c5ncppguuio2c" path="res://Assets/details/runway/runway.tscn" id="1_oht23"]
 [ext_resource type="Texture2D" uid="uid://c88j3oj0lf6om" path="res://addons/demo/assets/textures/rock023_alb_ht.png" id="2_2n2df"]
 [ext_resource type="Texture2D" uid="uid://c307hdmos4gtm" path="res://addons/demo/assets/textures/rock023_nrm_rgh.png" id="3_6fryi"]
 [ext_resource type="Texture2D" uid="uid://ddprscrpsofah" path="res://addons/demo/assets/textures/ground037_alb_ht.png" id="4_1gukg"]
 [ext_resource type="Texture2D" uid="uid://c1ots7w6i0i1q" path="res://addons/demo/assets/textures/ground037_nrm_rgh.png" id="5_v0ve5"]
+[ext_resource type="Script" uid="uid://cuivhe1ch7022" path="res://addons/proton_scatter/src/scatter.gd" id="8_6fryi"]
+[ext_resource type="Script" uid="uid://4oexs88d8nn6" path="res://addons/proton_scatter/src/stack/modifier_stack.gd" id="9_1gukg"]
+[ext_resource type="Script" uid="uid://c452hh0gy6xlr" path="res://addons/proton_scatter/src/modifiers/base_modifier.gd" id="10_v0ve5"]
+[ext_resource type="Script" uid="uid://cjngvr38gpyw7" path="res://addons/proton_scatter/src/modifiers/create_inside_random.gd" id="11_45o2f"]
+[ext_resource type="Script" uid="uid://c0rgxk60ny7xl" path="res://addons/proton_scatter/src/modifiers/randomize_transforms.gd" id="12_12ppj"]
+[ext_resource type="Script" uid="uid://budp6uenr5cds" path="res://addons/proton_scatter/src/modifiers/relax.gd" id="13_n8ult"]
+[ext_resource type="Script" uid="uid://djoug2kf2q16d" path="res://addons/proton_scatter/src/modifiers/project_on_terrain3d.gd" id="14_5yxnf"]
+[ext_resource type="Script" uid="uid://b18s0mhc3c8qb" path="res://addons/proton_scatter/src/scatter_item.gd" id="15_ylt3m"]
 [ext_resource type="PackedScene" uid="uid://dtwvl2he5hug2" path="res://scenes/world_border.tscn" id="16_2n2df"]
+[ext_resource type="Script" uid="uid://duyfeuhm8tgn8" path="res://addons/proton_scatter/src/scatter_shape.gd" id="16_sbj2a"]
+[ext_resource type="Script" uid="uid://cq0mtvq0pc3a3" path="res://addons/proton_scatter/src/shapes/sphere_shape.gd" id="17_2e0n7"]
 [ext_resource type="PackedScene" uid="uid://dnc36f043b8h0" path="res://scenes/coin.tscn" id="17_6fryi"]
 
 [sub_resource type="Gradient" id="Gradient_x0ugi"]
@@ -104,9 +114,226 @@ normal_texture = ExtResource("5_v0ve5")
 mesh_list = Array[Terrain3DMeshAsset]([SubResource("Terrain3DMeshAsset_72ila")])
 texture_list = Array[Terrain3DTextureAsset]([SubResource("Terrain3DTextureAsset_wpo3d"), SubResource("Terrain3DTextureAsset_uyy6q")])
 
-[sub_resource type="BoxMesh" id="BoxMesh_gnk7r"]
+[sub_resource type="Resource" id="Resource_cw162"]
+script = ExtResource("11_45o2f")
+amount = 300
+enabled = true
+override_global_seed = false
+custom_seed = 0
+restrict_height = true
+reference_frame = 1
 
-[sub_resource type="BoxShape3D" id="BoxShape3D_gnk7r"]
+[sub_resource type="Resource" id="Resource_squhd"]
+script = ExtResource("12_12ppj")
+position = Vector3(0.15, 0.15, 0.15)
+rotation = Vector3(20, 360, 20)
+scale = Vector3(0.1, 0.1, 0.1)
+enabled = true
+override_global_seed = false
+custom_seed = 0
+restrict_height = false
+reference_frame = 2
+
+[sub_resource type="Resource" id="Resource_kjbq5"]
+script = ExtResource("13_n8ult")
+iterations = 3
+offset_step = 0.2
+consecutive_step_multiplier = 0.75
+use_computeshader = true
+enabled = true
+override_global_seed = false
+custom_seed = 0
+restrict_height = true
+reference_frame = 0
+
+[sub_resource type="Resource" id="Resource_dvosm"]
+script = ExtResource("14_5yxnf")
+terrain_node = NodePath("../Terrain3D")
+align_with_collision_normal = false
+max_slope = 30.0
+enable_texture_filtering = false
+target_texture_id = 0
+not_target_texture = false
+texture_threshold = 0.8
+enabled = true
+override_global_seed = false
+custom_seed = 0
+restrict_height = false
+reference_frame = 0
+
+[sub_resource type="Resource" id="Resource_pa77y"]
+script = ExtResource("9_1gukg")
+stack = Array[ExtResource("10_v0ve5")]([SubResource("Resource_cw162"), SubResource("Resource_squhd"), SubResource("Resource_kjbq5"), SubResource("Resource_dvosm")])
+
+[sub_resource type="Resource" id="Resource_oy6he"]
+script = ExtResource("17_2e0n7")
+radius = 1000.0
+metadata/_custom_type_script = "uid://cq0mtvq0pc3a3"
+
+[sub_resource type="Resource" id="Resource_3kdmr"]
+script = ExtResource("11_45o2f")
+amount = 100
+enabled = true
+override_global_seed = true
+custom_seed = 1
+restrict_height = true
+reference_frame = 1
+
+[sub_resource type="Resource" id="Resource_hwwjj"]
+script = ExtResource("12_12ppj")
+position = Vector3(0.15, 0.15, 0.15)
+rotation = Vector3(20, 360, 20)
+scale = Vector3(0.1, 0.1, 0.1)
+enabled = true
+override_global_seed = false
+custom_seed = 0
+restrict_height = false
+reference_frame = 2
+
+[sub_resource type="Resource" id="Resource_euh87"]
+script = ExtResource("13_n8ult")
+iterations = 3
+offset_step = 0.2
+consecutive_step_multiplier = 0.75
+use_computeshader = true
+enabled = true
+override_global_seed = false
+custom_seed = 0
+restrict_height = true
+reference_frame = 0
+
+[sub_resource type="Resource" id="Resource_tr8ae"]
+script = ExtResource("14_5yxnf")
+terrain_node = NodePath("../Terrain3D")
+align_with_collision_normal = false
+max_slope = 30.0
+enable_texture_filtering = false
+target_texture_id = 0
+not_target_texture = false
+texture_threshold = 0.8
+enabled = true
+override_global_seed = false
+custom_seed = 0
+restrict_height = false
+reference_frame = 0
+
+[sub_resource type="Resource" id="Resource_3kpqr"]
+script = ExtResource("9_1gukg")
+stack = Array[ExtResource("10_v0ve5")]([SubResource("Resource_3kdmr"), SubResource("Resource_hwwjj"), SubResource("Resource_euh87"), SubResource("Resource_tr8ae")])
+
+[sub_resource type="Resource" id="Resource_o6stj"]
+script = ExtResource("17_2e0n7")
+radius = 1000.0
+
+[sub_resource type="Resource" id="Resource_dg06l"]
+script = ExtResource("11_45o2f")
+amount = 300
+enabled = true
+override_global_seed = true
+custom_seed = 2
+restrict_height = true
+reference_frame = 1
+
+[sub_resource type="Resource" id="Resource_4nxvi"]
+script = ExtResource("12_12ppj")
+position = Vector3(0.15, 0.15, 0.15)
+rotation = Vector3(20, 360, 20)
+scale = Vector3(0.1, 0.1, 0.1)
+enabled = true
+override_global_seed = false
+custom_seed = 0
+restrict_height = false
+reference_frame = 2
+
+[sub_resource type="Resource" id="Resource_3nrfr"]
+script = ExtResource("13_n8ult")
+iterations = 3
+offset_step = 0.2
+consecutive_step_multiplier = 0.75
+use_computeshader = true
+enabled = true
+override_global_seed = false
+custom_seed = 0
+restrict_height = true
+reference_frame = 0
+
+[sub_resource type="Resource" id="Resource_lb480"]
+script = ExtResource("14_5yxnf")
+terrain_node = NodePath("../Terrain3D")
+align_with_collision_normal = false
+max_slope = 30.0
+enable_texture_filtering = false
+target_texture_id = 0
+not_target_texture = false
+texture_threshold = 0.8
+enabled = true
+override_global_seed = false
+custom_seed = 0
+restrict_height = false
+reference_frame = 0
+
+[sub_resource type="Resource" id="Resource_pil8u"]
+script = ExtResource("9_1gukg")
+stack = Array[ExtResource("10_v0ve5")]([SubResource("Resource_dg06l"), SubResource("Resource_4nxvi"), SubResource("Resource_3nrfr"), SubResource("Resource_lb480")])
+
+[sub_resource type="Resource" id="Resource_g8cq0"]
+script = ExtResource("17_2e0n7")
+radius = 1000.0
+
+[sub_resource type="Resource" id="Resource_hx86q"]
+script = ExtResource("11_45o2f")
+amount = 300
+enabled = true
+override_global_seed = true
+custom_seed = 2
+restrict_height = true
+reference_frame = 1
+
+[sub_resource type="Resource" id="Resource_yjmcu"]
+script = ExtResource("12_12ppj")
+position = Vector3(0.15, 0.15, 0.15)
+rotation = Vector3(20, 180, 20)
+scale = Vector3(0.1, 0.1, 0.1)
+enabled = true
+override_global_seed = false
+custom_seed = 0
+restrict_height = false
+reference_frame = 2
+
+[sub_resource type="Resource" id="Resource_inkt5"]
+script = ExtResource("13_n8ult")
+iterations = 3
+offset_step = 0.2
+consecutive_step_multiplier = 0.75
+use_computeshader = true
+enabled = true
+override_global_seed = false
+custom_seed = 0
+restrict_height = true
+reference_frame = 0
+
+[sub_resource type="Resource" id="Resource_0rsnf"]
+script = ExtResource("14_5yxnf")
+terrain_node = NodePath("../Terrain3D")
+align_with_collision_normal = false
+max_slope = 30.0
+enable_texture_filtering = false
+target_texture_id = 0
+not_target_texture = false
+texture_threshold = 0.8
+enabled = true
+override_global_seed = false
+custom_seed = 0
+restrict_height = false
+reference_frame = 0
+
+[sub_resource type="Resource" id="Resource_4q8p7"]
+script = ExtResource("9_1gukg")
+stack = Array[ExtResource("10_v0ve5")]([SubResource("Resource_hx86q"), SubResource("Resource_yjmcu"), SubResource("Resource_inkt5"), SubResource("Resource_0rsnf")])
+
+[sub_resource type="Resource" id="Resource_5mli2"]
+script = ExtResource("17_2e0n7")
+radius = 1000.0
 
 [node name="Node3D" type="Node3D"]
 
@@ -187,12 +414,70 @@ transform = Transform3D(7, 0, 0, 0, 7, 0, 0, 0, 7, 122.896, 46.5139, -403.86)
 [node name="Coin18" parent="Coins" instance=ExtResource("17_6fryi")]
 transform = Transform3D(7, 0, 0, 0, 7, 0, 0, 0, 7, 155.241, 27.5076, -506.588)
 
-[node name="TestBlock" type="StaticBody3D" parent="."]
+[node name="ProtonScatter" type="Node3D" parent="."]
+script = ExtResource("8_6fryi")
+modifier_stack = SubResource("Resource_pa77y")
+Performance/use_chunks = true
+Performance/chunk_dimensions = Vector3(15, 15, 15)
+metadata/_custom_type_script = "uid://cuivhe1ch7022"
 
-[node name="MeshInstance3D" type="MeshInstance3D" parent="TestBlock"]
-transform = Transform3D(20, 0, 0, 0, 20, 0, 0, 0, 20, 505.328, 10.2317, -105.458)
-mesh = SubResource("BoxMesh_gnk7r")
+[node name="ScatterItem" type="Node3D" parent="ProtonScatter"]
+script = ExtResource("15_ylt3m")
+source_scale_multiplier = 6.0
+path = "uid://caqxfqurbp3ku"
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="TestBlock"]
-transform = Transform3D(20, 0, 0, 0, 20, 0, 0, 0, 20, 505.328, 10.232, -105.458)
-shape = SubResource("BoxShape3D_gnk7r")
+[node name="ScatterShape" type="Node3D" parent="ProtonScatter"]
+transform = Transform3D(1, 0, -2.98023e-08, 0, 1, 0, 2.98023e-08, 0, 1, 0, 0, 0)
+script = ExtResource("16_sbj2a")
+shape = SubResource("Resource_oy6he")
+
+[node name="ProtonScatter2" type="Node3D" parent="."]
+script = ExtResource("8_6fryi")
+modifier_stack = SubResource("Resource_3kpqr")
+Performance/use_chunks = true
+Performance/chunk_dimensions = Vector3(15, 15, 15)
+metadata/_custom_type_script = "uid://cuivhe1ch7022"
+
+[node name="ScatterItem" type="Node3D" parent="ProtonScatter2"]
+script = ExtResource("15_ylt3m")
+source_scale_multiplier = 6.0
+path = "uid://8ay5rlrutcmx"
+
+[node name="ScatterShape" type="Node3D" parent="ProtonScatter2"]
+transform = Transform3D(1, 0, -2.98023e-08, 0, 1, 0, 2.98023e-08, 0, 1, 0, 0, 0)
+script = ExtResource("16_sbj2a")
+shape = SubResource("Resource_o6stj")
+
+[node name="ProtonScatter3" type="Node3D" parent="."]
+script = ExtResource("8_6fryi")
+modifier_stack = SubResource("Resource_pil8u")
+Performance/use_chunks = true
+Performance/chunk_dimensions = Vector3(15, 15, 15)
+metadata/_custom_type_script = "uid://cuivhe1ch7022"
+
+[node name="ScatterItem" type="Node3D" parent="ProtonScatter3"]
+script = ExtResource("15_ylt3m")
+source_scale_multiplier = 6.0
+path = "uid://cia3jakp3wj1d"
+
+[node name="ScatterShape" type="Node3D" parent="ProtonScatter3"]
+transform = Transform3D(1, 0, -2.98023e-08, 0, 1, 0, 2.98023e-08, 0, 1, 0, 0, 0)
+script = ExtResource("16_sbj2a")
+shape = SubResource("Resource_g8cq0")
+
+[node name="ProtonScatter4" type="Node3D" parent="."]
+script = ExtResource("8_6fryi")
+modifier_stack = SubResource("Resource_4q8p7")
+Performance/use_chunks = true
+Performance/chunk_dimensions = Vector3(15, 15, 15)
+metadata/_custom_type_script = "uid://cuivhe1ch7022"
+
+[node name="ScatterItem" type="Node3D" parent="ProtonScatter4"]
+script = ExtResource("15_ylt3m")
+source_scale_multiplier = 6.0
+path = "uid://cia3jakp3wj1d"
+
+[node name="ScatterShape" type="Node3D" parent="ProtonScatter4"]
+transform = Transform3D(1, 0, -2.98023e-08, 0, 1, 0, 2.98023e-08, 0, 1, 0, 0, 0)
+script = ExtResource("16_sbj2a")
+shape = SubResource("Resource_5mli2")

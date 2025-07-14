@@ -504,6 +504,7 @@ libraries = {
 }
 
 [node name="JoystickButton" type="Button" parent="."]
+layout_mode = 0
 offset_left = 914.0
 offset_top = 380.0
 offset_right = 1198.0
