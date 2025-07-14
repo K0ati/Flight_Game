@@ -4,11 +4,14 @@
 [ext_resource type="PackedScene" uid="uid://bvaoj0uu8nxcc" path="res://Assets/plane_models/douglas_dc_3/DC3_col.tscn" id="1_m5g4p"]
 
 [resource]
+resource_local_to_scene = true
 script = ExtResource("1_0vx1e")
 plane_name = "DC3"
 description = "Douglass"
 mesh = ExtResource("1_m5g4p")
 zoom = 2.0
+ray_length = 5.0
+explosion_radius = 5.0
 date = "1935"
 inventor = "Douglas Aircraft Company"
 wingspan = "95' 0\""

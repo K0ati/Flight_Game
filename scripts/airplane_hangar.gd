@@ -46,6 +46,8 @@ func update_map_display():
 func _on_play_button_pressed() -> void:
 	Global.selected_plane = selected_plane
 	Global.selected_map = selected_map
+	Global.front_ray_length = selected_plane.ray_length
+	Global.explosion_radius = selected_plane.explosion_radius
 	Global.load_scene("res://scenes/world.tscn")
 
 func _on_right_arrow_pressed() -> void:

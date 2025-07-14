@@ -42,6 +42,7 @@ func _process(delta):
 		run_timer(delta)
 
 func _on_reset_button_pressed() -> void:
+	plane_body.visible = true
 	Global.load_scene("res://scenes/airplane_hangar.tscn")
 
 func _on_plane_win() -> void:
@@ -50,5 +51,5 @@ func _on_plane_win() -> void:
 	win_screen.show()
 
 func _on_plane_lose() -> void:
-	print("lost")
+	lose_screen.show()
 	plane_body.visible = false

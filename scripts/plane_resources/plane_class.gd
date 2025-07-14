@@ -5,6 +5,8 @@ class_name Plane_Class
 @export var description: String
 @export var mesh: PackedScene
 @export var zoom: float
+@export var ray_length: float
+@export var explosion_radius: float
 @export var date: String
 @export var inventor: String
 @export var wingspan: String
