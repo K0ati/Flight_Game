@@ -57,6 +57,7 @@ plane = NodePath("Plane")
 
 [node name="Plane" parent="." instance=ExtResource("3_7r4gi")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 30, 172.551)
+visible = true
 offset = Vector3(0, 10, 20)
 
 [node name="Environment" type="Node" parent="."]
@@ -242,6 +243,7 @@ offset_right = 1584.0
 offset_bottom = 1032.0
 scale = Vector2(0.402205, 0.402205)
 
+[connection signal="lose" from="Plane" to="." method="_on_plane_lose"]
 [connection signal="win" from="Plane" to="." method="_on_plane_win"]
 [connection signal="pressed" from="HUD/Win/ColorRect/ResetButton" to="." method="_on_reset_button_pressed"]
 [connection signal="pressed" from="HUD/Control/ResetButton" to="." method="_on_reset_button_pressed"]

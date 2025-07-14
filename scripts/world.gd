@@ -31,3 +31,7 @@ func _on_reset_button_pressed() -> void:
 
 func _on_plane_win() -> void:
 	win_screen.show()
+
+func _on_plane_lose() -> void:
+	print("lost")
+	plane_body.visible = false

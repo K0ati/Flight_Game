@@ -27,6 +27,7 @@ var lerp_speed = 3.0
 @export var offset = Vector3.ZERO
 
 signal win
+signal lose
 
 @onready var ray_timer = $RayTimer
 @onready var explosion = $Explosion
@@ -84,6 +85,8 @@ func _physics_process(delta):
 			print("Left hit")
 		elif right_ray.is_colliding():
 			print("Right hit")
+		set_physics_process(false)
+		lose.emit()
 	if floor_ray.is_colliding():
 		plane_scene.rotation.x = lerp(plane_scene.rotation.x, floor_ray.get_collision_normal().x, lerp_speed * delta)
 		plane_scene.rotation.z = lerp(plane_scene.rotation.z, floor_ray.get_collision_normal().z, lerp_speed * delta)

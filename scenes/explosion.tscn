@@ -26,8 +26,9 @@ emission_energy_multiplier = 2.0
 
 [sub_resource type="CylinderMesh" id="CylinderMesh_q7epf"]
 material = SubResource("StandardMaterial3D_7rj46")
-top_radius = 0.1
+top_radius = 0.4
 bottom_radius = 0.0
+height = 8.0
 
 [sub_resource type="Curve" id="Curve_aw4cw"]
 _limits = [0.0, 1.0, 0.0, 2.0]
@@ -63,6 +64,8 @@ vertex_color_use_as_albedo = true
 
 [sub_resource type="SphereMesh" id="SphereMesh_3oo6d"]
 material = SubResource("StandardMaterial3D_v8gpv")
+radius = 4.0
+height = 8.0
 radial_segments = 8
 rings = 48
 
@@ -102,7 +105,7 @@ color_ramp = SubResource("GradientTexture1D_17npe")
 emission_curve = SubResource("CurveTexture_aw4cw")
 
 [node name="Explosion" type="Node3D"]
-transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 0, 0, 0)
+transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, 0, 0, 0)
 script = ExtResource("1_17npe")
 
 [node name="debris" type="GPUParticles3D" parent="."]
