@@ -10,7 +10,6 @@ extends Node3D
 @onready var airspeed = $InstrumentPanel/Airspeed
 @onready var plane_body = plane.plane_scene
 
-
 func _ready() -> void:
 	Global.coins = 0 
 	win_screen.hide()

@@ -1,0 +1,135 @@
+[gd_scene load_steps=21 format=3 uid="uid://dhw4emqqpvyp0"]
+
+[ext_resource type="Script" uid="uid://caavwp342he6c" path="res://scripts/explosion.gd" id="1_17npe"]
+
+[sub_resource type="Curve" id="Curve_3oo6d"]
+_data = [Vector2(0, 1), 0.0, 0.0, 0, 0, Vector2(0.595541, 1), 0.0, 0.0, 0, 0, Vector2(1, 0), 0.0, 0.0, 0, 0]
+point_count = 3
+
+[sub_resource type="CurveTexture" id="CurveTexture_17npe"]
+curve = SubResource("Curve_3oo6d")
+
+[sub_resource type="ParticleProcessMaterial" id="ParticleProcessMaterial_nfeox"]
+particle_flag_align_y = true
+spread = 180.0
+initial_velocity_min = 10.0
+initial_velocity_max = 14.0
+scale_min = 0.5
+scale_max = 1.25
+scale_curve = SubResource("CurveTexture_17npe")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_7rj46"]
+albedo_color = Color(0.956863, 0.431373, 0, 1)
+emission_enabled = true
+emission = Color(0.912257, 0.441249, 1.92523e-07, 1)
+emission_energy_multiplier = 2.0
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_q7epf"]
+material = SubResource("StandardMaterial3D_7rj46")
+top_radius = 0.1
+bottom_radius = 0.0
+
+[sub_resource type="Curve" id="Curve_aw4cw"]
+_limits = [0.0, 1.0, 0.0, 2.0]
+_data = [Vector2(0, 0), 0.0, 0.0, 0, 0, Vector2(1.12102, 0.683739), 0.0, 0.0, 0, 0, Vector2(2, 0), 0.0, 0.0, 0, 0]
+point_count = 3
+
+[sub_resource type="CurveTexture" id="CurveTexture_3el85"]
+curve = SubResource("Curve_aw4cw")
+
+[sub_resource type="Curve" id="Curve_17npe"]
+_limits = [0.0, 2.0, 0.0, 1.0]
+_data = [Vector2(0, 0), 0.0, 0.0, 0, 0, Vector2(0.366242, 2), 0.0, 0.0, 0, 0, Vector2(0.993631, 0), 0.0, 0.0, 0, 0]
+point_count = 3
+
+[sub_resource type="CurveTexture" id="CurveTexture_nfeox"]
+curve = SubResource("Curve_17npe")
+
+[sub_resource type="ParticleProcessMaterial" id="ParticleProcessMaterial_aw4cw"]
+emission_shape = 1
+emission_sphere_radius = 1.0
+direction = Vector3(0, -1, 0)
+initial_velocity_min = 1.0
+initial_velocity_max = 2.0
+gravity = Vector3(0, 2, 0)
+scale_max = 2.0
+scale_curve = SubResource("CurveTexture_nfeox")
+color = Color(0.175764, 0.119063, 1.20327e-08, 1)
+alpha_curve = SubResource("CurveTexture_3el85")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_v8gpv"]
+transparency = 1
+vertex_color_use_as_albedo = true
+
+[sub_resource type="SphereMesh" id="SphereMesh_3oo6d"]
+material = SubResource("StandardMaterial3D_v8gpv")
+radial_segments = 8
+rings = 48
+
+[sub_resource type="Gradient" id="Gradient_3oo6d"]
+colors = PackedColorArray(0.898039, 0.588235, 0, 1, 0.92515, 0.278721, 3.85046e-07, 1)
+
+[sub_resource type="GradientTexture1D" id="GradientTexture1D_17npe"]
+gradient = SubResource("Gradient_3oo6d")
+
+[sub_resource type="Curve" id="Curve_nfeox"]
+_limits = [0.0, 2.0, 0.0, 1.0]
+_data = [Vector2(0, 2), 0.0, 0.0, 0, 0, Vector2(1, 1.00128), 0.0, 0.0, 0, 0]
+point_count = 2
+
+[sub_resource type="CurveTexture" id="CurveTexture_aw4cw"]
+curve = SubResource("Curve_nfeox")
+
+[sub_resource type="Curve" id="Curve_3el85"]
+_data = [Vector2(0, 0), 0.0, 0.0, 0, 0, Vector2(0.321656, 1), 0.0, 0.0, 0, 0, Vector2(0.996815, 0), 0.0, 0.0, 0, 0]
+point_count = 3
+
+[sub_resource type="CurveTexture" id="CurveTexture_hbmxj"]
+curve = SubResource("Curve_3el85")
+
+[sub_resource type="ParticleProcessMaterial" id="ParticleProcessMaterial_xfoey"]
+emission_shape = 1
+emission_sphere_radius = 1.0
+direction = Vector3(0, -1, 0)
+spread = 90.0
+initial_velocity_min = 2.0
+initial_velocity_max = 4.0
+gravity = Vector3(0, 3, 0)
+scale_max = 2.0
+scale_curve = SubResource("CurveTexture_hbmxj")
+color = Color(0.897563, 0.587737, 0, 1)
+color_ramp = SubResource("GradientTexture1D_17npe")
+emission_curve = SubResource("CurveTexture_aw4cw")
+
+[node name="Explosion" type="Node3D"]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 0, 0, 0)
+script = ExtResource("1_17npe")
+
+[node name="debris" type="GPUParticles3D" parent="."]
+emitting = false
+amount = 128
+lifetime = 0.5
+one_shot = true
+explosiveness = 1.0
+fixed_fps = 60
+process_material = SubResource("ParticleProcessMaterial_nfeox")
+draw_pass_1 = SubResource("CylinderMesh_q7epf")
+
+[node name="smoke" type="GPUParticles3D" parent="."]
+emitting = false
+amount = 48
+lifetime = 2.0
+one_shot = true
+explosiveness = 1.0
+fixed_fps = 60
+process_material = SubResource("ParticleProcessMaterial_aw4cw")
+draw_pass_1 = SubResource("SphereMesh_3oo6d")
+
+[node name="fire" type="GPUParticles3D" parent="."]
+emitting = false
+amount = 48
+one_shot = true
+explosiveness = 1.0
+fixed_fps = 60
+process_material = SubResource("ParticleProcessMaterial_xfoey")
+draw_pass_1 = SubResource("SphereMesh_3oo6d")

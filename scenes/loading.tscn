@@ -87,6 +87,7 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 script = ExtResource("1_ir5ef")
+fun_facts = Array[String](["Fun Fact: Planes are struck by lightning about once a year on average,but they’re built to safely conduct electricity through the fuselage and out."])
 
 [node name="LoadingBG" type="TextureRect" parent="."]
 modulate = Color(0.601223, 0.601223, 0.601223, 1)
@@ -122,11 +123,11 @@ offset_left = 274.0
 offset_top = 612.0
 offset_right = 1018.0
 offset_bottom = 680.0
-text = "Fun Fact: Planes are struck by lightning about once a year on average,
-but they’re built to safely conduct electricity through the 
+text = "Fun Fact: Planes are struck by lightning about once a year on average, but they’re built to safely conduct electricity through the 
 fuselage and out."
 label_settings = SubResource("LabelSettings_dhqfv")
 horizontal_alignment = 1
+autowrap_mode = 3
 
 [node name="LoadingAnimation" type="AnimationPlayer" parent="."]
 libraries = {
