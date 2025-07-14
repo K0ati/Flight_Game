@@ -6,11 +6,11 @@
 [ext_resource type="Texture2D" uid="uid://cb6vu8vkluotv" path="res://Assets/plane_models/Spitfire/supermarine_spitfire_3.png" id="4_cioy2"]
 
 [sub_resource type="CylinderShape3D" id="CylinderShape3D_8645u"]
-height = 62.6562
-radius = 6.1792
+height = 34.5303
+radius = 3.07617
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_0hj42"]
-size = Vector3(74.6571, 16.1875, 2.78241)
+size = Vector3(41.7405, 9.18958, 1.90923)
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_aumhx"]
 resource_name = "Material_85"
@@ -19,6 +19,7 @@ albedo_texture = ExtResource("1_ua80o")
 metallic = 1.0
 metallic_texture = ExtResource("2_yjbv4")
 metallic_texture_channel = 2
+roughness = 0.6
 roughness_texture = ExtResource("2_yjbv4")
 roughness_texture_channel = 1
 normal_enabled = true
@@ -108,28 +109,27 @@ blend_shape_mode = 0
 shadow_mesh = SubResource("ArrayMesh_ht84j")
 
 [node name="Sketchfab_Scene" type="CharacterBody3D"]
-transform = Transform3D(-0.192735, 0, -1.68494e-08, 0, 0.192735, 0, 1.68494e-08, 0, -0.192735, 0, 0, 0)
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="."]
-transform = Transform3D(0.999881, 0.0137833, -0.00689429, 0.0068233, 0.00519306, 0.999964, 0.0138185, -0.999892, 0.0050985, 1.02942, 6.32813, -2.20796)
+transform = Transform3D(0.54, 0, 0, 0, -2.36042e-08, 0.54, 0, -0.54, -2.36042e-08, -0.176897, 1.90473, -0.195141)
 shape = SubResource("CylinderShape3D_8645u")
 
 [node name="CollisionShape3D2" type="CollisionShape3D" parent="."]
-transform = Transform3D(0.999881, 0.0137833, -0.00689429, 0.00714863, -0.0184876, 0.999804, 0.0136531, -0.999734, -0.0185839, 0.868568, 3.84989, 8.33639)
+transform = Transform3D(0.54, 0, 0, 0, -2.36041e-08, 0.54, 0, -0.54, -2.36042e-08, -0.202712, 1.44165, -3.37671)
 shape = SubResource("BoxShape3D_0hj42")
 
 [node name="Sketchfab_model" type="Node3D" parent="."]
-transform = Transform3D(0.124875, -0.0810252, 0.101199, -0.0947654, 0.0388313, 0.148026, -0.0884641, -0.155971, -0.0157186, -14.9713, -11.5923, 0)
+transform = Transform3D(-0.054, -2.06354e-16, -4.72083e-09, -4.72083e-09, 2.36041e-09, 0.054, 0, 0.054, -2.36041e-09, -0.0687482, -1.98118, -0.64687)
 
 [node name="Object001" type="Node3D" parent="Sketchfab_model"]
-transform = Transform3D(0.690866, 0.5373, -0.483749, -0.44013, 0.843391, 0.308182, 0.573576, 0, 0.819152, 47.4768, -28.3757, 72.0013)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
 
 [node name="Object001_Material #85_0" type="MeshInstance3D" parent="Sketchfab_model/Object001"]
 mesh = SubResource("ArrayMesh_u8ynw")
 skeleton = NodePath("")
 
 [node name="Object002" type="Node3D" parent="Sketchfab_model"]
-transform = Transform3D(0.690866, 0.5373, -0.483749, -0.44013, 0.843391, 0.308182, 0.573576, 0, 0.819152, 47.4768, -28.3757, 72.0013)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
 
 [node name="Object002_Material #86_0" type="MeshInstance3D" parent="Sketchfab_model/Object002"]
 mesh = SubResource("ArrayMesh_wk3t6")

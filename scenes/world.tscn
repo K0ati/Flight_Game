@@ -1,19 +1,18 @@
-[gd_scene load_steps=20 format=3 uid="uid://7tbicgx57fhd"]
+[gd_scene load_steps=19 format=3 uid="uid://7tbicgx57fhd"]
 
 [ext_resource type="Script" uid="uid://dss06axru46nm" path="res://scripts/world.gd" id="1_4mrxx"]
 [ext_resource type="Texture2D" uid="uid://b14mltgipglul" path="res://Assets/Images/styled_sky.hdr" id="2_7r4gi"]
 [ext_resource type="PackedScene" uid="uid://j2s3jh5d6uca" path="res://scenes/plane.tscn" id="3_7r4gi"]
 [ext_resource type="Texture2D" uid="uid://dhefugj7qtqun" path="res://Assets/Images/exit_icon.png" id="4_71j4m"]
-[ext_resource type="Script" uid="uid://dxogqchvjtpho" path="res://scenes/label_2.gd" id="4_jhx03"]
+[ext_resource type="Script" path="res://scenes/label_2.gd" id="4_jhx03"]
 [ext_resource type="PackedScene" uid="uid://dc8lsyclf7ca5" path="res://scenes/instrument_scenes/attitude_indicator.tscn" id="5_4mrxx"]
 [ext_resource type="Texture2D" uid="uid://bee7c477mddkl" path="res://Assets/Images/airforce_symbol_transparent.png" id="5_7r4gi"]
-[ext_resource type="Script" uid="uid://bu7kpg4immnu8" path="res://scenes/coin_counter.gd" id="5_q5onr"]
+[ext_resource type="Script" path="res://scenes/coin_counter.gd" id="5_q5onr"]
 [ext_resource type="PackedScene" uid="uid://doqkkyjmpnhxn" path="res://scenes/instrument_scenes/altimeter.tscn" id="6_7r4gi"]
 [ext_resource type="FontFile" uid="uid://c2nv1yyjus0i7" path="res://Assets/fonts/dpcomic.ttf" id="6_e3hyu"]
 [ext_resource type="FontFile" uid="uid://bb4bvo8ad3dkp" path="res://Assets/fonts/MotionControl-Bold.otf" id="7_q5onr"]
 [ext_resource type="PackedScene" uid="uid://c54jjkjwh2hsc" path="res://scenes/instrument_scenes/compass.tscn" id="7_w7kh3"]
 [ext_resource type="PackedScene" uid="uid://d38f66notlgoq" path="res://scenes/instrument_scenes/airspeed.tscn" id="8_e3hyu"]
-[ext_resource type="PackedScene" uid="uid://dm6q0abakck7u" path="res://scenes/joystick.tscn" id="14_o8fc1"]
 
 [sub_resource type="PanoramaSkyMaterial" id="PanoramaSkyMaterial_76liy"]
 panorama = ExtResource("2_7r4gi")
@@ -72,7 +71,7 @@ environment = SubResource("Environment_k8bss")
 
 [node name="HUD" type="CanvasLayer" parent="."]
 
-[node name="Win" type="Control" parent="HUD"]
+[node name="WinScreen" type="Control" parent="HUD"]
 layout_mode = 3
 anchors_preset = 0
 offset_left = -14.0
@@ -80,7 +79,7 @@ offset_top = -14.0
 offset_right = 1294.0
 offset_bottom = 735.0
 
-[node name="ColorRect" type="ColorRect" parent="HUD/Win"]
+[node name="ColorRect" type="ColorRect" parent="HUD/WinScreen"]
 layout_mode = 0
 offset_left = 491.0
 offset_top = 92.0
@@ -88,46 +87,51 @@ offset_right = 828.0
 offset_bottom = 541.0
 color = Color(0, 0.819608, 0.890196, 0.635294)
 
-[node name="VBoxContainer" type="VBoxContainer" parent="HUD/Win/ColorRect"]
+[node name="VBoxContainer" type="VBoxContainer" parent="HUD/WinScreen/ColorRect"]
 layout_mode = 0
 offset_top = 21.0
 offset_right = 337.0
 offset_bottom = 449.0
 
-[node name="Label" type="Label" parent="HUD/Win/ColorRect/VBoxContainer"]
-custom_minimum_size = Vector2(0, 60)
+[node name="Label" type="Label" parent="HUD/WinScreen/ColorRect/VBoxContainer"]
 layout_mode = 2
 theme_override_font_sizes/font_size = 30
 text = "Successful Flight!"
 horizontal_alignment = 1
 
-[node name="Time" type="Label" parent="HUD/Win/ColorRect/VBoxContainer"]
-custom_minimum_size = Vector2(0, 100)
+[node name="Label3" type="Label" parent="HUD/WinScreen/ColorRect/VBoxContainer"]
 layout_mode = 2
 theme_override_font_sizes/font_size = 25
 text = "Time Taken:"
 horizontal_alignment = 1
 
-[node name="Stars" type="Label" parent="HUD/Win/ColorRect/VBoxContainer"]
+[node name="Label2" type="Label" parent="HUD/WinScreen/ColorRect/VBoxContainer"]
 layout_mode = 2
 theme_override_font_sizes/font_size = 25
 text = "Total Stars Collected:"
 horizontal_alignment = 1
 script = ExtResource("4_jhx03")
 
-[node name="ResetButton" type="Button" parent="HUD/Win/ColorRect"]
+[node name="Label4" type="Label" parent="HUD/WinScreen/ColorRect/VBoxContainer"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 25
+text = "Overall Ranking:"
+horizontal_alignment = 1
+
+[node name="ResetButton" type="Button" parent="HUD/WinScreen/ColorRect"]
 layout_mode = 1
 anchors_preset = -1
-anchor_left = -0.0771513
-anchor_top = 0.0489978
-anchor_right = 0.0830861
-anchor_bottom = 0.0489978
+anchor_left = 0.00296736
+anchor_top = 0.00445434
+anchor_right = 0.00296736
+anchor_bottom = 0.00445434
 offset_left = 111.0
 offset_top = 274.0
 offset_right = 237.0
 offset_bottom = 369.0
 tooltip_text = "Back to Hangar"
 text = "Back to Hangar"
+flat = true
 metadata/_edit_use_anchors_ = true
 
 [node name="Control" type="Control" parent="HUD"]
@@ -200,35 +204,13 @@ offset_bottom = 48.0
 text = "Coins Collected:"
 label_settings = SubResource("LabelSettings_o8fc1")
 
-[node name="Timer" type="Panel" parent="HUD"]
-offset_left = 562.0
-offset_top = 13.0
-offset_right = 742.0
-offset_bottom = 53.0
-
-[node name="Min" type="Label" parent="HUD/Timer"]
-layout_mode = 0
-offset_left = 44.0
-offset_right = 84.0
-offset_bottom = 39.0
-theme_override_font_sizes/font_size = 28
-text = "00:"
-
-[node name="Sec" type="Label" parent="HUD/Timer"]
-layout_mode = 0
-offset_left = 94.0
-offset_right = 134.0
-offset_bottom = 39.0
-theme_override_font_sizes/font_size = 28
-text = "00"
-
-[node name="InstrumentPanel" type="Control" parent="."]
+[node name="InstrumentPanel" type="Control" parent="HUD"]
 layout_mode = 3
 anchors_preset = 0
 offset_right = 40.0
 offset_bottom = 40.0
 
-[node name="AttitudeIndicator" parent="InstrumentPanel" instance=ExtResource("5_4mrxx")]
+[node name="AttitudeIndicator" parent="HUD/InstrumentPanel" instance=ExtResource("5_4mrxx")]
 layout_mode = 0
 offset_left = 8.0
 offset_top = 512.0
@@ -236,7 +218,7 @@ offset_right = 536.0
 offset_bottom = 1040.0
 scale = Vector2(0.393734, 0.393734)
 
-[node name="Altimeter" parent="InstrumentPanel" instance=ExtResource("6_7r4gi")]
+[node name="Altimeter" parent="HUD/InstrumentPanel" instance=ExtResource("6_7r4gi")]
 layout_mode = 0
 offset_left = 8.0
 offset_top = 360.0
@@ -244,7 +226,7 @@ offset_right = 508.0
 offset_bottom = 860.0
 scale = Vector2(0.319169, 0.319169)
 
-[node name="Compass" parent="InstrumentPanel" instance=ExtResource("7_w7kh3")]
+[node name="Compass" parent="HUD/InstrumentPanel" instance=ExtResource("7_w7kh3")]
 layout_mode = 0
 offset_left = 1120.0
 offset_top = 368.0
@@ -252,7 +234,7 @@ offset_right = 1620.0
 offset_bottom = 868.0
 scale = Vector2(0.306623, 0.306623)
 
-[node name="Airspeed" parent="InstrumentPanel" instance=ExtResource("8_e3hyu")]
+[node name="Airspeed" parent="HUD/InstrumentPanel" instance=ExtResource("8_e3hyu")]
 layout_mode = 0
 offset_left = 1064.0
 offset_top = 512.0
@@ -260,9 +242,28 @@ offset_right = 1584.0
 offset_bottom = 1032.0
 scale = Vector2(0.402205, 0.402205)
 
-[node name="Joystick" parent="." instance=ExtResource("14_o8fc1")]
-position = Vector2(325, 617)
+[node name="Timer" type="Panel" parent="HUD"]
+offset_left = 589.0
+offset_top = 11.0
+offset_right = 715.0
+offset_bottom = 51.0
+
+[node name="Min" type="Label" parent="HUD/Timer"]
+layout_mode = 0
+offset_left = 24.0
+offset_right = 71.0
+offset_bottom = 40.0
+theme_override_font_sizes/font_size = 28
+text = "00:"
+
+[node name="Sec" type="Label" parent="HUD/Timer"]
+layout_mode = 0
+offset_left = 71.0
+offset_right = 110.0
+offset_bottom = 40.0
+theme_override_font_sizes/font_size = 28
+text = "00"
 
 [connection signal="win" from="Plane" to="." method="_on_plane_win"]
-[connection signal="pressed" from="HUD/Win/ColorRect/ResetButton" to="." method="_on_reset_button_pressed"]
+[connection signal="pressed" from="HUD/WinScreen/ColorRect/ResetButton" to="." method="_on_reset_button_pressed"]
 [connection signal="pressed" from="HUD/Control/ResetButton" to="." method="_on_reset_button_pressed"]

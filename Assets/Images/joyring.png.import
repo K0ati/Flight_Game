@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://6m020ckni7jb"
-path="res://.godot/imported/joyknobpng.png-3542be672be8bae61d7cb72846879068.ctex"
+uid="uid://bf8d1dmlueowi"
+path="res://.godot/imported/joyring.png-c998ce3ba1dc9425002b5cd2644c9511.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://scenes/joyknobpng.png"
-dest_files=["res://.godot/imported/joyknobpng.png-3542be672be8bae61d7cb72846879068.ctex"]
+source_file="res://Assets/Images/joyring.png"
+dest_files=["res://.godot/imported/joyring.png-c998ce3ba1dc9425002b5cd2644c9511.ctex"]
 
 [params]
 
