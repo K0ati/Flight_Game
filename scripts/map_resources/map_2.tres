@@ -1,14 +1,16 @@
 [gd_resource type="Resource" script_class="Map_Class" load_steps=4 format=3 uid="uid://dm2x4m14fy0dn"]
 
-[ext_resource type="Texture2D" uid="uid://dm8vqbwvylyc1" path="res://Assets/Images/desert.jpg" id="1_4llf0"]
 [ext_resource type="PackedScene" uid="uid://vcx1my26ffmy" path="res://scripts/map_resources/map2.tscn" id="2_axbqg"]
 [ext_resource type="Script" uid="uid://bw32q3kprive0" path="res://scripts/map_resources/map_class.gd" id="3_0jdgq"]
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_qps8f"]
+load_path = "res://.godot/imported/desert.jpg-d5dc1fc1f6971b1378009f7268e8a679.ctex"
 
 [resource]
 script = ExtResource("3_0jdgq")
 name = "Sandy Map"
 description = "Sandy"
-display_image = ExtResource("1_4llf0")
+display_image = SubResource("CompressedTexture2D_qps8f")
 scene = ExtResource("2_axbqg")
 starting_coords = Vector3(0, 30, 0)
 starting_rotation = 0.0
