@@ -1,6 +1,6 @@
 [gd_scene load_steps=4 format=3 uid="uid://cr64k3shbiek4"]
 
-[ext_resource type="PackedScene" uid="uid://calpy646aqj1g" path="res://Assets/plane_models/Wright Flyer/wright_flyer_sketch.tscn" id="1_1i1pr"]
+[ext_resource type="PackedScene" uid="uid://calpy646aqj1g" path="res://assets/plane_models/Wright Flyer/wright_flyer_sketch.tscn" id="1_1i1pr"]
 
 [sub_resource type="CylinderShape3D" id="CylinderShape3D_qayl7"]
 height = 4.55627

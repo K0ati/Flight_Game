@@ -1,0 +1,41 @@
+[gd_resource type="Terrain3DAssets" load_steps=9 format=3 uid="uid://bavxqqrir05p1"]
+
+[ext_resource type="Texture2D" uid="uid://c88j3oj0lf6om" path="res://addons/demo/assets/textures/rock023_alb_ht.png" id="1_mm0w3"]
+[ext_resource type="Texture2D" uid="uid://c307hdmos4gtm" path="res://addons/demo/assets/textures/rock023_nrm_rgh.png" id="2_opkbi"]
+[ext_resource type="Texture2D" uid="uid://ddprscrpsofah" path="res://addons/demo/assets/textures/ground037_alb_ht.png" id="3_2h8oe"]
+[ext_resource type="Texture2D" uid="uid://c1ots7w6i0i1q" path="res://addons/demo/assets/textures/ground037_nrm_rgh.png" id="4_3b87y"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_sha1x"]
+transparency = 4
+cull_mode = 2
+vertex_color_use_as_albedo = true
+backlight_enabled = true
+backlight = Color(0.5, 0.5, 0.5, 1)
+distance_fade_mode = 1
+distance_fade_min_distance = 128.0
+distance_fade_max_distance = 96.0
+
+[sub_resource type="Terrain3DMeshAsset" id="Terrain3DMeshAsset_72ila"]
+generated_type = 1
+height_offset = 0.5
+material_override = SubResource("StandardMaterial3D_sha1x")
+last_lod = 0
+last_shadow_lod = 0
+lod0_range = 128.0
+
+[sub_resource type="Terrain3DTextureAsset" id="Terrain3DTextureAsset_wpo3d"]
+name = "rock023_alb_ht"
+albedo_color = Color(1, 0.847359, 0.756917, 1)
+albedo_texture = ExtResource("1_mm0w3")
+normal_texture = ExtResource("2_opkbi")
+
+[sub_resource type="Terrain3DTextureAsset" id="Terrain3DTextureAsset_uyy6q"]
+name = "ground037_alb_ht"
+id = 1
+albedo_color = Color(0.271817, 0.426511, 0.279994, 1)
+albedo_texture = ExtResource("3_2h8oe")
+normal_texture = ExtResource("4_3b87y")
+
+[resource]
+mesh_list = Array[Terrain3DMeshAsset]([SubResource("Terrain3DMeshAsset_72ila")])
+texture_list = Array[Terrain3DTextureAsset]([SubResource("Terrain3DTextureAsset_wpo3d"), SubResource("Terrain3DTextureAsset_uyy6q")])

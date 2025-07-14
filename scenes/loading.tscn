@@ -1,9 +1,9 @@
 [gd_scene load_steps=13 format=3 uid="uid://dk3stjydn76km"]
 
 [ext_resource type="Script" uid="uid://de74vt125yot4" path="res://scripts/loading.gd" id="1_ir5ef"]
-[ext_resource type="Texture2D" uid="uid://jd3ul2a5cs0h" path="res://Assets/Images/different_planes_graphic.jpg" id="2_yc7uc"]
-[ext_resource type="FontFile" uid="uid://c2nv1yyjus0i7" path="res://Assets/fonts/dpcomic.ttf" id="3_101rs"]
-[ext_resource type="FontFile" uid="uid://bb4bvo8ad3dkp" path="res://Assets/fonts/MotionControl-Bold.otf" id="4_yt702"]
+[ext_resource type="Texture2D" uid="uid://jd3ul2a5cs0h" path="res://assets/Images/different_planes_graphic.jpg" id="2_yc7uc"]
+[ext_resource type="FontFile" uid="uid://c2nv1yyjus0i7" path="res://assets/fonts/dpcomic.ttf" id="3_101rs"]
+[ext_resource type="FontFile" uid="uid://bb4bvo8ad3dkp" path="res://assets/fonts/MotionControl-Bold.otf" id="4_yt702"]
 
 [sub_resource type="LabelSettings" id="LabelSettings_yc7uc"]
 font = ExtResource("3_101rs")

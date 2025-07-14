@@ -3,7 +3,7 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://bqlugv6g5q6b4"
-path.s3tc="res://.godot/imported/Ground080_1K-PNG_Displacement.png-62584d660eb01077f2c8f756215347b0.s3tc.ctex"
+path.s3tc="res://.godot/imported/Ground080_1K-PNG_Displacement.png-fabcc257adf088bef0ba317c920a8c96.s3tc.ctex"
 metadata={
 "imported_formats": ["s3tc_bptc"],
 "vram_texture": true
@@ -11,8 +11,8 @@ metadata={
 
 [deps]
 
-source_file="res://Assets/details/Ground080_1K-PNG/Ground080_1K-PNG_Displacement.png"
-dest_files=["res://.godot/imported/Ground080_1K-PNG_Displacement.png-62584d660eb01077f2c8f756215347b0.s3tc.ctex"]
+source_file="res://assets/details/Ground080_1K-PNG/Ground080_1K-PNG_Displacement.png"
+dest_files=["res://.godot/imported/Ground080_1K-PNG_Displacement.png-fabcc257adf088bef0ba317c920a8c96.s3tc.ctex"]
 
 [params]
 

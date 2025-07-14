@@ -3,7 +3,7 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://drot1bpq2e8sd"
-path.s3tc="res://.godot/imported/DefaultWhite_ignition.png_baseColor.png-c9f1a62d2e0a14f095f97d807ac29a02.s3tc.ctex"
+path.s3tc="res://.godot/imported/DefaultWhite_ignition.png_baseColor.png-a2a3988ce7cccda52d2640825ad6e132.s3tc.ctex"
 metadata={
 "imported_formats": ["s3tc_bptc"],
 "vram_texture": true
@@ -11,8 +11,8 @@ metadata={
 
 [deps]
 
-source_file="res://Assets/plane_models/douglas_dc_3/textures/DefaultWhite_ignition.png_baseColor.png"
-dest_files=["res://.godot/imported/DefaultWhite_ignition.png_baseColor.png-c9f1a62d2e0a14f095f97d807ac29a02.s3tc.ctex"]
+source_file="res://assets/plane_models/douglas_dc_3/textures/DefaultWhite_ignition.png_baseColor.png"
+dest_files=["res://.godot/imported/DefaultWhite_ignition.png_baseColor.png-a2a3988ce7cccda52d2640825ad6e132.s3tc.ctex"]
 
 [params]
 

@@ -3,7 +3,7 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://ryeckqwsr1xe"
-path.s3tc="res://.godot/imported/DefaultWhite_sperry.png_baseColor.png-89efb4cb5889153fcd87c4c0654bdb11.s3tc.ctex"
+path.s3tc="res://.godot/imported/DefaultWhite_sperry.png_baseColor.png-01a2f15359cbf7cb7df8f82340301234.s3tc.ctex"
 metadata={
 "imported_formats": ["s3tc_bptc"],
 "vram_texture": true
@@ -11,8 +11,8 @@ metadata={
 
 [deps]
 
-source_file="res://Assets/plane_models/douglas_dc_3/textures/DefaultWhite_sperry.png_baseColor.png"
-dest_files=["res://.godot/imported/DefaultWhite_sperry.png_baseColor.png-89efb4cb5889153fcd87c4c0654bdb11.s3tc.ctex"]
+source_file="res://assets/plane_models/douglas_dc_3/textures/DefaultWhite_sperry.png_baseColor.png"
+dest_files=["res://.godot/imported/DefaultWhite_sperry.png_baseColor.png-01a2f15359cbf7cb7df8f82340301234.s3tc.ctex"]
 
 [params]
 

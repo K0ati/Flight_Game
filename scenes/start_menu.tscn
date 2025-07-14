@@ -1,13 +1,13 @@
 [gd_scene load_steps=23 format=3 uid="uid://dhxi632nprq25"]
 
 [ext_resource type="Script" uid="uid://bnsl5o0lbkb8t" path="res://scripts/start_menu.gd" id="1_fcv5n"]
-[ext_resource type="Texture2D" uid="uid://bbgon1seojhyf" path="res://Assets/Images/airplane-blue-sky-bright-sun-background-4881705.jpg" id="1_ouf4f"]
-[ext_resource type="Texture2D" uid="uid://cihprv1hxj0f3" path="res://Assets/Images/play_icon.png" id="2_thu50"]
-[ext_resource type="FontFile" uid="uid://buu0ih13u2c70" path="res://Assets/fonts/novem___.ttf" id="2_u4qax"]
-[ext_resource type="Texture2D" uid="uid://cl7iprdp81373" path="res://Assets/Images/settings_icon.png" id="3_h61rw"]
-[ext_resource type="Texture2D" uid="uid://dhefugj7qtqun" path="res://Assets/Images/exit_icon.png" id="4_fcv5n"]
-[ext_resource type="FontFile" uid="uid://bb4bvo8ad3dkp" path="res://Assets/fonts/MotionControl-Bold.otf" id="5_4v6gu"]
-[ext_resource type="Texture2D" uid="uid://jg2x6b1vkm5a" path="res://Assets/Images/FCCInnovationLaw_WordmarkGraphics_Color-1 (4).png" id="5_nxjfj"]
+[ext_resource type="Texture2D" uid="uid://bbgon1seojhyf" path="res://assets/Images/airplane-blue-sky-bright-sun-background-4881705.jpg" id="1_ouf4f"]
+[ext_resource type="Texture2D" uid="uid://cihprv1hxj0f3" path="res://assets/Images/play_icon.png" id="2_thu50"]
+[ext_resource type="FontFile" uid="uid://buu0ih13u2c70" path="res://assets/fonts/novem___.ttf" id="2_u4qax"]
+[ext_resource type="Texture2D" uid="uid://cl7iprdp81373" path="res://assets/Images/settings_icon.png" id="3_h61rw"]
+[ext_resource type="Texture2D" uid="uid://dhefugj7qtqun" path="res://assets/Images/exit_icon.png" id="4_fcv5n"]
+[ext_resource type="FontFile" uid="uid://bb4bvo8ad3dkp" path="res://assets/fonts/MotionControl-Bold.otf" id="5_4v6gu"]
+[ext_resource type="Texture2D" uid="uid://jg2x6b1vkm5a" path="res://assets/Images/FCCInnovationLaw_WordmarkGraphics_Color-1 (4).png" id="5_nxjfj"]
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_m7x51"]
 content_margin_left = 10.0

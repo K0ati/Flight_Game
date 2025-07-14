@@ -1,9 +1,9 @@
 [gd_scene load_steps=5 format=3 uid="uid://d38f66notlgoq"]
 
 [ext_resource type="Script" uid="uid://b61i1s002xpej" path="res://scripts/instrument_scripts/airspeed.gd" id="1_hvesa"]
-[ext_resource type="Texture2D" uid="uid://c6snx2snaqagc" path="res://assets/gauges/alt_ring.png" id="2_0e7b1"]
-[ext_resource type="Texture2D" uid="uid://eifdmyie8cmf" path="res://assets/gauges/airspeed_face.png" id="3_el62u"]
-[ext_resource type="Texture2D" uid="uid://cq3ddhfigp3em" path="res://assets/gauges/alt_hand_lg.png" id="4_s8uw7"]
+[ext_resource type="Texture2D" uid="uid://c6snx2snaqagc" path="res://assets/details/gauges/alt_ring.png" id="2_0e7b1"]
+[ext_resource type="Texture2D" uid="uid://eifdmyie8cmf" path="res://assets/details/gauges/airspeed_face.png" id="3_el62u"]
+[ext_resource type="Texture2D" uid="uid://cq3ddhfigp3em" path="res://assets/details/gauges/alt_hand_lg.png" id="4_s8uw7"]
 
 [node name="Airspeed" type="CenterContainer"]
 custom_minimum_size = Vector2(500, 500)

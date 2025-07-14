@@ -33,7 +33,7 @@ func _ready() -> void:
 func run_timer(delta):
 	time += delta
 	sec_label.text = "%02d" % int(fmod(time, 60))
-	min_label.text = "%02d:" % int(fmod(time, 3600))
+	min_label.text = "%02d:" % int(fmod(time, 3600) / 60)
 	final_time =   min_label.text + sec_label.text
 
 func _process(delta):
