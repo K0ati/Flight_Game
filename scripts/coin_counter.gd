@@ -10,4 +10,3 @@ func _ready() -> void:
 func _process(delta: float) -> void:
 	if Global.coins != int($CoinLabel.text):
 		$CoinLabel.text = str(Global.coins)
-	pass

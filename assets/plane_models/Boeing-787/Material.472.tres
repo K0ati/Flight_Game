@@ -1,6 +1,6 @@
 [gd_resource type="StandardMaterial3D" load_steps=2 format=3 uid="uid://e4lri385rxi3"]
 
-[ext_resource type="Texture2D" uid="uid://hndbun57xogs" path="res://assets/plane_models/Boeing-787/boeing-787-_dreamliner (1)_5.png" id="1_0553y"]
+[ext_resource type="Texture2D" uid="uid://hndbun57xogs" path="res://Assets/plane_models/Boeing-787/boeing-787-_dreamliner (1)_5.png" id="1_0553y"]
 
 [resource]
 resource_name = "Material.472"

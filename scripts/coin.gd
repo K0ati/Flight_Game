@@ -12,9 +12,7 @@ func _on_body_entered(body: CharacterBody3D) -> void:
 	$AnimationPlayer.play("bounce")
 	Global.coins += 1
 	print(Global.coins)
-	
-	if Global.coins >= COIN_GOAL:
-		get_tree().change_scene_to_file("res://win.tscn")
+
 
 func _on_animation_player_animation_finished(anim_name: StringName) -> void:
 	queue_free() # Replace with function body.

@@ -1,6 +1,6 @@
 extends Node3D
 
-var min_flight_speed := 1 # To lift off
+var min_flight_speed := 10 # To lift off
 var max_flight_speed := 80
 var turn_speed := 0.75
 var pitch_speed := 0.7
@@ -55,7 +55,7 @@ func get_input(delta):
 	if Input.is_action_pressed("throttle_down"):
 		var limit = 0 if grounded else min_flight_speed
 		target_speed = max(forward_speed - throttle_delta * delta, limit)
-		
+
 	pitch_input = 0 # Default leveling
 	turn_input = Input.get_axis("roll_right", "roll_left")	
 
@@ -96,14 +96,13 @@ func _physics_process(delta):
 	forward_speed = lerpf(forward_speed, target_speed, acceleration * delta)
 	plane_scene.velocity = -plane_scene.transform.basis.z * forward_speed
 	plane_scene.move_and_slide()
-	
+
 	# Camera alignment
 	var camera_target: Transform3D = plane_scene.global_transform.translated(plane_scene.global_transform.basis * offset)
 	camera.global_transform = camera.global_transform.interpolate_with(camera_target, lerp_speed * delta)
 	camera.look_at(plane_scene.global_transform.origin)
-	
+
 	# Conditions
-	if Global.plane_state == 2 and forward_speed < 0.2 and not flight_over:
+	if Global.plane_state == 2 and forward_speed < 1 and not flight_over:
 		win.emit()
 		flight_over = true
-		
