@@ -3336,7 +3336,7 @@ size = Vector3(28.5784, 3.24846, 1.51782)
 
 [node name="DC3Col" type="CharacterBody3D"]
 transform = Transform3D(0.72156, 0, 0, 0, 0.72156, 0, 0, 0, 0.72156, 0, 0, 0)
-collision_mask = 3
+collision_mask = 7
 
 [node name="Sketchfab_Scene" type="Node3D" parent="."]
 

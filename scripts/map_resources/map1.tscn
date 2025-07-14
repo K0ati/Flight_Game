@@ -117,6 +117,7 @@ transform = Transform3D(-4.37114e-08, 0, 1, 0, 1, 0, -1, 0, -4.37114e-08, 519.97
 data_directory = "res://addons/map1_data"
 material = SubResource("Terrain3DMaterial_p7jwj")
 assets = SubResource("Terrain3DAssets_qkvve")
+collision_layer = 2
 top_level = true
 metadata/_edit_lock_ = true
 
@@ -134,75 +135,57 @@ NegZBorder = 750.0
 
 [node name="Coin" parent="Coins" instance=ExtResource("17_6fryi")]
 transform = Transform3D(7, 0, 0, 0, 7, 0, 0, 0, 7, 523.236, 26.9581, -124.729)
-collision_mask = 1
 
 [node name="Coin2" parent="Coins" instance=ExtResource("17_6fryi")]
 transform = Transform3D(7, 0, 0, 0, 7, 0, 0, 0, 7, 523.548, 71.7706, -17.5135)
-collision_mask = 1
 
 [node name="Coin3" parent="Coins" instance=ExtResource("17_6fryi")]
 transform = Transform3D(7, 0, 0, 0, 7, 0, 0, 0, 7, 451.971, 50.7222, 159.672)
-collision_mask = 1
 
 [node name="Coin4" parent="Coins" instance=ExtResource("17_6fryi")]
 transform = Transform3D(7, 0, 0, 0, 7, 0, 0, 0, 7, 257.946, 73.3284, 331.45)
-collision_mask = 1
 
 [node name="Coin5" parent="Coins" instance=ExtResource("17_6fryi")]
 transform = Transform3D(7, 0, 0, 0, 7, 0, 0, 0, 7, 91.2513, 31.7879, 421.9)
-collision_mask = 1
 
 [node name="Coin6" parent="Coins" instance=ExtResource("17_6fryi")]
 transform = Transform3D(7, 0, 0, 0, 7, 0, 0, 0, 7, -209.268, 97.1353, 381.255)
-collision_mask = 1
 
 [node name="Coin7" parent="Coins" instance=ExtResource("17_6fryi")]
 transform = Transform3D(7, 0, 0, 0, 7, 0, 0, 0, 7, -406.768, 60.5954, 203.343)
-collision_mask = 1
 
 [node name="Coin8" parent="Coins" instance=ExtResource("17_6fryi")]
 transform = Transform3D(7, 0, 0, 0, 7, 0, 0, 0, 7, -343.135, 60.5954, 40.3581)
-collision_mask = 1
 
 [node name="Coin9" parent="Coins" instance=ExtResource("17_6fryi")]
 transform = Transform3D(7, 0, 0, 0, 7, 0, 0, 0, 7, -57.354, 77.5188, 122.587)
-collision_mask = 1
 
 [node name="Coin16" parent="Coins" instance=ExtResource("17_6fryi")]
 transform = Transform3D(7, 0, 0, 0, 7, 0, 0, 0, 7, -182.547, 106.897, 54.5068)
-collision_mask = 1
 
 [node name="Coin10" parent="Coins" instance=ExtResource("17_6fryi")]
 transform = Transform3D(7, 0, 0, 0, 7, 0, 0, 0, 7, 66.1847, 48.7026, 185.139)
-collision_mask = 1
 
 [node name="Coin11" parent="Coins" instance=ExtResource("17_6fryi")]
 transform = Transform3D(7, 0, 0, 0, 7, 0, 0, 0, 7, 198.611, 80.5087, 50.1469)
-collision_mask = 1
 
 [node name="Coin12" parent="Coins" instance=ExtResource("17_6fryi")]
 transform = Transform3D(7, 0, 0, 0, 7, 0, 0, 0, 7, 180.338, 47.9857, -145.532)
-collision_mask = 1
 
 [node name="Coin13" parent="Coins" instance=ExtResource("17_6fryi")]
 transform = Transform3D(7, 0, 0, 0, 7, 0, 0, 0, 7, -2.62662, 82.5409, -150.053)
-collision_mask = 1
 
 [node name="Coin14" parent="Coins" instance=ExtResource("17_6fryi")]
 transform = Transform3D(7, 0, 0, 0, 7, 0, 0, 0, 7, -113.336, 65.6902, -266.646)
-collision_mask = 1
 
 [node name="Coin15" parent="Coins" instance=ExtResource("17_6fryi")]
 transform = Transform3D(7, 0, 0, 0, 7, 0, 0, 0, 7, -29.3757, 77.9097, -395.289)
-collision_mask = 1
 
 [node name="Coin17" parent="Coins" instance=ExtResource("17_6fryi")]
 transform = Transform3D(7, 0, 0, 0, 7, 0, 0, 0, 7, 122.896, 46.5139, -403.86)
-collision_mask = 1
 
 [node name="Coin18" parent="Coins" instance=ExtResource("17_6fryi")]
 transform = Transform3D(7, 0, 0, 0, 7, 0, 0, 0, 7, 155.241, 27.5076, -506.588)
-collision_mask = 1
 
 [node name="TestBlock" type="StaticBody3D" parent="."]
 

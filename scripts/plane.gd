@@ -78,7 +78,7 @@ func _physics_process(delta): # Flight Implementation
 	plane_scene.rotate(Vector3.UP, turn_input * turn_speed * delta)
 	plane_scene.rotation.z = lerpf(plane_scene.rotation.z, turn_input, level_speed * delta * .75)
 	central_ray_node.position = plane_scene.position
-	central_ray_node.rotation.y = plane_scene.rotation.y
+	central_ray_node.rotation = plane_scene.rotation
 	explosion.position = central_ray_node.position
 
 	# Landing
