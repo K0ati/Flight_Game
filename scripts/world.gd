@@ -4,13 +4,15 @@ extends Node3D
 @export var plane : Node3D
 
 @onready var win_screen = $HUD/WinScreen
-@onready var attitude = $HUD/InstrumentPanel/AttitudeIndicator
+@onready var altitude = $HUD/InstrumentPanel/AltitudeIndicator
 @onready var altimeter = $HUD/InstrumentPanel/Altimeter
 @onready var compass = $HUD/InstrumentPanel/Compass
 @onready var airspeed = $HUD/InstrumentPanel/Airspeed
 @onready var min_label = $HUD/Timer/Min
 @onready var sec_label = $HUD/Timer/Sec
 @onready var fuel_bar = $HUD/FuelBar
+@onready var lose_screen = $HUD/Lose
+
 @onready var plane_body = plane.plane_scene
 
 var max_fuel = 100
@@ -22,6 +24,7 @@ var final_time = ""
 func _ready() -> void:
 	Global.coins = 0 
 	win_screen.hide()
+	lose_screen.hide()
 	$Environment.add_child(Global.selected_map.scene.instantiate()) # Map
 	
 
@@ -34,8 +37,8 @@ func run_timer(delta):
 func _process(delta):
 	var pitch = plane_body.rotation.x
 	var roll = plane_body.rotation.z
-	attitude.update_pitch(pitch)
-	attitude.update_roll(roll)
+	altitude.update_pitch(pitch)
+	altitude.update_roll(roll)
 	altimeter.update_altitude(plane_body.position.y)
 	compass.update_direction(plane_body.rotation.y)
 	airspeed.update_speed(plane.forward_speed, plane.min_flight_speed, plane.max_flight_speed)
@@ -55,5 +58,6 @@ func _on_plane_win() -> void:
 	win_screen.show()
 
 func _on_plane_lose() -> void:
+	print("lost")
 	lose_screen.show()
 	plane_body.visible = false

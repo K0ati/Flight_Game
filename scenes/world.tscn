@@ -1,4 +1,4 @@
-[gd_scene load_steps=21 format=3 uid="uid://7tbicgx57fhd"]
+[gd_scene load_steps=20 format=3 uid="uid://7tbicgx57fhd"]
 
 [ext_resource type="Script" uid="uid://dss06axru46nm" path="res://scripts/world.gd" id="1_4mrxx"]
 [ext_resource type="Texture2D" uid="uid://b14mltgipglul" path="res://Assets/Images/styled_sky.hdr" id="2_7r4gi"]
@@ -196,7 +196,6 @@ text = "Coins Collected:"
 label_settings = SubResource("LabelSettings_o8fc1")
 
 [node name="Lose" type="Control" parent="HUD"]
-visible = false
 layout_mode = 3
 anchors_preset = 0
 offset_left = 480.0
@@ -239,40 +238,6 @@ text = "Back to Hangar"
 flat = true
 metadata/_edit_use_anchors_ = true
 
-[node name="InstrumentPanel" type="Control" parent="."]
-layout_mode = 3
-anchors_preset = 0
-offset_right = 40.0
-offset_bottom = 40.0
-
-[node name="AttitudeIndicator" parent="HUD/InstrumentPanel" instance=ExtResource("5_4mrxx")]
-offset_left = 8.0
-offset_top = 512.0
-offset_right = 536.0
-offset_bottom = 1040.0
-scale = Vector2(0.393734, 0.393734)
-
-[node name="Altimeter" parent="HUD/InstrumentPanel" instance=ExtResource("6_7r4gi")]
-offset_left = 8.0
-offset_top = 360.0
-offset_right = 508.0
-offset_bottom = 860.0
-scale = Vector2(0.319169, 0.319169)
-
-[node name="Compass" parent="HUD/InstrumentPanel" instance=ExtResource("7_w7kh3")]
-offset_left = 1120.0
-offset_top = 368.0
-offset_right = 1620.0
-offset_bottom = 868.0
-scale = Vector2(0.306623, 0.306623)
-
-[node name="Airspeed" parent="HUD/InstrumentPanel" instance=ExtResource("8_e3hyu")]
-offset_left = 1064.0
-offset_top = 512.0
-offset_right = 1584.0
-offset_bottom = 1032.0
-scale = Vector2(0.402205, 0.402205)
-
 [node name="Timer" type="Panel" parent="HUD"]
 offset_left = 589.0
 offset_top = 11.0
@@ -301,7 +266,44 @@ offset_top = 632.0
 offset_right = 798.0
 offset_bottom = 647.0
 
+[node name="InstrumentPanel" type="Control" parent="HUD"]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="AltitudeIndicator" parent="HUD/InstrumentPanel" instance=ExtResource("5_4mrxx")]
+layout_mode = 0
+offset_left = 8.0
+offset_top = 512.0
+offset_right = 536.0
+offset_bottom = 1040.0
+scale = Vector2(0.393734, 0.393734)
+
+[node name="Altimeter" parent="HUD/InstrumentPanel" instance=ExtResource("6_7r4gi")]
+layout_mode = 0
+offset_left = 8.0
+offset_top = 360.0
+offset_right = 508.0
+offset_bottom = 860.0
+scale = Vector2(0.319169, 0.319169)
+
+[node name="Compass" parent="HUD/InstrumentPanel" instance=ExtResource("7_w7kh3")]
+layout_mode = 0
+offset_left = 1120.0
+offset_top = 368.0
+offset_right = 1620.0
+offset_bottom = 868.0
+scale = Vector2(0.306623, 0.306623)
+
+[node name="Airspeed" parent="HUD/InstrumentPanel" instance=ExtResource("8_e3hyu")]
+layout_mode = 0
+offset_left = 1064.0
+offset_top = 512.0
+offset_right = 1584.0
+offset_bottom = 1032.0
+scale = Vector2(0.402205, 0.402205)
+
+[connection signal="lose" from="Plane" to="." method="_on_plane_lose"]
 [connection signal="win" from="Plane" to="." method="_on_plane_win"]
-[connection signal="pressed" from="HUD/Win/ColorRect/ResetButton" to="." method="_on_reset_button_pressed"]
-[connection signal="pressed" from="HUD/Control/ResetButton" to="." method="_on_reset_button_pressed"]
 [connection signal="pressed" from="HUD/Lose/ColorRect/ResetButton" to="." method="_on_reset_button_pressed"]
