@@ -14,17 +14,20 @@ collision_mask = 3
 [node name="DirectionalRays" type="Node3D" parent="."]
 
 [node name="FrontRay" type="RayCast3D" parent="DirectionalRays"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.144629, 0)
 target_position = Vector3(0, 0, -4)
 collision_mask = 2
 debug_shape_custom_color = Color(1, 0, 0, 1)
 
 [node name="RightRay" type="RayCast3D" parent="DirectionalRays"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.144629, 0)
 enabled = false
 target_position = Vector3(5, 0, 0)
 collision_mask = 2
 debug_shape_custom_color = Color(1, 0, 0, 1)
 
 [node name="LeftRay" type="RayCast3D" parent="DirectionalRays"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.144629, 0)
 enabled = false
 target_position = Vector3(-5, 0, 0)
 collision_mask = 2

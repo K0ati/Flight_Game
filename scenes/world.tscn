@@ -4,7 +4,7 @@
 [ext_resource type="Texture2D" uid="uid://b14mltgipglul" path="res://assets/Images/styled_sky.hdr" id="2_7r4gi"]
 [ext_resource type="PackedScene" uid="uid://j2s3jh5d6uca" path="res://scenes/plane.tscn" id="3_7r4gi"]
 [ext_resource type="Texture2D" uid="uid://dhefugj7qtqun" path="res://assets/Images/exit_icon.png" id="4_71j4m"]
-[ext_resource type="Script" uid="uid://bnt3xsbj2wbva" path="res://scenes/hud.gd" id="4_o8fc1"]
+[ext_resource type="Script" uid="uid://bnt3xsbj2wbva" path="res://scripts/plane_resources/hud.gd" id="4_o8fc1"]
 [ext_resource type="PackedScene" uid="uid://dc8lsyclf7ca5" path="res://scenes/instrument_scenes/attitude_indicator.tscn" id="5_4mrxx"]
 [ext_resource type="Texture2D" uid="uid://bee7c477mddkl" path="res://assets/Images/airforce_symbol_transparent.png" id="5_7r4gi"]
 [ext_resource type="PackedScene" uid="uid://doqkkyjmpnhxn" path="res://scenes/instrument_scenes/altimeter.tscn" id="6_7r4gi"]
@@ -78,8 +78,9 @@ shadow_enabled = true
 [node name="WorldEnvironment" type="WorldEnvironment" parent="Environment"]
 environment = SubResource("Environment_k8bss")
 
-[node name="HUD" type="CanvasLayer" parent="."]
+[node name="HUD" type="CanvasLayer" parent="." node_paths=PackedStringArray("plane")]
 script = ExtResource("4_o8fc1")
+plane = NodePath("../Plane")
 
 [node name="GameScreens" type="Node" parent="HUD"]
 

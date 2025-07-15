@@ -3,17 +3,20 @@ extends CanvasLayer
 @export var plane : Node3D
 @onready var plane_body = plane.plane_scene
 
-@onready var altitude = $Gauges/AltitudeIndicator
+@onready var altitude  = $Gauges/AltitudeIndicator
 @onready var altimeter = $Gauges/Altimeter
-@onready var compass = $Gauges/Compass
-@onready var airspeed = $Gauges/Airspeed
-@onready var min_label = $Indicators/Timer/Min
-@onready var sec_label = $Indicators/Timer/Sec
-@onready var fuel_bar = $Indicators/FuelBar
-@onready var lose_screen = $GameScreens/Lose
-@onready var win_screen = $GameScreens/Win
+@onready var compass   = $Gauges/Compass
+@onready var airspeed  = $Gauges/Airspeed
 
-const MAX_FUEL = 10 # length of flight in seconds
+@onready var min_label  = $Indicators/Timer/Min
+@onready var sec_label  = $Indicators/Timer/Sec
+@onready var coin_label = $Indicators/CoinCounter/CoinLabel
+@onready var fuel_bar   = $Indicators/FuelBar
+
+@onready var lose_screen = $GameScreens/Lose
+@onready var win_screen  = $GameScreens/Win
+
+const MAX_FUEL = 5 # length of flight in seconds
 var current_fuel = MAX_FUEL
 var timer_running = true
 var time = 0.0
@@ -40,17 +43,17 @@ func _process(delta):
 	compass.update_direction(plane_body.rotation.y)
 	airspeed.update_speed(plane.forward_speed, plane.min_flight_speed, plane.max_flight_speed)
 
-	$CoinCounter/CoinLabel.text = Global.coins
+	coin_label.text = str(Global.coins)	
 
 	if (timer_running):
 		run_timer(delta)
 		current_fuel -= delta
 		fuel_bar.value = current_fuel / MAX_FUEL * 100
 		if fuel_bar.value <= 0:
-			plane_body.velocity.y += fuel_bar.value
+			plane.fuel_empty = true
 
 func _on_plane_win() -> void:
-	$GameScreens/WinScreen/ColorRect/VBoxContainer/Time.text = "Time Taken:\n" + final_time
+	$GameScreens/Win/ColorRect/VBoxContainer/Time.text = "Time Taken:\n" + final_time
 	timer_running = false
 	win_screen.show()
 
