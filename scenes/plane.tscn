@@ -8,7 +8,6 @@ script = ExtResource("1_206p1")
 
 [node name="FloorRay" type="RayCast3D" parent="."]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -3)
-target_position = Vector3(0, -2, 0)
 collision_mask = 3
 
 [node name="DirectionalRays" type="Node3D" parent="."]

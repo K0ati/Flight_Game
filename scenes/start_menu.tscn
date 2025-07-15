@@ -1,4 +1,4 @@
-[gd_scene load_steps=23 format=3 uid="uid://bk7xhf83xnbfx"]
+[gd_scene load_steps=23 format=3 uid="uid://cmt4yuoktchbl"]
 
 [ext_resource type="Script" uid="uid://bnsl5o0lbkb8t" path="res://scripts/start_menu.gd" id="1_fcv5n"]
 [ext_resource type="Texture2D" uid="uid://bbgon1seojhyf" path="res://assets/Images/airplane-blue-sky-bright-sun-background-4881705.jpg" id="1_ouf4f"]

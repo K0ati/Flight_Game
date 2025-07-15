@@ -14,7 +14,7 @@ extends Node3D
 @onready var explosion = $Explosion
 @onready var plane_scene: CharacterBody3D = null
 
-var min_flight_speed := 10 # To lift off
+var min_flight_speed := 20 # While in Air
 var max_flight_speed := 80
 var turn_speed := 0.75
 var turn_input = 0
@@ -27,6 +27,7 @@ var forward_speed = 0 # Current
 var target_speed = 0
 var lerp_speed = 3.0
 var terminal_velocity = 100
+var weight = 1
 
 const GRAVITY: float = 9.8
 const MAX_FALL_SPEED: float = 50.0
@@ -34,6 +35,7 @@ const MAX_FALL_SPEED: float = 50.0
 var flight_over = false
 var fuel_empty = false
 var grounded = false
+
 
 signal win
 signal lose
@@ -51,38 +53,39 @@ func _ready():
 	plane_scene.add_to_group("player")
 
 func _on_ray_timer_timeout():
-	var origin = front_ray.global_transform.origin
-	var direction = -front_ray.global_transform.basis.z
-	var target = origin + direction * front_ray.target_position.length()
+	pass
+	#var origin = front_ray.global_transform.origin
+	#var direction = -front_ray.global_transform.basis.z
+	#var _target = origin + direction * front_ray.target_position.length()
 	#print("Ray origin: ", origin)
 	#print("Ray target: ", target)
 	#print("-------------------")
 
 func get_input(delta): # Flight Controls
-	if Global.joystick_mode == false: # -------------------------- KEYBOARD Mode
-		if Input.is_action_pressed("throttle_up"):
-			target_speed = min(forward_speed + throttle_delta * delta, max_flight_speed)
-		if Input.is_action_pressed("throttle_down"):
-			var limit = 0 if grounded else min_flight_speed
-			target_speed = max(forward_speed - throttle_delta * delta, limit)
-		pitch_input = 0 # Default leveling
-		if not grounded:
-			pitch_input -= Input.get_action_strength("pitch_down")
-		if forward_speed >= min_flight_speed:
-			pitch_input += Input.get_action_strength("pitch_up")
-		turn_input = Input.get_axis("roll_right", "roll_left")	
-	else: # ------------------------------------------------------ JOYSTICK Mode
-		if throttle.posVector.y < -0.3:
-			target_speed = min(forward_speed + throttle_delta * delta, max_flight_speed)
-		if throttle.posVector.y > 0.3:
-			var limit = 0 if grounded else min_flight_speed
-			target_speed = max(forward_speed - throttle_delta * delta, limit)
-		pitch_input = 0 # Default leveling
-		if not grounded and joystick.posVector.y > 0.3:
+	pitch_input = 0 # Default leveling
+	if not grounded:
+		if joystick.posVector.y > 0.3:
 			pitch_input -= abs(joystick.posVector.y)
-		if forward_speed >= min_flight_speed and joystick.posVector.y < -0.3:
+		else:
+			pitch_input -= Input.get_action_strength("pitch_down")
+	if forward_speed >= min_flight_speed or not grounded:
+		if joystick.posVector.y < -0.3:
 			pitch_input += abs(joystick.posVector.y)
+		else:
+			pitch_input += Input.get_action_strength("pitch_up")
+	if Global.joystick_mode:
 		turn_input = -joystick.posVector.x
+	else:
+		turn_input = Input.get_axis("roll_right", "roll_left")
+
+	if fuel_empty:
+		return
+
+	if Input.is_action_pressed("throttle_up") or throttle.posVector.y < -0.3:
+		target_speed = min(forward_speed + throttle_delta * delta, max_flight_speed)
+	if Input.is_action_pressed("throttle_down") or throttle.posVector.y > 0.3:
+		var limit = 0 if grounded else min_flight_speed
+		target_speed = max(forward_speed - throttle_delta * delta, limit)
 
 func _physics_process(delta): # Flight Implementation
 	floor_ray.global_position = plane_scene.global_position
@@ -90,7 +93,6 @@ func _physics_process(delta): # Flight Implementation
 
 	plane_scene.rotate(plane_scene.basis.x.normalized(), pitch_input * pitch_speed * delta) # Pitch
 	plane_scene.rotate(Vector3.UP, turn_input * turn_speed * delta) # Turn
-	plane_scene.rotation.z = lerpf(plane_scene.rotation.z, turn_input, level_speed * delta * .75) # Roll
 	
 	central_ray_node.position = plane_scene.position
 	central_ray_node.rotation = plane_scene.rotation
@@ -117,27 +119,24 @@ func _physics_process(delta): # Flight Implementation
 		grounded = true
 	else:
 		grounded = false
-	
+		plane_scene.rotation.z = lerpf(plane_scene.rotation.z, turn_input, level_speed * delta * .75) # Roll
+
+
 	# Move
-	#if fuel_empty:
-		#plane_scene.velocity += Vector3(0,-10,0)
-		#plane_scene.rotation.x = lerp(plane_scene.rotation.x, -PI/2, 1 * delta)
-		#forward_speed = lerpf(forward_speed, terminal_velocity, 1 * delta)
-		#plane_scene.velocity = -plane_scene.transform.basis.z * forward_speed
-		#plane_scene.move_and_slide()
 
+	if fuel_empty:
+		if not grounded:
+			target_speed = max(0, target_speed - 5 * delta)
+			plane_scene.rotation.x = lerp(plane_scene.rotation.x, -PI/3, weight * .01 * delta)
+			weight += 1
+
+			
 	forward_speed = lerpf(forward_speed, target_speed, acceleration * delta)
-	plane_scene.velocity.x = -plane_scene.basis.z.x * forward_speed
-	plane_scene.velocity.z = -plane_scene.basis.z.z * forward_speed
-
-	plane_scene.velocity.y += .5 * clamp(plane_scene.rotation.y, 0.0, 1.0)
-	plane_scene.velocity.y -= GRAVITY * delta
-	print(clamp(plane_scene.rotation.y, 0.0, 1.0))
-	if not grounded:
-		plane_scene.velocity.y = max(plane_scene.velocity.y, -MAX_FALL_SPEED)
+	plane_scene.velocity = -plane_scene.basis.z * forward_speed
+	plane_scene.velocity.y -= 9.8 * weight * delta
+	print(plane_scene.velocity.y)
 	plane_scene.move_and_slide()
-
-
+	
 	# Camera alignment
 	var camera_target: Transform3D = plane_scene.global_transform.translated(plane_scene.global_transform.basis * offset)
 	camera.global_transform = camera.global_transform.interpolate_with(camera_target, lerp_speed * delta)
