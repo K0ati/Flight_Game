@@ -1,7 +1,0 @@
-[gd_resource type="StandardMaterial3D" format=3 uid="uid://c7m081u4uhpkq"]
-
-[resource]
-resource_name = "outside_glossy"
-cull_mode = 2
-metallic = 0.03
-roughness = 0.0
