@@ -1,8 +1,7 @@
-[gd_scene load_steps=9 format=3 uid="uid://uah7viu8atr"]
+[gd_scene load_steps=8 format=3 uid="uid://uah7viu8atr"]
 
 [ext_resource type="PackedScene" uid="uid://c5ncppguuio2c" path="res://assets/details/runway/runway.tscn" id="1_oht23"]
 [ext_resource type="Terrain3DAssets" uid="uid://bavxqqrir05p1" path="res://scripts/map_resources/map1_assets.tres" id="2_omllh"]
-[ext_resource type="PackedScene" uid="uid://dtwvl2he5hug2" path="res://scenes/world_border.tscn" id="16_2n2df"]
 [ext_resource type="PackedScene" uid="uid://dnc36f043b8h0" path="res://scenes/coin.tscn" id="17_6fryi"]
 
 [sub_resource type="Gradient" id="Gradient_x0ugi"]
@@ -82,12 +81,6 @@ assets = ExtResource("2_omllh")
 collision_layer = 2
 top_level = true
 metadata/_edit_lock_ = true
-
-[node name="WorldBorderNode" parent="." instance=ExtResource("16_2n2df")]
-PosXBorder = 750.0
-NegXBorder = 750.0
-PosZBorder = 750.0
-NegZBorder = 750.0
 
 [node name="Coins" type="Node3D" parent="."]
 

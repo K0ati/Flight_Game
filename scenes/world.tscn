@@ -1,10 +1,10 @@
-[gd_scene load_steps=22 format=3 uid="uid://7tbicgx57fhd"]
+[gd_scene load_steps=26 format=3 uid="uid://7tbicgx57fhd"]
 
 [ext_resource type="Script" uid="uid://dss06axru46nm" path="res://scripts/world.gd" id="1_4mrxx"]
 [ext_resource type="Texture2D" uid="uid://b14mltgipglul" path="res://assets/Images/styled_sky.hdr" id="2_7r4gi"]
 [ext_resource type="PackedScene" uid="uid://j2s3jh5d6uca" path="res://scenes/plane.tscn" id="3_7r4gi"]
 [ext_resource type="Texture2D" uid="uid://dhefugj7qtqun" path="res://assets/Images/exit_icon.png" id="4_71j4m"]
-[ext_resource type="Script" uid="uid://bnt3xsbj2wbva" path="res://scripts/plane_resources/hud.gd" id="4_o8fc1"]
+[ext_resource type="Script" uid="uid://bnt3xsbj2wbva" path="res://scripts/hud.gd" id="4_o8fc1"]
 [ext_resource type="PackedScene" uid="uid://dc8lsyclf7ca5" path="res://scenes/instrument_scenes/attitude_indicator.tscn" id="5_4mrxx"]
 [ext_resource type="Texture2D" uid="uid://bee7c477mddkl" path="res://assets/Images/airforce_symbol_transparent.png" id="5_7r4gi"]
 [ext_resource type="PackedScene" uid="uid://doqkkyjmpnhxn" path="res://scenes/instrument_scenes/altimeter.tscn" id="6_7r4gi"]
@@ -44,11 +44,76 @@ fog_depth_end = 1000.0
 volumetric_fog_density = 0.1
 volumetric_fog_sky_affect = 0.0
 
+[sub_resource type="BoxShape3D" id="BoxShape3D_o8fc1"]
+size = Vector3(1500, 337.37, 1500)
+
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_jhx03"]
 bg_color = Color(1, 0.0726743, 0.166635, 1)
 
 [sub_resource type="Theme" id="Theme_o8fc1"]
 Button/styles/normal = SubResource("StyleBoxFlat_jhx03")
+
+[sub_resource type="Animation" id="Animation_xo05s"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:color")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(1, 0, 0.0509804, 0.607843)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Label:modulate")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(1, 1, 1, 1)]
+}
+
+[sub_resource type="Animation" id="Animation_o8fc1"]
+resource_name = "blink"
+length = 0.3
+loop_mode = 2
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:color")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.3),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Color(1, 0, 0.0509804, 0.607843), Color(1, 0, 0.0509804, 0)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Label:modulate")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 0.3),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Color(1, 1, 1, 1), Color(1, 1, 1, 0)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_dss4m"]
+_data = {
+&"RESET": SubResource("Animation_xo05s"),
+&"blink": SubResource("Animation_o8fc1")
+}
 
 [sub_resource type="LabelSettings" id="LabelSettings_jhx03"]
 font = ExtResource("6_e3hyu")
@@ -77,6 +142,13 @@ shadow_enabled = true
 
 [node name="WorldEnvironment" type="WorldEnvironment" parent="Environment"]
 environment = SubResource("Environment_k8bss")
+
+[node name="Bounds" type="Area3D" parent="Environment"]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Environment/Bounds"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 68.685, 0)
+shape = SubResource("BoxShape3D_o8fc1")
+debug_color = Color(0, 0, 0, 0.42)
 
 [node name="HUD" type="CanvasLayer" parent="." node_paths=PackedStringArray("plane")]
 script = ExtResource("4_o8fc1")
@@ -163,9 +235,9 @@ horizontal_alignment = 1
 [node name="ResetButton" type="Button" parent="HUD/GameScreens/Lose"]
 layout_mode = 1
 anchors_preset = -1
-anchor_left = -0.0504451
+anchor_left = -0.0830861
 anchor_top = -0.755556
-anchor_right = 0.0326409
+anchor_right = 0.0652819
 anchor_bottom = -0.755556
 offset_left = 111.0
 offset_top = 274.0
@@ -174,8 +246,32 @@ offset_bottom = 369.0
 tooltip_text = "Back to Hangar"
 theme = SubResource("Theme_o8fc1")
 text = "Back to Hangar"
-flat = true
 metadata/_edit_use_anchors_ = true
+
+[node name="OutBounds" type="ColorRect" parent="HUD/GameScreens"]
+offset_left = 500.0
+offset_top = 263.0
+offset_right = 791.0
+offset_bottom = 440.0
+color = Color(1, 0, 0.0509804, 0.607843)
+
+[node name="Label" type="Label" parent="HUD/GameScreens/OutBounds"]
+layout_mode = 2
+offset_top = 44.0
+offset_right = 291.0
+offset_bottom = 135.0
+theme_override_font_sizes/font_size = 30
+text = "Out of Bounds
+Return to Map"
+horizontal_alignment = 1
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="HUD/GameScreens/OutBounds"]
+libraries = {
+&"": SubResource("AnimationLibrary_dss4m")
+}
+
+[node name="Timer" type="Timer" parent="HUD/GameScreens/OutBounds"]
+wait_time = 3.0
 
 [node name="Gauges" type="Node" parent="HUD"]
 
@@ -308,4 +404,9 @@ flat = true
 
 [connection signal="lose" from="Plane" to="HUD" method="_on_plane_lose"]
 [connection signal="win" from="Plane" to="HUD" method="_on_plane_win"]
+[connection signal="body_entered" from="Environment/Bounds" to="HUD" method="_on_bounds_body_entered"]
+[connection signal="body_exited" from="Environment/Bounds" to="HUD" method="_on_bounds_body_exited"]
+[connection signal="pressed" from="HUD/GameScreens/Win/ResetButton" to="." method="_on_reset_button_pressed"]
 [connection signal="pressed" from="HUD/GameScreens/Lose/ResetButton" to="." method="_on_reset_button_pressed"]
+[connection signal="timeout" from="HUD/GameScreens/OutBounds/Timer" to="HUD" method="_on_timer_timeout"]
+[connection signal="pressed" from="HUD/ResetButton" to="." method="_on_reset_button_pressed"]

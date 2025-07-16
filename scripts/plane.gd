@@ -30,12 +30,11 @@ var terminal_velocity = 100
 var weight = 1
 
 const GRAVITY: float = 9.8
-const MAX_FALL_SPEED: float = 50.0
+const MAX_FALL_SPEED: float = 80.0
 
 var flight_over = false
 var fuel_empty = false
 var grounded = false
-
 
 signal win
 signal lose
@@ -62,6 +61,8 @@ func _on_ray_timer_timeout():
 	#print("-------------------")
 
 func get_input(delta): # Flight Controls
+	if flight_over:
+		return
 	pitch_input = 0 # Default leveling
 	if not grounded:
 		if joystick.posVector.y > 0.3:
@@ -73,10 +74,7 @@ func get_input(delta): # Flight Controls
 			pitch_input += abs(joystick.posVector.y)
 		else:
 			pitch_input += Input.get_action_strength("pitch_up")
-	if Global.joystick_mode:
-		turn_input = -joystick.posVector.x
-	else:
-		turn_input = Input.get_axis("roll_right", "roll_left")
+	turn_input = Input.get_axis("roll_right", "roll_left") - -joystick.posVector.x
 
 	if fuel_empty:
 		return
@@ -121,22 +119,21 @@ func _physics_process(delta): # Flight Implementation
 		grounded = false
 		plane_scene.rotation.z = lerpf(plane_scene.rotation.z, turn_input, level_speed * delta * .75) # Roll
 
+	# Fuel empty conditions
+	if fuel_empty:
+		target_speed = max(0, target_speed - 5 * delta)
+		weight += 0.7
+		if not grounded:
+			plane_scene.rotation.x = lerp(plane_scene.rotation.x, -PI/3, weight * .01 * delta)
 
 	# Move
-
-	if fuel_empty:
-		if not grounded:
-			target_speed = max(0, target_speed - 5 * delta)
-			plane_scene.rotation.x = lerp(plane_scene.rotation.x, -PI/3, weight * .01 * delta)
-			weight += 1
-
-			
 	forward_speed = lerpf(forward_speed, target_speed, acceleration * delta)
 	plane_scene.velocity = -plane_scene.basis.z * forward_speed
-	plane_scene.velocity.y -= 9.8 * weight * delta
-	print(plane_scene.velocity.y)
-	plane_scene.move_and_slide()
+	plane_scene.velocity.y = max(plane_scene.velocity.y - 9.8 * weight * delta, -MAX_FALL_SPEED)
 	
+	if not flight_over:
+		plane_scene.move_and_slide()
+
 	# Camera alignment
 	var camera_target: Transform3D = plane_scene.global_transform.translated(plane_scene.global_transform.basis * offset)
 	camera.global_transform = camera.global_transform.interpolate_with(camera_target, lerp_speed * delta)
