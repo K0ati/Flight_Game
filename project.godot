@@ -10,7 +10,7 @@ config_version=5
 
 [application]
 
-config/name="Current"
+config/name="Evolution_of_Flight_v0.1.0"
 run/main_scene="uid://n828bus8toqy"
 config/features=PackedStringArray("4.4", "Forward Plus")
 config/icon="res://assets/details/icon.svg"

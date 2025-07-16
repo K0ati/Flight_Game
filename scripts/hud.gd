@@ -1,33 +1,31 @@
 extends CanvasLayer
 
 @export var plane : Node3D
-@onready var plane_body = plane.plane_scene
+@onready var plane_body : CharacterBody3D = plane.plane_scene
 
-@onready var altitude  = $Gauges/AltitudeIndicator
-@onready var altimeter = $Gauges/Altimeter
-@onready var compass   = $Gauges/Compass
-@onready var airspeed  = $Gauges/Airspeed
+@onready var altitude  := $Gauges/AltitudeIndicator
+@onready var altimeter := $Gauges/Altimeter
+@onready var compass   := $Gauges/Compass
+@onready var airspeed  := $Gauges/Airspeed
 
-@onready var min_label  = $Indicators/Timer/Min
-@onready var sec_label  = $Indicators/Timer/Sec
-@onready var coin_label = $Indicators/CoinCounter/CoinLabel
-@onready var fuel_bar   = $Indicators/FuelBar
+@onready var min_label  := $Indicators/Timer/Min
+@onready var sec_label  := $Indicators/Timer/Sec
+@onready var coin_label := $Indicators/CoinCounter/CoinLabel
+@onready var fuel_bar   := $Indicators/FuelBar
 
-@onready var lose_screen = $GameScreens/Lose
-@onready var win_screen  = $GameScreens/Win
-@onready var bounds_screen = $GameScreens/OutBounds
+@onready var lose_screen := $GameScreens/Lose
+@onready var win_screen  := $GameScreens/Win
+@onready var bounds_screen := $GameScreens/OutBounds
+@onready var bounds_timer := $GameScreens/OutBounds/Timer
 
-@onready var bounds_timer = $GameScreens/OutBounds/Timer
-
-var max_fuel = 20 # length of flight in seconds if at full speed
-var current_fuel = max_fuel
-var timer_running = true
-var time = 0.0
-var final_time = ""
+var max_fuel := 20.0 # length of flight in seconds if at full speed
+var current_fuel : float = max_fuel
+var timer_running := true
+var time := 0.0
+var final_time := ""
 var out_of_bounds := false
 
-
-func _ready():
+func _ready() -> void:
 	win_screen.hide()
 	lose_screen.hide()
 	bounds_screen.hide()
@@ -35,15 +33,15 @@ func _ready():
 	$TouchControls/Joystick.visible = Global.joystick_mode # If joystick mode, then show
 	$TouchControls/Throttle.visible = Global.joystick_mode
 
-func run_timer(delta: float):
+func run_timer(delta: float) -> void:
 	time += delta
 	sec_label.text = "%02d" % int(fmod(time, 60))
 	min_label.text = "%02d:" % int(fmod(time, 3600) / 60)
 	final_time =   min_label.text + sec_label.text
 
-func _process(delta: float):
-	var pitch = plane_body.rotation.x
-	var roll = plane_body.rotation.z
+func _process(delta: float) -> void:
+	var pitch := plane_body.rotation.x
+	var roll := plane_body.rotation.z
 	altitude.update_pitch(pitch)
 	altitude.update_roll(roll)
 	altimeter.update_altitude(plane_body.position.y)
@@ -59,14 +57,15 @@ func _process(delta: float):
 		if fuel_bar.value <= 0:
 			plane.fuel_empty = true
 
-func _on_bounds_body_exited(body: Node3D) -> void:
-	print("exited")
-	out_of_bounds = true
-	bounds_screen.show()
-	$GameScreens/OutBounds/AnimationPlayer.play("blink")
-	bounds_timer.start()
+func _on_bounds_body_exited(_body: Node3D) -> void:
+	if bounds_timer.is_inside_tree(): # Preventing error on scene change delays
+		print("exited")
+		out_of_bounds = true
+		bounds_screen.show()
+		bounds_timer.start()
+		$GameScreens/OutBounds/AnimationPlayer.play("blink")
 
-func _on_bounds_body_entered(body: Node3D) -> void:
+func _on_bounds_body_entered(_body: Node3D) -> void:
 	print("entered")
 	if bounds_timer.time_left > 0:
 		bounds_timer.stop()

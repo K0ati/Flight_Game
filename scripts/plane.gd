@@ -1,49 +1,49 @@
 extends Node3D
 
-@export var offset = Vector3.ZERO
-@export var joystick = Node2D
-@export var throttle = Node2D
+@export var offset := Vector3.ZERO
+@export var joystick := Node2D
+@export var throttle := Node2D
 
-@onready var floor_ray = $FloorRay
-@onready var front_ray = $DirectionalRays/FrontRay
-@onready var right_ray = $DirectionalRays/RightRay
-@onready var left_ray = $DirectionalRays/LeftRay
-@onready var central_ray_node = $DirectionalRays
-@onready var camera = $PlaneCamera
-@onready var ray_timer = $RayTimer
-@onready var explosion = $Explosion
+@onready var floor_ray := $FloorRay
+@onready var front_ray := $DirectionalRays/FrontRay
+@onready var right_ray := $DirectionalRays/RightRay
+@onready var left_ray  := $DirectionalRays/LeftRay
+
+@onready var central_ray_node := $DirectionalRays
+@onready var camera := $PlaneCamera
+@onready var ray_timer := $RayTimer
+@onready var explosion := $Explosion
 @onready var plane_scene: CharacterBody3D = null
 
-var min_flight_speed := 20 # While in Air
-var max_flight_speed := 80
+var min_flight_speed := 20.0 # While in Air
+var max_flight_speed := 80.0
 var turn_speed := 0.75
-var turn_input = 0
+var turn_input := 0.0
 var pitch_speed := 0.7
-var pitch_input = 0
+var pitch_input := 0.0
 var level_speed := 3.0
-var throttle_delta = 50 # Throttle change speed
+var throttle_delta := 50.0 # Throttle change speed
 var acceleration := 15.0
-var forward_speed = 0 # Current
-var target_speed = 0
-var lerp_speed = 3.0
-var terminal_velocity = 100
-var weight = 1
+var forward_speed := 0.0 # Current
+var target_speed := 0.0
+var lerp_speed := 3.0
+var terminal_velocity := 100
+var weight := 1.0
 
 const GRAVITY: float = 9.8
 const MAX_FALL_SPEED: float = 80.0
 
-var flight_over = false
-var fuel_empty = false
-var grounded = false
+var flight_over := false
+var fuel_empty := false
+var grounded := false
 
 signal win
 signal lose
 
-func _ready():
+func _ready() -> void:
 	front_ray.target_position.z = -Global.front_ray_length
 	explosion.rad = Global.explosion_radius
 	explosion.update_explosion()
-	ray_timer.timeout.connect(_on_ray_timer_timeout)
 	global_position = Global.selected_map.starting_coords
 
 	plane_scene = Global.selected_plane.mesh.instantiate()
@@ -51,16 +51,7 @@ func _ready():
 	add_child(plane_scene)
 	plane_scene.add_to_group("player")
 
-func _on_ray_timer_timeout():
-	pass
-	#var origin = front_ray.global_transform.origin
-	#var direction = -front_ray.global_transform.basis.z
-	#var _target = origin + direction * front_ray.target_position.length()
-	#print("Ray origin: ", origin)
-	#print("Ray target: ", target)
-	#print("-------------------")
-
-func get_input(delta): # Flight Controls
+func get_input(delta: float) -> void: # Flight Controls
 	if flight_over:
 		return
 	pitch_input = 0 # Default leveling
@@ -82,10 +73,10 @@ func get_input(delta): # Flight Controls
 	if Input.is_action_pressed("throttle_up") or throttle.posVector.y < -0.3:
 		target_speed = min(forward_speed + throttle_delta * delta, max_flight_speed)
 	if Input.is_action_pressed("throttle_down") or throttle.posVector.y > 0.3:
-		var limit = 0 if grounded else min_flight_speed
+		var limit := 0.0 if grounded else min_flight_speed
 		target_speed = max(forward_speed - throttle_delta * delta, limit)
 
-func _physics_process(delta): # Flight Implementation
+func _physics_process(delta: float) -> void: # Flight Implementation
 	floor_ray.global_position = plane_scene.global_position
 	get_input(delta)
 

@@ -272,6 +272,7 @@ libraries = {
 
 [node name="Timer" type="Timer" parent="HUD/GameScreens/OutBounds"]
 wait_time = 3.0
+one_shot = true
 
 [node name="Gauges" type="Node" parent="HUD"]
 

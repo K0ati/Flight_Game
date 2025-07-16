@@ -1,9 +1,9 @@
 extends Node3D
 
 @export var rad: float = 1.0
-@onready var debris = $debris
-@onready var smoke = $smoke
-@onready var fire = $fire
+@onready var debris := $debris
+@onready var smoke := $smoke
+@onready var fire := $fire
 
 func update_explosion() -> void:
 	debris.draw_pass_1.top_radius = rad / 10
@@ -15,9 +15,9 @@ func update_explosion() -> void:
 	fire.draw_pass_1.radius = rad
 	fire.draw_pass_1.height = rad * 2
 	
-	var sc = rad * 1.5
+	var sc := rad * 1.5
 	scale = Vector3(sc, sc, sc)
-func explode():
+func explode() -> void:
 	debris.emitting = true
 	smoke.emitting = true
 	fire.emitting = true

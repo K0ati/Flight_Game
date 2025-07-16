@@ -1,4 +1,4 @@
-[gd_scene load_steps=23 format=3 uid="uid://cbh630letvfdq"]
+[gd_scene load_steps=23 format=3 uid="uid://bjlepfdtv33f6"]
 
 [ext_resource type="Script" uid="uid://bnsl5o0lbkb8t" path="res://scripts/start_menu.gd" id="1_fcv5n"]
 [ext_resource type="Texture2D" uid="uid://bbgon1seojhyf" path="res://assets/Images/airplane-blue-sky-bright-sun-background-4881705.jpg" id="1_ouf4f"]
@@ -504,6 +504,7 @@ libraries = {
 }
 
 [node name="JoystickButton" type="Button" parent="."]
+visible = false
 layout_mode = 0
 offset_left = 914.0
 offset_top = 380.0

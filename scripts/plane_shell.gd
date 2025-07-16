@@ -7,7 +7,7 @@ var next_mouse_position : Vector2
 @onready var camera := $HangarCamera 
 @export var offset : Vector3
 
-func _process(delta) -> void:
+func _process(delta: float) -> void:
 	if (Input.is_action_just_pressed("Rotate")):
 		rotating = true
 		prev_mouse_position = get_viewport().get_mouse_position()
