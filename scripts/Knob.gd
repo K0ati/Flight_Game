@@ -1,11 +1,10 @@
 extends Sprite2D
 
+@export var maxLength: int = 50
 @onready var parent := $".."
 
-var pressing := false
-
-@export var maxLength := 50
-var deadzone := 15
+var pressing: bool = false
+var deadzone: int = 15
 
 func _ready() -> void:
 	deadzone = parent.deadzone
@@ -29,7 +28,7 @@ func calculateVector() -> void:
 		parent.posVector.x = (global_position.x - parent.global_position.x)/maxLength
 	if abs((global_position.y - parent.global_position.y)) >= deadzone:
 		parent.posVector.y = (global_position.y - parent.global_position.y)/maxLength
-		
+
 func _on_button_button_down() -> void:
 	pressing = true
 
