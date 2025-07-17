@@ -917,7 +917,7 @@ theme_override_icons/icon = ExtResource("25_yntvg")
 theme_override_styles/focus = SubResource("StyleBoxFlat_ie1c1")
 text = "Play"
 
-[node name="SelectionSelector" type="Button" parent="MainUI"]
+[node name="ToggleSelect" type="Button" parent="MainUI"]
 layout_mode = 0
 offset_left = 18.0
 offset_top = 18.0
@@ -936,12 +936,12 @@ offset_right = 274.0
 offset_bottom = 633.0
 script = ExtResource("27_v0k7b")
 hangar = NodePath("../..")
-specs_label = NodePath("VBoxContainer/Specs")
-label_1 = NodePath("VBoxContainer/Date")
-label_2 = NodePath("VBoxContainer/Inventor")
-label_3 = NodePath("VBoxContainer/Wingspan")
-label_4 = NodePath("VBoxContainer/Speed")
-label_5 = NodePath("VBoxContainer/Weight")
+specs_label = NodePath("InfoCointainer/Specs")
+label_1 = NodePath("InfoCointainer/Date")
+label_2 = NodePath("InfoCointainer/Inventor")
+label_3 = NodePath("InfoCointainer/Wingspan")
+label_4 = NodePath("InfoCointainer/Speed")
+label_5 = NodePath("InfoCointainer/Weight")
 
 [node name="StatsBG" type="ColorRect" parent="MainUI/InfoDisplay"]
 layout_mode = 2
@@ -951,48 +951,48 @@ offset_right = 341.0
 offset_bottom = 200.0
 color = Color(0.290196, 0.737255, 0.709804, 0.517647)
 
-[node name="NoteTake" type="Sprite2D" parent="MainUI/InfoDisplay"]
+[node name="NoteIMG" type="Sprite2D" parent="MainUI/InfoDisplay"]
 position = Vector2(335, 16)
 scale = Vector2(0.0922852, 0.095459)
 texture = ExtResource("30_a1egb")
 
-[node name="VBoxContainer" type="VBoxContainer" parent="MainUI/InfoDisplay"]
+[node name="InfoCointainer" type="VBoxContainer" parent="MainUI/InfoDisplay"]
 layout_mode = 0
 offset_top = 20.0
 offset_right = 270.0
 offset_bottom = 479.0
 
-[node name="Specs" type="Label" parent="MainUI/InfoDisplay/VBoxContainer"]
+[node name="Specs" type="Label" parent="MainUI/InfoDisplay/InfoCointainer"]
 layout_mode = 2
 text = "Specs:"
 horizontal_alignment = 1
 
-[node name="Date" type="Label" parent="MainUI/InfoDisplay/VBoxContainer"]
+[node name="Date" type="Label" parent="MainUI/InfoDisplay/InfoCointainer"]
 layout_mode = 2
 text = "Stat:"
 
-[node name="Inventor" type="Label" parent="MainUI/InfoDisplay/VBoxContainer"]
+[node name="Inventor" type="Label" parent="MainUI/InfoDisplay/InfoCointainer"]
 layout_mode = 2
 text = "Stat:"
 
-[node name="Wingspan" type="Label" parent="MainUI/InfoDisplay/VBoxContainer"]
+[node name="Wingspan" type="Label" parent="MainUI/InfoDisplay/InfoCointainer"]
 layout_mode = 2
 text = "Stat:"
 
-[node name="Speed" type="Label" parent="MainUI/InfoDisplay/VBoxContainer"]
+[node name="Speed" type="Label" parent="MainUI/InfoDisplay/InfoCointainer"]
 layout_mode = 2
 text = "Stat:"
 
-[node name="Weight" type="Label" parent="MainUI/InfoDisplay/VBoxContainer"]
+[node name="Weight" type="Label" parent="MainUI/InfoDisplay/InfoCointainer"]
 layout_mode = 2
 text = "Stat:"
 
-[node name="PlaneSelectionRoot" type="Control" parent="MainUI"]
+[node name="PlaneSelect" type="Control" parent="MainUI"]
 anchors_preset = 0
 offset_right = 40.0
 offset_bottom = 40.0
 
-[node name="RightArrow" type="Button" parent="MainUI/PlaneSelectionRoot"]
+[node name="PlaneRight" type="Button" parent="MainUI/PlaneSelect"]
 layout_mode = 0
 offset_left = 780.0
 offset_top = 605.0
@@ -1003,7 +1003,7 @@ theme = SubResource("Theme_ry322")
 icon = ExtResource("19_rj8ej")
 icon_alignment = 1
 
-[node name="LeftArrow" type="Button" parent="MainUI/PlaneSelectionRoot"]
+[node name="PlaneLeft" type="Button" parent="MainUI/PlaneSelect"]
 layout_mode = 0
 offset_left = 497.0
 offset_top = 665.0
@@ -1015,7 +1015,7 @@ theme = SubResource("Theme_si8xp")
 icon = ExtResource("19_rj8ej")
 icon_alignment = 1
 
-[node name="PlaneLabel" type="Label" parent="MainUI/PlaneSelectionRoot"]
+[node name="PlaneLabel" type="Label" parent="MainUI/PlaneSelect"]
 layout_mode = 0
 offset_left = 390.0
 offset_top = 35.0
@@ -1026,27 +1026,27 @@ label_settings = SubResource("LabelSettings_rj8ej")
 horizontal_alignment = 1
 vertical_alignment = 1
 
-[node name="MapSelectionRoot" type="Control" parent="MainUI"]
+[node name="MapSelect" type="Control" parent="MainUI"]
 anchors_preset = 0
 offset_left = 193.0
 offset_top = 125.0
 offset_right = 1088.0
 offset_bottom = 558.0
 
-[node name="ColorRect" type="ColorRect" parent="MainUI/MapSelectionRoot"]
+[node name="MapBG" type="ColorRect" parent="MainUI/MapSelect"]
 layout_mode = 0
 offset_right = 895.0
 offset_bottom = 433.0
 color = Color(0.219608, 0.290196, 0.301961, 0.682353)
 
-[node name="DisplayContainer" type="TextureRect" parent="MainUI/MapSelectionRoot"]
+[node name="MapDisplay" type="TextureRect" parent="MainUI/MapSelect"]
 layout_mode = 0
 offset_left = 150.0
 offset_top = 30.0
 offset_right = 750.0
 offset_bottom = 405.0
 
-[node name="LeftMapNav" type="Button" parent="MainUI/MapSelectionRoot"]
+[node name="MapLeft" type="Button" parent="MainUI/MapSelect"]
 layout_mode = 0
 offset_left = 28.0
 offset_top = 185.0
@@ -1056,7 +1056,7 @@ pivot_offset = Vector2(37, 37)
 theme = SubResource("Theme_1sikr")
 icon = ExtResource("27_0jpbf")
 
-[node name="RightMapNav" type="Button" parent="MainUI/MapSelectionRoot"]
+[node name="MapRight" type="Button" parent="MainUI/MapSelect"]
 layout_mode = 0
 offset_left = 790.0
 offset_top = 185.0
@@ -1067,7 +1067,7 @@ pivot_offset = Vector2(37, 37)
 theme = SubResource("Theme_u2hwm")
 icon = ExtResource("27_0jpbf")
 
-[node name="MapLabel" type="Label" parent="MainUI/MapSelectionRoot"]
+[node name="MapLabel" type="Label" parent="MainUI/MapSelect"]
 layout_mode = 0
 offset_left = 299.0
 offset_top = -67.0
@@ -1103,9 +1103,9 @@ icon = ExtResource("31_ie1c1")
 flat = true
 
 [connection signal="pressed" from="MainUI/PlayButton" to="." method="_on_play_button_pressed"]
-[connection signal="pressed" from="MainUI/SelectionSelector" to="." method="_on_selection_selector_pressed"]
-[connection signal="pressed" from="MainUI/PlaneSelectionRoot/RightArrow" to="." method="_on_right_arrow_pressed"]
-[connection signal="pressed" from="MainUI/PlaneSelectionRoot/LeftArrow" to="." method="_on_left_arrow_pressed"]
-[connection signal="pressed" from="MainUI/MapSelectionRoot/LeftMapNav" to="." method="_on_left_map_nav_pressed"]
-[connection signal="pressed" from="MainUI/MapSelectionRoot/RightMapNav" to="." method="_on_right_map_nav_pressed"]
+[connection signal="pressed" from="MainUI/ToggleSelect" to="." method="_on_toggle_select_pressed"]
+[connection signal="pressed" from="MainUI/PlaneSelect/PlaneRight" to="." method="_on_plane_right_pressed"]
+[connection signal="pressed" from="MainUI/PlaneSelect/PlaneLeft" to="." method="_on_plane_left_pressed"]
+[connection signal="pressed" from="MainUI/MapSelect/MapLeft" to="." method="_on_map_left_pressed"]
+[connection signal="pressed" from="MainUI/MapSelect/MapRight" to="." method="_on_map_right_pressed"]
 [connection signal="pressed" from="ResetButton" to="." method="_on_reset_button_pressed"]

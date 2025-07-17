@@ -5,10 +5,6 @@
 [ext_resource type="FontFile" uid="uid://c2nv1yyjus0i7" path="res://assets/fonts/dpcomic.ttf" id="3_101rs"]
 [ext_resource type="FontFile" uid="uid://bb4bvo8ad3dkp" path="res://assets/fonts/MotionControl-Bold.otf" id="4_yt702"]
 
-[sub_resource type="LabelSettings" id="LabelSettings_yc7uc"]
-font = ExtResource("3_101rs")
-font_size = 40
-
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_yc7uc"]
 bg_color = Color(0.509804, 0.509804, 0.509804, 0)
 border_width_left = 8
@@ -36,6 +32,10 @@ corner_radius_bottom_left = 30
 [sub_resource type="Theme" id="Theme_101rs"]
 ProgressBar/styles/background = SubResource("StyleBoxFlat_yc7uc")
 ProgressBar/styles/fill = SubResource("StyleBoxFlat_dhqfv")
+
+[sub_resource type="LabelSettings" id="LabelSettings_yc7uc"]
+font = ExtResource("3_101rs")
+font_size = 40
 
 [sub_resource type="LabelSettings" id="LabelSettings_dhqfv"]
 font = ExtResource("4_yt702")
@@ -87,7 +87,7 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 script = ExtResource("1_ir5ef")
-fun_facts = Array[String](["Fun Fact: Planes are struck by lightning about once a year on average,but they’re built to safely conduct electricity through the fuselage and out."])
+fun_facts = Array[String](["Fun Fact: Planes are struck by lightning about once a year on average,but they’re built to safely conduct electricity through the fuselage and out.", "Fun Fact: The Concorde could fly from New York to London in under 3.5 hours thanks to its supersonic speed.", "Fun Fact: Pilots and co-pilots are required to eat different meals to prevent food poisoning from affecting both.", "Fun Fact: The Boeing 747 has flown more than 3.5 billion people — the equivalent of half the world's population.", "Fun Fact: The word \"mayday\" used in aviation emergencies comes from the French \"m’aidez,\" meaning \"help me.\""])
 
 [node name="LoadingBG" type="TextureRect" parent="."]
 modulate = Color(0.601223, 0.601223, 0.601223, 1)
@@ -95,6 +95,17 @@ layout_mode = 0
 offset_right = 1279.0
 offset_bottom = 721.0
 texture = ExtResource("2_yc7uc")
+
+[node name="ProgressBar" type="ProgressBar" parent="."]
+layout_mode = 0
+offset_left = 240.0
+offset_top = 550.0
+offset_right = 1040.0
+offset_bottom = 607.0
+theme = SubResource("Theme_101rs")
+theme_override_fonts/font = ExtResource("4_yt702")
+theme_override_font_sizes/font_size = 40
+step = 0.1
 
 [node name="LoadingLabel" type="Label" parent="."]
 layout_mode = 0
@@ -106,25 +117,13 @@ text = "Loading..."
 label_settings = SubResource("LabelSettings_yc7uc")
 vertical_alignment = 2
 
-[node name="ProgressBar" type="ProgressBar" parent="."]
-layout_mode = 0
-offset_left = 240.0
-offset_top = 550.0
-offset_right = 1040.0
-offset_bottom = 596.0
-theme = SubResource("Theme_101rs")
-theme_override_fonts/font = ExtResource("4_yt702")
-theme_override_font_sizes/font_size = 40
-step = 0.1
-
 [node name="FunFact" type="Label" parent="."]
 layout_mode = 0
 offset_left = 274.0
 offset_top = 612.0
 offset_right = 1018.0
 offset_bottom = 680.0
-text = "Fun Fact: Planes are struck by lightning about once a year on average, but they’re built to safely conduct electricity through the 
-fuselage and out."
+text = "Fun Fact:"
 label_settings = SubResource("LabelSettings_dhqfv")
 horizontal_alignment = 1
 autowrap_mode = 3

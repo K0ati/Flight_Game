@@ -18,6 +18,11 @@ extends CanvasLayer
 @onready var bounds_screen := $GameScreens/OutBounds
 @onready var bounds_timer := $GameScreens/OutBounds/Timer
 
+@onready var joystick: Node2D = $TouchControls/Joystick
+@onready var throttle: Node2D = $TouchControls/Throttle
+@onready var time_label: Label = $GameScreens/Win/VBoxContainer/Time
+@onready var bounds_animation: AnimationPlayer = $GameScreens/OutBounds/AnimationPlayer
+
 var max_fuel := 20.0 # length of flight in seconds if at full speed
 var current_fuel : float = max_fuel
 var timer_running := true
@@ -30,8 +35,8 @@ func _ready() -> void:
 	lose_screen.hide()
 	bounds_screen.hide()
 
-	$TouchControls/Joystick.visible = Global.joystick_mode # If joystick mode, then show
-	$TouchControls/Throttle.visible = Global.joystick_mode
+	joystick.visible = Global.joystick_mode # If joystick mode, then show
+	throttle.visible = Global.joystick_mode
 
 func run_timer(delta: float) -> void:
 	time += delta
@@ -59,22 +64,19 @@ func _process(delta: float) -> void:
 
 func _on_bounds_body_exited(_body: Node3D) -> void:
 	if bounds_timer.is_inside_tree(): # Preventing error on scene change delays
-		print("exited")
 		out_of_bounds = true
 		bounds_screen.show()
 		bounds_timer.start()
-		$GameScreens/OutBounds/AnimationPlayer.play("blink")
+		bounds_animation.play("blink")
 
 func _on_bounds_body_entered(_body: Node3D) -> void:
-	print("entered")
 	if bounds_timer.time_left > 0:
 		bounds_timer.stop()
 		bounds_screen.hide()
 		out_of_bounds = false
-		print("done")
 
 func _on_plane_win() -> void:
-	$GameScreens/Win/ColorRect/VBoxContainer/Time.text = "Time Taken:\n" + final_time
+	time_label.text = "Time Taken:\n" + final_time
 	timer_running = false
 	win_screen.show()
 
