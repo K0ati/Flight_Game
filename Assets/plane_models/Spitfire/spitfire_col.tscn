@@ -111,25 +111,23 @@ shadow_mesh = SubResource("ArrayMesh_ht84j")
 [node name="Sketchfab_Scene" type="CharacterBody3D"]
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="."]
-transform = Transform3D(0.54, 0, 0, 0, -2.36042e-08, 0.54, 0, -0.54, -2.36042e-08, -0.176897, 1.90473, -0.195141)
+transform = Transform3D(0.39204, 0, 0, 0, -1.71366e-08, 0.39204, 0, -0.39204, -1.71366e-08, -0.169377, 1.50752, -0.526982)
 shape = SubResource("CylinderShape3D_8645u")
 
 [node name="CollisionShape3D2" type="CollisionShape3D" parent="."]
-transform = Transform3D(0.54, 0, 0, 0, -2.36041e-08, 0.54, 0, -0.54, -2.36042e-08, -0.202712, 1.44165, -3.37671)
+transform = Transform3D(0.39204, 0, 0, 0, -1.71366e-08, 0.39204, 0, -0.39204, -1.71366e-08, -0.188119, 1.17133, -2.8368)
 shape = SubResource("BoxShape3D_0hj42")
 
 [node name="Sketchfab_model" type="Node3D" parent="."]
-transform = Transform3D(-0.054, -2.06354e-16, -4.72083e-09, -4.72083e-09, 2.36041e-09, 0.054, 0, 0.054, -2.36041e-09, -0.0687482, -1.98118, -0.64687)
+transform = Transform3D(-0.039204, -1.49813e-16, -3.42732e-09, -3.42732e-09, 1.71366e-09, 0.039204, 0, 0.039204, -1.71366e-09, -0.0908611, -1.31365, -0.854937)
 
 [node name="Object001" type="Node3D" parent="Sketchfab_model"]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
 
 [node name="Object001_Material #85_0" type="MeshInstance3D" parent="Sketchfab_model/Object001"]
 mesh = SubResource("ArrayMesh_u8ynw")
 skeleton = NodePath("")
 
 [node name="Object002" type="Node3D" parent="Sketchfab_model"]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
 
 [node name="Object002_Material #86_0" type="MeshInstance3D" parent="Sketchfab_model/Object002"]
 mesh = SubResource("ArrayMesh_wk3t6")

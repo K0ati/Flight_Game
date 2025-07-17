@@ -3,13 +3,14 @@ extends Node3D
 @export var plane_options: Array[Plane_Class]
 @export var map_options: Array[Map_Class]
 
-@onready var plane_display_node: Node3D = $PlaneShell
-@onready var selection_button: Button = $MainUI/ToggleSelect
-@onready var plane_label: Label = $MainUI/PlaneSelectionRoot/PlaneLabel
-@onready var map_label: Label = $MainUI/MapSelectionRoot/MapLabel
-@onready var display: TextureRect = $MainUI/MapSelectionRoot/MapDisplay
 @onready var plane_select: Control = $MainUI/PlaneSelect
 @onready var map_select: Control = $MainUI/MapSelect
+@onready var plane_display_node: Node3D = $PlaneShell
+@onready var selection_button: Button = $MainUI/ToggleSelect
+@onready var plane_label: Label = $MainUI/PlaneSelect/PlaneLabel
+@onready var map_label: Label = $MainUI/MapSelect/MapLabel
+@onready var display: TextureRect = $MainUI/MapSelect/MapDisplay
+
 @onready var hangar_camera: Camera3D = $PlaneShell/HangarCamera
 
 @onready var selected_plane: Plane_Class = plane_options[0]
@@ -22,7 +23,7 @@ var current_plane: Node3D = null
 var current_map: Node3D = null
 
 func _ready() -> void:
-	plane_select.visible = false
+	map_select.visible = false
 	plane_select.visible = true
 	hangar_camera.make_current()
 	update_plane_display()
