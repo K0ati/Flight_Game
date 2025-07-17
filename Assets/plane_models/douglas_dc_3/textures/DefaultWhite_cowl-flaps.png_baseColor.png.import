@@ -3,7 +3,7 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://yrqmivxa3qam"
-path.s3tc="res://.godot/imported/DefaultWhite_cowl-flaps.png_baseColor.png-4c9318f9160af7f63a301a5d2e110ebd.s3tc.ctex"
+path.s3tc="res://.godot/imported/DefaultWhite_cowl-flaps.png_baseColor.png-453c9019c8cb8a2a0ef4df3fe193620a.s3tc.ctex"
 metadata={
 "imported_formats": ["s3tc_bptc"],
 "vram_texture": true
@@ -11,8 +11,8 @@ metadata={
 
 [deps]
 
-source_file="res://assets/plane_models/douglas_dc_3/textures/DefaultWhite_cowl-flaps.png_baseColor.png"
-dest_files=["res://.godot/imported/DefaultWhite_cowl-flaps.png_baseColor.png-4c9318f9160af7f63a301a5d2e110ebd.s3tc.ctex"]
+source_file="res://Assets/plane_models/douglas_dc_3/textures/DefaultWhite_cowl-flaps.png_baseColor.png"
+dest_files=["res://.godot/imported/DefaultWhite_cowl-flaps.png_baseColor.png-453c9019c8cb8a2a0ef4df3fe193620a.s3tc.ctex"]
 
 [params]
 

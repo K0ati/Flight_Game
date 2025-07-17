@@ -3,7 +3,7 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://db77r68184abd"
-path.s3tc="res://.godot/imported/mount_fuji_japan_0.jpg-fc769ef8c4f6d0e190a5aa2d4de8c7ca.s3tc.ctex"
+path.s3tc="res://.godot/imported/mount_fuji_japan_0.jpg-46b95a9c2acd4ca06c5e565a139d75b3.s3tc.ctex"
 metadata={
 "imported_formats": ["s3tc_bptc"],
 "vram_texture": true
@@ -14,8 +14,8 @@ generator_parameters={
 
 [deps]
 
-source_file="res://assets/blender_terrain/Mount_Fuji/mount_fuji_japan_0.jpg"
-dest_files=["res://.godot/imported/mount_fuji_japan_0.jpg-fc769ef8c4f6d0e190a5aa2d4de8c7ca.s3tc.ctex"]
+source_file="res://Assets/blender_terrain/Mount_Fuji/mount_fuji_japan_0.jpg"
+dest_files=["res://.godot/imported/mount_fuji_japan_0.jpg-46b95a9c2acd4ca06c5e565a139d75b3.s3tc.ctex"]
 
 [params]
 

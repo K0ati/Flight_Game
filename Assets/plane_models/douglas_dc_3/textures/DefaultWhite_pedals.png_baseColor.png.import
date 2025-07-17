@@ -3,7 +3,7 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://cnujccogy23hv"
-path.s3tc="res://.godot/imported/DefaultWhite_pedals.png_baseColor.png-04b795588c56b9353a9b35a54d63a21e.s3tc.ctex"
+path.s3tc="res://.godot/imported/DefaultWhite_pedals.png_baseColor.png-c30aba5b36550d6f150ff76c4b4da673.s3tc.ctex"
 metadata={
 "imported_formats": ["s3tc_bptc"],
 "vram_texture": true
@@ -11,8 +11,8 @@ metadata={
 
 [deps]
 
-source_file="res://assets/plane_models/douglas_dc_3/textures/DefaultWhite_pedals.png_baseColor.png"
-dest_files=["res://.godot/imported/DefaultWhite_pedals.png_baseColor.png-04b795588c56b9353a9b35a54d63a21e.s3tc.ctex"]
+source_file="res://Assets/plane_models/douglas_dc_3/textures/DefaultWhite_pedals.png_baseColor.png"
+dest_files=["res://.godot/imported/DefaultWhite_pedals.png_baseColor.png-c30aba5b36550d6f150ff76c4b4da673.s3tc.ctex"]
 
 [params]
 

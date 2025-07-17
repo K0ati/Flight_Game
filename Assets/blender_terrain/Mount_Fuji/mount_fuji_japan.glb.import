@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://b3ysyrlkk7xp7"
-path="res://.godot/imported/mount_fuji_japan.glb-e5d0c6fef63d267c46f6ad99a6512dd1.scn"
+path="res://.godot/imported/mount_fuji_japan.glb-5f654d8c37b71c2bdbb18118cac929a5.scn"
 
 [deps]
 
-source_file="res://assets/blender_terrain/Mount_Fuji/mount_fuji_japan.glb"
-dest_files=["res://.godot/imported/mount_fuji_japan.glb-e5d0c6fef63d267c46f6ad99a6512dd1.scn"]
+source_file="res://Assets/blender_terrain/Mount_Fuji/mount_fuji_japan.glb"
+dest_files=["res://.godot/imported/mount_fuji_japan.glb-5f654d8c37b71c2bdbb18118cac929a5.scn"]
 
 [params]
 

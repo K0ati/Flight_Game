@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://jd3ul2a5cs0h"
-path="res://.godot/imported/different_planes_graphic.jpg-d25c53f0ba580d123f04777d55cd22e7.ctex"
+path="res://.godot/imported/different_planes_graphic.jpg-1d82569785e56df23b629738bd41db43.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/Images/different_planes_graphic.jpg"
-dest_files=["res://.godot/imported/different_planes_graphic.jpg-d25c53f0ba580d123f04777d55cd22e7.ctex"]
+source_file="res://Assets/Images/different_planes_graphic.jpg"
+dest_files=["res://.godot/imported/different_planes_graphic.jpg-1d82569785e56df23b629738bd41db43.ctex"]
 
 [params]
 
