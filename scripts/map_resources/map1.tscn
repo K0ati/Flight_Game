@@ -1,8 +1,9 @@
-[gd_scene load_steps=8 format=3 uid="uid://uah7viu8atr"]
+[gd_scene load_steps=9 format=3 uid="uid://uah7viu8atr"]
 
 [ext_resource type="PackedScene" uid="uid://c5ncppguuio2c" path="res://assets/details/runway/runway.tscn" id="1_oht23"]
 [ext_resource type="Terrain3DAssets" uid="uid://bavxqqrir05p1" path="res://scripts/map_resources/map1_assets.tres" id="2_omllh"]
-[ext_resource type="PackedScene" uid="uid://dnc36f043b8h0" path="res://scenes/coin.tscn" id="17_6fryi"]
+[ext_resource type="PackedScene" uid="uid://bfveiq0tondhc" path="res://assets/collectables/fleckvieh_cow/cow.tscn" id="4_j1qwj"]
+[ext_resource type="PackedScene" uid="uid://dnc36f043b8h0" path="res://scenes/collectable.tscn" id="17_6fryi"]
 
 [sub_resource type="Gradient" id="Gradient_x0ugi"]
 offsets = PackedFloat32Array(0.2, 1)
@@ -82,58 +83,11 @@ collision_layer = 2
 top_level = true
 metadata/_edit_lock_ = true
 
-[node name="Coins" type="Node3D" parent="."]
+[node name="Collectable" parent="." instance=ExtResource("17_6fryi")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 519, 9.22653, -97)
+point_value = 5
 
-[node name="Coin" parent="Coins" instance=ExtResource("17_6fryi")]
-transform = Transform3D(7, 0, 0, 0, 7, 0, 0, 0, 7, 523.236, 26.9581, -124.729)
-
-[node name="Coin2" parent="Coins" instance=ExtResource("17_6fryi")]
-transform = Transform3D(7, 0, 0, 0, 7, 0, 0, 0, 7, 523.548, 71.7706, -17.5135)
-
-[node name="Coin3" parent="Coins" instance=ExtResource("17_6fryi")]
-transform = Transform3D(7, 0, 0, 0, 7, 0, 0, 0, 7, 451.971, 50.7222, 159.672)
-
-[node name="Coin4" parent="Coins" instance=ExtResource("17_6fryi")]
-transform = Transform3D(7, 0, 0, 0, 7, 0, 0, 0, 7, 257.946, 73.3284, 331.45)
-
-[node name="Coin5" parent="Coins" instance=ExtResource("17_6fryi")]
-transform = Transform3D(7, 0, 0, 0, 7, 0, 0, 0, 7, 91.2513, 31.7879, 421.9)
-
-[node name="Coin6" parent="Coins" instance=ExtResource("17_6fryi")]
-transform = Transform3D(7, 0, 0, 0, 7, 0, 0, 0, 7, -209.268, 97.1353, 381.255)
-
-[node name="Coin7" parent="Coins" instance=ExtResource("17_6fryi")]
-transform = Transform3D(7, 0, 0, 0, 7, 0, 0, 0, 7, -406.768, 60.5954, 203.343)
-
-[node name="Coin8" parent="Coins" instance=ExtResource("17_6fryi")]
-transform = Transform3D(7, 0, 0, 0, 7, 0, 0, 0, 7, -343.135, 60.5954, 40.3581)
-
-[node name="Coin9" parent="Coins" instance=ExtResource("17_6fryi")]
-transform = Transform3D(7, 0, 0, 0, 7, 0, 0, 0, 7, -57.354, 77.5188, 122.587)
-
-[node name="Coin16" parent="Coins" instance=ExtResource("17_6fryi")]
-transform = Transform3D(7, 0, 0, 0, 7, 0, 0, 0, 7, -182.547, 106.897, 54.5068)
-
-[node name="Coin10" parent="Coins" instance=ExtResource("17_6fryi")]
-transform = Transform3D(7, 0, 0, 0, 7, 0, 0, 0, 7, 66.1847, 48.7026, 185.139)
-
-[node name="Coin11" parent="Coins" instance=ExtResource("17_6fryi")]
-transform = Transform3D(7, 0, 0, 0, 7, 0, 0, 0, 7, 198.611, 80.5087, 50.1469)
-
-[node name="Coin12" parent="Coins" instance=ExtResource("17_6fryi")]
-transform = Transform3D(7, 0, 0, 0, 7, 0, 0, 0, 7, 180.338, 47.9857, -145.532)
-
-[node name="Coin13" parent="Coins" instance=ExtResource("17_6fryi")]
-transform = Transform3D(7, 0, 0, 0, 7, 0, 0, 0, 7, -2.62662, 82.5409, -150.053)
-
-[node name="Coin14" parent="Coins" instance=ExtResource("17_6fryi")]
-transform = Transform3D(7, 0, 0, 0, 7, 0, 0, 0, 7, -113.336, 65.6902, -266.646)
-
-[node name="Coin15" parent="Coins" instance=ExtResource("17_6fryi")]
-transform = Transform3D(7, 0, 0, 0, 7, 0, 0, 0, 7, -29.3757, 77.9097, -395.289)
-
-[node name="Coin17" parent="Coins" instance=ExtResource("17_6fryi")]
-transform = Transform3D(7, 0, 0, 0, 7, 0, 0, 0, 7, 122.896, 46.5139, -403.86)
-
-[node name="Coin18" parent="Coins" instance=ExtResource("17_6fryi")]
-transform = Transform3D(7, 0, 0, 0, 7, 0, 0, 0, 7, 155.241, 27.5076, -506.588)
+[node name="Collectable2" parent="." instance=ExtResource("17_6fryi")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 507.978, 29.8836, 25.9659)
+collectable = ExtResource("4_j1qwj")
+point_value = 4

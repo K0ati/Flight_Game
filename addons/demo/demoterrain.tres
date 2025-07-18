@@ -1,6 +1,0 @@
-[gd_resource type="Terrain3DMaterial" format=3 uid="uid://buw6cyo82t6oc"]
-
-[resource]
-world_background = 2
-auto_shader = true
-dual_scaling = true

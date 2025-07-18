@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://dm8vqbwvylyc1"
-path="res://.godot/imported/desert.jpg-d5dc1fc1f6971b1378009f7268e8a679.ctex"
+path="res://.godot/imported/desert.jpg-540a88fa7caea39865ed92b57f255614.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Assets/Images/desert.jpg"
-dest_files=["res://.godot/imported/desert.jpg-d5dc1fc1f6971b1378009f7268e8a679.ctex"]
+source_file="res://assets/Images/desert.jpg"
+dest_files=["res://.godot/imported/desert.jpg-540a88fa7caea39865ed92b57f255614.ctex"]
 
 [params]
 

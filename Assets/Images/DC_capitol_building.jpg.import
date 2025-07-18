@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://bbutrk6po40s8"
-path="res://.godot/imported/DC_capitol_building.jpg-6f80107e2a85527ee97973b0118ed907.ctex"
+path="res://.godot/imported/DC_capitol_building.jpg-f58fbd17bd12070fb90e30b27a48ab26.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Assets/Images/DC_capitol_building.jpg"
-dest_files=["res://.godot/imported/DC_capitol_building.jpg-6f80107e2a85527ee97973b0118ed907.ctex"]
+source_file="res://assets/Images/DC_capitol_building.jpg"
+dest_files=["res://.godot/imported/DC_capitol_building.jpg-f58fbd17bd12070fb90e30b27a48ab26.ctex"]
 
 [params]
 

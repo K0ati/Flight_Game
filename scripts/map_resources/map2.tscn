@@ -3,7 +3,7 @@
 [ext_resource type="PackedScene" uid="uid://c5ncppguuio2c" path="res://assets/details/runway/runway.tscn" id="1_4wl6s"]
 [ext_resource type="Texture2D" uid="uid://b36ksa54m03gq" path="res://assets/details/Ground080_1K-PNG/Ground080_1K-PNG_Color.png" id="1_57nv7"]
 [ext_resource type="Texture2D" uid="uid://d4jajix24vtwu" path="res://assets/details/Ground080_1K-PNG/Ground080_1K-PNG_NormalDX.png" id="2_pq7rs"]
-[ext_resource type="PackedScene" uid="uid://dnc36f043b8h0" path="res://scenes/coin.tscn" id="3_pq7rs"]
+[ext_resource type="PackedScene" uid="uid://dnc36f043b8h0" path="res://scenes/collectable.tscn" id="3_pq7rs"]
 
 [sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_4wl6s"]
 sky_top_color = Color(0.607053, 0.761458, 1, 1)

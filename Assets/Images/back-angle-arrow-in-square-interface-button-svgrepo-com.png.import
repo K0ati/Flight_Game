@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://mk1yjglhvoyw"
-path="res://.godot/imported/back-angle-arrow-in-square-interface-button-svgrepo-com.png-8b675a86c0ad4ad844f56c82c1a57878.ctex"
+path="res://.godot/imported/back-angle-arrow-in-square-interface-button-svgrepo-com.png-04fb280803c84843f49c012c653efd39.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Assets/Images/back-angle-arrow-in-square-interface-button-svgrepo-com.png"
-dest_files=["res://.godot/imported/back-angle-arrow-in-square-interface-button-svgrepo-com.png-8b675a86c0ad4ad844f56c82c1a57878.ctex"]
+source_file="res://assets/Images/back-angle-arrow-in-square-interface-button-svgrepo-com.png"
+dest_files=["res://.godot/imported/back-angle-arrow-in-square-interface-button-svgrepo-com.png-04fb280803c84843f49c012c653efd39.ctex"]
 
 [params]
 
