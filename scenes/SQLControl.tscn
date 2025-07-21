@@ -1,0 +1,97 @@
+[gd_scene load_steps=2 format=3 uid="uid://c6gmob85vy0jw"]
+
+[ext_resource type="Script" uid="uid://bdnyq31i3yi6u" path="res://scripts/SQLController.gd" id="1_1sjco"]
+
+[node name="Control" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_1sjco")
+
+[node name="CreateTable" type="Button" parent="."]
+layout_mode = 0
+offset_left = 13.0
+offset_top = 12.0
+offset_right = 106.0
+offset_bottom = 34.0
+text = "Create Table"
+
+[node name="InsertData" type="Button" parent="."]
+layout_mode = 0
+offset_left = 13.0
+offset_top = 49.0
+offset_right = 106.0
+offset_bottom = 71.0
+text = "Insert Data"
+
+[node name="SelectData" type="Button" parent="."]
+layout_mode = 0
+offset_left = 13.0
+offset_top = 85.0
+offset_right = 106.0
+offset_bottom = 107.0
+text = "Select Data"
+
+[node name="UpdateData" type="Button" parent="."]
+layout_mode = 0
+offset_left = 13.0
+offset_top = 124.0
+offset_right = 106.0
+offset_bottom = 146.0
+text = "Update Data"
+
+[node name="DeleteData" type="Button" parent="."]
+layout_mode = 0
+offset_left = 13.0
+offset_top = 160.0
+offset_right = 106.0
+offset_bottom = 182.0
+text = "Delete Data"
+
+[node name="CustomSelect" type="Button" parent="."]
+layout_mode = 0
+offset_left = 13.0
+offset_top = 196.0
+offset_right = 106.0
+offset_bottom = 218.0
+text = "Custom Select"
+
+[node name="Name" type="TextEdit" parent="."]
+layout_mode = 0
+offset_left = 203.0
+offset_top = 23.0
+offset_right = 317.0
+offset_bottom = 69.0
+
+[node name="Date" type="TextEdit" parent="."]
+layout_mode = 0
+offset_left = 203.0
+offset_top = 85.0
+offset_right = 317.0
+offset_bottom = 131.0
+
+[node name="Label" type="Label" parent="."]
+layout_mode = 0
+offset_left = 151.0
+offset_top = 95.0
+offset_right = 191.0
+offset_bottom = 118.0
+text = "Date"
+
+[node name="Label2" type="Label" parent="."]
+layout_mode = 0
+offset_left = 146.0
+offset_top = 36.0
+offset_right = 186.0
+offset_bottom = 59.0
+text = "Name"
+
+[connection signal="pressed" from="CreateTable" to="." method="_on_create_table_pressed"]
+[connection signal="pressed" from="InsertData" to="." method="_on_insert_data_pressed"]
+[connection signal="pressed" from="SelectData" to="." method="_on_select_data_pressed"]
+[connection signal="pressed" from="UpdateData" to="." method="_on_update_data_pressed"]
+[connection signal="pressed" from="DeleteData" to="." method="_on_delete_data_pressed"]
+[connection signal="pressed" from="CustomSelect" to="." method="_on_custom_select_pressed"]
