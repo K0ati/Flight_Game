@@ -1,0 +1,91 @@
+[gd_scene load_steps=9 format=3 uid="uid://uah7viu8atr"]
+
+[ext_resource type="PackedScene" uid="uid://c5ncppguuio2c" path="res://assets/details/runway/runway.tscn" id="1_oht23"]
+[ext_resource type="Terrain3DAssets" uid="uid://bavxqqrir05p1" path="res://scripts/map_resources/map1_assets.tres" id="2_omllh"]
+[ext_resource type="PackedScene" uid="uid://0dlq4lj2j807" path="res://scenes/collectable.tscn" id="3_drl6m"]
+[ext_resource type="PackedScene" uid="uid://dnc36f043b8h0" path="res://scenes/coin.tscn" id="17_6fryi"]
+
+[sub_resource type="Gradient" id="Gradient_x0ugi"]
+offsets = PackedFloat32Array(0.2, 1)
+colors = PackedColorArray(1, 1, 1, 1, 0, 0, 0, 1)
+
+[sub_resource type="FastNoiseLite" id="FastNoiseLite_wpo3d"]
+noise_type = 2
+frequency = 0.03
+cellular_jitter = 3.0
+cellular_return_type = 0
+domain_warp_enabled = true
+domain_warp_type = 1
+domain_warp_amplitude = 50.0
+domain_warp_fractal_type = 2
+domain_warp_fractal_lacunarity = 1.5
+domain_warp_fractal_gain = 1.0
+
+[sub_resource type="NoiseTexture2D" id="NoiseTexture2D_uyy6q"]
+seamless = true
+color_ramp = SubResource("Gradient_x0ugi")
+noise = SubResource("FastNoiseLite_wpo3d")
+
+[sub_resource type="Terrain3DMaterial" id="Terrain3DMaterial_p7jwj"]
+_shader_parameters = {
+&"auto_base_texture": 0,
+&"auto_height_reduction": 0.1,
+&"auto_overlay_texture": 1,
+&"auto_slope": 0.8,
+&"bias_distance": 512.0,
+&"blend_sharpness": 0.5,
+&"depth_blur": 0.2,
+&"dual_scale_far": 170.0,
+&"dual_scale_near": 100.0,
+&"dual_scale_reduction": 0.3,
+&"dual_scale_texture": 0,
+&"enable_macro_variation": true,
+&"enable_projection": true,
+&"flat_terrain_normals": false,
+&"macro_variation1": Color(0.960351, 0.960351, 0.960351, 1),
+&"macro_variation2": Color(0.973535, 0.973535, 0.973535, 1),
+&"macro_variation_slope": 0.333,
+&"mipmap_bias": 1.0,
+&"noise1_angle": 0.0,
+&"noise1_offset": Vector2(0.5, 0.5),
+&"noise1_scale": 0.04,
+&"noise2_scale": 0.076,
+&"noise_texture": SubResource("NoiseTexture2D_uyy6q"),
+&"projection_threshold": 0.8,
+&"tri_scale_reduction": 0.3,
+&"world_noise_fragment_normals": false,
+&"world_noise_height": 20.0,
+&"world_noise_lod_distance": 7500.0,
+&"world_noise_max_octaves": 4,
+&"world_noise_min_octaves": 2,
+&"world_noise_offset": Vector3(0, -0.8, 0),
+&"world_noise_region_blend": 0.33,
+&"world_noise_scale": 15.0
+}
+world_background = 2
+auto_shader = true
+dual_scaling = true
+
+[node name="Node3D" type="Node3D"]
+
+[node name="LiftoffRunway" parent="." instance=ExtResource("1_oht23")]
+transform = Transform3D(-4.37114e-08, 0, 1, 0, 1, 0, -1, 0, -4.37114e-08, 519.977, 0.0244904, -234.635)
+
+[node name="LandingRunway" parent="." instance=ExtResource("1_oht23")]
+transform = Transform3D(-0.641838, 0, -0.76684, 0, 1, 0, 0.76684, 0, -0.641837, -393.283, 24.0952, -387.222)
+runway_type = 1
+
+[node name="Terrain3D" type="Terrain3D" parent="."]
+data_directory = "res://addons/map1_data"
+material = SubResource("Terrain3DMaterial_p7jwj")
+assets = ExtResource("2_omllh")
+collision_layer = 2
+top_level = true
+metadata/_edit_lock_ = true
+
+[node name="Collectable" parent="." instance=ExtResource("3_drl6m")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 520.762, 11.0475, -103.559)
+point_value = 4
+
+[node name="Coin" parent="." instance=ExtResource("17_6fryi")]
+transform = Transform3D(7, 0, 0, 0, 7, 0, 0, 0, 7, 527.464, 21.0249, -136.463)

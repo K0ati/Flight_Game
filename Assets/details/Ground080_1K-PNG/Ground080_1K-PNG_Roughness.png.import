@@ -3,7 +3,7 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://bofhedfdmb6nt"
-path.s3tc="res://.godot/imported/Ground080_1K-PNG_Roughness.png-30563656ed5b1701627aacc030d37a2b.s3tc.ctex"
+path.s3tc="res://.godot/imported/Ground080_1K-PNG_Roughness.png-a3c1557d0b439dcffe0f42bc233889d9.s3tc.ctex"
 metadata={
 "imported_formats": ["s3tc_bptc"],
 "vram_texture": true
@@ -11,8 +11,8 @@ metadata={
 
 [deps]
 
-source_file="res://Assets/details/Ground080_1K-PNG/Ground080_1K-PNG_Roughness.png"
-dest_files=["res://.godot/imported/Ground080_1K-PNG_Roughness.png-30563656ed5b1701627aacc030d37a2b.s3tc.ctex"]
+source_file="res://assets/details/Ground080_1K-PNG/Ground080_1K-PNG_Roughness.png"
+dest_files=["res://.godot/imported/Ground080_1K-PNG_Roughness.png-a3c1557d0b439dcffe0f42bc233889d9.s3tc.ctex"]
 
 [params]
 

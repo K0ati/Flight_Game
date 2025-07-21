@@ -1,6 +1,6 @@
 [gd_scene load_steps=8 format=3 uid="uid://cwiprpngmvwjo"]
 
-[ext_resource type="Texture2D" uid="uid://v5bh4mijohso" path="res://Assets/Images/2k_sun.jpg" id="1_12kwd"]
+[ext_resource type="Texture2D" uid="uid://v5bh4mijohso" path="res://assets/Images/2k_sun.jpg" id="1_12kwd"]
 
 [sub_resource type="Shader" id="Shader_fdjia"]
 code = "// NOTE: Shader automatically converted from Godot Engine 4.4.1.stable's StandardMaterial3D.

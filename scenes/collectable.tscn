@@ -1,0 +1,88 @@
+[gd_scene load_steps=7 format=3 uid="uid://dnc36f043b8h0"]
+
+[ext_resource type="Script" uid="uid://c4tylrukcm0ke" path="res://scripts/coin.gd" id="1_ti8a4"]
+[ext_resource type="PackedScene" uid="uid://juyq7pafnsvv" path="res://scenes/circle.tscn" id="2_llfh3"]
+
+[sub_resource type="Animation" id="Animation_llfh3"]
+resource_name = "collect"
+length = 0.6
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.2, 0.4),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [Vector3(0, 0, 0), Vector3(0, 3, 0), Vector3(0, 0, 0)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath(".:scale")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0.4, 0.6),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector3(1, 1, 1), Vector3(0, 0, 0)]
+}
+
+[sub_resource type="Animation" id="Animation_dnya4"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector3(0, 0, 0)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath(".:scale")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector3(1, 1, 1)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_i8gcc"]
+_data = {
+&"RESET": SubResource("Animation_dnya4"),
+&"collect": SubResource("Animation_llfh3")
+}
+
+[sub_resource type="CylinderShape3D" id="CylinderShape3D_d5gmh"]
+height = 2.26855
+radius = 5.33203
+
+[node name="Collectable" type="Area3D"]
+collision_layer = 4
+script = ExtResource("1_ti8a4")
+collectable = ExtResource("2_llfh3")
+
+[node name="MeshShell" type="MeshInstance3D" parent="."]
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="MeshShell"]
+libraries = {
+&"": SubResource("AnimationLibrary_i8gcc")
+}
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, -4.37114e-08, 1, 0, -1, -4.37114e-08, 0, 0, 0.35)
+shape = SubResource("CylinderShape3D_d5gmh")
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]
+[connection signal="animation_finished" from="MeshShell/AnimationPlayer" to="." method="_on_animation_player_animation_finished"]

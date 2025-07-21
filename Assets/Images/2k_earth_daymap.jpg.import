@@ -3,7 +3,7 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://divcyl85t7lg5"
-path.s3tc="res://.godot/imported/2k_earth_daymap.jpg-2d305089c268ca3d8574695fabab43b2.s3tc.ctex"
+path.s3tc="res://.godot/imported/2k_earth_daymap.jpg-afe5f60b2b00491fe7e0eb7e60056849.s3tc.ctex"
 metadata={
 "imported_formats": ["s3tc_bptc"],
 "vram_texture": true
@@ -11,8 +11,8 @@ metadata={
 
 [deps]
 
-source_file="res://Assets/Images/2k_earth_daymap.jpg"
-dest_files=["res://.godot/imported/2k_earth_daymap.jpg-2d305089c268ca3d8574695fabab43b2.s3tc.ctex"]
+source_file="res://assets/Images/2k_earth_daymap.jpg"
+dest_files=["res://.godot/imported/2k_earth_daymap.jpg-afe5f60b2b00491fe7e0eb7e60056849.s3tc.ctex"]
 
 [params]
 

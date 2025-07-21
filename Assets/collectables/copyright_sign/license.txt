@@ -1,0 +1,8 @@
+Model Information:
+* title:	Copyright Sign
+* source:	https://sketchfab.com/3d-models/copyright-sign-972b1c18ba9f4900a0273fa188365f77
+* author:	saurabh.buradkar7 (https://sketchfab.com/saurabh.buradkar7)
+
+Model License:
+* license type:	SKETCHFAB Standard (https://sketchfab.com/licenses)
+* requirements:	Under basic restrictions, use worldwide, on all types of media, commercially or not, and in all types of derivative works

@@ -3,7 +3,7 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://bjkiidtp5afvx"
-path.s3tc="res://.godot/imported/2k_saturn_ring_alpha.png-fb406672bef0b9856c8caa7962432006.s3tc.ctex"
+path.s3tc="res://.godot/imported/2k_saturn_ring_alpha.png-0f17c88373d40386d51d88eaf2879a1e.s3tc.ctex"
 metadata={
 "imported_formats": ["s3tc_bptc"],
 "vram_texture": true
@@ -11,8 +11,8 @@ metadata={
 
 [deps]
 
-source_file="res://Assets/Images/2k_saturn_ring_alpha.png"
-dest_files=["res://.godot/imported/2k_saturn_ring_alpha.png-fb406672bef0b9856c8caa7962432006.s3tc.ctex"]
+source_file="res://assets/Images/2k_saturn_ring_alpha.png"
+dest_files=["res://.godot/imported/2k_saturn_ring_alpha.png-0f17c88373d40386d51d88eaf2879a1e.s3tc.ctex"]
 
 [params]
 

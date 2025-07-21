@@ -3,7 +3,7 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://sw4fau5de8gy"
-path.s3tc="res://.godot/imported/DefaultWhite_oil.png_baseColor.png-0c210f011347795f582807d8302e738f.s3tc.ctex"
+path.s3tc="res://.godot/imported/DefaultWhite_oil.png_baseColor.png-2e32af4eca8684679b667788d64eaafe.s3tc.ctex"
 metadata={
 "imported_formats": ["s3tc_bptc"],
 "vram_texture": true
@@ -11,8 +11,8 @@ metadata={
 
 [deps]
 
-source_file="res://Assets/plane_models/douglas_dc_3/textures/DefaultWhite_oil.png_baseColor.png"
-dest_files=["res://.godot/imported/DefaultWhite_oil.png_baseColor.png-0c210f011347795f582807d8302e738f.s3tc.ctex"]
+source_file="res://assets/plane_models/douglas_dc_3/textures/DefaultWhite_oil.png_baseColor.png"
+dest_files=["res://.godot/imported/DefaultWhite_oil.png_baseColor.png-2e32af4eca8684679b667788d64eaafe.s3tc.ctex"]
 
 [params]
 

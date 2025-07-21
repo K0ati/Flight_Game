@@ -5,7 +5,7 @@
 [ext_resource type="PackedScene" uid="uid://dsaic6sdbx3fo" path="res://scenes/Space_scene/venus.tscn" id="3_bsf42"]
 [ext_resource type="PackedScene" uid="uid://cwiprpngmvwjo" path="res://scenes/Space_scene/sun.tscn" id="3_pf3v3"]
 [ext_resource type="PackedScene" uid="uid://87a8273sdg0u" path="res://scenes/Space_scene/Mercury.tscn" id="3_t8jdo"]
-[ext_resource type="PackedScene" uid="uid://c5ncppguuio2c" path="res://Assets/details/runway/runway.tscn" id="6_bsf42"]
+[ext_resource type="PackedScene" uid="uid://c5ncppguuio2c" path="res://assets/details/runway/runway.tscn" id="6_bsf42"]
 
 [node name="OuterSpace" type="Node3D"]
 

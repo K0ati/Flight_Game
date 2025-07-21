@@ -8,6 +8,7 @@ extends CanvasLayer
 @onready var compass   := $Gauges/Compass
 @onready var airspeed  := $Gauges/Airspeed
 
+@onready var timer: Panel = $Indicators/Timer
 @onready var min_label  := $Indicators/Timer/Min
 @onready var sec_label  := $Indicators/Timer/Sec
 @onready var coin_label := $Indicators/CoinCounter/CoinLabel
@@ -33,6 +34,7 @@ var out_of_bounds := false
 func _ready() -> void:
 	win_screen.hide()
 	lose_screen.hide()
+	timer.hide()
 	bounds_screen.hide()
 
 	joystick.visible = Global.joystick_mode # If joystick mode, then show

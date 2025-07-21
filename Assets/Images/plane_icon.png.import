@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://dpocflad1oqgg"
-path="res://.godot/imported/plane_icon.png-a36f56083d4f432b2ab22fdb56779bff.ctex"
+path="res://.godot/imported/plane_icon.png-1abfc05afd95e629f032427031d965a0.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Assets/Images/plane_icon.png"
-dest_files=["res://.godot/imported/plane_icon.png-a36f56083d4f432b2ab22fdb56779bff.ctex"]
+source_file="res://assets/Images/plane_icon.png"
+dest_files=["res://.godot/imported/plane_icon.png-1abfc05afd95e629f032427031d965a0.ctex"]
 
 [params]
 
