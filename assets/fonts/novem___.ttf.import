@@ -3,12 +3,12 @@
 importer="font_data_dynamic"
 type="FontFile"
 uid="uid://buu0ih13u2c70"
-path="res://.godot/imported/novem___.ttf-4eda692dd831aa1af84b811e1e3c48a6.fontdata"
+path="res://.godot/imported/novem___.ttf-ff1f911be26b4b9ac811e1a8127dc177.fontdata"
 
 [deps]
 
-source_file="res://Assets/fonts/novem___.ttf"
-dest_files=["res://.godot/imported/novem___.ttf-4eda692dd831aa1af84b811e1e3c48a6.fontdata"]
+source_file="res://assets/fonts/novem___.ttf"
+dest_files=["res://.godot/imported/novem___.ttf-ff1f911be26b4b9ac811e1a8127dc177.fontdata"]
 
 [params]
 

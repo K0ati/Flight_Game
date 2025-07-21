@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://fso664uwikpn"
-path="res://.godot/imported/circuit.png-c74b292657d83cbbd99ce1dc44ae4e82.ctex"
+path="res://.godot/imported/circuit.png-f08c0ad962c08165885446bd0c540258.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Assets/Images/circuit.png"
-dest_files=["res://.godot/imported/circuit.png-c74b292657d83cbbd99ce1dc44ae4e82.ctex"]
+source_file="res://assets/Images/circuit.png"
+dest_files=["res://.godot/imported/circuit.png-f08c0ad962c08165885446bd0c540258.ctex"]
 
 [params]
 

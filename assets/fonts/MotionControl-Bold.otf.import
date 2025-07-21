@@ -3,12 +3,12 @@
 importer="font_data_dynamic"
 type="FontFile"
 uid="uid://bb4bvo8ad3dkp"
-path="res://.godot/imported/MotionControl-Bold.otf-81475415d3264c162a7bfad9a1e49806.fontdata"
+path="res://.godot/imported/MotionControl-Bold.otf-d5a312400d96cb90af6f57c107e47e0b.fontdata"
 
 [deps]
 
-source_file="res://Assets/fonts/MotionControl-Bold.otf"
-dest_files=["res://.godot/imported/MotionControl-Bold.otf-81475415d3264c162a7bfad9a1e49806.fontdata"]
+source_file="res://assets/fonts/MotionControl-Bold.otf"
+dest_files=["res://.godot/imported/MotionControl-Bold.otf-d5a312400d96cb90af6f57c107e47e0b.fontdata"]
 
 [params]
 

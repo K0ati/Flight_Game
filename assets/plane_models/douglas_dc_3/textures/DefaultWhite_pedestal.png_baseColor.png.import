@@ -3,7 +3,7 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://byrhsflm138nq"
-path.s3tc="res://.godot/imported/DefaultWhite_pedestal.png_baseColor.png-b3fffeab32358b1d20801e28987e5856.s3tc.ctex"
+path.s3tc="res://.godot/imported/DefaultWhite_pedestal.png_baseColor.png-5ccab7098e292a288c3f3a02f3b86b74.s3tc.ctex"
 metadata={
 "imported_formats": ["s3tc_bptc"],
 "vram_texture": true
@@ -11,8 +11,8 @@ metadata={
 
 [deps]
 
-source_file="res://Assets/plane_models/douglas_dc_3/textures/DefaultWhite_pedestal.png_baseColor.png"
-dest_files=["res://.godot/imported/DefaultWhite_pedestal.png_baseColor.png-b3fffeab32358b1d20801e28987e5856.s3tc.ctex"]
+source_file="res://assets/plane_models/douglas_dc_3/textures/DefaultWhite_pedestal.png_baseColor.png"
+dest_files=["res://.godot/imported/DefaultWhite_pedestal.png_baseColor.png-5ccab7098e292a288c3f3a02f3b86b74.s3tc.ctex"]
 
 [params]
 

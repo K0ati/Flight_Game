@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://dqa6kwslpvmqq"
-path="res://.godot/imported/external-hard-drive.png-f003c02ddd86775b790c28e974dd7fe4.ctex"
+path="res://.godot/imported/external-hard-drive.png-9cf5dccdaa1f602f03f99f0622f07135.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Assets/Images/external-hard-drive.png"
-dest_files=["res://.godot/imported/external-hard-drive.png-f003c02ddd86775b790c28e974dd7fe4.ctex"]
+source_file="res://assets/Images/external-hard-drive.png"
+dest_files=["res://.godot/imported/external-hard-drive.png-9cf5dccdaa1f602f03f99f0622f07135.ctex"]
 
 [params]
 

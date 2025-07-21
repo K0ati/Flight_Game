@@ -3,7 +3,7 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://carpyypfm2dq5"
-path.s3tc="res://.godot/imported/mountain_glacier_2.png-a5a2bdec340ae5c2a52eb285d516003d.s3tc.ctex"
+path.s3tc="res://.godot/imported/mountain_glacier_2.png-4b7eda5387c31ac98f7f32f171e7974e.s3tc.ctex"
 metadata={
 "imported_formats": ["s3tc_bptc"],
 "vram_texture": true
@@ -14,8 +14,8 @@ generator_parameters={
 
 [deps]
 
-source_file="res://Assets/blender_terrain/snowy_mountains/mountain_glacier_2.png"
-dest_files=["res://.godot/imported/mountain_glacier_2.png-a5a2bdec340ae5c2a52eb285d516003d.s3tc.ctex"]
+source_file="res://assets/blender_terrain/snowy_mountains/mountain_glacier_2.png"
+dest_files=["res://.godot/imported/mountain_glacier_2.png-4b7eda5387c31ac98f7f32f171e7974e.s3tc.ctex"]
 
 [params]
 

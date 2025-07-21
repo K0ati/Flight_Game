@@ -3,7 +3,7 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://cgmv5wk78ncge"
-path.s3tc="res://.godot/imported/Material.001_baseColor.png-7ec7052ab8914f9d922ea39a67bb4c38.s3tc.ctex"
+path.s3tc="res://.godot/imported/Material.001_baseColor.png-55ade3dc750381b5de6b194983586935.s3tc.ctex"
 metadata={
 "imported_formats": ["s3tc_bptc"],
 "vram_texture": true
@@ -11,8 +11,8 @@ metadata={
 
 [deps]
 
-source_file="res://Assets/collectables/fleckvieh_cow/textures/Material.001_baseColor.png"
-dest_files=["res://.godot/imported/Material.001_baseColor.png-7ec7052ab8914f9d922ea39a67bb4c38.s3tc.ctex"]
+source_file="res://assets/collectables/fleckvieh_cow/textures/Material.001_baseColor.png"
+dest_files=["res://.godot/imported/Material.001_baseColor.png-55ade3dc750381b5de6b194983586935.s3tc.ctex"]
 
 [params]
 
