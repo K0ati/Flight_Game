@@ -3,7 +3,7 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://cl3nda7wygidl"
-path.s3tc="res://.godot/imported/DefaultWhite_chronograph.png_baseColor.png-8b8784da0c6fae78b49530571bcdb08a.s3tc.ctex"
+path.s3tc="res://.godot/imported/DefaultWhite_chronograph.png_baseColor.png-aae5090d0ecd39c4411352c4b1191f05.s3tc.ctex"
 metadata={
 "imported_formats": ["s3tc_bptc"],
 "vram_texture": true
@@ -11,8 +11,8 @@ metadata={
 
 [deps]
 
-source_file="res://assets/plane_models/douglas_dc_3/textures/DefaultWhite_chronograph.png_baseColor.png"
-dest_files=["res://.godot/imported/DefaultWhite_chronograph.png_baseColor.png-8b8784da0c6fae78b49530571bcdb08a.s3tc.ctex"]
+source_file="res://Assets/plane_models/douglas_dc_3/textures/DefaultWhite_chronograph.png_baseColor.png"
+dest_files=["res://.godot/imported/DefaultWhite_chronograph.png_baseColor.png-aae5090d0ecd39c4411352c4b1191f05.s3tc.ctex"]
 
 [params]
 

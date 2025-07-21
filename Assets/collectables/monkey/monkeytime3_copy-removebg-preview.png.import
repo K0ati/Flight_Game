@@ -3,7 +3,7 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://b3hrdboy1xfb8"
-path.s3tc="res://.godot/imported/monkeytime3_copy-removebg-preview.png-bce050a5f8f65cce949853bc3fbb2d3e.s3tc.ctex"
+path.s3tc="res://.godot/imported/monkeytime3_copy-removebg-preview.png-00d7e68a862c2272a4cfa448f74ad209.s3tc.ctex"
 metadata={
 "imported_formats": ["s3tc_bptc"],
 "vram_texture": true
@@ -11,8 +11,8 @@ metadata={
 
 [deps]
 
-source_file="res://assets/collectables/monkey/monkeytime3_copy-removebg-preview.png"
-dest_files=["res://.godot/imported/monkeytime3_copy-removebg-preview.png-bce050a5f8f65cce949853bc3fbb2d3e.s3tc.ctex"]
+source_file="res://Assets/collectables/monkey/monkeytime3_copy-removebg-preview.png"
+dest_files=["res://.godot/imported/monkeytime3_copy-removebg-preview.png-00d7e68a862c2272a4cfa448f74ad209.s3tc.ctex"]
 
 [params]
 

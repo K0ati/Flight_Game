@@ -3,7 +3,7 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://brkgxijj1qn8j"
-path.s3tc="res://.godot/imported/DefaultWhite_switch.png_baseColor.png-7f9090b32ab1f1dec8a7f53111114cc3.s3tc.ctex"
+path.s3tc="res://.godot/imported/DefaultWhite_switch.png_baseColor.png-d4b3a21917613cd0b91cde063d8f0a68.s3tc.ctex"
 metadata={
 "imported_formats": ["s3tc_bptc"],
 "vram_texture": true
@@ -11,8 +11,8 @@ metadata={
 
 [deps]
 
-source_file="res://assets/plane_models/douglas_dc_3/textures/DefaultWhite_switch.png_baseColor.png"
-dest_files=["res://.godot/imported/DefaultWhite_switch.png_baseColor.png-7f9090b32ab1f1dec8a7f53111114cc3.s3tc.ctex"]
+source_file="res://Assets/plane_models/douglas_dc_3/textures/DefaultWhite_switch.png_baseColor.png"
+dest_files=["res://.godot/imported/DefaultWhite_switch.png_baseColor.png-d4b3a21917613cd0b91cde063d8f0a68.s3tc.ctex"]
 
 [params]
 

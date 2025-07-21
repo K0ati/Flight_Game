@@ -20,7 +20,6 @@ extends CanvasLayer
 @onready var bounds_timer := $GameScreens/OutBounds/Timer
 
 @onready var joystick: Node2D = $TouchControls/Joystick
-@onready var throttle: Node2D = $TouchControls/Throttle
 @onready var time_label: Label = $GameScreens/Win/VBoxContainer/Time
 @onready var bounds_animation: AnimationPlayer = $GameScreens/OutBounds/AnimationPlayer
 
@@ -38,7 +37,6 @@ func _ready() -> void:
 	bounds_screen.hide()
 
 	joystick.visible = Global.joystick_mode # If joystick mode, then show
-	throttle.visible = Global.joystick_mode
 
 func run_timer(delta: float) -> void:
 	time += delta

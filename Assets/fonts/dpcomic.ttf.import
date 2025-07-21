@@ -3,12 +3,12 @@
 importer="font_data_dynamic"
 type="FontFile"
 uid="uid://c2nv1yyjus0i7"
-path="res://.godot/imported/dpcomic.ttf-5547016ab0523683fcce5c60dc9302f7.fontdata"
+path="res://.godot/imported/dpcomic.ttf-1971e38f6d537fd202a2c045fef80516.fontdata"
 
 [deps]
 
-source_file="res://assets/fonts/dpcomic.ttf"
-dest_files=["res://.godot/imported/dpcomic.ttf-5547016ab0523683fcce5c60dc9302f7.fontdata"]
+source_file="res://Assets/fonts/dpcomic.ttf"
+dest_files=["res://.godot/imported/dpcomic.ttf-1971e38f6d537fd202a2c045fef80516.fontdata"]
 
 [params]
 

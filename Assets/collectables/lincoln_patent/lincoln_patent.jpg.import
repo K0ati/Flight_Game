@@ -3,7 +3,7 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://b3ks8rliijxpc"
-path.s3tc="res://.godot/imported/lincoln_patent.jpg-9090319eac2da5473beb477381690e84.s3tc.ctex"
+path.s3tc="res://.godot/imported/lincoln_patent.jpg-0556a5fff831ae898086703a7ed38092.s3tc.ctex"
 metadata={
 "imported_formats": ["s3tc_bptc"],
 "vram_texture": true
@@ -11,8 +11,8 @@ metadata={
 
 [deps]
 
-source_file="res://assets/collectables/lincoln_patent/lincoln_patent.jpg"
-dest_files=["res://.godot/imported/lincoln_patent.jpg-9090319eac2da5473beb477381690e84.s3tc.ctex"]
+source_file="res://Assets/collectables/lincoln_patent/lincoln_patent.jpg"
+dest_files=["res://.godot/imported/lincoln_patent.jpg-0556a5fff831ae898086703a7ed38092.s3tc.ctex"]
 
 [params]
 

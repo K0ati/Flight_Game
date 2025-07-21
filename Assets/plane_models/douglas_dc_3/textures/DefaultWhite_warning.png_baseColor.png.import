@@ -3,7 +3,7 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://dk1y80ci7p08r"
-path.s3tc="res://.godot/imported/DefaultWhite_warning.png_baseColor.png-e2c7ec12cc9d9cbde86e8e8013b86d13.s3tc.ctex"
+path.s3tc="res://.godot/imported/DefaultWhite_warning.png_baseColor.png-7c3635f771fc52a3a561ffbf69757fc8.s3tc.ctex"
 metadata={
 "imported_formats": ["s3tc_bptc"],
 "vram_texture": true
@@ -11,8 +11,8 @@ metadata={
 
 [deps]
 
-source_file="res://assets/plane_models/douglas_dc_3/textures/DefaultWhite_warning.png_baseColor.png"
-dest_files=["res://.godot/imported/DefaultWhite_warning.png_baseColor.png-e2c7ec12cc9d9cbde86e8e8013b86d13.s3tc.ctex"]
+source_file="res://Assets/plane_models/douglas_dc_3/textures/DefaultWhite_warning.png_baseColor.png"
+dest_files=["res://.godot/imported/DefaultWhite_warning.png_baseColor.png-7c3635f771fc52a3a561ffbf69757fc8.s3tc.ctex"]
 
 [params]
 

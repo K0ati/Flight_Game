@@ -3,7 +3,7 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://dda5ef3r1pku6"
-path.s3tc="res://.godot/imported/DefaultWhite_man.png_baseColor.png-c37960739fc63dd835dc8a9cced6dec4.s3tc.ctex"
+path.s3tc="res://.godot/imported/DefaultWhite_man.png_baseColor.png-1e102087c54548aee1561799e6a6a1ee.s3tc.ctex"
 metadata={
 "imported_formats": ["s3tc_bptc"],
 "vram_texture": true
@@ -11,8 +11,8 @@ metadata={
 
 [deps]
 
-source_file="res://assets/plane_models/douglas_dc_3/textures/DefaultWhite_man.png_baseColor.png"
-dest_files=["res://.godot/imported/DefaultWhite_man.png_baseColor.png-c37960739fc63dd835dc8a9cced6dec4.s3tc.ctex"]
+source_file="res://Assets/plane_models/douglas_dc_3/textures/DefaultWhite_man.png_baseColor.png"
+dest_files=["res://.godot/imported/DefaultWhite_man.png_baseColor.png-1e102087c54548aee1561799e6a6a1ee.s3tc.ctex"]
 
 [params]
 

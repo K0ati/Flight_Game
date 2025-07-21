@@ -3,7 +3,7 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://ce78g7bf1wirc"
-path.s3tc="res://.godot/imported/supermarine_spitfire_2.png-5dc956109f25ece791847d39f2b05b54.s3tc.ctex"
+path.s3tc="res://.godot/imported/supermarine_spitfire_2.png-d5cbb9bb158e5b9136f79228dd0dc953.s3tc.ctex"
 metadata={
 "imported_formats": ["s3tc_bptc"],
 "vram_texture": true
@@ -14,8 +14,8 @@ generator_parameters={
 
 [deps]
 
-source_file="res://assets/plane_models/Spitfire/supermarine_spitfire_2.png"
-dest_files=["res://.godot/imported/supermarine_spitfire_2.png-5dc956109f25ece791847d39f2b05b54.s3tc.ctex"]
+source_file="res://Assets/plane_models/Spitfire/supermarine_spitfire_2.png"
+dest_files=["res://.godot/imported/supermarine_spitfire_2.png-d5cbb9bb158e5b9136f79228dd0dc953.s3tc.ctex"]
 
 [params]
 
