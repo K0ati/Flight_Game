@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://baxlt3rmcfjgr"
-path="res://.godot/imported/star_mesh.glb-77513424d038235a7bb4570ce8f56070.scn"
+path="res://.godot/imported/star_mesh.glb-9f88e3c22443ac0a463540d2797b7d96.scn"
 
 [deps]
 
-source_file="res://assets/details/star_mesh.glb"
-dest_files=["res://.godot/imported/star_mesh.glb-77513424d038235a7bb4570ce8f56070.scn"]
+source_file="res://Assets/details/star_mesh.glb"
+dest_files=["res://.godot/imported/star_mesh.glb-9f88e3c22443ac0a463540d2797b7d96.scn"]
 
 [params]
 

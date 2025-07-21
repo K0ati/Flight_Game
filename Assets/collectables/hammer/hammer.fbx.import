@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://ccuncrt75v10i"
-path="res://.godot/imported/hammer.fbx-8bb5f2f65127514fcfee9b9c929aa924.scn"
+path="res://.godot/imported/hammer.fbx-ed1093ad8b8dddc1faa4871e1f350b2e.scn"
 
 [deps]
 
-source_file="res://assets/collectables/hammer/hammer.fbx"
-dest_files=["res://.godot/imported/hammer.fbx-8bb5f2f65127514fcfee9b9c929aa924.scn"]
+source_file="res://Assets/collectables/hammer/hammer.fbx"
+dest_files=["res://.godot/imported/hammer.fbx-ed1093ad8b8dddc1faa4871e1f350b2e.scn"]
 
 [params]
 

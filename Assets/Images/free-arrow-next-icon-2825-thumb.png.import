@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://ddkggm28saa71"
-path="res://.godot/imported/free-arrow-next-icon-2825-thumb.png-0cc1ddfacfa0f243886bd25d1d978acc.ctex"
+path="res://.godot/imported/free-arrow-next-icon-2825-thumb.png-166c105083d22fb7c0a85dbc85d6007c.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/Images/free-arrow-next-icon-2825-thumb.png"
-dest_files=["res://.godot/imported/free-arrow-next-icon-2825-thumb.png-0cc1ddfacfa0f243886bd25d1d978acc.ctex"]
+source_file="res://Assets/Images/free-arrow-next-icon-2825-thumb.png"
+dest_files=["res://.godot/imported/free-arrow-next-icon-2825-thumb.png-166c105083d22fb7c0a85dbc85d6007c.ctex"]
 
 [params]
 

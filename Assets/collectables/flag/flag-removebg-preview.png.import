@@ -3,7 +3,7 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://d38c03fk7hb2d"
-path.s3tc="res://.godot/imported/flag-removebg-preview.png-0f80ce599293bacdac576b8233073730.s3tc.ctex"
+path.s3tc="res://.godot/imported/flag-removebg-preview.png-410002b921a670214f8089dad7e0c9da.s3tc.ctex"
 metadata={
 "imported_formats": ["s3tc_bptc"],
 "vram_texture": true
@@ -11,8 +11,8 @@ metadata={
 
 [deps]
 
-source_file="res://assets/collectables/flag/flag-removebg-preview.png"
-dest_files=["res://.godot/imported/flag-removebg-preview.png-0f80ce599293bacdac576b8233073730.s3tc.ctex"]
+source_file="res://Assets/collectables/flag/flag-removebg-preview.png"
+dest_files=["res://.godot/imported/flag-removebg-preview.png-410002b921a670214f8089dad7e0c9da.s3tc.ctex"]
 
 [params]
 

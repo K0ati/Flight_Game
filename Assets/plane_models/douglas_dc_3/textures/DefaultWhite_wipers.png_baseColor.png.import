@@ -3,7 +3,7 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://4qak13xj0mo7"
-path.s3tc="res://.godot/imported/DefaultWhite_wipers.png_baseColor.png-f95edfd3d384276db4e61e2c3fae3cd9.s3tc.ctex"
+path.s3tc="res://.godot/imported/DefaultWhite_wipers.png_baseColor.png-064066a86e77a5b6dfd59bc7432a9a72.s3tc.ctex"
 metadata={
 "imported_formats": ["s3tc_bptc"],
 "vram_texture": true
@@ -11,8 +11,8 @@ metadata={
 
 [deps]
 
-source_file="res://assets/plane_models/douglas_dc_3/textures/DefaultWhite_wipers.png_baseColor.png"
-dest_files=["res://.godot/imported/DefaultWhite_wipers.png_baseColor.png-f95edfd3d384276db4e61e2c3fae3cd9.s3tc.ctex"]
+source_file="res://Assets/plane_models/douglas_dc_3/textures/DefaultWhite_wipers.png_baseColor.png"
+dest_files=["res://.godot/imported/DefaultWhite_wipers.png_baseColor.png-064066a86e77a5b6dfd59bc7432a9a72.s3tc.ctex"]
 
 [params]
 

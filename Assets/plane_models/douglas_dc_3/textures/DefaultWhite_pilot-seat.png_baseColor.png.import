@@ -3,7 +3,7 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://4mktyh8bw26j"
-path.s3tc="res://.godot/imported/DefaultWhite_pilot-seat.png_baseColor.png-2be49137087f53c13d6ffd7c44d7a832.s3tc.ctex"
+path.s3tc="res://.godot/imported/DefaultWhite_pilot-seat.png_baseColor.png-83c6969a69d61133ac49d89e67afc326.s3tc.ctex"
 metadata={
 "imported_formats": ["s3tc_bptc"],
 "vram_texture": true
@@ -11,8 +11,8 @@ metadata={
 
 [deps]
 
-source_file="res://assets/plane_models/douglas_dc_3/textures/DefaultWhite_pilot-seat.png_baseColor.png"
-dest_files=["res://.godot/imported/DefaultWhite_pilot-seat.png_baseColor.png-2be49137087f53c13d6ffd7c44d7a832.s3tc.ctex"]
+source_file="res://Assets/plane_models/douglas_dc_3/textures/DefaultWhite_pilot-seat.png_baseColor.png"
+dest_files=["res://.godot/imported/DefaultWhite_pilot-seat.png_baseColor.png-83c6969a69d61133ac49d89e67afc326.s3tc.ctex"]
 
 [params]
 

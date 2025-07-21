@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://bbgon1seojhyf"
-path="res://.godot/imported/airplane-blue-sky-bright-sun-background-4881705.jpg-e7578c520a4953e267b9642e89224bd9.ctex"
+path="res://.godot/imported/airplane-blue-sky-bright-sun-background-4881705.jpg-9e84ab9dad76b4dd4092f43a9f9f7c5f.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/Images/airplane-blue-sky-bright-sun-background-4881705.jpg"
-dest_files=["res://.godot/imported/airplane-blue-sky-bright-sun-background-4881705.jpg-e7578c520a4953e267b9642e89224bd9.ctex"]
+source_file="res://Assets/Images/airplane-blue-sky-bright-sun-background-4881705.jpg"
+dest_files=["res://.godot/imported/airplane-blue-sky-bright-sun-background-4881705.jpg-9e84ab9dad76b4dd4092f43a9f9f7c5f.ctex"]
 
 [params]
 

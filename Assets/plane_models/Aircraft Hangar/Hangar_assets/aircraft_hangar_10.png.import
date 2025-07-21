@@ -3,7 +3,7 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://5jxtl4x4lbse"
-path.s3tc="res://.godot/imported/aircraft_hangar_10.png-429be1f245e959269cde827a4fa2914a.s3tc.ctex"
+path.s3tc="res://.godot/imported/aircraft_hangar_10.png-dc9da87743b307d2914d7bc7851936da.s3tc.ctex"
 metadata={
 "imported_formats": ["s3tc_bptc"],
 "vram_texture": true
@@ -14,8 +14,8 @@ generator_parameters={
 
 [deps]
 
-source_file="res://assets/plane_models/Aircraft Hangar/Hangar_assets/aircraft_hangar_10.png"
-dest_files=["res://.godot/imported/aircraft_hangar_10.png-429be1f245e959269cde827a4fa2914a.s3tc.ctex"]
+source_file="res://Assets/plane_models/Aircraft Hangar/Hangar_assets/aircraft_hangar_10.png"
+dest_files=["res://.godot/imported/aircraft_hangar_10.png-dc9da87743b307d2914d7bc7851936da.s3tc.ctex"]
 
 [params]
 

@@ -3,7 +3,7 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://d3jx4nxfdti4c"
-path.s3tc="res://.godot/imported/DefaultWhite_propeller.png_baseColor.png-7df51c24302854ea2eed2841e3db2238.s3tc.ctex"
+path.s3tc="res://.godot/imported/DefaultWhite_propeller.png_baseColor.png-191f3764ebe27a0fb76dc3382b2d1044.s3tc.ctex"
 metadata={
 "imported_formats": ["s3tc_bptc"],
 "vram_texture": true
@@ -11,8 +11,8 @@ metadata={
 
 [deps]
 
-source_file="res://assets/plane_models/douglas_dc_3/textures/DefaultWhite_propeller.png_baseColor.png"
-dest_files=["res://.godot/imported/DefaultWhite_propeller.png_baseColor.png-7df51c24302854ea2eed2841e3db2238.s3tc.ctex"]
+source_file="res://Assets/plane_models/douglas_dc_3/textures/DefaultWhite_propeller.png_baseColor.png"
+dest_files=["res://.godot/imported/DefaultWhite_propeller.png_baseColor.png-191f3764ebe27a0fb76dc3382b2d1044.s3tc.ctex"]
 
 [params]
 

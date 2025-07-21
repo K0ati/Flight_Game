@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://cff0g3vwvoy1d"
-path="res://.godot/imported/mountain_glacier.glb-adb646c1c011f066b702e333e393aca7.scn"
+path="res://.godot/imported/mountain_glacier.glb-022c0412524fa742d81c886a96b47a3f.scn"
 
 [deps]
 
-source_file="res://assets/blender_terrain/snowy_mountains/mountain_glacier.glb"
-dest_files=["res://.godot/imported/mountain_glacier.glb-adb646c1c011f066b702e333e393aca7.scn"]
+source_file="res://Assets/blender_terrain/snowy_mountains/mountain_glacier.glb"
+dest_files=["res://.godot/imported/mountain_glacier.glb-022c0412524fa742d81c886a96b47a3f.scn"]
 
 [params]
 

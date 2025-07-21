@@ -65,14 +65,14 @@ func get_input(delta: float) -> void: # Flight Controls
 			pitch_input += abs(joystick.posVector.y)
 		else:
 			pitch_input += Input.get_action_strength("pitch_up")
-	turn_input = Input.get_axis("roll_right", "roll_left") - -joystick.posVector.x
+	turn_input = Input.get_axis("roll_right", "roll_left") - joystick.posVector.x
 
 	if fuel_empty:
 		return
 
-	if Input.is_action_pressed("throttle_up") or throttle.posVector.y < -0.3:
+	if Input.is_action_pressed("throttle_up") or throttle.stage == 1:
 		target_speed = min(forward_speed + throttle_delta * delta, max_flight_speed)
-	if Input.is_action_pressed("throttle_down") or throttle.posVector.y > 0.3:
+	if Input.is_action_pressed("throttle_down") or throttle.stage == -1:
 		var limit := 0.0 if grounded else min_flight_speed
 		target_speed = max(forward_speed - throttle_delta * delta, limit)
 
