@@ -3,7 +3,7 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://5lpd3tmkkvvi"
-path.s3tc="res://.godot/imported/D_Wood_Plain_Oak_03_NORM_OGL.jpg-49813b509ad476f5a8dd686f2643e61e.s3tc.ctex"
+path.s3tc="res://.godot/imported/D_Wood_Plain_Oak_03_NORM_OGL.jpg-92c188fff11eece743629b639815f22d.s3tc.ctex"
 metadata={
 "imported_formats": ["s3tc_bptc"],
 "vram_texture": true
@@ -11,8 +11,8 @@ metadata={
 
 [deps]
 
-source_file="res://Assets/collectables/hammer/tex/D_Wood_Plain_Oak_03_NORM_OGL.jpg"
-dest_files=["res://.godot/imported/D_Wood_Plain_Oak_03_NORM_OGL.jpg-49813b509ad476f5a8dd686f2643e61e.s3tc.ctex"]
+source_file="res://assets/collectables/hammer/tex/D_Wood_Plain_Oak_03_NORM_OGL.jpg"
+dest_files=["res://.godot/imported/D_Wood_Plain_Oak_03_NORM_OGL.jpg-92c188fff11eece743629b639815f22d.s3tc.ctex"]
 
 [params]
 

@@ -1,20 +1,21 @@
-[gd_scene load_steps=27 format=3 uid="uid://7tbicgx57fhd"]
+[gd_scene load_steps=28 format=3 uid="uid://7tbicgx57fhd"]
 
 [ext_resource type="Script" uid="uid://dss06axru46nm" path="res://scripts/world.gd" id="1_4mrxx"]
-[ext_resource type="Texture2D" uid="uid://b14mltgipglul" path="res://Assets/Images/styled_sky.hdr" id="2_7r4gi"]
+[ext_resource type="Texture2D" uid="uid://b14mltgipglul" path="res://assets/Images/styled_sky.hdr" id="2_7r4gi"]
 [ext_resource type="PackedScene" uid="uid://j2s3jh5d6uca" path="res://scenes/plane.tscn" id="3_7r4gi"]
-[ext_resource type="Texture2D" uid="uid://dhefugj7qtqun" path="res://Assets/Images/exit_icon.png" id="4_71j4m"]
+[ext_resource type="Texture2D" uid="uid://dhefugj7qtqun" path="res://assets/Images/exit_icon.png" id="4_71j4m"]
 [ext_resource type="Script" uid="uid://bnt3xsbj2wbva" path="res://scripts/hud.gd" id="4_o8fc1"]
 [ext_resource type="PackedScene" uid="uid://dc8lsyclf7ca5" path="res://scenes/instrument_scenes/attitude_indicator.tscn" id="5_4mrxx"]
-[ext_resource type="Texture2D" uid="uid://bee7c477mddkl" path="res://Assets/Images/airforce_symbol_transparent.png" id="5_7r4gi"]
+[ext_resource type="Texture2D" uid="uid://bee7c477mddkl" path="res://assets/Images/airforce_symbol_transparent.png" id="5_7r4gi"]
 [ext_resource type="PackedScene" uid="uid://doqkkyjmpnhxn" path="res://scenes/instrument_scenes/altimeter.tscn" id="6_7r4gi"]
-[ext_resource type="FontFile" uid="uid://c2nv1yyjus0i7" path="res://Assets/fonts/dpcomic.ttf" id="6_e3hyu"]
-[ext_resource type="FontFile" uid="uid://bb4bvo8ad3dkp" path="res://Assets/fonts/MotionControl-Bold.otf" id="7_q5onr"]
+[ext_resource type="FontFile" uid="uid://c2nv1yyjus0i7" path="res://assets/fonts/dpcomic.ttf" id="6_e3hyu"]
+[ext_resource type="FontFile" uid="uid://bb4bvo8ad3dkp" path="res://assets/fonts/MotionControl-Bold.otf" id="7_q5onr"]
 [ext_resource type="PackedScene" uid="uid://c54jjkjwh2hsc" path="res://scenes/instrument_scenes/compass.tscn" id="7_w7kh3"]
 [ext_resource type="PackedScene" uid="uid://d38f66notlgoq" path="res://scenes/instrument_scenes/airspeed.tscn" id="8_e3hyu"]
-[ext_resource type="PackedScene" uid="uid://wvbeknmc1r5a" path="res://throttle.tscn" id="10_xo05s"]
+[ext_resource type="PackedScene" uid="uid://wvbeknmc1r5a" path="res://scenes/throttle.tscn" id="10_xo05s"]
 [ext_resource type="PackedScene" uid="uid://c6whwjbniug0i" path="res://scenes/fuel_bar.tscn" id="12_q5onr"]
 [ext_resource type="PackedScene" uid="uid://dm6q0abakck7u" path="res://scenes/joystick.tscn" id="13_jhx03"]
+[ext_resource type="PackedScene" uid="uid://c6gmob85vy0jw" path="res://scenes/leaderboard.tscn" id="16_dss4m"]
 
 [sub_resource type="PanoramaSkyMaterial" id="PanoramaSkyMaterial_76liy"]
 panorama = ExtResource("2_7r4gi")
@@ -158,22 +159,36 @@ plane = NodePath("../Plane")
 [node name="GameScreens" type="Node" parent="HUD"]
 
 [node name="Win" type="ColorRect" parent="HUD/GameScreens"]
+visible = false
 anchors_preset = -1
 anchor_left = 0.687
 anchor_top = 0.144
 anchor_right = 0.687
 anchor_bottom = 0.144
 offset_left = -402.36
-offset_top = -5.68001
+offset_top = -66.68
 offset_right = -65.36
 offset_bottom = 443.32
 color = Color(0, 0.819608, 0.890196, 0.635294)
+
+[node name="Leaderboard" parent="HUD/GameScreens/Win" node_paths=PackedStringArray("timer") instance=ExtResource("16_dss4m")]
+layout_mode = 0
+anchors_preset = 0
+anchor_left = 0.0
+anchor_top = 0.0
+anchor_right = 0.0
+anchor_bottom = 0.0
+offset_left = 9.0
+offset_top = 151.0
+offset_right = 327.0
+offset_bottom = 389.0
+timer = NodePath("../../..")
 
 [node name="VBoxContainer" type="VBoxContainer" parent="HUD/GameScreens/Win"]
 layout_mode = 0
 offset_top = 21.0
 offset_right = 337.0
-offset_bottom = 449.0
+offset_bottom = 145.0
 
 [node name="Flight" type="Label" parent="HUD/GameScreens/Win/VBoxContainer"]
 layout_mode = 2
@@ -193,28 +208,23 @@ theme_override_font_sizes/font_size = 25
 text = "Total Stars Collected:"
 horizontal_alignment = 1
 
-[node name="Ranking" type="Label" parent="HUD/GameScreens/Win/VBoxContainer"]
-layout_mode = 2
-theme_override_font_sizes/font_size = 25
-text = "Overall Ranking:"
-horizontal_alignment = 1
-
 [node name="ResetButton" type="Button" parent="HUD/GameScreens/Win"]
 layout_mode = 1
 anchors_preset = -1
-anchor_left = -0.041543
-anchor_top = 0.00445434
-anchor_right = 0.0474777
-anchor_bottom = 0.00445434
-offset_left = 111.0
-offset_top = 274.0
-offset_right = 237.0
-offset_bottom = 369.0
+anchor_left = 0.288
+anchor_top = 0.782
+anchor_right = 0.288
+anchor_bottom = 0.782
+offset_left = -0.0559998
+offset_top = 0.179962
+offset_right = 155.944
+offset_bottom = 95.18
 tooltip_text = "Back to Hangar"
 text = "Back to Hangar"
 metadata/_edit_use_anchors_ = true
 
 [node name="Lose" type="ColorRect" parent="HUD/GameScreens"]
+visible = false
 offset_left = 477.0
 offset_top = 239.0
 offset_right = 814.0
@@ -250,6 +260,7 @@ text = "Back to Hangar"
 metadata/_edit_use_anchors_ = true
 
 [node name="OutBounds" type="ColorRect" parent="HUD/GameScreens"]
+visible = false
 offset_left = 500.0
 offset_top = 263.0
 offset_right = 791.0
@@ -368,6 +379,7 @@ text = "Coins Collected:"
 label_settings = SubResource("LabelSettings_o8fc1")
 
 [node name="Timer" type="Panel" parent="HUD/Indicators"]
+visible = false
 offset_left = 589.0
 offset_top = 11.0
 offset_right = 715.0

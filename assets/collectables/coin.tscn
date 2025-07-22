@@ -91,7 +91,6 @@ mesh = SubResource("CylinderMesh_i64fm")
 
 [node name="MeshInstance3D2" type="MeshInstance3D" parent="."]
 transform = Transform3D(-1.85326, -8.47983e-09, 1.2232e-14, 0, -2.45481e-09, -1.85326, 2.79834e-07, -0.0561594, 8.10086e-08, 0, 0, 0)
-visible = false
 mesh = SubResource("CylinderMesh_11l1o")
 
 [node name="Right-side" type="Node3D" parent="."]

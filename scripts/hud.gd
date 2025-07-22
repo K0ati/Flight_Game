@@ -21,7 +21,9 @@ extends CanvasLayer
 
 @onready var joystick: Node2D = $TouchControls/Joystick
 @onready var time_label: Label = $GameScreens/Win/VBoxContainer/Time
+@onready var stars_label: Label = $GameScreens/Win/VBoxContainer/Stars
 @onready var bounds_animation: AnimationPlayer = $GameScreens/OutBounds/AnimationPlayer
+@onready var leaderboard: Panel = $GameScreens/Win/Leaderboard
 
 var max_fuel := 20.0 # length of flight in seconds if at full speed
 var current_fuel : float = max_fuel
@@ -31,11 +33,6 @@ var final_time := ""
 var out_of_bounds := false
 
 func _ready() -> void:
-	win_screen.hide()
-	lose_screen.hide()
-	timer.hide()
-	bounds_screen.hide()
-
 	joystick.visible = Global.joystick_mode # If joystick mode, then show
 
 func run_timer(delta: float) -> void:
@@ -76,13 +73,15 @@ func _on_bounds_body_entered(_body: Node3D) -> void:
 		out_of_bounds = false
 
 func _on_plane_win() -> void:
-	time_label.text = "Time Taken:\n" + final_time
+	time_label.text = "Final Time: " + final_time
+	stars_label.text = "Total Points: " + str(Global.coins)
 	timer_running = false
-	win_screen.show()
+	win_screen.visible = true
+	leaderboard.get_top()
 
 func _on_plane_lose() -> void:
 	print("lost")
-	lose_screen.show()
+	lose_screen.visible = true
 	timer_running = false
 	plane_body.visible = false
 
@@ -90,6 +89,6 @@ func _on_timer_timeout() -> void:
 	if not plane.flight_over:
 		plane.explosion.explode()
 		plane.flight_over = true
-		plane_body.hide()
-	bounds_screen.hide()
-	lose_screen.show()
+		plane_body.visible = false
+	bounds_screen.visible = true
+	lose_screen.visible = true

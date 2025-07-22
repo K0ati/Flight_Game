@@ -4,7 +4,6 @@
 [ext_resource type="Script" uid="uid://bw32q3kprive0" path="res://scripts/map_resources/map_class.gd" id="3_0jdgq"]
 
 [sub_resource type="CompressedTexture2D" id="CompressedTexture2D_qps8f"]
-load_path = "res://.godot/imported/desert.jpg-d5dc1fc1f6971b1378009f7268e8a679.ctex"
 
 [resource]
 script = ExtResource("3_0jdgq")
