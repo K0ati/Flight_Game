@@ -56,12 +56,12 @@ func get_top() -> Array:
 	update_leaderboard(db)
 	return db.query_result
 
-func update_leaderboard(database) -> void:
+func update_leaderboard(database: SQLite) -> void:
 	for child in board.get_children(): # Clear leaderboard display
 		child.queue_free()
 
 	for i in range(0, database.query_result.size()): 
-		var row = database.query_result[i]
+		var row : Dictionary = database.query_result[i]
 		var hbox := HBoxContainer.new()
 		var name_label := Label.new()
 		var score_label := Label.new()
@@ -71,7 +71,7 @@ func update_leaderboard(database) -> void:
 		score_label.text = str(row["score"])
 		time_label.text = row["time"]
 		
-		for label in [name_label, score_label, time_label]:
+		for label : Label in [name_label, score_label, time_label]:
 			label.size_flags_horizontal = Control.SIZE_EXPAND
 			hbox.add_child(label)
 		name_label.size_flags_stretch_ratio = 2.5
