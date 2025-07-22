@@ -4,6 +4,7 @@ extends Node3D
 @onready var debris := $debris
 @onready var smoke := $smoke
 @onready var fire := $fire
+@onready var explode_sfx: AudioStreamPlayer = $ExplodeSFX
 
 func update_explosion() -> void:
 	debris.draw_pass_1.top_radius = rad / 10
@@ -17,7 +18,9 @@ func update_explosion() -> void:
 	
 	var sc := rad * 1.5
 	scale = Vector3(sc, sc, sc)
+
 func explode() -> void:
+	explode_sfx.play()
 	debris.emitting = true
 	smoke.emitting = true
 	fire.emitting = true

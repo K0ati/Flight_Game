@@ -13,7 +13,12 @@ extends Node3D
 @onready var camera := $PlaneCamera
 @onready var ray_timer := $RayTimer
 @onready var explosion := $Explosion
+
 @onready var plane_scene: CharacterBody3D = null
+@onready var airplane_sfx: AudioStreamPlayer = $AirplaneSFX
+
+const GRAVITY: float = 9.8
+const MAX_FALL_SPEED: float = 80.0
 
 var min_flight_speed := 20.0 # While in Air
 var max_flight_speed := 80.0
@@ -29,9 +34,6 @@ var target_speed := 0.0
 var lerp_speed := 3.0
 var terminal_velocity := 100
 var weight := 1.0
-
-const GRAVITY: float = 9.8
-const MAX_FALL_SPEED: float = 80.0
 
 var flight_over := false
 var fuel_empty := false
@@ -90,16 +92,17 @@ func _physics_process(delta: float) -> void: # Flight Implementation
 	# Crashing
 	if front_ray.is_colliding() or right_ray.is_colliding() or left_ray.is_colliding():
 		explosion.explode()
-		#if front_ray.is_colliding():
-			#print("Front hit")
-		#elif left_ray.is_colliding():
-			#print("Left hit")
-		#elif right_ray.is_colliding():
-			#print("Right hit")
 		set_physics_process(false)
 		lose.emit()
 		flight_over = true
-
+	
+	if not flight_over and forward_speed > 10:
+		if airplane_sfx.playing:
+			airplane_sfx.volume_db = -25 + forward_speed / max_flight_speed * 15
+		else:
+			airplane_sfx.play() 
+	else:
+		airplane_sfx.stop()
 	# Landing
 	if floor_ray.is_colliding():
 		plane_scene.rotation.x = lerp(plane_scene.rotation.x, floor_ray.get_collision_normal().x, lerp_speed * delta)

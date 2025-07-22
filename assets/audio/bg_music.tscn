@@ -1,0 +1,8 @@
+[gd_scene load_steps=2 format=3 uid="uid://cms23o655s6oo"]
+
+[ext_resource type="AudioStream" uid="uid://dldwsautxeinx" path="res://assets/audio/epic-documentary-inspirational-7379.mp3" id="1_2juyb"]
+
+[node name="BGMusic" type="AudioStreamPlayer"]
+stream = ExtResource("1_2juyb")
+volume_db = -30.0
+autoplay = true
