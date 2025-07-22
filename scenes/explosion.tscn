@@ -1,6 +1,7 @@
-[gd_scene load_steps=21 format=3 uid="uid://dog5v8qydekxq"]
+[gd_scene load_steps=22 format=3 uid="uid://dog5v8qydekxq"]
 
 [ext_resource type="Script" uid="uid://caavwp342he6c" path="res://scripts/explosion.gd" id="1_17npe"]
+[ext_resource type="AudioStream" uid="uid://tt5fc2f24qlf" path="res://assets/audio/medium-explosion-40472.mp3" id="2_nfeox"]
 
 [sub_resource type="Curve" id="Curve_3oo6d"]
 _data = [Vector2(0, 1), 0.0, 0.0, 0, 0, Vector2(0.595541, 1), 0.0, 0.0, 0, 0, Vector2(1, 0), 0.0, 0.0, 0, 0]
@@ -136,3 +137,6 @@ explosiveness = 1.0
 fixed_fps = 60
 process_material = SubResource("ParticleProcessMaterial_xfoey")
 draw_pass_1 = SubResource("SphereMesh_3oo6d")
+
+[node name="ExplodeSFX" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("2_nfeox")

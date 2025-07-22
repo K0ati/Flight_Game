@@ -1,7 +1,8 @@
-[gd_scene load_steps=3 format=3 uid="uid://j2s3jh5d6uca"]
+[gd_scene load_steps=4 format=3 uid="uid://j2s3jh5d6uca"]
 
 [ext_resource type="Script" uid="uid://dpg7cgugh1hh6" path="res://scripts/plane.gd" id="1_206p1"]
 [ext_resource type="PackedScene" uid="uid://dog5v8qydekxq" path="res://scenes/explosion.tscn" id="2_206p1"]
+[ext_resource type="AudioStream" uid="uid://b35pru1ojeck2" path="res://assets/audio/airplane-sound-67522.mp3" id="3_md2q8"]
 
 [node name="Plane" type="Node3D"]
 script = ExtResource("1_206p1")
@@ -42,3 +43,7 @@ autostart = true
 [node name="PlaneCamera" type="Camera3D" parent="."]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 10, 20)
 current = true
+
+[node name="AirplaneSFX" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("3_md2q8")
+volume_db = -20.0

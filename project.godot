@@ -19,6 +19,7 @@ config/icon="res://assets/details/icon.svg"
 [autoload]
 
 Global="*res://scripts/global.gd"
+BgMusic="*res://assets/audio/bg_music.tscn"
 
 [debug]
 
