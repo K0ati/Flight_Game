@@ -11,7 +11,7 @@ config_version=5
 [application]
 
 config/name="Evolution_of_Flight_v0.1.0"
-run/main_scene="uid://n828bus8toqy"
+run/main_scene="uid://dxdgpsm5of6w0"
 config/features=PackedStringArray("4.4", "Forward Plus")
 config/icon="res://assets/details/icon.svg"
 <<<<<<<HEADrun/main_scene="uid://n828bus8toqy"

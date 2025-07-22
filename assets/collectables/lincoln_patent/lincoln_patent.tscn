@@ -3,4 +3,5 @@
 [ext_resource type="Texture2D" uid="uid://b3ks8rliijxpc" path="res://assets/collectables/lincoln_patent/lincoln_patent.jpg" id="1_scpqd"]
 
 [node name="Sprite3D" type="Sprite3D"]
+transform = Transform3D(2.03, 0, 0, 0, 2.03, 0, 0, 0, 2.03, 0, 0, 0)
 texture = ExtResource("1_scpqd")
