@@ -4,7 +4,6 @@ const ROT_SPEED = 0.1
 @export var collectable: PackedScene
 @export var point_value: int
 
-
 @onready var animation_player: AnimationPlayer = $MeshShell/AnimationPlayer
 @onready var mesh_shell: Node3D = $MeshShell
 

@@ -668,121 +668,116 @@ size = Vector3(66.5738, 8.9884, 15.5713)
 [node name="Sketchfab_Scene" type="Node3D"]
 script = ExtResource("1_enct1")
 
-[node name="Sketchfab_model" type="Node3D" parent="."]
-transform = Transform3D(0.0528017, 0, 0, 0, 3.62579e-17, 0.163292, 0, -0.163292, 3.62579e-17, 0, 0, 0)
+[node name="RootNode" type="Node3D" parent="."]
+transform = Transform3D(0.000528017, 0, 0, 0, 0.00163292, -3.62579e-19, 0, 3.62579e-19, 0.00163292, 0, 0, 0)
 
-[node name="c3de6a156fdc437e85cdfc5ee3099fe3_fbx" type="Node3D" parent="Sketchfab_model"]
-transform = Transform3D(0.01, 0, 0, 0, 0, -0.01, 0, 0.01, 0, 0, 0, 0)
-
-[node name="RootNode" type="Node3D" parent="Sketchfab_model/c3de6a156fdc437e85cdfc5ee3099fe3_fbx"]
-
-[node name="Cube" type="Node3D" parent="Sketchfab_model/c3de6a156fdc437e85cdfc5ee3099fe3_fbx/RootNode"]
+[node name="Cube" type="Node3D" parent="RootNode"]
 transform = Transform3D(7000, 0, 0, 0, -0.000244381, 100, 0, -1500, -1.62921e-05, 0, 0, 0)
 
-[node name="Cube_Black_0" type="MeshInstance3D" parent="Sketchfab_model/c3de6a156fdc437e85cdfc5ee3099fe3_fbx/RootNode/Cube"]
+[node name="Cube_Black_0" type="MeshInstance3D" parent="RootNode/Cube"]
 mesh = SubResource("ArrayMesh_rcaq4")
 skeleton = NodePath("")
 
-[node name="Cube_Material_001_0" type="MeshInstance3D" parent="Sketchfab_model/c3de6a156fdc437e85cdfc5ee3099fe3_fbx/RootNode/Cube"]
+[node name="Cube_Material_001_0" type="MeshInstance3D" parent="RootNode/Cube"]
 mesh = SubResource("ArrayMesh_bw0n4")
 skeleton = NodePath("")
 
-[node name="Cube_008" type="Node3D" parent="Sketchfab_model/c3de6a156fdc437e85cdfc5ee3099fe3_fbx/RootNode"]
+[node name="Cube_008" type="Node3D" parent="RootNode"]
 transform = Transform3D(7000, 0, 0, 0, -0.000244381, 100, 0, -1500, -1.62921e-05, 14000, 0, -3000)
 
-[node name="Cube_008_Black_0" type="MeshInstance3D" parent="Sketchfab_model/c3de6a156fdc437e85cdfc5ee3099fe3_fbx/RootNode/Cube_008"]
+[node name="Cube_008_Black_0" type="MeshInstance3D" parent="RootNode/Cube_008"]
 mesh = SubResource("ArrayMesh_5jxt8")
 skeleton = NodePath("")
 
-[node name="Cube_008_Material_001_0" type="MeshInstance3D" parent="Sketchfab_model/c3de6a156fdc437e85cdfc5ee3099fe3_fbx/RootNode/Cube_008"]
+[node name="Cube_008_Material_001_0" type="MeshInstance3D" parent="RootNode/Cube_008"]
 mesh = SubResource("ArrayMesh_pmp61")
 skeleton = NodePath("")
 
-[node name="Cube_013" type="Node3D" parent="Sketchfab_model/c3de6a156fdc437e85cdfc5ee3099fe3_fbx/RootNode"]
+[node name="Cube_013" type="Node3D" parent="RootNode"]
 transform = Transform3D(7000, 0, 0, 0, -0.000244381, 100, 0, -1500, -1.62921e-05, 28000, 0, 0)
 
-[node name="Cube_013_Black_0" type="MeshInstance3D" parent="Sketchfab_model/c3de6a156fdc437e85cdfc5ee3099fe3_fbx/RootNode/Cube_013"]
+[node name="Cube_013_Black_0" type="MeshInstance3D" parent="RootNode/Cube_013"]
 mesh = SubResource("ArrayMesh_5x88d")
 skeleton = NodePath("")
 
-[node name="Cube_013_Material_002_0" type="MeshInstance3D" parent="Sketchfab_model/c3de6a156fdc437e85cdfc5ee3099fe3_fbx/RootNode/Cube_013"]
+[node name="Cube_013_Material_002_0" type="MeshInstance3D" parent="RootNode/Cube_013"]
 mesh = SubResource("ArrayMesh_2uexb")
 skeleton = NodePath("")
 
-[node name="Cube_013_Material_001_0" type="MeshInstance3D" parent="Sketchfab_model/c3de6a156fdc437e85cdfc5ee3099fe3_fbx/RootNode/Cube_013"]
+[node name="Cube_013_Material_001_0" type="MeshInstance3D" parent="RootNode/Cube_013"]
 mesh = SubResource("ArrayMesh_r7vdc")
 skeleton = NodePath("")
 
-[node name="Cube_015" type="Node3D" parent="Sketchfab_model/c3de6a156fdc437e85cdfc5ee3099fe3_fbx/RootNode"]
+[node name="Cube_015" type="Node3D" parent="RootNode"]
 transform = Transform3D(750, 0, 0, 0, -2.44381e-05, 100, 0, -150, -1.62921e-05, 21750, 0, 0)
 
-[node name="Cube_015_Material_001_0" type="MeshInstance3D" parent="Sketchfab_model/c3de6a156fdc437e85cdfc5ee3099fe3_fbx/RootNode/Cube_015"]
+[node name="Cube_015_Material_001_0" type="MeshInstance3D" parent="RootNode/Cube_015"]
 mesh = SubResource("ArrayMesh_8kuiu")
 skeleton = NodePath("")
 
-[node name="Cube_001" type="Node3D" parent="Sketchfab_model/c3de6a156fdc437e85cdfc5ee3099fe3_fbx/RootNode"]
+[node name="Cube_001" type="Node3D" parent="RootNode"]
 transform = Transform3D(7000, 0, 0, 0, -0.000244381, 100, 0, -1500, -1.62921e-05, -14000, 0, -3000)
 
-[node name="Cube_001_Black_0" type="MeshInstance3D" parent="Sketchfab_model/c3de6a156fdc437e85cdfc5ee3099fe3_fbx/RootNode/Cube_001"]
+[node name="Cube_001_Black_0" type="MeshInstance3D" parent="RootNode/Cube_001"]
 mesh = SubResource("ArrayMesh_u4cr2")
 skeleton = NodePath("")
 
-[node name="Cube_001_Material_001_0" type="MeshInstance3D" parent="Sketchfab_model/c3de6a156fdc437e85cdfc5ee3099fe3_fbx/RootNode/Cube_001"]
+[node name="Cube_001_Material_001_0" type="MeshInstance3D" parent="RootNode/Cube_001"]
 mesh = SubResource("ArrayMesh_udhws")
 skeleton = NodePath("")
 
-[node name="Cube_002" type="Node3D" parent="Sketchfab_model/c3de6a156fdc437e85cdfc5ee3099fe3_fbx/RootNode"]
+[node name="Cube_002" type="Node3D" parent="RootNode"]
 transform = Transform3D(7000, 0, 0, 0, -0.000244381, 100, 0, -1500, -1.62921e-05, -28000, 0, 0)
 
-[node name="Cube_002_Black_0" type="MeshInstance3D" parent="Sketchfab_model/c3de6a156fdc437e85cdfc5ee3099fe3_fbx/RootNode/Cube_002"]
+[node name="Cube_002_Black_0" type="MeshInstance3D" parent="RootNode/Cube_002"]
 mesh = SubResource("ArrayMesh_1kyur")
 skeleton = NodePath("")
 
-[node name="Cube_002_Material_001_0" type="MeshInstance3D" parent="Sketchfab_model/c3de6a156fdc437e85cdfc5ee3099fe3_fbx/RootNode/Cube_002"]
+[node name="Cube_002_Material_001_0" type="MeshInstance3D" parent="RootNode/Cube_002"]
 mesh = SubResource("ArrayMesh_htw3h")
 skeleton = NodePath("")
 
-[node name="Cube_003" type="Node3D" parent="Sketchfab_model/c3de6a156fdc437e85cdfc5ee3099fe3_fbx/RootNode"]
+[node name="Cube_003" type="Node3D" parent="RootNode"]
 transform = Transform3D(7000, 0, 0, 0, -0.000244381, 100, 0, -1500, -1.62921e-05, -42000, 0, -3000)
 
-[node name="Cube_003_Black_0" type="MeshInstance3D" parent="Sketchfab_model/c3de6a156fdc437e85cdfc5ee3099fe3_fbx/RootNode/Cube_003"]
+[node name="Cube_003_Black_0" type="MeshInstance3D" parent="RootNode/Cube_003"]
 mesh = SubResource("ArrayMesh_6nkqv")
 skeleton = NodePath("")
 
-[node name="Cube_003_Material_001_0" type="MeshInstance3D" parent="Sketchfab_model/c3de6a156fdc437e85cdfc5ee3099fe3_fbx/RootNode/Cube_003"]
+[node name="Cube_003_Material_001_0" type="MeshInstance3D" parent="RootNode/Cube_003"]
 mesh = SubResource("ArrayMesh_7m7y7")
 skeleton = NodePath("")
 
-[node name="Cube_004" type="Node3D" parent="Sketchfab_model/c3de6a156fdc437e85cdfc5ee3099fe3_fbx/RootNode"]
+[node name="Cube_004" type="Node3D" parent="RootNode"]
 transform = Transform3D(7000, 0, 0, 0, -0.000244381, 100, 0, -1500, -1.62921e-05, -56000, 0, 0)
 
-[node name="Cube_004_Black_0" type="MeshInstance3D" parent="Sketchfab_model/c3de6a156fdc437e85cdfc5ee3099fe3_fbx/RootNode/Cube_004"]
+[node name="Cube_004_Black_0" type="MeshInstance3D" parent="RootNode/Cube_004"]
 mesh = SubResource("ArrayMesh_q5tyl")
 skeleton = NodePath("")
 
-[node name="Cube_004_Material_001_0" type="MeshInstance3D" parent="Sketchfab_model/c3de6a156fdc437e85cdfc5ee3099fe3_fbx/RootNode/Cube_004"]
+[node name="Cube_004_Material_001_0" type="MeshInstance3D" parent="RootNode/Cube_004"]
 mesh = SubResource("ArrayMesh_s3qbi")
 skeleton = NodePath("")
 
-[node name="Cube_005" type="Node3D" parent="Sketchfab_model/c3de6a156fdc437e85cdfc5ee3099fe3_fbx/RootNode"]
+[node name="Cube_005" type="Node3D" parent="RootNode"]
 transform = Transform3D(7000, 0, 0, 0, -0.000244381, 100, 0, -1500, -1.62921e-05, -70000, 0, -3000)
 
-[node name="Cube_005_Black_0" type="MeshInstance3D" parent="Sketchfab_model/c3de6a156fdc437e85cdfc5ee3099fe3_fbx/RootNode/Cube_005"]
+[node name="Cube_005_Black_0" type="MeshInstance3D" parent="RootNode/Cube_005"]
 mesh = SubResource("ArrayMesh_lut77")
 skeleton = NodePath("")
 
-[node name="Cube_005_Material_001_0" type="MeshInstance3D" parent="Sketchfab_model/c3de6a156fdc437e85cdfc5ee3099fe3_fbx/RootNode/Cube_005"]
+[node name="Cube_005_Material_001_0" type="MeshInstance3D" parent="RootNode/Cube_005"]
 mesh = SubResource("ArrayMesh_s2ci8")
 skeleton = NodePath("")
 
-[node name="Cube_006" type="Node3D" parent="Sketchfab_model/c3de6a156fdc437e85cdfc5ee3099fe3_fbx/RootNode"]
+[node name="Cube_006" type="Node3D" parent="RootNode"]
 transform = Transform3D(7000, 0, 0, 0, -0.000244381, 100, 0, -1500, -1.62921e-05, -84000, 0, 0)
 
-[node name="Cube_006_Black_0" type="MeshInstance3D" parent="Sketchfab_model/c3de6a156fdc437e85cdfc5ee3099fe3_fbx/RootNode/Cube_006"]
+[node name="Cube_006_Black_0" type="MeshInstance3D" parent="RootNode/Cube_006"]
 mesh = SubResource("ArrayMesh_hf8q6")
 skeleton = NodePath("")
 
-[node name="Cube_006_Material_001_0" type="MeshInstance3D" parent="Sketchfab_model/c3de6a156fdc437e85cdfc5ee3099fe3_fbx/RootNode/Cube_006"]
+[node name="Cube_006_Material_001_0" type="MeshInstance3D" parent="RootNode/Cube_006"]
 mesh = SubResource("ArrayMesh_e0g0g")
 skeleton = NodePath("")
 
