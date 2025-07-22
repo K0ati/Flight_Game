@@ -71,12 +71,12 @@ func get_input(delta: float) -> void: # Flight Controls
 
 	if fuel_empty:
 		return
-
-	if Input.is_action_pressed("throttle_up") or throttle.stage == 1:
-		target_speed = min(forward_speed + throttle_delta * delta, max_flight_speed)
-	if Input.is_action_pressed("throttle_down") or throttle.stage == -1:
+	var multiplier := 0.5 if abs(throttle.stage) == 1 else 1.0 # For intermediate touchscreen throttle
+	if Input.is_action_pressed("throttle_up") or throttle.stage > 0:
+		target_speed = min(forward_speed + throttle_delta * delta * multiplier, max_flight_speed)
+	if Input.is_action_pressed("throttle_down") or throttle.stage < 0:
 		var limit := 0.0 if grounded else min_flight_speed
-		target_speed = max(forward_speed - throttle_delta * delta, limit)
+		target_speed = max(forward_speed - throttle_delta * delta * multiplier, limit)
 
 func _physics_process(delta: float) -> void: # Flight Implementation
 	floor_ray.global_position = plane_scene.global_position

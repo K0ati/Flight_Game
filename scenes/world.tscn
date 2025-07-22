@@ -49,12 +49,6 @@ volumetric_fog_sky_affect = 0.0
 [sub_resource type="BoxShape3D" id="BoxShape3D_o8fc1"]
 size = Vector3(1500, 337.37, 1500)
 
-[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_jhx03"]
-bg_color = Color(1, 0.0726743, 0.166635, 1)
-
-[sub_resource type="Theme" id="Theme_o8fc1"]
-Button/styles/normal = SubResource("StyleBoxFlat_jhx03")
-
 [sub_resource type="Animation" id="Animation_xo05s"]
 length = 0.001
 tracks/0/type = "value"
@@ -117,6 +111,12 @@ _data = {
 &"blink": SubResource("Animation_o8fc1")
 }
 
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_jhx03"]
+bg_color = Color(1, 0.0726743, 0.166635, 1)
+
+[sub_resource type="Theme" id="Theme_o8fc1"]
+Button/styles/normal = SubResource("StyleBoxFlat_jhx03")
+
 [sub_resource type="LabelSettings" id="LabelSettings_jhx03"]
 font = ExtResource("6_e3hyu")
 font_size = 50
@@ -157,6 +157,33 @@ script = ExtResource("4_o8fc1")
 plane = NodePath("../Plane")
 
 [node name="GameScreens" type="Node" parent="HUD"]
+
+[node name="OutBounds" type="ColorRect" parent="HUD/GameScreens"]
+visible = false
+offset_left = 500.0
+offset_top = 263.0
+offset_right = 791.0
+offset_bottom = 440.0
+color = Color(1, 0, 0.0509804, 0.607843)
+
+[node name="Label" type="Label" parent="HUD/GameScreens/OutBounds"]
+layout_mode = 2
+offset_top = 44.0
+offset_right = 291.0
+offset_bottom = 135.0
+theme_override_font_sizes/font_size = 30
+text = "Out of Bounds
+Return to Map"
+horizontal_alignment = 1
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="HUD/GameScreens/OutBounds"]
+libraries = {
+&"": SubResource("AnimationLibrary_dss4m")
+}
+
+[node name="Timer" type="Timer" parent="HUD/GameScreens/OutBounds"]
+wait_time = 3.0
+one_shot = true
 
 [node name="Win" type="ColorRect" parent="HUD/GameScreens"]
 visible = false
@@ -258,33 +285,6 @@ tooltip_text = "Back to Hangar"
 theme = SubResource("Theme_o8fc1")
 text = "Back to Hangar"
 metadata/_edit_use_anchors_ = true
-
-[node name="OutBounds" type="ColorRect" parent="HUD/GameScreens"]
-visible = false
-offset_left = 500.0
-offset_top = 263.0
-offset_right = 791.0
-offset_bottom = 440.0
-color = Color(1, 0, 0.0509804, 0.607843)
-
-[node name="Label" type="Label" parent="HUD/GameScreens/OutBounds"]
-layout_mode = 2
-offset_top = 44.0
-offset_right = 291.0
-offset_bottom = 135.0
-theme_override_font_sizes/font_size = 30
-text = "Out of Bounds
-Return to Map"
-horizontal_alignment = 1
-
-[node name="AnimationPlayer" type="AnimationPlayer" parent="HUD/GameScreens/OutBounds"]
-libraries = {
-&"": SubResource("AnimationLibrary_dss4m")
-}
-
-[node name="Timer" type="Timer" parent="HUD/GameScreens/OutBounds"]
-wait_time = 3.0
-one_shot = true
 
 [node name="Gauges" type="Node" parent="HUD"]
 
@@ -420,7 +420,7 @@ flat = true
 [connection signal="win" from="Plane" to="HUD" method="_on_plane_win"]
 [connection signal="body_entered" from="Environment/Bounds" to="HUD" method="_on_bounds_body_entered"]
 [connection signal="body_exited" from="Environment/Bounds" to="HUD" method="_on_bounds_body_exited"]
+[connection signal="timeout" from="HUD/GameScreens/OutBounds/Timer" to="HUD" method="_on_timer_timeout"]
 [connection signal="pressed" from="HUD/GameScreens/Win/ResetButton" to="." method="_on_reset_button_pressed"]
 [connection signal="pressed" from="HUD/GameScreens/Lose/ResetButton" to="." method="_on_reset_button_pressed"]
-[connection signal="timeout" from="HUD/GameScreens/OutBounds/Timer" to="HUD" method="_on_timer_timeout"]
 [connection signal="pressed" from="HUD/ResetButton" to="." method="_on_reset_button_pressed"]

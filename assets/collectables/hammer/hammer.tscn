@@ -286,34 +286,33 @@ albedo_texture = ExtResource("1_mbdk6")
 roughness = 0.2
 
 [node name="Hammer" type="Node3D"]
+transform = Transform3D(3.40956, 0, 0, 0, 3.40956, 0, 0, 0, 3.40956, 0, 0, 0)
 
-[node name="Gavel" type="Node" parent="."]
-
-[node name="Cylinder" type="MeshInstance3D" parent="Gavel"]
+[node name="Cylinder" type="MeshInstance3D" parent="."]
 transform = Transform3D(0.726691, 0.328492, 0.603335, -0.0705385, 0.909301, -0.410117, -0.683333, 0.25547, 0.683952, -0.488128, 2.6479, 0.253093)
 mesh = SubResource("ArrayMesh_7mj7p")
 skeleton = NodePath("")
 surface_material_override/0 = SubResource("StandardMaterial3D_04fmq")
 
-[node name="Sphere" type="MeshInstance3D" parent="Gavel"]
+[node name="Sphere" type="MeshInstance3D" parent="."]
 transform = Transform3D(0.726691, 0.328492, 0.603335, -0.0705384, 0.909301, -0.410117, -0.683333, 0.25547, 0.683952, -0.288727, 3.18967, 0.407288)
 mesh = SubResource("ArrayMesh_v4yb8")
 skeleton = NodePath("")
 surface_material_override/0 = SubResource("StandardMaterial3D_ohx1w")
 
-[node name="Lathe" type="MeshInstance3D" parent="Gavel"]
+[node name="Lathe" type="MeshInstance3D" parent="."]
 transform = Transform3D(0.726691, 0.328492, 0.603335, -0.0705384, 0.909301, -0.410117, -0.683333, 0.25547, 0.683952, -0.406414, 2.8639, 0.315761)
 mesh = SubResource("ArrayMesh_cc6j2")
 skeleton = NodePath("")
 surface_material_override/0 = SubResource("StandardMaterial3D_wsnpa")
 
-[node name="Lathe_2" type="MeshInstance3D" parent="Gavel"]
+[node name="Lathe_2" type="MeshInstance3D" parent="."]
 transform = Transform3D(0.757929, -0.577562, 0.303257, -0.0532731, 0.408524, 0.911191, -0.650158, -0.706774, 0.278864, -0.42479, 2.54907, 0.358705)
 mesh = SubResource("ArrayMesh_b6ven")
 skeleton = NodePath("")
 surface_material_override/0 = SubResource("StandardMaterial3D_03jtn")
 
-[node name="Sphere_2" type="MeshInstance3D" parent="Gavel"]
+[node name="Sphere_2" type="MeshInstance3D" parent="."]
 transform = Transform3D(0.757929, -0.577562, 0.303257, -0.0532731, 0.408524, 0.911191, -0.650158, -0.706774, 0.278864, 1.27174, 1.34908, 2.43478)
 mesh = SubResource("ArrayMesh_w0m8q")
 skeleton = NodePath("")

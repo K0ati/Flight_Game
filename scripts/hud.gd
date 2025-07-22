@@ -25,7 +25,7 @@ extends CanvasLayer
 @onready var bounds_animation: AnimationPlayer = $GameScreens/OutBounds/AnimationPlayer
 @onready var leaderboard: Panel = $GameScreens/Win/Leaderboard
 
-var max_fuel := 20.0 # length of flight in seconds if at full speed
+var max_fuel := 50.0 # length of flight in seconds if at full speed
 var current_fuel : float = max_fuel
 var timer_running := true
 var time := 0.0

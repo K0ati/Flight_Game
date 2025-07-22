@@ -1,8 +1,14 @@
-[gd_scene load_steps=9 format=3 uid="uid://uah7viu8atr"]
+[gd_scene load_steps=15 format=3 uid="uid://uah7viu8atr"]
 
 [ext_resource type="PackedScene" uid="uid://c5ncppguuio2c" path="res://assets/details/runway/runway.tscn" id="1_oht23"]
 [ext_resource type="Terrain3DAssets" uid="uid://bavxqqrir05p1" path="res://scripts/map_resources/map1_assets.tres" id="2_omllh"]
 [ext_resource type="PackedScene" uid="uid://bfveiq0tondhc" path="res://assets/collectables/fleckvieh_cow/cow.tscn" id="4_j1qwj"]
+[ext_resource type="PackedScene" uid="uid://d3ew3wmlr4sfh" path="res://assets/collectables/hammer/hammer.tscn" id="5_q0i3k"]
+[ext_resource type="PackedScene" uid="uid://b4kagfq5xe3da" path="res://assets/collectables/lincoln_patent/lincoln_patent.tscn" id="6_777br"]
+[ext_resource type="PackedScene" uid="uid://bybe0s3w81isi" path="res://assets/collectables/monkey/monkey.tscn" id="7_4bs6r"]
+[ext_resource type="PackedScene" uid="uid://nwdm234m5868" path="res://assets/collectables/flag/flag.tscn" id="8_777br"]
+[ext_resource type="PackedScene" uid="uid://saxo2uyg38y4" path="res://assets/collectables/coin.tscn" id="8_svg2x"]
+[ext_resource type="PackedScene" uid="uid://cd8dxk1b1vbkf" path="res://assets/collectables/copyright_sign/CClogo.tscn" id="9_dvmbp"]
 [ext_resource type="PackedScene" uid="uid://dnc36f043b8h0" path="res://scenes/collectable.tscn" id="17_6fryi"]
 
 [sub_resource type="Gradient" id="Gradient_x0ugi"]
@@ -72,7 +78,7 @@ dual_scaling = true
 transform = Transform3D(-4.37114e-08, 0, 1, 0, 1, 0, -1, 0, -4.37114e-08, 519.977, 0.0244904, -234.635)
 
 [node name="LandingRunway" parent="." instance=ExtResource("1_oht23")]
-transform = Transform3D(-0.641838, 0, -0.76684, 0, 1, 0, 0.76684, 0, -0.641837, 501.945, 0.117485, -141.966)
+transform = Transform3D(-0.641838, 0, -0.76684, 0, 1, 0, 0.76684, 0, -0.641837, -418.772, 24.3149, -356.959)
 runway_type = 1
 
 [node name="Terrain3D" type="Terrain3D" parent="."]
@@ -83,11 +89,72 @@ collision_layer = 2
 top_level = true
 metadata/_edit_lock_ = true
 
-[node name="Collectable" parent="." instance=ExtResource("17_6fryi")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 519, 9.22653, -97)
-point_value = 5
-
 [node name="Collectable2" parent="." instance=ExtResource("17_6fryi")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 507.978, 29.8836, 25.9659)
 collectable = ExtResource("4_j1qwj")
 point_value = 4
+
+[node name="Collectable3" parent="." instance=ExtResource("17_6fryi")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 436.033, 22.0183, 167.608)
+collectable = ExtResource("5_q0i3k")
+point_value = 5
+
+[node name="Collectable4" parent="." instance=ExtResource("17_6fryi")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 267.412, 40.0714, 338.477)
+collectable = ExtResource("6_777br")
+point_value = 2
+
+[node name="Collectable5" parent="." instance=ExtResource("17_6fryi")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -51.8438, 6.77418, 437.401)
+collectable = ExtResource("7_4bs6r")
+point_value = 10
+
+[node name="Collectable6" parent="." instance=ExtResource("17_6fryi")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -375.596, 50.3726, 273.277)
+collectable = ExtResource("8_777br")
+point_value = 4
+
+[node name="Collectable7" parent="." instance=ExtResource("17_6fryi")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -355.362, 44.1081, 55.1936)
+collectable = ExtResource("4_j1qwj")
+point_value = 4
+
+[node name="Collectable8" parent="." instance=ExtResource("17_6fryi")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -105.803, 15.6158, 82.1729)
+collectable = ExtResource("7_4bs6r")
+point_value = 10
+
+[node name="Collectable9" parent="." instance=ExtResource("17_6fryi")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 172.984, 48.4065, 100.159)
+collectable = ExtResource("7_4bs6r")
+point_value = 10
+
+[node name="Collectable10" parent="." instance=ExtResource("17_6fryi")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 172.984, 25.0828, -147.588)
+collectable = ExtResource("8_svg2x")
+point_value = 5
+
+[node name="Collectable11" parent="." instance=ExtResource("17_6fryi")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -31.2899, 18.4307, -156.145)
+collectable = ExtResource("4_j1qwj")
+point_value = 4
+
+[node name="Collectable12" parent="." instance=ExtResource("17_6fryi")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -94.5611, 35.1485, -344.539)
+collectable = ExtResource("9_dvmbp")
+point_value = 5
+
+[node name="Collectable13" parent="." instance=ExtResource("17_6fryi")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 29.0944, 28.7763, -387.718)
+collectable = ExtResource("5_q0i3k")
+point_value = 4
+
+[node name="Collectable14" parent="." instance=ExtResource("17_6fryi")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 85.3013, 8.06204, -587.815)
+collectable = ExtResource("4_j1qwj")
+point_value = 4
+
+[node name="Collectable15" parent="." instance=ExtResource("17_6fryi")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -177.747, 84.6694, -608.049)
+collectable = ExtResource("7_4bs6r")
+point_value = 10
