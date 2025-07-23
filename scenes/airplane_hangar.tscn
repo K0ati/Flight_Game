@@ -1,4 +1,4 @@
-[gd_scene load_steps=99 format=4 uid="uid://n828bus8toqy"]
+[gd_scene load_steps=98 format=4 uid="uid://n828bus8toqy"]
 
 [ext_resource type="Texture2D" uid="uid://v3c1ydcqbq0q" path="res://assets/plane_models/Aircraft Hangar/aircraft_hangar_0.jpg" id="1_31urf"]
 [ext_resource type="Script" uid="uid://iuo4btutod6d" path="res://scripts/airplane_hangar.gd" id="1_dfknw"]
@@ -8,7 +8,6 @@
 [ext_resource type="Resource" uid="uid://c28xjhmsxjsat" path="res://scripts/plane_resources/wright_flyer.tres" id="3_v0k7b"]
 [ext_resource type="Resource" uid="uid://cr85fmxy563yl" path="res://scripts/plane_resources/DC3.tres" id="4_0jpbf"]
 [ext_resource type="Texture2D" uid="uid://0plyctbvicvw" path="res://assets/plane_models/Aircraft Hangar/aircraft_hangar_3.png" id="4_r2y1c"]
-[ext_resource type="Resource" uid="uid://dngw7avk7v5bb" path="res://scripts/plane_resources/boeing_787.tres" id="5_a1egb"]
 [ext_resource type="Texture2D" uid="uid://8hhxkl2d2ofk" path="res://assets/plane_models/Aircraft Hangar/aircraft_hangar_4.png" id="5_airu5"]
 [ext_resource type="Texture2D" uid="uid://6qj7ewtifdfk" path="res://assets/plane_models/Aircraft Hangar/aircraft_hangar_5.jpg" id="6_rj8ej"]
 [ext_resource type="Script" uid="uid://dqc05ei1f88hn" path="res://scripts/plane_shell.gd" id="6_tnky0"]
@@ -783,7 +782,7 @@ font_size = 100
 
 [node name="AirplaneHangar" type="Node3D"]
 script = ExtResource("1_dfknw")
-plane_options = Array[ExtResource("2_e6e3s")]([ExtResource("3_v0k7b"), ExtResource("4_0jpbf"), ExtResource("5_a1egb")])
+plane_options = Array[ExtResource("2_e6e3s")]([ExtResource("3_v0k7b"), ExtResource("4_0jpbf")])
 map_options = Array[ExtResource("25_e6e3s")]([ExtResource("7_2srp1")])
 
 [node name="Environment" type="Node" parent="."]

@@ -1,4 +1,4 @@
-[gd_scene load_steps=41 format=3 uid="uid://7tbicgx57fhd"]
+[gd_scene load_steps=42 format=3 uid="uid://7tbicgx57fhd"]
 
 [ext_resource type="Script" uid="uid://dss06axru46nm" path="res://scripts/world.gd" id="1_4mrxx"]
 [ext_resource type="Texture2D" uid="uid://b14mltgipglul" path="res://assets/Images/styled_sky.hdr" id="2_7r4gi"]
@@ -261,6 +261,9 @@ _data = {
 &"fade_in": SubResource("Animation_2lf6f")
 }
 
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_pm21f"]
+bg_color = Color(0.105882, 0.631373, 1, 0.784314)
+
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_xo05s"]
 bg_color = Color(0.75859, 0.587548, 3.85046e-07, 1)
 border_width_left = 5
@@ -424,6 +427,7 @@ libraries = {
 }
 
 [node name="Keyboard" parent="HUD/GameScreens" instance=ExtResource("6_pm21f")]
+visible = false
 z_index = 2
 anchor_left = 0.377344
 anchor_top = 0.652778
@@ -481,6 +485,41 @@ text = "Back to Hangar"
 libraries = {
 &"": SubResource("AnimationLibrary_oo54l")
 }
+
+[node name="Tutorial" type="Panel" parent="HUD/GameScreens"]
+offset_left = 837.0
+offset_top = 137.0
+offset_right = 2995.0
+offset_bottom = 1511.0
+theme_override_styles/panel = SubResource("StyleBoxFlat_pm21f")
+
+[node name="Label" type="Label" parent="HUD/GameScreens/Tutorial"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_fonts/font = ExtResource("5_xo05s")
+theme_override_font_sizes/font_size = 120
+text = "Objective:
+
+Collect Artifacts related to court history, then stick a landing before running out of fuel!
+
+Use the Throttle on the left and the joystick on the right to control your plane.
+
+Click Anywhere To Begin"
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 3
+
+[node name="Button" type="Button" parent="HUD/GameScreens/Tutorial"]
+layout_mode = 0
+offset_left = -917.0
+offset_top = -179.0
+offset_right = 3069.0
+offset_bottom = 2099.0
+flat = true
 
 [node name="Gauges" type="Node" parent="HUD"]
 
@@ -601,4 +640,5 @@ expand_icon = true
 [connection signal="timeout" from="HUD/GameScreens/OutBounds/Timer" to="HUD" method="_on_timer_timeout"]
 [connection signal="pressed" from="HUD/GameScreens/Win/ResetButton" to="." method="_on_reset_button_pressed"]
 [connection signal="pressed" from="HUD/GameScreens/Lose/ResetButton" to="." method="_on_reset_button_pressed"]
+[connection signal="pressed" from="HUD/GameScreens/Tutorial/Button" to="HUD" method="_on_button_pressed"]
 [connection signal="pressed" from="HUD/ResetButton" to="." method="_on_reset_button_pressed"]

@@ -28,9 +28,9 @@ extends CanvasLayer
 @onready var bounds_animation: AnimationPlayer = $GameScreens/OutBounds/BoundsAnim
 @onready var win_animation: AnimationPlayer = $GameScreens/Win/WinAnim
 @onready var lose_animation: AnimationPlayer = $GameScreens/Lose/LoseAnim
+@onready var tutorial: Panel = $GameScreens/Tutorial
 
-
-var max_fuel := 50.0 # length of flight in seconds if at full speed
+var max_fuel := 20.0 # length of flight in seconds if at full speed
 var current_fuel : float = max_fuel
 var timer_running := true
 var time := 0.0
@@ -59,10 +59,13 @@ func _process(delta: float) -> void:
 
 	if (timer_running):
 		run_timer(delta)
-		current_fuel -= delta * plane.forward_speed / plane.max_flight_speed
+		current_fuel -= delta * (plane.forward_speed + 20) / plane.max_flight_speed
 		fuel_bar.value = current_fuel / max_fuel * 100
 		if fuel_bar.value <= 0:
 			plane.fuel_empty = true
+		if Global.fuel_boost > 0:
+			current_fuel = clamp(current_fuel + Global.fuel_boost, 0, max_fuel)
+			Global.fuel_boost = 0.0
 
 func _on_bounds_body_exited(_body: Node3D) -> void:
 	if not bounds_timer.is_inside_tree():
@@ -105,3 +108,7 @@ func _on_timer_timeout() -> void:
 
 	bounds_animation.stop()
 	lose_animation.play("fade_in")
+
+
+func _on_button_pressed() -> void:
+	tutorial.visible = false

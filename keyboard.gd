@@ -10,6 +10,7 @@ var output_string: String
 var shift_on: bool = true
 var button_pressed: bool = false
 var button_array: Array
+const MAX_STRING_LENGTH = 15
 
 func _ready() -> void:
 	button_array.append_array(row_1.get_children())
@@ -29,8 +30,11 @@ func _on_key_pressed(button: Button):
 	else:
 		var char = button.text.to_upper() if shift_on else button.text.to_lower()
 		shift_on = false
-		output_string += char
-		print("Character Typed")
+		if output_string.length() <= MAX_STRING_LENGTH:
+			output_string += char
+			print("Character Typed")
+		else:
+			print("String Too Long")
 	for i in button_array: # This doesn't really matter for current font but in case of change
 		i.text = i.name.to_upper() if shift_on else i.name.to_lower()
 	print(output_string)
