@@ -3,11 +3,12 @@ extends Node3D
 @export var plane_options: Array[Plane_Class]
 @export var map_options: Array[Map_Class]
 
-@onready var plane_select: Control = $MainUI/PlaneSelect
+@onready var plane_right: Button = $MainUI/PlaneRight
+@onready var plane_left: Button = $MainUI/PlaneLeft
 @onready var map_select: Control = $MainUI/MapSelect
 @onready var plane_display_node: Node3D = $PlaneShell
-@onready var selection_button: Button = $MainUI/ToggleSelect
-@onready var plane_label: Label = $MainUI/PlaneSelect/PlaneLabel
+@onready var toggle_select: Button = $MainUI/ToggleSelect
+@onready var plane_label: Label = $MainUI/PlaneLabel
 @onready var map_label: Label = $MainUI/MapSelect/MapLabel
 @onready var display: TextureRect = $MainUI/MapSelect/MapDisplay
 
@@ -23,8 +24,6 @@ var current_plane: Node3D = null
 var current_map: Node3D = null
 
 func _ready() -> void:
-	map_select.visible = false
-	plane_select.visible = true
 	hangar_camera.make_current()
 	update_plane_display()
 	update_map_display()
@@ -63,9 +62,10 @@ func _on_map_right_pressed() -> void:
 	update_map_display()
 
 func _on_toggle_select_pressed() -> void:
-	selection_button.text = "Hangar" if selecting_plane else "Map Selector"
+	toggle_select.text = "Hangar" if selecting_plane else "Map Selector"
 	selecting_plane = not selecting_plane
-	plane_select.visible = selecting_plane
+	plane_right.visible = selecting_plane # Show arrows if selecting plane
+	plane_left.visible = selecting_plane
 	map_select.visible = not selecting_plane
 
 func _on_play_button_pressed() -> void:

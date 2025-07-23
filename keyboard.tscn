@@ -1,0 +1,267 @@
+[gd_scene load_steps=4 format=3 uid="uid://bq06eoob6rdiv"]
+
+[ext_resource type="Script" uid="uid://vt77fmwg5snv" path="res://keyboard.gd" id="1_yo7bg"]
+[ext_resource type="FontFile" uid="uid://bhlrct4sukfwf" path="res://assets/fonts/airstrike/airstrike.ttf" id="2_6veuu"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_gnjq6"]
+bg_color = Color(0.818589, 0.529175, 0, 1)
+
+[node name="Keyboard" type="Panel"]
+anchors_preset = -1
+anchor_left = 0.2
+anchor_top = 0.605093
+anchor_right = 0.482812
+anchor_bottom = 0.767593
+offset_left = -1307.0
+offset_top = -1476.0
+offset_right = -1307.0
+offset_bottom = -1476.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_gnjq6")
+script = ExtResource("1_yo7bg")
+metadata/_edit_use_anchors_ = true
+
+[node name="MarginContainer" type="MarginContainer" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 10
+theme_override_constants/margin_top = 10
+theme_override_constants/margin_right = 10
+theme_override_constants/margin_bottom = 10
+
+[node name="Rows" type="VBoxContainer" parent="MarginContainer"]
+layout_mode = 2
+theme_override_constants/separation = 10
+
+[node name="Row1" type="HBoxContainer" parent="MarginContainer/Rows"]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_constants/separation = 10
+
+[node name="Q" type="Button" parent="MarginContainer/Rows/Row1"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_fonts/font = ExtResource("2_6veuu")
+theme_override_font_sizes/font_size = 40
+text = "Q"
+
+[node name="W" type="Button" parent="MarginContainer/Rows/Row1"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_fonts/font = ExtResource("2_6veuu")
+theme_override_font_sizes/font_size = 40
+text = "W"
+
+[node name="E" type="Button" parent="MarginContainer/Rows/Row1"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_fonts/font = ExtResource("2_6veuu")
+theme_override_font_sizes/font_size = 40
+text = "E"
+
+[node name="R" type="Button" parent="MarginContainer/Rows/Row1"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_fonts/font = ExtResource("2_6veuu")
+theme_override_font_sizes/font_size = 40
+text = "R"
+
+[node name="T" type="Button" parent="MarginContainer/Rows/Row1"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_fonts/font = ExtResource("2_6veuu")
+theme_override_font_sizes/font_size = 40
+text = "T"
+
+[node name="Y" type="Button" parent="MarginContainer/Rows/Row1"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_fonts/font = ExtResource("2_6veuu")
+theme_override_font_sizes/font_size = 40
+text = "Y"
+
+[node name="U" type="Button" parent="MarginContainer/Rows/Row1"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_fonts/font = ExtResource("2_6veuu")
+theme_override_font_sizes/font_size = 40
+text = "U"
+
+[node name="I" type="Button" parent="MarginContainer/Rows/Row1"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_fonts/font = ExtResource("2_6veuu")
+theme_override_font_sizes/font_size = 40
+text = "I"
+
+[node name="O" type="Button" parent="MarginContainer/Rows/Row1"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_fonts/font = ExtResource("2_6veuu")
+theme_override_font_sizes/font_size = 40
+text = "O"
+
+[node name="P" type="Button" parent="MarginContainer/Rows/Row1"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_fonts/font = ExtResource("2_6veuu")
+theme_override_font_sizes/font_size = 40
+text = "P"
+
+[node name="Row2" type="HBoxContainer" parent="MarginContainer/Rows"]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_constants/separation = 10
+
+[node name="A" type="Button" parent="MarginContainer/Rows/Row2"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_fonts/font = ExtResource("2_6veuu")
+theme_override_font_sizes/font_size = 40
+text = "A"
+
+[node name="S" type="Button" parent="MarginContainer/Rows/Row2"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_fonts/font = ExtResource("2_6veuu")
+theme_override_font_sizes/font_size = 40
+text = "S"
+
+[node name="D" type="Button" parent="MarginContainer/Rows/Row2"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_fonts/font = ExtResource("2_6veuu")
+theme_override_font_sizes/font_size = 40
+text = "D"
+
+[node name="F" type="Button" parent="MarginContainer/Rows/Row2"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_fonts/font = ExtResource("2_6veuu")
+theme_override_font_sizes/font_size = 40
+text = "F"
+
+[node name="G" type="Button" parent="MarginContainer/Rows/Row2"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_fonts/font = ExtResource("2_6veuu")
+theme_override_font_sizes/font_size = 40
+text = "G"
+
+[node name="H" type="Button" parent="MarginContainer/Rows/Row2"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_fonts/font = ExtResource("2_6veuu")
+theme_override_font_sizes/font_size = 40
+text = "H"
+
+[node name="J" type="Button" parent="MarginContainer/Rows/Row2"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_fonts/font = ExtResource("2_6veuu")
+theme_override_font_sizes/font_size = 40
+text = "J"
+
+[node name="K" type="Button" parent="MarginContainer/Rows/Row2"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_fonts/font = ExtResource("2_6veuu")
+theme_override_font_sizes/font_size = 40
+text = "K"
+
+[node name="L" type="Button" parent="MarginContainer/Rows/Row2"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_fonts/font = ExtResource("2_6veuu")
+theme_override_font_sizes/font_size = 40
+text = "L"
+
+[node name="\'" type="Button" parent="MarginContainer/Rows/Row2"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_fonts/font = ExtResource("2_6veuu")
+theme_override_font_sizes/font_size = 40
+text = "'"
+
+[node name="Back" type="Button" parent="MarginContainer/Rows/Row2"]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_stretch_ratio = 1.5
+theme_override_fonts/font = ExtResource("2_6veuu")
+theme_override_font_sizes/font_size = 40
+text = "Back
+"
+
+[node name="Row3" type="HBoxContainer" parent="MarginContainer/Rows"]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_constants/separation = 10
+
+[node name="Shift" type="Button" parent="MarginContainer/Rows/Row3"]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_stretch_ratio = 1.5
+theme_override_fonts/font = ExtResource("2_6veuu")
+theme_override_font_sizes/font_size = 40
+text = "Shift"
+
+[node name="Z" type="Button" parent="MarginContainer/Rows/Row3"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_fonts/font = ExtResource("2_6veuu")
+theme_override_font_sizes/font_size = 40
+text = "Z"
+
+[node name="X" type="Button" parent="MarginContainer/Rows/Row3"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_fonts/font = ExtResource("2_6veuu")
+theme_override_font_sizes/font_size = 40
+text = "X"
+
+[node name="C" type="Button" parent="MarginContainer/Rows/Row3"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_fonts/font = ExtResource("2_6veuu")
+theme_override_font_sizes/font_size = 40
+text = "C"
+
+[node name="V" type="Button" parent="MarginContainer/Rows/Row3"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_fonts/font = ExtResource("2_6veuu")
+theme_override_font_sizes/font_size = 40
+text = "V"
+
+[node name="B" type="Button" parent="MarginContainer/Rows/Row3"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_fonts/font = ExtResource("2_6veuu")
+theme_override_font_sizes/font_size = 40
+text = "B"
+
+[node name="N" type="Button" parent="MarginContainer/Rows/Row3"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_fonts/font = ExtResource("2_6veuu")
+theme_override_font_sizes/font_size = 40
+text = "N"
+
+[node name="M" type="Button" parent="MarginContainer/Rows/Row3"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_fonts/font = ExtResource("2_6veuu")
+theme_override_font_sizes/font_size = 40
+text = "M"
+
+[node name="-" type="Button" parent="MarginContainer/Rows/Row3"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_fonts/font = ExtResource("2_6veuu")
+theme_override_font_sizes/font_size = 40
+text = "-"

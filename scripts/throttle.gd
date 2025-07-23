@@ -1,7 +1,7 @@
 extends Node2D
 
-@export var stage_height1: float = 40.0
-@export var stage_height2: float = 20.0
+@export var stage_height1: float = 40.0 * scale.x
+@export var stage_height2: float = 20.0 * scale.x
 
 @export var max_height: float = 70.0
 @onready var parent := $".."
