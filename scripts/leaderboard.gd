@@ -1,14 +1,16 @@
 extends Control
 
 @export var timer : CanvasLayer
+@export var keyboard : Panel
 @onready var player_name : TextEdit = $MarginContainer/VBoxContainer/HBoxContainer/Name
 @onready var board : VBoxContainer = $MarginContainer/VBoxContainer/Board
+@onready var input_name: TextEdit = $MarginContainer/VBoxContainer/HBoxContainer/Name
 
 var date : String = Time.get_date_string_from_system()
 var db : SQLite
 var score_entered : bool = false
 var players_displayed : int = 5
-
+var inputting : bool = false
 func _ready() -> void:
 	db = SQLite.new()
 	db.path = "user://data.db"
@@ -24,7 +26,14 @@ func _ready() -> void:
 
 	db.create_table("leaderboard", table)
 
+func _process(delta: float) -> void:
+	if input_name.has_focus():
+		inputting = true
+		keyboard.visible = true
+	input_name.text = keyboard.output_string
+
 func _on_enter_pressed() -> void:
+	keyboard.visible = false
 	if score_entered:
 		print("Score Already Entered")
 		return

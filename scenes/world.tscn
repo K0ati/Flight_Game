@@ -1,18 +1,21 @@
-[gd_scene load_steps=28 format=3 uid="uid://7tbicgx57fhd"]
+[gd_scene load_steps=42 format=3 uid="uid://7tbicgx57fhd"]
 
 [ext_resource type="Script" uid="uid://dss06axru46nm" path="res://scripts/world.gd" id="1_4mrxx"]
 [ext_resource type="Texture2D" uid="uid://b14mltgipglul" path="res://assets/Images/styled_sky.hdr" id="2_7r4gi"]
 [ext_resource type="PackedScene" uid="uid://j2s3jh5d6uca" path="res://scenes/plane.tscn" id="3_7r4gi"]
 [ext_resource type="Texture2D" uid="uid://dhefugj7qtqun" path="res://assets/Images/exit_icon.png" id="4_71j4m"]
 [ext_resource type="Script" uid="uid://bnt3xsbj2wbva" path="res://scripts/hud.gd" id="4_o8fc1"]
-[ext_resource type="PackedScene" uid="uid://dc8lsyclf7ca5" path="res://scenes/instrument_scenes/attitude_indicator.tscn" id="5_4mrxx"]
-[ext_resource type="Texture2D" uid="uid://bee7c477mddkl" path="res://assets/Images/airforce_symbol_transparent.png" id="5_7r4gi"]
+[ext_resource type="FontFile" uid="uid://bhlrct4sukfwf" path="res://assets/fonts/airstrike/airstrike.ttf" id="5_xo05s"]
 [ext_resource type="PackedScene" uid="uid://doqkkyjmpnhxn" path="res://scenes/instrument_scenes/altimeter.tscn" id="6_7r4gi"]
-[ext_resource type="FontFile" uid="uid://c2nv1yyjus0i7" path="res://assets/fonts/dpcomic.ttf" id="6_e3hyu"]
+[ext_resource type="PackedScene" uid="uid://bq06eoob6rdiv" path="res://keyboard.tscn" id="6_pm21f"]
+[ext_resource type="FontFile" uid="uid://bj67hab822wlt" path="res://assets/fonts/airstrike/airstrikeacad.ttf" id="7_7t5mc"]
+[ext_resource type="FontFile" uid="uid://ds0h18xv3084m" path="res://assets/fonts/airstrike/airstrikecond.ttf" id="7_dss4m"]
+[ext_resource type="FontFile" uid="uid://wfrvdj5l5sjt" path="res://assets/fonts/airstrike/airstrikelaser.ttf" id="7_lakw3"]
 [ext_resource type="FontFile" uid="uid://bb4bvo8ad3dkp" path="res://assets/fonts/MotionControl-Bold.otf" id="7_q5onr"]
 [ext_resource type="PackedScene" uid="uid://c54jjkjwh2hsc" path="res://scenes/instrument_scenes/compass.tscn" id="7_w7kh3"]
 [ext_resource type="PackedScene" uid="uid://d38f66notlgoq" path="res://scenes/instrument_scenes/airspeed.tscn" id="8_e3hyu"]
 [ext_resource type="PackedScene" uid="uid://wvbeknmc1r5a" path="res://scenes/throttle.tscn" id="10_xo05s"]
+[ext_resource type="FontFile" uid="uid://cw534ru13u2s6" path="res://assets/fonts/airstrike/airstrike3d.ttf" id="12_o8fc1"]
 [ext_resource type="PackedScene" uid="uid://c6whwjbniug0i" path="res://scenes/fuel_bar.tscn" id="12_q5onr"]
 [ext_resource type="PackedScene" uid="uid://dm6q0abakck7u" path="res://scenes/joystick.tscn" id="13_jhx03"]
 [ext_resource type="PackedScene" uid="uid://c6gmob85vy0jw" path="res://scenes/leaderboard.tscn" id="16_dss4m"]
@@ -49,31 +52,38 @@ volumetric_fog_sky_affect = 0.0
 [sub_resource type="BoxShape3D" id="BoxShape3D_o8fc1"]
 size = Vector3(1500, 337.37, 1500)
 
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_o8fc1"]
+bg_color = Color(0.862745, 0.156863, 0.12549, 0.784314)
+corner_radius_top_left = 10
+corner_radius_top_right = 10
+corner_radius_bottom_right = 10
+corner_radius_bottom_left = 10
+
 [sub_resource type="Animation" id="Animation_xo05s"]
 length = 0.001
 tracks/0/type = "value"
 tracks/0/imported = false
 tracks/0/enabled = true
-tracks/0/path = NodePath(".:color")
+tracks/0/path = NodePath(".:modulate")
 tracks/0/interp = 1
 tracks/0/loop_wrap = true
 tracks/0/keys = {
 "times": PackedFloat32Array(0),
 "transitions": PackedFloat32Array(1),
 "update": 0,
-"values": [Color(1, 0, 0.0509804, 0.607843)]
+"values": [Color(1, 1, 1, 0)]
 }
 tracks/1/type = "value"
 tracks/1/imported = false
 tracks/1/enabled = true
-tracks/1/path = NodePath("Label:modulate")
+tracks/1/path = NodePath(".:visible")
 tracks/1/interp = 1
 tracks/1/loop_wrap = true
 tracks/1/keys = {
 "times": PackedFloat32Array(0),
 "transitions": PackedFloat32Array(1),
-"update": 0,
-"values": [Color(1, 1, 1, 1)]
+"update": 1,
+"values": [false]
 }
 
 [sub_resource type="Animation" id="Animation_o8fc1"]
@@ -83,26 +93,26 @@ loop_mode = 2
 tracks/0/type = "value"
 tracks/0/imported = false
 tracks/0/enabled = true
-tracks/0/path = NodePath(".:color")
+tracks/0/path = NodePath(".:modulate")
 tracks/0/interp = 1
 tracks/0/loop_wrap = true
 tracks/0/keys = {
 "times": PackedFloat32Array(0, 0.3),
 "transitions": PackedFloat32Array(1, 1),
 "update": 0,
-"values": [Color(1, 0, 0.0509804, 0.607843), Color(1, 0, 0.0509804, 0)]
+"values": [Color(1, 1, 1, 0), Color(1, 1, 1, 1)]
 }
 tracks/1/type = "value"
 tracks/1/imported = false
 tracks/1/enabled = true
-tracks/1/path = NodePath("Label:modulate")
+tracks/1/path = NodePath(".:visible")
 tracks/1/interp = 1
 tracks/1/loop_wrap = true
 tracks/1/keys = {
-"times": PackedFloat32Array(0, 0.3),
-"transitions": PackedFloat32Array(1, 1),
-"update": 0,
-"values": [Color(1, 1, 1, 1), Color(1, 1, 1, 0)]
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [true]
 }
 
 [sub_resource type="AnimationLibrary" id="AnimationLibrary_dss4m"]
@@ -111,14 +121,161 @@ _data = {
 &"blink": SubResource("Animation_o8fc1")
 }
 
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_7t5mc"]
+bg_color = Color(0, 0.678431, 0.752941, 0.784314)
+
+[sub_resource type="Animation" id="Animation_lakw3"]
+resource_name = "new_animation"
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:modulate")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0.5, 1),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Color(1, 1, 1, 0), Color(1, 1, 1, 1)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath(".:visible")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 0.5),
+"transitions": PackedFloat32Array(1, 1),
+"update": 1,
+"values": [false, true]
+}
+
+[sub_resource type="Animation" id="Animation_pm21f"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:modulate")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(1, 1, 1, 0)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath(".:visible")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [false]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_pm21f"]
+_data = {
+&"RESET": SubResource("Animation_pm21f"),
+&"fade_in": SubResource("Animation_lakw3")
+}
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_dss4m"]
+bg_color = Color(0.984314, 0.0784314, 0.0784314, 0.784314)
+corner_radius_top_left = 20
+corner_radius_top_right = 20
+corner_radius_bottom_right = 20
+corner_radius_bottom_left = 20
+
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_jhx03"]
-bg_color = Color(1, 0.0726743, 0.166635, 1)
+bg_color = Color(0, 0, 0, 1)
+corner_radius_top_left = 10
+corner_radius_top_right = 10
+corner_radius_bottom_right = 10
+corner_radius_bottom_left = 10
 
 [sub_resource type="Theme" id="Theme_o8fc1"]
 Button/styles/normal = SubResource("StyleBoxFlat_jhx03")
 
+[sub_resource type="Animation" id="Animation_2lf6f"]
+resource_name = "fade_in"
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:modulate")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0.5, 1),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Color(1, 1, 1, 0), Color(1, 1, 1, 1)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath(".:visible")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 0.5),
+"transitions": PackedFloat32Array(1, 1),
+"update": 1,
+"values": [false, true]
+}
+
+[sub_resource type="Animation" id="Animation_7iits"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:modulate")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(1, 1, 1, 0)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath(".:visible")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [false]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_oo54l"]
+_data = {
+&"RESET": SubResource("Animation_7iits"),
+&"fade_in": SubResource("Animation_2lf6f")
+}
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_pm21f"]
+bg_color = Color(0.105882, 0.631373, 1, 0.784314)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_xo05s"]
+bg_color = Color(0.75859, 0.587548, 3.85046e-07, 1)
+border_width_left = 5
+border_width_top = 5
+border_width_right = 5
+border_width_bottom = 5
+border_color = Color(1, 1, 1, 1)
+corner_radius_top_right = 100
+corner_radius_bottom_left = 100
+
 [sub_resource type="LabelSettings" id="LabelSettings_jhx03"]
-font = ExtResource("6_e3hyu")
+font = ExtResource("12_o8fc1")
 font_size = 50
 
 [sub_resource type="LabelSettings" id="LabelSettings_o8fc1"]
@@ -158,25 +315,36 @@ plane = NodePath("../Plane")
 
 [node name="GameScreens" type="Node" parent="HUD"]
 
-[node name="OutBounds" type="ColorRect" parent="HUD/GameScreens"]
+[node name="OutBounds" type="Panel" parent="HUD/GameScreens"]
 visible = false
-offset_left = 500.0
-offset_top = 263.0
-offset_right = 791.0
-offset_bottom = 440.0
-color = Color(1, 0, 0.0509804, 0.607843)
+modulate = Color(1, 1, 1, 0)
+anchors_preset = -1
+anchor_left = 0.370313
+anchor_top = 0.336111
+anchor_right = 0.615292
+anchor_bottom = 0.560201
+offset_right = -596.723
+offset_bottom = -307.035
+scale = Vector2(2.73466, 2.73466)
+theme_override_styles/panel = SubResource("StyleBoxFlat_o8fc1")
+metadata/_edit_use_anchors_ = true
 
 [node name="Label" type="Label" parent="HUD/GameScreens/OutBounds"]
-layout_mode = 2
-offset_top = 44.0
-offset_right = 291.0
-offset_bottom = 135.0
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_fonts/font = ExtResource("5_xo05s")
 theme_override_font_sizes/font_size = 30
 text = "Out of Bounds
+
 Return to Map"
 horizontal_alignment = 1
+vertical_alignment = 1
 
-[node name="AnimationPlayer" type="AnimationPlayer" parent="HUD/GameScreens/OutBounds"]
+[node name="BoundsAnim" type="AnimationPlayer" parent="HUD/GameScreens/OutBounds"]
 libraries = {
 &"": SubResource("AnimationLibrary_dss4m")
 }
@@ -185,197 +353,246 @@ libraries = {
 wait_time = 3.0
 one_shot = true
 
-[node name="Win" type="ColorRect" parent="HUD/GameScreens"]
+[node name="Win" type="Panel" parent="HUD/GameScreens"]
 visible = false
+modulate = Color(1, 1, 1, 0)
 anchors_preset = -1
-anchor_left = 0.687
-anchor_top = 0.144
-anchor_right = 0.687
-anchor_bottom = 0.144
-offset_left = -402.36
-offset_top = -66.68
-offset_right = -65.36
-offset_bottom = 443.32
-color = Color(0, 0.819608, 0.890196, 0.635294)
-
-[node name="Leaderboard" parent="HUD/GameScreens/Win" node_paths=PackedStringArray("timer") instance=ExtResource("16_dss4m")]
-layout_mode = 0
-anchors_preset = 0
-anchor_left = 0.0
-anchor_top = 0.0
-anchor_right = 0.0
-anchor_bottom = 0.0
-offset_left = 9.0
-offset_top = 151.0
-offset_right = 327.0
-offset_bottom = 389.0
-timer = NodePath("../../..")
+anchor_left = 0.325781
+anchor_top = 0.074537
+anchor_right = 0.658585
+anchor_bottom = 0.794294
+offset_right = -802.965
+offset_bottom = -1044.67
+scale = Vector2(3.04838, 3.04838)
+theme_override_styles/panel = SubResource("StyleBoxFlat_7t5mc")
+metadata/_edit_use_anchors_ = true
 
 [node name="VBoxContainer" type="VBoxContainer" parent="HUD/GameScreens/Win"]
-layout_mode = 0
+layout_mode = 1
+anchors_preset = -1
+anchor_right = 1.0
+anchor_bottom = 0.796078
 offset_top = 21.0
-offset_right = 337.0
-offset_bottom = 145.0
+metadata/_edit_use_anchors_ = true
 
 [node name="Flight" type="Label" parent="HUD/GameScreens/Win/VBoxContainer"]
 layout_mode = 2
-theme_override_font_sizes/font_size = 30
+theme_override_fonts/font = ExtResource("7_lakw3")
+theme_override_font_sizes/font_size = 35
 text = "Successful Flight!"
 horizontal_alignment = 1
 
 [node name="Time" type="Label" parent="HUD/GameScreens/Win/VBoxContainer"]
 layout_mode = 2
-theme_override_font_sizes/font_size = 25
+theme_override_fonts/font = ExtResource("7_7t5mc")
+theme_override_font_sizes/font_size = 30
 text = "Time Taken:"
 horizontal_alignment = 1
 
 [node name="Stars" type="Label" parent="HUD/GameScreens/Win/VBoxContainer"]
 layout_mode = 2
-theme_override_font_sizes/font_size = 25
-text = "Total Stars Collected:"
+theme_override_fonts/font = ExtResource("7_7t5mc")
+theme_override_font_sizes/font_size = 30
+text = "Total Points:"
 horizontal_alignment = 1
+
+[node name="MarginContainer" type="MarginContainer" parent="HUD/GameScreens/Win/VBoxContainer"]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_constants/margin_left = 10
+theme_override_constants/margin_top = 10
+theme_override_constants/margin_right = 10
+theme_override_constants/margin_bottom = 10
+
+[node name="Leaderboard" parent="HUD/GameScreens/Win/VBoxContainer/MarginContainer" node_paths=PackedStringArray("timer", "keyboard") instance=ExtResource("16_dss4m")]
+layout_mode = 2
+timer = NodePath("../../../../..")
+keyboard = NodePath("../../../../Keyboard")
 
 [node name="ResetButton" type="Button" parent="HUD/GameScreens/Win"]
 layout_mode = 1
 anchors_preset = -1
-anchor_left = 0.288
-anchor_top = 0.782
-anchor_right = 0.288
-anchor_bottom = 0.782
-offset_left = -0.0559998
-offset_top = 0.179962
-offset_right = 155.944
-offset_bottom = 95.18
+anchor_left = 0.239796
+anchor_top = 0.835294
+anchor_right = 0.742347
+anchor_bottom = 0.931373
 tooltip_text = "Back to Hangar"
+theme_override_fonts/font = ExtResource("5_xo05s")
 text = "Back to Hangar"
 metadata/_edit_use_anchors_ = true
 
-[node name="Lose" type="ColorRect" parent="HUD/GameScreens"]
+[node name="WinAnim" type="AnimationPlayer" parent="HUD/GameScreens/Win"]
+libraries = {
+&"": SubResource("AnimationLibrary_pm21f")
+}
+
+[node name="Keyboard" parent="HUD/GameScreens" instance=ExtResource("6_pm21f")]
 visible = false
-offset_left = 477.0
-offset_top = 239.0
-offset_right = 814.0
-offset_bottom = 464.0
-color = Color(1, 0, 0.0509804, 0.568627)
+z_index = 2
+anchor_left = 0.377344
+anchor_top = 0.652778
+anchor_right = 0.660156
+anchor_bottom = 0.815278
+offset_left = 4.0
+offset_top = 4.0
+offset_right = 4.0
+offset_bottom = 4.0
 
-[node name="VBoxContainer" type="VBoxContainer" parent="HUD/GameScreens/Lose"]
-layout_mode = 0
-offset_top = 39.0
-offset_right = 337.0
-offset_bottom = 89.0
+[node name="Lose" type="Panel" parent="HUD/GameScreens"]
+visible = false
+modulate = Color(1, 1, 1, 0)
+anchors_preset = -1
+anchor_left = 0.35651
+anchor_top = 0.305093
+anchor_right = 0.629948
+anchor_bottom = 0.591667
+theme_override_styles/panel = SubResource("StyleBoxFlat_dss4m")
+metadata/_edit_use_anchors_ = true
 
-[node name="Label" type="Label" parent="HUD/GameScreens/Lose/VBoxContainer"]
-layout_mode = 2
-theme_override_font_sizes/font_size = 30
-text = "Plane crashed..."
+[node name="Label" type="Label" parent="HUD/GameScreens/Lose"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_fonts/font = ExtResource("7_dss4m")
+theme_override_font_sizes/font_size = 100
+text = "You crashed..."
 horizontal_alignment = 1
+vertical_alignment = 1
 
 [node name="ResetButton" type="Button" parent="HUD/GameScreens/Lose"]
 layout_mode = 1
-anchors_preset = -1
-anchor_left = -0.0830861
-anchor_top = -0.755556
-anchor_right = 0.0652819
-anchor_bottom = -0.755556
-offset_left = 111.0
-offset_top = 274.0
-offset_right = 237.0
-offset_bottom = 369.0
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -271.0
+offset_top = -188.0
+offset_right = 271.0
+offset_bottom = -93.0
+grow_horizontal = 2
+grow_vertical = 0
 tooltip_text = "Back to Hangar"
 theme = SubResource("Theme_o8fc1")
+theme_override_fonts/font = ExtResource("5_xo05s")
+theme_override_font_sizes/font_size = 50
 text = "Back to Hangar"
-metadata/_edit_use_anchors_ = true
+
+[node name="LoseAnim" type="AnimationPlayer" parent="HUD/GameScreens/Lose"]
+libraries = {
+&"": SubResource("AnimationLibrary_oo54l")
+}
+
+[node name="Tutorial" type="Panel" parent="HUD/GameScreens"]
+offset_left = 837.0
+offset_top = 137.0
+offset_right = 2995.0
+offset_bottom = 1511.0
+theme_override_styles/panel = SubResource("StyleBoxFlat_pm21f")
+
+[node name="Label" type="Label" parent="HUD/GameScreens/Tutorial"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_fonts/font = ExtResource("5_xo05s")
+theme_override_font_sizes/font_size = 120
+text = "Objective:
+
+Collect Artifacts related to court history, then stick a landing before running out of fuel!
+
+Use the Throttle on the left and the joystick on the right to control your plane.
+
+Click Anywhere To Begin"
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 3
+
+[node name="Button" type="Button" parent="HUD/GameScreens/Tutorial"]
+layout_mode = 0
+offset_left = -917.0
+offset_top = -179.0
+offset_right = 3069.0
+offset_bottom = 2099.0
+flat = true
 
 [node name="Gauges" type="Node" parent="HUD"]
 
-[node name="AltitudeIndicator" parent="HUD/Gauges" instance=ExtResource("5_4mrxx")]
-offset_left = 8.0
-offset_top = 512.0
-offset_right = 536.0
-offset_bottom = 1040.0
-scale = Vector2(0.393734, 0.393734)
-
 [node name="Altimeter" parent="HUD/Gauges" instance=ExtResource("6_7r4gi")]
-offset_left = 8.0
-offset_top = 360.0
-offset_right = 508.0
-offset_bottom = 860.0
-scale = Vector2(0.319169, 0.319169)
+offset_left = 3417.0
+offset_top = 1243.0
+offset_right = 3917.0
+offset_bottom = 1743.0
+scale = Vector2(0.817629, 0.81432)
 
 [node name="Compass" parent="HUD/Gauges" instance=ExtResource("7_w7kh3")]
-offset_left = 1120.0
-offset_top = 368.0
-offset_right = 1620.0
-offset_bottom = 868.0
-scale = Vector2(0.306623, 0.306623)
+offset_left = 3291.0
+offset_top = 1653.0
+offset_right = 3791.0
+offset_bottom = 2153.0
+scale = Vector2(1.00667, 1.00667)
 
 [node name="Airspeed" parent="HUD/Gauges" instance=ExtResource("8_e3hyu")]
-offset_left = 1064.0
-offset_top = 512.0
-offset_right = 1584.0
-offset_bottom = 1032.0
-scale = Vector2(0.402205, 0.402205)
+offset_left = 8.0
+offset_top = 1632.0
+offset_right = 528.0
+offset_bottom = 2152.0
 
 [node name="TouchControls" type="Node" parent="HUD"]
 
 [node name="Joystick" parent="HUD/TouchControls" instance=ExtResource("13_jhx03")]
-position = Vector2(965, 616)
+position = Vector2(2987, 1828)
+scale = Vector2(3.8372, 3.8372)
 
 [node name="Throttle" parent="HUD/TouchControls" instance=ExtResource("10_xo05s")]
-position = Vector2(294, 606)
+position = Vector2(725, 1896)
 
 [node name="Indicators" type="Node" parent="HUD"]
 
 [node name="FuelBar" parent="HUD/Indicators" instance=ExtResource("12_q5onr")]
-offset_left = 498.0
-offset_top = 632.0
-offset_right = 798.0
-offset_bottom = 647.0
+offset_left = 1203.0
+offset_top = 1806.0
+offset_right = 1503.0
+offset_bottom = 1821.0
+scale = Vector2(4.76, 4.76)
 
 [node name="CoinCounter" type="Panel" parent="HUD/Indicators"]
-offset_left = 14.0
-offset_top = 11.0
-offset_right = 276.0
-offset_bottom = 130.0
-
-[node name="BackgroundCounter" type="ColorRect" parent="HUD/Indicators/CoinCounter"]
-layout_mode = 0
-offset_left = 95.0
-offset_top = 44.0
-offset_right = 232.0
-offset_bottom = 85.0
-color = Color(0.117647, 0.188235, 0.376471, 0.615686)
-
-[node name="ColorRect" type="ColorRect" parent="HUD/Indicators/CoinCounter"]
-layout_mode = 0
-offset_left = 77.0
-offset_top = 37.0
-offset_right = 91.0
-offset_bottom = 47.0
-
-[node name="AirforceSymbolTransparent" type="Sprite2D" parent="HUD/Indicators/CoinCounter"]
-position = Vector2(85.25, 66)
-scale = Vector2(0.048125, 0.0487711)
-texture = ExtResource("5_7r4gi")
+anchors_preset = -1
+anchor_left = 0.00885417
+anchor_top = 0.569907
+anchor_right = 0.205396
+anchor_bottom = 0.700111
+offset_right = -542.72
+offset_bottom = -202.24
+scale = Vector2(3.56, 3.56)
+theme_override_styles/panel = SubResource("StyleBoxFlat_xo05s")
+metadata/_edit_use_anchors_ = true
 
 [node name="CoinLabel" type="Label" parent="HUD/Indicators/CoinCounter"]
-layout_mode = 0
-offset_left = 145.0
-offset_top = 37.0
-offset_right = 216.0
-offset_bottom = 96.0
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.360399
+anchor_top = 0.366235
+anchor_right = 0.742217
+anchor_bottom = 0.948514
 text = "0"
 label_settings = SubResource("LabelSettings_jhx03")
-horizontal_alignment = 1
+horizontal_alignment = 2
 vertical_alignment = 1
+metadata/_edit_use_anchors_ = true
 
 [node name="Label" type="Label" parent="HUD/Indicators/CoinCounter"]
 layout_mode = 0
-offset_left = 106.0
-offset_top = 24.0
-offset_right = 229.0
-offset_bottom = 48.0
-text = "Coins Collected:"
+offset_left = 26.0
+offset_top = 14.0
+offset_right = 149.0
+offset_bottom = 38.0
+text = "Points Collected:"
 label_settings = SubResource("LabelSettings_o8fc1")
 
 [node name="Timer" type="Panel" parent="HUD/Indicators"]
@@ -405,16 +622,16 @@ text = "00"
 anchors_preset = 1
 anchor_left = 1.0
 anchor_right = 1.0
-offset_left = -49.0
-offset_top = 4.0
-offset_right = -1.0
-offset_bottom = 52.0
+offset_left = -141.0
+offset_top = 20.0
+offset_right = -18.0
+offset_bottom = 143.0
 grow_horizontal = 0
-rotation = -0.00354666
 scale = Vector2(0.957166, 0.957166)
 tooltip_text = "Back to Hangar"
 icon = ExtResource("4_71j4m")
 flat = true
+expand_icon = true
 
 [connection signal="lose" from="Plane" to="HUD" method="_on_plane_lose"]
 [connection signal="win" from="Plane" to="HUD" method="_on_plane_win"]
@@ -423,4 +640,5 @@ flat = true
 [connection signal="timeout" from="HUD/GameScreens/OutBounds/Timer" to="HUD" method="_on_timer_timeout"]
 [connection signal="pressed" from="HUD/GameScreens/Win/ResetButton" to="." method="_on_reset_button_pressed"]
 [connection signal="pressed" from="HUD/GameScreens/Lose/ResetButton" to="." method="_on_reset_button_pressed"]
+[connection signal="pressed" from="HUD/GameScreens/Tutorial/Button" to="HUD" method="_on_button_pressed"]
 [connection signal="pressed" from="HUD/ResetButton" to="." method="_on_reset_button_pressed"]
