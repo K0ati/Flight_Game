@@ -3,7 +3,7 @@ extends Area3D
 const ROT_SPEED = 0.1
 @export var collectable: PackedScene
 @export var point_value: int
-@export var fuel_value: float = 5
+@export var fuel_boost: float = 5
 @export var plane: CharacterBody3D
 
 @onready var animation_player: AnimationPlayer = $MeshShell/AnimationPlayer
@@ -20,7 +20,7 @@ func _process(_delta: float) -> void:
 func _on_body_entered(_body: CharacterBody3D) -> void:
 	collect_sfx.play()
 	animation_player.play("collect")
-	Global.fuel_boost += fuel_value
+	Global.fuel_boost += fuel_boost
 	Global.coins += point_value
 
 func _on_animation_player_animation_finished(_anim_name: StringName) -> void:

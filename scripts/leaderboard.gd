@@ -11,7 +11,8 @@ var db : SQLite
 var score_entered : bool = false
 var players_displayed : int = 5
 var inputting : bool = false
-func _ready() -> void:
+
+func _ready() -> void: # Make table
 	db = SQLite.new()
 	db.path = "user://data.db"
 	db.open_db()
@@ -23,10 +24,9 @@ func _ready() -> void:
 		"time" : {"data_type" : "String"}, # Flight time
 		"date" : {"data_type" : "String"},
 	}
-
 	db.create_table("leaderboard", table)
 
-func _process(delta: float) -> void:
+func _process(_delta: float) -> void: # Type
 	if input_name.has_focus():
 		inputting = true
 		keyboard.visible = true
@@ -34,23 +34,26 @@ func _process(delta: float) -> void:
 
 func _on_enter_pressed() -> void:
 	keyboard.visible = false
-	if score_entered:
+
+	if score_entered: # Prevent double entries
 		print("Score Already Entered")
 		return
+
 	score_entered = true
+
 	var data := {
 		"name" : player_name.text,
 		"score" : int(Global.coins),
 		"time" : timer.final_time,
 		"date" : date
 	}
-	print("Inserted: ", data)
+
 	db.query("BEGIN")
 	db.insert_row("leaderboard", data)
 	db.query("COMMIT")
 	get_top()
-	print("New Leaderboard Score Inserted")
-	score_entered = true
+	
+	print("New Score Inserted: ", data)
 
 func get_top() -> Array:
 	var query : String = """
@@ -63,14 +66,17 @@ func get_top() -> Array:
 		LIMIT """ + str(players_displayed)
 	db.query(query)
 	update_leaderboard(db)
+	
+	print("Leaderboard Updated")
+
 	return db.query_result
 
 func update_leaderboard(database: SQLite) -> void:
 	for child in board.get_children(): # Clear leaderboard display
 		child.queue_free()
 
-	for i in range(0, database.query_result.size()): 
-		var row : Dictionary = database.query_result[i]
+	for id in range(0, database.query_result.size()):  # Display leaderboard
+		var row : Dictionary = database.query_result[id]
 		var hbox := HBoxContainer.new()
 		var name_label := Label.new()
 		var score_label := Label.new()
@@ -79,9 +85,11 @@ func update_leaderboard(database: SQLite) -> void:
 		name_label.text = row["name"]
 		score_label.text = str(row["score"])
 		time_label.text = row["time"]
-		
-		for label : Label in [name_label, score_label, time_label]:
-			label.size_flags_horizontal = Control.SIZE_EXPAND
+
+		for label: Label in [name_label, score_label, time_label]:
+			label.size_flags_horizontal = Control.SIZE_EXPAND # Format
 			hbox.add_child(label)
-		name_label.size_flags_stretch_ratio = 2.5
+
+		name_label.size_flags_stretch_ratio = 2.5 # Format
+
 		board.add_child(hbox)

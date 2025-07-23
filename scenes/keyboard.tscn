@@ -1,7 +1,7 @@
 [gd_scene load_steps=4 format=3 uid="uid://bq06eoob6rdiv"]
 
-[ext_resource type="Script" uid="uid://vt77fmwg5snv" path="res://keyboard.gd" id="1_yo7bg"]
-[ext_resource type="FontFile" uid="uid://bhlrct4sukfwf" path="res://assets/fonts/airstrike/airstrike.ttf" id="2_6veuu"]
+[ext_resource type="Script" uid="uid://vt77fmwg5snv" path="res://scripts/keyboard.gd" id="1_kjofl"]
+[ext_resource type="FontFile" uid="uid://bhlrct4sukfwf" path="res://assets/fonts/airstrike/airstrike.ttf" id="2_a8m4y"]
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_gnjq6"]
 bg_color = Color(0.818589, 0.529175, 0, 1)
@@ -19,7 +19,7 @@ offset_bottom = -1476.0
 grow_horizontal = 2
 grow_vertical = 2
 theme_override_styles/panel = SubResource("StyleBoxFlat_gnjq6")
-script = ExtResource("1_yo7bg")
+script = ExtResource("1_kjofl")
 metadata/_edit_use_anchors_ = true
 
 [node name="MarginContainer" type="MarginContainer" parent="."]
@@ -46,70 +46,70 @@ theme_override_constants/separation = 10
 [node name="Q" type="Button" parent="MarginContainer/Rows/Row1"]
 layout_mode = 2
 size_flags_horizontal = 3
-theme_override_fonts/font = ExtResource("2_6veuu")
+theme_override_fonts/font = ExtResource("2_a8m4y")
 theme_override_font_sizes/font_size = 40
 text = "Q"
 
 [node name="W" type="Button" parent="MarginContainer/Rows/Row1"]
 layout_mode = 2
 size_flags_horizontal = 3
-theme_override_fonts/font = ExtResource("2_6veuu")
+theme_override_fonts/font = ExtResource("2_a8m4y")
 theme_override_font_sizes/font_size = 40
 text = "W"
 
 [node name="E" type="Button" parent="MarginContainer/Rows/Row1"]
 layout_mode = 2
 size_flags_horizontal = 3
-theme_override_fonts/font = ExtResource("2_6veuu")
+theme_override_fonts/font = ExtResource("2_a8m4y")
 theme_override_font_sizes/font_size = 40
 text = "E"
 
 [node name="R" type="Button" parent="MarginContainer/Rows/Row1"]
 layout_mode = 2
 size_flags_horizontal = 3
-theme_override_fonts/font = ExtResource("2_6veuu")
+theme_override_fonts/font = ExtResource("2_a8m4y")
 theme_override_font_sizes/font_size = 40
 text = "R"
 
 [node name="T" type="Button" parent="MarginContainer/Rows/Row1"]
 layout_mode = 2
 size_flags_horizontal = 3
-theme_override_fonts/font = ExtResource("2_6veuu")
+theme_override_fonts/font = ExtResource("2_a8m4y")
 theme_override_font_sizes/font_size = 40
 text = "T"
 
 [node name="Y" type="Button" parent="MarginContainer/Rows/Row1"]
 layout_mode = 2
 size_flags_horizontal = 3
-theme_override_fonts/font = ExtResource("2_6veuu")
+theme_override_fonts/font = ExtResource("2_a8m4y")
 theme_override_font_sizes/font_size = 40
 text = "Y"
 
 [node name="U" type="Button" parent="MarginContainer/Rows/Row1"]
 layout_mode = 2
 size_flags_horizontal = 3
-theme_override_fonts/font = ExtResource("2_6veuu")
+theme_override_fonts/font = ExtResource("2_a8m4y")
 theme_override_font_sizes/font_size = 40
 text = "U"
 
 [node name="I" type="Button" parent="MarginContainer/Rows/Row1"]
 layout_mode = 2
 size_flags_horizontal = 3
-theme_override_fonts/font = ExtResource("2_6veuu")
+theme_override_fonts/font = ExtResource("2_a8m4y")
 theme_override_font_sizes/font_size = 40
 text = "I"
 
 [node name="O" type="Button" parent="MarginContainer/Rows/Row1"]
 layout_mode = 2
 size_flags_horizontal = 3
-theme_override_fonts/font = ExtResource("2_6veuu")
+theme_override_fonts/font = ExtResource("2_a8m4y")
 theme_override_font_sizes/font_size = 40
 text = "O"
 
 [node name="P" type="Button" parent="MarginContainer/Rows/Row1"]
 layout_mode = 2
 size_flags_horizontal = 3
-theme_override_fonts/font = ExtResource("2_6veuu")
+theme_override_fonts/font = ExtResource("2_a8m4y")
 theme_override_font_sizes/font_size = 40
 text = "P"
 
@@ -121,70 +121,70 @@ theme_override_constants/separation = 10
 [node name="A" type="Button" parent="MarginContainer/Rows/Row2"]
 layout_mode = 2
 size_flags_horizontal = 3
-theme_override_fonts/font = ExtResource("2_6veuu")
+theme_override_fonts/font = ExtResource("2_a8m4y")
 theme_override_font_sizes/font_size = 40
 text = "A"
 
 [node name="S" type="Button" parent="MarginContainer/Rows/Row2"]
 layout_mode = 2
 size_flags_horizontal = 3
-theme_override_fonts/font = ExtResource("2_6veuu")
+theme_override_fonts/font = ExtResource("2_a8m4y")
 theme_override_font_sizes/font_size = 40
 text = "S"
 
 [node name="D" type="Button" parent="MarginContainer/Rows/Row2"]
 layout_mode = 2
 size_flags_horizontal = 3
-theme_override_fonts/font = ExtResource("2_6veuu")
+theme_override_fonts/font = ExtResource("2_a8m4y")
 theme_override_font_sizes/font_size = 40
 text = "D"
 
 [node name="F" type="Button" parent="MarginContainer/Rows/Row2"]
 layout_mode = 2
 size_flags_horizontal = 3
-theme_override_fonts/font = ExtResource("2_6veuu")
+theme_override_fonts/font = ExtResource("2_a8m4y")
 theme_override_font_sizes/font_size = 40
 text = "F"
 
 [node name="G" type="Button" parent="MarginContainer/Rows/Row2"]
 layout_mode = 2
 size_flags_horizontal = 3
-theme_override_fonts/font = ExtResource("2_6veuu")
+theme_override_fonts/font = ExtResource("2_a8m4y")
 theme_override_font_sizes/font_size = 40
 text = "G"
 
 [node name="H" type="Button" parent="MarginContainer/Rows/Row2"]
 layout_mode = 2
 size_flags_horizontal = 3
-theme_override_fonts/font = ExtResource("2_6veuu")
+theme_override_fonts/font = ExtResource("2_a8m4y")
 theme_override_font_sizes/font_size = 40
 text = "H"
 
 [node name="J" type="Button" parent="MarginContainer/Rows/Row2"]
 layout_mode = 2
 size_flags_horizontal = 3
-theme_override_fonts/font = ExtResource("2_6veuu")
+theme_override_fonts/font = ExtResource("2_a8m4y")
 theme_override_font_sizes/font_size = 40
 text = "J"
 
 [node name="K" type="Button" parent="MarginContainer/Rows/Row2"]
 layout_mode = 2
 size_flags_horizontal = 3
-theme_override_fonts/font = ExtResource("2_6veuu")
+theme_override_fonts/font = ExtResource("2_a8m4y")
 theme_override_font_sizes/font_size = 40
 text = "K"
 
 [node name="L" type="Button" parent="MarginContainer/Rows/Row2"]
 layout_mode = 2
 size_flags_horizontal = 3
-theme_override_fonts/font = ExtResource("2_6veuu")
+theme_override_fonts/font = ExtResource("2_a8m4y")
 theme_override_font_sizes/font_size = 40
 text = "L"
 
 [node name="\'" type="Button" parent="MarginContainer/Rows/Row2"]
 layout_mode = 2
 size_flags_horizontal = 3
-theme_override_fonts/font = ExtResource("2_6veuu")
+theme_override_fonts/font = ExtResource("2_a8m4y")
 theme_override_font_sizes/font_size = 40
 text = "'"
 
@@ -192,7 +192,7 @@ text = "'"
 layout_mode = 2
 size_flags_horizontal = 3
 size_flags_stretch_ratio = 1.5
-theme_override_fonts/font = ExtResource("2_6veuu")
+theme_override_fonts/font = ExtResource("2_a8m4y")
 theme_override_font_sizes/font_size = 40
 text = "Back
 "
@@ -206,62 +206,62 @@ theme_override_constants/separation = 10
 layout_mode = 2
 size_flags_horizontal = 3
 size_flags_stretch_ratio = 1.5
-theme_override_fonts/font = ExtResource("2_6veuu")
+theme_override_fonts/font = ExtResource("2_a8m4y")
 theme_override_font_sizes/font_size = 40
 text = "Shift"
 
 [node name="Z" type="Button" parent="MarginContainer/Rows/Row3"]
 layout_mode = 2
 size_flags_horizontal = 3
-theme_override_fonts/font = ExtResource("2_6veuu")
+theme_override_fonts/font = ExtResource("2_a8m4y")
 theme_override_font_sizes/font_size = 40
 text = "Z"
 
 [node name="X" type="Button" parent="MarginContainer/Rows/Row3"]
 layout_mode = 2
 size_flags_horizontal = 3
-theme_override_fonts/font = ExtResource("2_6veuu")
+theme_override_fonts/font = ExtResource("2_a8m4y")
 theme_override_font_sizes/font_size = 40
 text = "X"
 
 [node name="C" type="Button" parent="MarginContainer/Rows/Row3"]
 layout_mode = 2
 size_flags_horizontal = 3
-theme_override_fonts/font = ExtResource("2_6veuu")
+theme_override_fonts/font = ExtResource("2_a8m4y")
 theme_override_font_sizes/font_size = 40
 text = "C"
 
 [node name="V" type="Button" parent="MarginContainer/Rows/Row3"]
 layout_mode = 2
 size_flags_horizontal = 3
-theme_override_fonts/font = ExtResource("2_6veuu")
+theme_override_fonts/font = ExtResource("2_a8m4y")
 theme_override_font_sizes/font_size = 40
 text = "V"
 
 [node name="B" type="Button" parent="MarginContainer/Rows/Row3"]
 layout_mode = 2
 size_flags_horizontal = 3
-theme_override_fonts/font = ExtResource("2_6veuu")
+theme_override_fonts/font = ExtResource("2_a8m4y")
 theme_override_font_sizes/font_size = 40
 text = "B"
 
 [node name="N" type="Button" parent="MarginContainer/Rows/Row3"]
 layout_mode = 2
 size_flags_horizontal = 3
-theme_override_fonts/font = ExtResource("2_6veuu")
+theme_override_fonts/font = ExtResource("2_a8m4y")
 theme_override_font_sizes/font_size = 40
 text = "N"
 
 [node name="M" type="Button" parent="MarginContainer/Rows/Row3"]
 layout_mode = 2
 size_flags_horizontal = 3
-theme_override_fonts/font = ExtResource("2_6veuu")
+theme_override_fonts/font = ExtResource("2_a8m4y")
 theme_override_font_sizes/font_size = 40
 text = "M"
 
 [node name="-" type="Button" parent="MarginContainer/Rows/Row3"]
 layout_mode = 2
 size_flags_horizontal = 3
-theme_override_fonts/font = ExtResource("2_6veuu")
+theme_override_fonts/font = ExtResource("2_a8m4y")
 theme_override_font_sizes/font_size = 40
 text = "-"

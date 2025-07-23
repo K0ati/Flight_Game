@@ -16,10 +16,10 @@ func _ready() -> void:
 	button_array.append_array(row_1.get_children())
 	button_array.append_array(row_2.get_children())
 	button_array.append_array(row_3.get_children())
-	for child in button_array:
+	for child: Button in button_array:
 		child.pressed.connect(_on_key_pressed.bind(child))
 
-func _on_key_pressed(button: Button):
+func _on_key_pressed(button: Button) -> void:
 	if button == shift:
 		shift_on = not shift_on
 		print("Shift Enabled")
@@ -28,13 +28,13 @@ func _on_key_pressed(button: Button):
 			output_string = output_string.substr(0, output_string.length() - 1)
 		print("Keyboard Backspace")
 	else:
-		var char = button.text.to_upper() if shift_on else button.text.to_lower()
+		var next_letter: String = button.text.to_upper() if shift_on else button.text.to_lower()
 		shift_on = false
 		if output_string.length() <= MAX_STRING_LENGTH:
-			output_string += char
-			print("Character Typed")
+			output_string += next_letter
+			print("next_letteracter Typed")
 		else:
 			print("String Too Long")
-	for i in button_array: # This doesn't really matter for current font but in case of change
-		i.text = i.name.to_upper() if shift_on else i.name.to_lower()
+	for key: Button in button_array: # This doesn't really matter for current font but in case of change
+		key.text = key.name.to_upper() if shift_on else key.name.to_lower()
 	print(output_string)

@@ -77,7 +77,8 @@ size = Vector3(1, 0.35, 0.125)
 height = 0.367188
 radius = 0.912598
 
-[node name="Coin" type="Area3D"]
+[node name="Coin" type="Node3D"]
+transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, 0, 0, 0)
 
 [node name="Circle" type="MeshInstance3D" parent="."]
 transform = Transform3D(-0.7, -1.05697e-07, 4.62017e-15, 0, -3.0598e-08, -0.7, 1.05697e-07, -0.7, 3.0598e-08, 0, 0, -0.1)

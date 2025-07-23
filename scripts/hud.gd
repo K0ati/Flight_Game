@@ -30,7 +30,7 @@ extends CanvasLayer
 @onready var lose_animation: AnimationPlayer = $GameScreens/Lose/LoseAnim
 @onready var tutorial: Panel = $GameScreens/Tutorial
 
-var max_fuel := 20.0 # length of flight in seconds if at full speed
+var max_fuel := 45.0 # length of flight in seconds if at full speed
 var current_fuel : float = max_fuel
 var timer_running := true
 var time := 0.0
@@ -48,8 +48,6 @@ func run_timer(delta: float) -> void:
 	final_time =   min_label.text + sec_label.text
 
 func _process(delta: float) -> void:
-	var pitch := plane_body.rotation.x
-	var roll := plane_body.rotation.z
 	altimeter.update_altitude(plane_body.position.y)
 	compass.update_direction(plane_body.rotation.y)
 	airspeed.update_speed(plane.forward_speed, plane.min_flight_speed, plane.max_flight_speed)
@@ -59,7 +57,7 @@ func _process(delta: float) -> void:
 
 	if (timer_running):
 		run_timer(delta)
-		current_fuel -= delta * (plane.forward_speed + 20) / plane.max_flight_speed
+		current_fuel -= delta * (plane.forward_speed + 5) / plane.max_flight_speed
 		fuel_bar.value = current_fuel / max_fuel * 100
 		if fuel_bar.value <= 0:
 			plane.fuel_empty = true

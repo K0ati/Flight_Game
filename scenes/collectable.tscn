@@ -70,6 +70,7 @@ height = 2.26855
 radius = 5.33203
 
 [node name="Collectable" type="Area3D"]
+transform = Transform3D(1.6, 0, 0, 0, 1.6, 0, 0, 0, 1.6, 0, 0, 0)
 collision_layer = 4
 script = ExtResource("1_ti8a4")
 collectable = ExtResource("2_llfh3")
