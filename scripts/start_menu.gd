@@ -23,3 +23,6 @@ func _on_joystick_button_pressed() -> void:
 
 func _on_start_button_pressed() -> void:
 	Global.load_scene("res://scenes/airplane_hangar.tscn")
+
+func _on_exit_button_pressed() -> void:
+	get_tree().quit()
