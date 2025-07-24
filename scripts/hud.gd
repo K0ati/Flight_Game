@@ -107,6 +107,5 @@ func _on_timer_timeout() -> void:
 	bounds_animation.stop()
 	lose_animation.play("fade_in")
 
-
 func _on_button_pressed() -> void:
 	tutorial.visible = false
