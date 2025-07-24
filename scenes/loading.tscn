@@ -46,7 +46,7 @@ _data = {
 
 [sub_resource type="LabelSettings" id="LabelSettings_yc7uc"]
 font = ExtResource("5_nxo4k")
-font_size = 120
+font_size = 80
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_yc7uc"]
 bg_color = Color(0.509804, 0.509804, 0.509804, 0)
@@ -78,7 +78,7 @@ ProgressBar/styles/fill = SubResource("StyleBoxFlat_dhqfv")
 
 [sub_resource type="LabelSettings" id="LabelSettings_dhqfv"]
 font = ExtResource("4_yt702")
-font_size = 80
+font_size = 60
 
 [node name="Loading" type="Control"]
 layout_mode = 3
@@ -107,10 +107,10 @@ texture = ExtResource("2_yc7uc")
 
 [node name="LoadingLabel" type="Label" parent="."]
 layout_mode = 2
-anchor_left = 0.32526
-anchor_top = 0.706481
-anchor_right = 0.63776
-anchor_bottom = 0.755093
+anchor_left = 0.325
+anchor_top = 0.622222
+anchor_right = 0.6375
+anchor_bottom = 0.719444
 theme_override_fonts/font = ExtResource("4_2ytni")
 theme_override_font_sizes/font_size = 100
 text = "Loading..."
@@ -121,31 +121,25 @@ metadata/_edit_use_anchors_ = true
 
 [node name="ProgressBar" type="ProgressBar" parent="."]
 layout_mode = 2
-anchor_left = 0.326
-anchor_top = 0.787
-anchor_right = 0.639
-anchor_bottom = 0.819
-offset_left = -148.84
-offset_top = -38.9202
-offset_right = 149.24
-offset_bottom = -5.04016
+anchor_left = 0.248479
+anchor_top = 0.725963
+anchor_right = 0.716729
+anchor_bottom = 0.789852
 theme = SubResource("Theme_101rs")
 theme_override_fonts/font = ExtResource("5_nxo4k")
 theme_override_font_sizes/font_size = 60
 step = 0.1
+metadata/_edit_use_anchors_ = true
 
 [node name="FunFact" type="Label" parent="."]
 custom_minimum_size = Vector2(1200, 0)
 layout_mode = 2
-anchor_left = 0.272135
-anchor_top = 0.815278
-anchor_right = 0.692969
-anchor_bottom = 0.974537
-offset_left = -260.0
-offset_top = 22.0
-offset_right = 266.0
-offset_bottom = -19.0
+anchor_left = 0.136458
+anchor_top = 0.805556
+anchor_right = 0.83125
+anchor_bottom = 0.984259
 text = "Fun Fact:"
 label_settings = SubResource("LabelSettings_dhqfv")
 horizontal_alignment = 1
 autowrap_mode = 3
+metadata/_edit_use_anchors_ = true

@@ -681,7 +681,7 @@ Button/styles/pressed = SubResource("StyleBoxFlat_76yb8")
 
 [sub_resource type="LabelSettings" id="LabelSettings_rj8ej"]
 font = ExtResource("28_2ajv4")
-font_size = 150
+font_size = 100
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_1sikr"]
 bg_color = Color(0.290196, 0.611765, 0.65098, 0.784314)
@@ -921,43 +921,46 @@ grow_vertical = 2
 [node name="PlayButton" type="Button" parent="MainUI"]
 layout_mode = 1
 anchors_preset = -1
-anchor_left = 0.409896
-anchor_top = 0.834259
-anchor_right = 0.595312
-anchor_bottom = 0.918981
+anchor_left = 0.417708
+anchor_top = 0.852778
+anchor_right = 0.614021
+anchor_bottom = 0.953704
 offset_left = -4.0
 offset_top = -2.0
-offset_right = -16.0
+offset_right = -20.92
 offset_bottom = -4.99988
 theme = SubResource("Theme_a1egb")
 theme_override_constants/icon_max_width = 100
 theme_override_fonts/font = ExtResource("22_ie1c1")
-theme_override_font_sizes/font_size = 150
+theme_override_font_sizes/font_size = 100
 theme_override_icons/icon = ExtResource("25_yntvg")
 text = "Play"
 expand_icon = true
 metadata/_edit_use_anchors_ = true
 
 [node name="ToggleSelect" type="Button" parent="MainUI"]
-layout_mode = 0
-offset_left = 34.0
-offset_top = 39.0
-offset_right = 1034.0
-offset_bottom = 208.0
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.015625
+anchor_top = 0.0231481
+anchor_right = 0.252604
+anchor_bottom = 0.0944444
+offset_right = 3.05176e-05
 theme = SubResource("Theme_a1egb")
 theme_override_constants/icon_max_width = 140
 theme_override_fonts/font = ExtResource("29_2ajv4")
-theme_override_font_sizes/font_size = 160
+theme_override_font_sizes/font_size = 50
 theme_override_icons/icon = ExtResource("25_0jpbf")
 text = "Map Selector"
 expand_icon = true
+metadata/_edit_use_anchors_ = true
 
 [node name="PlaneRight" type="Button" parent="MainUI"]
 layout_mode = 0
-offset_left = 2300.0
-offset_top = 1800.0
-offset_right = 2480.0
-offset_bottom = 1980.0
+offset_left = 1188.0
+offset_top = 919.0
+offset_right = 1284.0
+offset_bottom = 1015.0
 theme = SubResource("Theme_ry322")
 icon = ExtResource("19_rj8ej")
 icon_alignment = 1
@@ -965,10 +968,10 @@ expand_icon = true
 
 [node name="PlaneLeft" type="Button" parent="MainUI"]
 layout_mode = 0
-offset_left = 1551.0
-offset_top = 1800.0
-offset_right = 1731.0
-offset_bottom = 1980.0
+offset_left = 765.0
+offset_top = 915.0
+offset_right = 868.0
+offset_bottom = 1018.0
 rotation = 6.28318
 scale = Vector2(-1, 1)
 theme = SubResource("Theme_si8xp")
@@ -979,10 +982,10 @@ expand_icon = true
 [node name="ResetButton" type="Button" parent="MainUI"]
 layout_mode = 1
 anchors_preset = -1
-anchor_left = 0.947135
-anchor_top = 0.0143519
-anchor_right = 0.993412
-anchor_bottom = 0.0960401
+anchor_left = 0.955729
+anchor_top = 0.0138889
+anchor_right = 0.993074
+anchor_bottom = 0.0791172
 offset_right = 7.29736
 offset_bottom = 8.55342
 grow_horizontal = 0
@@ -997,13 +1000,10 @@ metadata/_edit_use_anchors_ = true
 [node name="PlaneLabel" type="Label" parent="MainUI"]
 layout_mode = 1
 anchors_preset = -1
-anchor_left = 0.29974
-anchor_top = 0.133796
-anchor_right = 0.70026
-anchor_bottom = 0.211574
-offset_left = 244.5
-offset_right = -244.5
-offset_bottom = -37.0
+anchor_left = 0.318229
+anchor_top = 0.133333
+anchor_right = 0.682292
+anchor_bottom = 0.214815
 grow_horizontal = 2
 text = "Wright Flyer"
 label_settings = SubResource("LabelSettings_rj8ej")
@@ -1014,10 +1014,10 @@ metadata/_edit_use_anchors_ = true
 [node name="InfoDisplay" type="Panel" parent="MainUI" node_paths=PackedStringArray("hangar", "specs_label", "label_1", "label_2", "label_3", "label_4", "label_5")]
 layout_mode = 1
 anchors_preset = -1
-anchor_left = 0.0539063
-anchor_top = 0.115278
-anchor_right = 0.291146
-anchor_bottom = 0.357408
+anchor_left = 0.0385417
+anchor_top = 0.115741
+anchor_right = 0.296875
+anchor_bottom = 0.39537
 offset_bottom = -6.10352e-05
 theme_override_styles/panel = SubResource("StyleBoxFlat_1sikr")
 script = ExtResource("27_v0k7b")
@@ -1031,8 +1031,8 @@ label_5 = NodePath("MarginContainer/InfoCointainer/Weight")
 metadata/_edit_use_anchors_ = true
 
 [node name="NoteIMG" type="Sprite2D" parent="MainUI/InfoDisplay"]
-position = Vector2(897, 42.2601)
-scale = Vector2(0.214111, 0.221475)
+position = Vector2(489, 11)
+scale = Vector2(0.12561, 0.12993)
 texture = ExtResource("30_a1egb")
 
 [node name="MarginContainer" type="MarginContainer" parent="MainUI/InfoDisplay"]
@@ -1053,38 +1053,38 @@ layout_mode = 2
 [node name="Specs" type="Label" parent="MainUI/InfoDisplay/MarginContainer/InfoCointainer"]
 layout_mode = 2
 theme_override_fonts/font = ExtResource("29_2ajv4")
-theme_override_font_sizes/font_size = 70
+theme_override_font_sizes/font_size = 50
 text = "Specs:"
 horizontal_alignment = 1
 
 [node name="Date" type="Label" parent="MainUI/InfoDisplay/MarginContainer/InfoCointainer"]
 layout_mode = 2
 theme_override_fonts/font = ExtResource("29_2ajv4")
-theme_override_font_sizes/font_size = 70
+theme_override_font_sizes/font_size = 35
 text = "Stat:"
 
 [node name="Inventor" type="Label" parent="MainUI/InfoDisplay/MarginContainer/InfoCointainer"]
 layout_mode = 2
 theme_override_fonts/font = ExtResource("29_2ajv4")
-theme_override_font_sizes/font_size = 70
+theme_override_font_sizes/font_size = 35
 text = "Stat:"
 
 [node name="Wingspan" type="Label" parent="MainUI/InfoDisplay/MarginContainer/InfoCointainer"]
 layout_mode = 2
 theme_override_fonts/font = ExtResource("29_2ajv4")
-theme_override_font_sizes/font_size = 70
+theme_override_font_sizes/font_size = 35
 text = "Stat:"
 
 [node name="Speed" type="Label" parent="MainUI/InfoDisplay/MarginContainer/InfoCointainer"]
 layout_mode = 2
 theme_override_fonts/font = ExtResource("29_2ajv4")
-theme_override_font_sizes/font_size = 70
+theme_override_font_sizes/font_size = 35
 text = "Stat:"
 
 [node name="Weight" type="Label" parent="MainUI/InfoDisplay/MarginContainer/InfoCointainer"]
 layout_mode = 2
 theme_override_fonts/font = ExtResource("29_2ajv4")
-theme_override_font_sizes/font_size = 70
+theme_override_font_sizes/font_size = 35
 text = "Stat:"
 
 [node name="MapSelect" type="Panel" parent="MainUI"]

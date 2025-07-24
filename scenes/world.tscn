@@ -266,21 +266,21 @@ bg_color = Color(0.105882, 0.631373, 1, 0.784314)
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_xo05s"]
 bg_color = Color(0.75859, 0.587548, 3.85046e-07, 1)
-border_width_left = 5
-border_width_top = 5
-border_width_right = 5
-border_width_bottom = 5
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
 border_color = Color(1, 1, 1, 1)
 corner_radius_top_right = 100
 corner_radius_bottom_left = 100
 
 [sub_resource type="LabelSettings" id="LabelSettings_jhx03"]
 font = ExtResource("12_o8fc1")
-font_size = 50
+font_size = 25
 
 [sub_resource type="LabelSettings" id="LabelSettings_o8fc1"]
 font = ExtResource("7_q5onr")
-font_size = 20
+font_size = 11
 
 [node name="World" type="Node3D" node_paths=PackedStringArray("plane")]
 script = ExtResource("1_4mrxx")
@@ -318,16 +318,18 @@ plane = NodePath("../Plane")
 [node name="OutBounds" type="Panel" parent="HUD/GameScreens"]
 visible = false
 modulate = Color(1, 1, 1, 0)
-anchors_preset = -1
-anchor_left = 0.370313
-anchor_top = 0.336111
-anchor_right = 0.615292
-anchor_bottom = 0.560201
-offset_right = -596.723
-offset_bottom = -307.035
-scale = Vector2(2.73466, 2.73466)
+z_index = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 701.0
+offset_top = 283.0
+offset_right = -814.0
+offset_bottom = -563.0
+grow_horizontal = 2
+grow_vertical = 2
+scale = Vector2(1.19085, 1.19085)
 theme_override_styles/panel = SubResource("StyleBoxFlat_o8fc1")
-metadata/_edit_use_anchors_ = true
 
 [node name="Label" type="Label" parent="HUD/GameScreens/OutBounds"]
 layout_mode = 1
@@ -356,16 +358,18 @@ one_shot = true
 [node name="Win" type="Panel" parent="HUD/GameScreens"]
 visible = false
 modulate = Color(1, 1, 1, 0)
-anchors_preset = -1
-anchor_left = 0.325781
-anchor_top = 0.074537
-anchor_right = 0.658585
-anchor_bottom = 0.794294
-offset_right = -802.965
-offset_bottom = -1044.67
-scale = Vector2(3.04838, 3.04838)
+z_index = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 599.0
+offset_top = 71.0
+offset_right = -916.0
+offset_bottom = -554.0
+grow_horizontal = 2
+grow_vertical = 2
+scale = Vector2(1.7131, 1.7131)
 theme_override_styles/panel = SubResource("StyleBoxFlat_7t5mc")
-metadata/_edit_use_anchors_ = true
 
 [node name="VBoxContainer" type="VBoxContainer" parent="HUD/GameScreens/Win"]
 layout_mode = 1
@@ -427,12 +431,11 @@ libraries = {
 }
 
 [node name="Keyboard" parent="HUD/GameScreens" instance=ExtResource("6_pm21f")]
-visible = false
 z_index = 2
-anchor_left = 0.377344
-anchor_top = 0.652778
-anchor_right = 0.660156
-anchor_bottom = 0.815278
+anchor_left = 0.310417
+anchor_top = 0.642593
+anchor_right = 0.669792
+anchor_bottom = 0.805556
 offset_left = 4.0
 offset_top = 4.0
 offset_right = 4.0
@@ -441,6 +444,7 @@ offset_bottom = 4.0
 [node name="Lose" type="Panel" parent="HUD/GameScreens"]
 visible = false
 modulate = Color(1, 1, 1, 0)
+z_index = 1
 anchors_preset = -1
 anchor_left = 0.35651
 anchor_top = 0.305093
@@ -454,8 +458,13 @@ layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
+offset_left = 75.5007
+offset_top = 46.4996
+offset_right = 158.5
+offset_bottom = 46.4996
 grow_horizontal = 2
 grow_vertical = 2
+scale = Vector2(0.629217, 0.629217)
 theme_override_fonts/font = ExtResource("7_dss4m")
 theme_override_font_sizes/font_size = 100
 text = "You crashed..."
@@ -463,18 +472,20 @@ horizontal_alignment = 1
 vertical_alignment = 1
 
 [node name="ResetButton" type="Button" parent="HUD/GameScreens/Lose"]
+z_index = 2
 layout_mode = 1
 anchors_preset = 7
 anchor_left = 0.5
 anchor_top = 1.0
 anchor_right = 0.5
 anchor_bottom = 1.0
-offset_left = -271.0
-offset_top = -188.0
-offset_right = 271.0
-offset_bottom = -93.0
+offset_left = -158.0
+offset_top = -94.0004
+offset_right = 384.0
+offset_bottom = 0.999634
 grow_horizontal = 2
 grow_vertical = 0
+scale = Vector2(0.599036, 0.599036)
 tooltip_text = "Back to Hangar"
 theme = SubResource("Theme_o8fc1")
 theme_override_fonts/font = ExtResource("5_xo05s")
@@ -487,11 +498,30 @@ libraries = {
 }
 
 [node name="Tutorial" type="Panel" parent="HUD/GameScreens"]
-offset_left = 837.0
-offset_top = 137.0
-offset_right = 2995.0
-offset_bottom = 1511.0
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 372.0
+offset_top = 77.0
+offset_right = -331.0
+offset_bottom = -331.0
+grow_horizontal = 2
+grow_vertical = 2
 theme_override_styles/panel = SubResource("StyleBoxFlat_pm21f")
+
+[node name="TutorialButton" type="Button" parent="HUD/GameScreens/Tutorial"]
+z_index = 10
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -370.0
+offset_top = -82.0
+offset_right = 329.0
+offset_bottom = 325.0
+grow_horizontal = 2
+grow_vertical = 2
+flat = true
 
 [node name="Label" type="Label" parent="HUD/GameScreens/Tutorial"]
 layout_mode = 1
@@ -501,7 +531,7 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 theme_override_fonts/font = ExtResource("5_xo05s")
-theme_override_font_sizes/font_size = 120
+theme_override_font_sizes/font_size = 50
 text = "Objective:
 
 Collect Artifacts related to court history, then stick a landing before running out of fuel!
@@ -513,62 +543,61 @@ horizontal_alignment = 1
 vertical_alignment = 1
 autowrap_mode = 3
 
-[node name="Button" type="Button" parent="HUD/GameScreens/Tutorial"]
-layout_mode = 0
-offset_left = -917.0
-offset_top = -179.0
-offset_right = 3069.0
-offset_bottom = 2099.0
-flat = true
-
 [node name="Gauges" type="Node" parent="HUD"]
 
 [node name="Altimeter" parent="HUD/Gauges" instance=ExtResource("6_7r4gi")]
-offset_left = 3417.0
-offset_top = 1243.0
-offset_right = 3917.0
-offset_bottom = 1743.0
-scale = Vector2(0.817629, 0.81432)
+offset_left = 1660.0
+offset_top = 543.0
+offset_right = 2160.0
+offset_bottom = 1043.0
+scale = Vector2(0.463039, 0.461165)
 
 [node name="Compass" parent="HUD/Gauges" instance=ExtResource("7_w7kh3")]
-offset_left = 3291.0
-offset_top = 1653.0
-offset_right = 3791.0
-offset_bottom = 2153.0
-scale = Vector2(1.00667, 1.00667)
+offset_left = 1538.0
+offset_top = 767.0
+offset_right = 2038.0
+offset_bottom = 1267.0
+scale = Vector2(0.609865, 0.609865)
 
 [node name="Airspeed" parent="HUD/Gauges" instance=ExtResource("8_e3hyu")]
-offset_left = 8.0
-offset_top = 1632.0
-offset_right = 528.0
-offset_bottom = 2152.0
+anchors_preset = -1
+anchor_left = 0.0078125
+anchor_top = 0.723148
+anchor_right = 0.156212
+anchor_bottom = 0.986969
+offset_right = 235.074
+offset_bottom = 235.074
+scale = Vector2(0.547935, 0.547935)
+metadata/_edit_use_anchors_ = true
 
 [node name="TouchControls" type="Node" parent="HUD"]
 
 [node name="Joystick" parent="HUD/TouchControls" instance=ExtResource("13_jhx03")]
-position = Vector2(2987, 1828)
-scale = Vector2(3.8372, 3.8372)
+position = Vector2(1440, 943)
 
 [node name="Throttle" parent="HUD/TouchControls" instance=ExtResource("10_xo05s")]
-position = Vector2(725, 1896)
+position = Vector2(389, 931)
+scale = Vector2(1.5, 1.5)
 
 [node name="Indicators" type="Node" parent="HUD"]
 
 [node name="FuelBar" parent="HUD/Indicators" instance=ExtResource("12_q5onr")]
-offset_left = 1203.0
-offset_top = 1806.0
-offset_right = 1503.0
-offset_bottom = 1821.0
-scale = Vector2(4.76, 4.76)
+offset_left = 563.0
+offset_top = 919.0
+offset_right = 863.0
+offset_bottom = 934.0
+scale = Vector2(2.40842, 2.40842)
 
 [node name="CoinCounter" type="Panel" parent="HUD/Indicators"]
 anchors_preset = -1
-anchor_left = 0.00885417
-anchor_top = 0.569907
-anchor_right = 0.205396
-anchor_bottom = 0.700111
-offset_right = -542.72
-offset_bottom = -202.24
+anchor_left = 0.003125
+anchor_top = 0.582407
+anchor_right = 0.179271
+anchor_bottom = 0.714259
+offset_right = -243.2
+offset_bottom = -102.4
+grow_horizontal = 2
+grow_vertical = 2
 scale = Vector2(3.56, 3.56)
 theme_override_styles/panel = SubResource("StyleBoxFlat_xo05s")
 metadata/_edit_use_anchors_ = true
@@ -576,10 +605,10 @@ metadata/_edit_use_anchors_ = true
 [node name="CoinLabel" type="Label" parent="HUD/Indicators/CoinCounter"]
 layout_mode = 1
 anchors_preset = -1
-anchor_left = 0.360399
-anchor_top = 0.366235
-anchor_right = 0.742217
-anchor_bottom = 0.948514
+anchor_left = 0.42874
+anchor_top = 0.365169
+anchor_right = 0.810558
+anchor_bottom = 0.965169
 text = "0"
 label_settings = SubResource("LabelSettings_jhx03")
 horizontal_alignment = 2
@@ -587,13 +616,15 @@ vertical_alignment = 1
 metadata/_edit_use_anchors_ = true
 
 [node name="Label" type="Label" parent="HUD/Indicators/CoinCounter"]
-layout_mode = 0
-offset_left = 26.0
-offset_top = 14.0
-offset_right = 149.0
-offset_bottom = 38.0
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.0752925
+anchor_top = 0.119382
+anchor_right = 0.966597
+anchor_bottom = 0.477591
 text = "Points Collected:"
 label_settings = SubResource("LabelSettings_o8fc1")
+metadata/_edit_use_anchors_ = true
 
 [node name="Timer" type="Panel" parent="HUD/Indicators"]
 visible = false
@@ -622,10 +653,10 @@ text = "00"
 anchors_preset = 1
 anchor_left = 1.0
 anchor_right = 1.0
-offset_left = -141.0
+offset_left = -103.0
 offset_top = 20.0
-offset_right = -18.0
-offset_bottom = 143.0
+offset_right = -20.0
+offset_bottom = 103.0
 grow_horizontal = 0
 scale = Vector2(0.957166, 0.957166)
 tooltip_text = "Back to Hangar"
@@ -640,5 +671,5 @@ expand_icon = true
 [connection signal="timeout" from="HUD/GameScreens/OutBounds/Timer" to="HUD" method="_on_timer_timeout"]
 [connection signal="pressed" from="HUD/GameScreens/Win/ResetButton" to="." method="_on_reset_button_pressed"]
 [connection signal="pressed" from="HUD/GameScreens/Lose/ResetButton" to="." method="_on_reset_button_pressed"]
-[connection signal="pressed" from="HUD/GameScreens/Tutorial/Button" to="HUD" method="_on_button_pressed"]
+[connection signal="pressed" from="HUD/GameScreens/Tutorial/TutorialButton" to="HUD" method="_on_button_pressed"]
 [connection signal="pressed" from="HUD/ResetButton" to="." method="_on_reset_button_pressed"]
