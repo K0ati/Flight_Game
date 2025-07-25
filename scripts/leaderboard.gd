@@ -1,10 +1,9 @@
-extends Control
+extends PanelContainer
 
 @export var timer : CanvasLayer
-@export var keyboard : Panel
-@onready var player_name : TextEdit = $MarginContainer/VBoxContainer/HBoxContainer/Name
-@onready var board : VBoxContainer = $MarginContainer/VBoxContainer/Board
-@onready var input_name: TextEdit = $MarginContainer/VBoxContainer/HBoxContainer/Name
+@export var keyboard : PanelContainer
+@onready var player_name: TextEdit = %Name
+@onready var board: VBoxContainer = %Board
 
 var date : String = Time.get_date_string_from_system()
 var db : SQLite
@@ -27,10 +26,10 @@ func _ready() -> void: # Make table
 	db.create_table("leaderboard", table)
 
 func _process(_delta: float) -> void: # Type
-	if input_name.has_focus():
+	if player_name.has_focus():
 		inputting = true
 		keyboard.visible = true
-	input_name.text = keyboard.output_string
+	player_name.text = keyboard.output_string
 
 func _on_enter_pressed() -> void:
 	keyboard.visible = false
@@ -43,7 +42,7 @@ func _on_enter_pressed() -> void:
 
 	var data := {
 		"name" : player_name.text,
-		"score" : int(Global.coins),
+		"score" : int(Global.points),
 		"time" : timer.final_time,
 		"date" : date
 	}

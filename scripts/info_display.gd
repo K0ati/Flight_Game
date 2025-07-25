@@ -1,4 +1,4 @@
-extends Control
+extends PanelContainer
 
 @export var hangar : Node3D
 @export var specs_label: Label

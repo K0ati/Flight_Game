@@ -1,4 +1,4 @@
-extends Panel
+extends PanelContainer
 
 @onready var row_1: HBoxContainer = $MarginContainer/Rows/Row1
 @onready var row_2: HBoxContainer = $MarginContainer/Rows/Row2

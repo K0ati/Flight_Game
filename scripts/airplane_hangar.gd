@@ -3,16 +3,19 @@ extends Node3D
 @export var plane_options: Array[Plane_Class]
 @export var map_options: Array[Map_Class]
 
-@onready var plane_right: Button = $MainUI/PlaneRight
-@onready var plane_left: Button = $MainUI/PlaneLeft
-@onready var map_select: Control = $MainUI/MapSelect
-@onready var plane_display_node: Node3D = $PlaneShell
-@onready var toggle_select: Button = $MainUI/ToggleSelect
-@onready var plane_label: Label = $MainUI/PlaneLabel
-@onready var map_label: Label = $MainUI/MapSelect/MapLabel
-@onready var display: TextureRect = $MainUI/MapSelect/MapDisplay
+@onready var plane_left: Button = %PlaneLeft
+@onready var plane_right: Button = %PlaneRight
+@onready var toggle_select: Button = %ToggleSelect
+@onready var plane_label: Label = %PlaneLabel
+@onready var map_label: Label = %MapLabel
+@onready var display: TextureRect = %MapDisplay
+@onready var map_select: Control = %MapUI
+@onready var plane_info: HBoxContainer = %MidUI
 
+@onready var plane_shell: Node3D = $PlaneShell
 @onready var hangar_camera: Camera3D = $PlaneShell/HangarCamera
+@onready var plane_anim: AnimationPlayer = $MainUI/PlaneUI/PlaneUIAnim
+@onready var map_anim: AnimationPlayer = $MainUI/MapUI/MapUIAnim
 
 @onready var selected_plane: Plane_Class = plane_options[0]
 @onready var selected_map: Map_Class = map_options[0]
@@ -23,19 +26,20 @@ var selecting_plane: bool = true
 var current_plane: Node3D = null
 var current_map: Node3D = null
 
+const DEFAULT_PLANE_ANGLE: float = 160
+
 func _ready() -> void:
-	hangar_camera.make_current()
 	update_plane_display()
 	update_map_display()
 
 func update_plane_display() -> void:
 	if current_plane:
 		current_plane.queue_free()
-
+	
 	selected_plane = plane_options[plane_index]
 	current_plane = selected_plane.mesh.instantiate()
-	plane_display_node.add_child(current_plane)
-	plane_display_node.rotation = Vector3(0, deg_to_rad(160), 0) # Default orientation
+	plane_shell.add_child(current_plane)
+	plane_shell.rotation = Vector3(0, deg_to_rad(DEFAULT_PLANE_ANGLE), 0)
 	plane_label.text = selected_plane.plane_name
 
 func update_map_display() -> void:
@@ -62,17 +66,17 @@ func _on_map_right_pressed() -> void:
 	update_map_display()
 
 func _on_toggle_select_pressed() -> void:
-	toggle_select.text = "Hangar" if selecting_plane else "Map Selector"
 	selecting_plane = not selecting_plane
-	plane_right.visible = selecting_plane # Show arrows if selecting plane
-	plane_left.visible = selecting_plane
-	map_select.visible = not selecting_plane
+	toggle_select.text = "Map Selector" if selecting_plane else "Hangar" 
+	map_select.z_index = 0 if selecting_plane else 2
+	var anim_name: String = "to_plane" if selecting_plane else "to_map"
+	map_anim.play(anim_name)
+	plane_anim.play(anim_name)
+	for i: Object in [plane_right, plane_left, plane_info]: i.visible = selecting_plane	
 
 func _on_play_button_pressed() -> void:
 	Global.selected_plane = selected_plane
 	Global.selected_map = selected_map
-	Global.front_ray_length = selected_plane.ray_length
-	Global.explosion_radius = selected_plane.explosion_radius
 	Global.load_scene("res://scenes/world.tscn")
 
 func _on_reset_button_pressed() -> void:

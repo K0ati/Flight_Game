@@ -42,6 +42,6 @@ shadow_mesh = SubResource("ArrayMesh_c0y6j")
 [node name="Sketchfab_Scene" type="Node3D"]
 
 [node name="Object_4" type="MeshInstance3D" parent="."]
-transform = Transform3D(1.01301, 0, 0, 0, -3.58638e-06, -1.01301, 0, 1.01301, -3.58638e-06, 0.00315806, 0.371453, -0.00529012)
+transform = Transform3D(5, 0, 0, 0, -2.18557e-07, -5, 0, 5, -2.18557e-07, 0.00315806, 1.21586, -0.00529012)
 mesh = SubResource("ArrayMesh_lanx3")
 skeleton = NodePath("")

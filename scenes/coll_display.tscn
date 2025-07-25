@@ -1,0 +1,121 @@
+[gd_scene load_steps=14 format=3 uid="uid://dgfbkfr6w3y1y"]
+
+[ext_resource type="StyleBox" uid="uid://b8waa36njx0by" path="res://assets/details/themes/bright_theme.tres" id="1_qkphl"]
+[ext_resource type="FontFile" uid="uid://wfrvdj5l5sjt" path="res://assets/fonts/airstrike/airstrikelaser.ttf" id="2_6abaj"]
+[ext_resource type="Texture2D" uid="uid://b3hrdboy1xfb8" path="res://assets/collectables/monkey/monkeytime3_copy-removebg-preview.png" id="3_mgmen"]
+[ext_resource type="Texture2D" uid="uid://d38c03fk7hb2d" path="res://assets/collectables/flag/flag-removebg-preview.png" id="4_027f0"]
+[ext_resource type="Texture2D" uid="uid://c011qij6w5hmo" path="res://assets/collectables/fleckvieh_cow/moo.jpg" id="5_e4u4n"]
+[ext_resource type="Texture2D" uid="uid://boysqmu2t2hxh" path="res://assets/collectables/copyright_sign/copyright.png" id="6_1dn4l"]
+[ext_resource type="Texture2D" uid="uid://diflkkmmp0lnm" path="res://assets/collectables/hammer/law.png" id="7_2i3qh"]
+[ext_resource type="Texture2D" uid="uid://b3ks8rliijxpc" path="res://assets/collectables/lincoln_patent/lincoln_patent.jpg" id="8_027f0"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_jhseo"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_e6e3s"]
+content_margin_left = 10.0
+content_margin_right = 30.0
+bg_color = Color(0.288634, 0.662869, 0.711369, 1)
+border_width_bottom = 8
+border_color = Color(0.0966374, 0.376498, 0.396891, 1)
+corner_radius_top_left = 8
+corner_radius_top_right = 8
+corner_radius_bottom_right = 8
+corner_radius_bottom_left = 8
+shadow_color = Color(0, 0, 0, 0.517647)
+shadow_size = 2
+shadow_offset = Vector2(3, 3)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_v0k7b"]
+content_margin_left = 10.0
+content_margin_right = 30.0
+bg_color = Color(0.288634, 0.662869, 0.711369, 1)
+border_width_bottom = 8
+border_color = Color(0.0966374, 0.376498, 0.396891, 1)
+corner_radius_top_left = 8
+corner_radius_top_right = 8
+corner_radius_bottom_right = 8
+corner_radius_bottom_left = 8
+shadow_color = Color(0, 0, 0, 0.517647)
+shadow_size = 4
+shadow_offset = Vector2(0, 5)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_0jpbf"]
+content_margin_left = 10.0
+content_margin_right = 30.0
+bg_color = Color(0.288634, 0.662869, 0.711369, 1)
+border_width_bottom = 4
+border_color = Color(0.0966374, 0.376498, 0.396891, 1)
+corner_radius_top_left = 8
+corner_radius_top_right = 8
+corner_radius_bottom_right = 8
+corner_radius_bottom_left = 8
+shadow_color = Color(0, 0, 0, 0.517647)
+shadow_size = 2
+shadow_offset = Vector2(0, 3)
+
+[sub_resource type="Theme" id="Theme_kpybi"]
+default_font = ExtResource("2_6abaj")
+Button/font_sizes/font_size = 50
+Button/styles/focus = SubResource("StyleBoxEmpty_jhseo")
+Button/styles/hover = SubResource("StyleBoxFlat_e6e3s")
+Button/styles/normal = SubResource("StyleBoxFlat_v0k7b")
+Button/styles/pressed = SubResource("StyleBoxFlat_0jpbf")
+PanelContainer/styles/panel = ExtResource("1_qkphl")
+
+[node name="Collects" type="PanelContainer"]
+offset_right = 650.0
+offset_bottom = 480.0
+size_flags_horizontal = 3
+theme = SubResource("Theme_kpybi")
+
+[node name="GridContainer" type="GridContainer" parent="."]
+layout_mode = 2
+columns = 3
+
+[node name="TextureRect" type="TextureRect" parent="GridContainer"]
+custom_minimum_size = Vector2(0, 200)
+layout_mode = 2
+size_flags_horizontal = 6
+size_flags_vertical = 6
+texture = ExtResource("3_mgmen")
+expand_mode = 3
+
+[node name="TextureRect2" type="TextureRect" parent="GridContainer"]
+custom_minimum_size = Vector2(0, 200)
+layout_mode = 2
+size_flags_horizontal = 6
+size_flags_vertical = 6
+texture = ExtResource("4_027f0")
+expand_mode = 3
+
+[node name="TextureRect3" type="TextureRect" parent="GridContainer"]
+custom_minimum_size = Vector2(0, 200)
+layout_mode = 2
+size_flags_horizontal = 6
+size_flags_vertical = 6
+texture = ExtResource("5_e4u4n")
+expand_mode = 3
+
+[node name="TextureRect4" type="TextureRect" parent="GridContainer"]
+custom_minimum_size = Vector2(0, 200)
+layout_mode = 2
+size_flags_horizontal = 6
+size_flags_vertical = 6
+texture = ExtResource("6_1dn4l")
+expand_mode = 3
+
+[node name="TextureRect5" type="TextureRect" parent="GridContainer"]
+custom_minimum_size = Vector2(0, 200)
+layout_mode = 2
+size_flags_horizontal = 6
+size_flags_vertical = 6
+texture = ExtResource("7_2i3qh")
+expand_mode = 3
+
+[node name="TextureRect6" type="TextureRect" parent="GridContainer"]
+custom_minimum_size = Vector2(0, 200)
+layout_mode = 2
+size_flags_horizontal = 6
+size_flags_vertical = 6
+texture = ExtResource("8_027f0")
+expand_mode = 3

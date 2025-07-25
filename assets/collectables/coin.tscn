@@ -1,4 +1,4 @@
-[gd_scene load_steps=16 format=4 uid="uid://saxo2uyg38y4"]
+[gd_scene load_steps=15 format=4 uid="uid://saxo2uyg38y4"]
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_xgqka"]
 
@@ -73,10 +73,6 @@ size = Vector3(0.9, 0.1, 0.135)
 material = SubResource("StandardMaterial3D_i64fm")
 size = Vector3(1, 0.35, 0.125)
 
-[sub_resource type="CylinderShape3D" id="CylinderShape3D_5g3jx"]
-height = 0.367188
-radius = 0.912598
-
 [node name="Coin" type="Node3D"]
 transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, 0, 0, 0)
 
@@ -124,7 +120,3 @@ skeleton = NodePath("../..")
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.05, 0, 0)
 mesh = SubResource("BoxMesh_wnlwo")
 skeleton = NodePath("../..")
-
-[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
-transform = Transform3D(1, 0, 0, 0, 2.98023e-08, 1, 0, -1, 2.98023e-08, 0, 0, 0)
-shape = SubResource("CylinderShape3D_5g3jx")

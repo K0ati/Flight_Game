@@ -43,12 +43,13 @@ signal win
 signal lose
 
 func _ready() -> void:
-	front_ray.target_position.z = -Global.front_ray_length
-	explosion.rad = Global.explosion_radius
+	var plane_resource: Plane_Class = Global.selected_plane
+	front_ray.target_position.z = -plane_resource.ray_length
+	explosion.rad = plane_resource.explosion_radius
 	explosion.update_explosion()
 	global_position = Global.selected_map.starting_coords
 
-	plane_scene = Global.selected_plane.mesh.instantiate()
+	plane_scene = plane_resource.mesh.instantiate()
 	plane_scene.rotation.y = deg_to_rad(Global.selected_map.starting_rotation)
 	add_child(plane_scene)
 	plane_scene.add_to_group("player")

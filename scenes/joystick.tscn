@@ -1,9 +1,9 @@
 [gd_scene load_steps=5 format=3 uid="uid://dm6q0abakck7u"]
 
 [ext_resource type="Script" uid="uid://csrj6jm0vbq5c" path="res://scripts/joystick.gd" id="1_ii2vn"]
-[ext_resource type="Texture2D" uid="uid://bf8d1dmlueowi" path="res://Assets/Images/joyring.png" id="2_w2jn3"]
-[ext_resource type="Texture2D" uid="uid://6m020ckni7jb" path="res://Assets/Images/joyknobpng.png" id="3_voruw"]
-[ext_resource type="Script" uid="uid://dhc08jsub0t60" path="res://scripts/Knob.gd" id="4_luu5j"]
+[ext_resource type="Texture2D" uid="uid://bf8d1dmlueowi" path="res://assets/details/Images/joyring.png" id="2_w2jn3"]
+[ext_resource type="Texture2D" uid="uid://6m020ckni7jb" path="res://assets/details/Images/joyknobpng.png" id="3_voruw"]
+[ext_resource type="Script" uid="uid://dhc08jsub0t60" path="res://scripts/knob.gd" id="4_luu5j"]
 
 [node name="Joystick" type="Node2D"]
 scale = Vector2(1.5, 1.5)

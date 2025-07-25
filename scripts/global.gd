@@ -1,6 +1,6 @@
 extends Node
 
-var coins: int = 0
+var points: int = 0
 var selected_plane: Plane_Class = null
 var selected_map: Map_Class = null
 var plane_state: int = 0
