@@ -119,7 +119,13 @@ func _physics_process(delta: float) -> void: # Flight Implementation
 		weight += 0.7
 		if not grounded:
 			plane_scene.rotation.x = lerp(plane_scene.rotation.x, -PI/3, weight * .01 * delta)
-
+	
+	if Global.plane_state == 2: # Facilitate landing
+		target_speed = lerpf(target_speed, 0.0, 0.05)
+		plane_scene.rotation.x = lerp(plane_scene.rotation.x, 0.0, 0.1)
+		if not floor_ray.is_colliding():
+			plane_scene.global_position.y -= 5 * delta
+	
 	# Move
 	forward_speed = lerpf(forward_speed, target_speed, acceleration * delta)
 	plane_scene.velocity = -plane_scene.basis.z * forward_speed
@@ -133,7 +139,8 @@ func _physics_process(delta: float) -> void: # Flight Implementation
 	camera.global_transform = camera.global_transform.interpolate_with(camera_target, lerp_speed * delta)
 	camera.look_at(plane_scene.global_transform.origin)
 
-	# Conditions
+	# Win Conditions
+		
 	if Global.plane_state == 2 and forward_speed < 1 and not flight_over:
 		win.emit()
 		flight_over = true

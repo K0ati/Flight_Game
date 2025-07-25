@@ -17,7 +17,7 @@ func _process(delta: float) -> void:
 
 	if (rotating):
 		next_mouse_position = get_viewport().get_mouse_position()
-		rotate_y((next_mouse_position.x - prev_mouse_position.x) * .35 * delta)
+		rotate_y((next_mouse_position.x - prev_mouse_position.x) * delta)
 		prev_mouse_position = next_mouse_position
 
 	camera.global_position = lerp(camera.global_position, global_position + get_parent().selected_plane.zoom * offset * .3, .2)
