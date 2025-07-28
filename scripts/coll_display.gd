@@ -9,7 +9,7 @@ var collectable_focused: bool = false
 func _ready() -> void:
 	display_on = false
 
-func _process(delta: float) -> void:
+func _process(_delta: float) -> void:
 	if not display_on:
 		return
 	
@@ -46,5 +46,5 @@ func show_display() -> void:
 		image.expand_mode = TextureRect.EXPAND_IGNORE_SIZE
 		image.stretch_mode = TextureRect.STRETCH_KEEP_ASPECT_CENTERED
 		image.focus_mode = Control.FOCUS_CLICK	
-		image.custom_minimum_size.y = size.y / ceil(Global.collectable_array.size() / grid_container.columns)
+		image.custom_minimum_size.y = int(size.y / ceil(Global.collectable_array.size()) / grid_container.columns)
 		panel.add_child(image)
