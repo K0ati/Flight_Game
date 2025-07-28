@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://c011qij6w5hmo"
-path="res://.godot/imported/moo.jpg-8d0b506a4b2e90972d5e01f7acd33ab3.ctex"
+path="res://.godot/imported/cow.jpg-f0d6a9821823328fb4af0ad5e57d1e78.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/collectables/fleckvieh_cow/moo.jpg"
-dest_files=["res://.godot/imported/moo.jpg-8d0b506a4b2e90972d5e01f7acd33ab3.ctex"]
+source_file="res://assets/collectables/cow/cow.jpg"
+dest_files=["res://.godot/imported/cow.jpg-f0d6a9821823328fb4af0ad5e57d1e78.ctex"]
 
 [params]
 

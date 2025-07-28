@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="Collectable_Class" load_steps=4 format=3 uid="uid://v6e7dqyqvgw3"]
+
+[ext_resource type="Script" uid="uid://hhf3daj0gj15" path="res://scripts/class_resources/collectable_class.gd" id="1_eub7w"]
+[ext_resource type="Texture2D" uid="uid://b3hrdboy1xfb8" path="res://assets/collectables/monkey/monkeytime3_copy-removebg-preview.png" id="1_xly70"]
+[ext_resource type="PackedScene" uid="uid://bybe0s3w81isi" path="res://assets/collectables/monkey/monkey.tscn" id="2_ecgn6"]
+
+[resource]
+script = ExtResource("1_eub7w")
+collectable_name = "Monkey"
+mesh = ExtResource("2_ecgn6")
+description = "Ms. Baker"
+display_image = ExtResource("1_xly70")
+point_value = 7
+fuel_boost = 5.0
+metadata/_custom_type_script = "uid://hhf3daj0gj15"

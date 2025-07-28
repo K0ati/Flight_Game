@@ -1,7 +1,7 @@
 [gd_scene load_steps=25 format=4 uid="uid://d3ew3wmlr4sfh"]
 
-[ext_resource type="Texture2D" uid="uid://d4ib7odslyo7c" path="res://assets/collectables/hammer/tex/D_Wood_Plain_Oak_03_DIFF.jpg" id="1_mbdk6"]
-[ext_resource type="Texture2D" uid="uid://5lpd3tmkkvvi" path="res://assets/collectables/hammer/tex/D_Wood_Plain_Oak_03_NORM_OGL.jpg" id="2_uqo0j"]
+[ext_resource type="Texture2D" uid="uid://d4ib7odslyo7c" path="res://assets/collectables/gavel/tex/D_Wood_Plain_Oak_03_DIFF.jpg" id="1_mbdk6"]
+[ext_resource type="Texture2D" uid="uid://5lpd3tmkkvvi" path="res://assets/collectables/gavel/tex/D_Wood_Plain_Oak_03_NORM_OGL.jpg" id="2_uqo0j"]
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_l2hwg"]
 resource_name = "D_Wood_Plain_Oak_03"

@@ -1,6 +1,6 @@
 [gd_scene load_steps=7 format=4 uid="uid://bfveiq0tondhc"]
 
-[ext_resource type="Texture2D" uid="uid://cgmv5wk78ncge" path="res://assets/collectables/fleckvieh_cow/textures/Material.001_baseColor.png" id="1_ubmye"]
+[ext_resource type="Texture2D" uid="uid://cgmv5wk78ncge" path="res://assets/collectables/cow/textures/Material.001_baseColor.png" id="1_ubmye"]
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_movm0"]
 resource_name = "Material.001"

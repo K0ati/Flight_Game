@@ -1,7 +1,7 @@
 [gd_resource type="Resource" script_class="Plane_Class" load_steps=3 format=3 uid="uid://dngw7avk7v5bb"]
 
 [ext_resource type="PackedScene" uid="uid://c82b2xnrf7d68" path="res://assets/plane_models/Boeing-787/boeing_col.tscn" id="1_mf14s"]
-[ext_resource type="Script" uid="uid://vaxpv2y5ewro" path="res://scripts/plane_class.gd" id="2_pdjff"]
+[ext_resource type="Script" uid="uid://vaxpv2y5ewro" path="res://scripts/class_resources/plane_class.gd" id="2_pdjff"]
 
 [resource]
 script = ExtResource("2_pdjff")

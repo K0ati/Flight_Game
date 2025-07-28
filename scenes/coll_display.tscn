@@ -1,13 +1,10 @@
-[gd_scene load_steps=14 format=3 uid="uid://dgfbkfr6w3y1y"]
+[gd_scene load_steps=12 format=3 uid="uid://dgfbkfr6w3y1y"]
 
 [ext_resource type="StyleBox" uid="uid://b8waa36njx0by" path="res://assets/details/themes/bright_theme.tres" id="1_qkphl"]
 [ext_resource type="FontFile" uid="uid://wfrvdj5l5sjt" path="res://assets/fonts/airstrike/airstrikelaser.ttf" id="2_6abaj"]
-[ext_resource type="Texture2D" uid="uid://b3hrdboy1xfb8" path="res://assets/collectables/monkey/monkeytime3_copy-removebg-preview.png" id="3_mgmen"]
-[ext_resource type="Texture2D" uid="uid://d38c03fk7hb2d" path="res://assets/collectables/flag/flag-removebg-preview.png" id="4_027f0"]
-[ext_resource type="Texture2D" uid="uid://c011qij6w5hmo" path="res://assets/collectables/fleckvieh_cow/moo.jpg" id="5_e4u4n"]
-[ext_resource type="Texture2D" uid="uid://boysqmu2t2hxh" path="res://assets/collectables/copyright_sign/copyright.png" id="6_1dn4l"]
-[ext_resource type="Texture2D" uid="uid://diflkkmmp0lnm" path="res://assets/collectables/hammer/law.png" id="7_2i3qh"]
-[ext_resource type="Texture2D" uid="uid://b3ks8rliijxpc" path="res://assets/collectables/lincoln_patent/lincoln_patent.jpg" id="8_027f0"]
+[ext_resource type="Script" uid="uid://dxrfrjwx5ef45" path="res://scripts/coll_display.gd" id="3_e4u4n"]
+[ext_resource type="FontFile" uid="uid://bt8vebkv284al" path="res://assets/fonts/airstrike/airstrikechrome.ttf" id="4_0eq8h"]
+[ext_resource type="Texture2D" uid="uid://boysqmu2t2hxh" path="res://assets/collectables/CC/copyright.png" id="6_1dn4l"]
 
 [sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_jhseo"]
 
@@ -62,60 +59,39 @@ Button/styles/normal = SubResource("StyleBoxFlat_v0k7b")
 Button/styles/pressed = SubResource("StyleBoxFlat_0jpbf")
 PanelContainer/styles/panel = ExtResource("1_qkphl")
 
+[sub_resource type="Theme" id="Theme_xqgta"]
+default_font = ExtResource("4_0eq8h")
+default_font_size = 30
+
 [node name="Collects" type="PanelContainer"]
-offset_right = 650.0
-offset_bottom = 480.0
+offset_right = 296.0
+offset_bottom = 191.0
 size_flags_horizontal = 3
 theme = SubResource("Theme_kpybi")
+script = ExtResource("3_e4u4n")
 
-[node name="GridContainer" type="GridContainer" parent="."]
+[node name="VBoxContainer" type="VBoxContainer" parent="."]
 layout_mode = 2
-columns = 3
 
-[node name="TextureRect" type="TextureRect" parent="GridContainer"]
-custom_minimum_size = Vector2(0, 200)
+[node name="Label" type="Label" parent="VBoxContainer"]
 layout_mode = 2
-size_flags_horizontal = 6
-size_flags_vertical = 6
-texture = ExtResource("3_mgmen")
-expand_mode = 3
+theme = SubResource("Theme_xqgta")
+text = "Artifacts Collected:"
+horizontal_alignment = 1
 
-[node name="TextureRect2" type="TextureRect" parent="GridContainer"]
-custom_minimum_size = Vector2(0, 200)
+[node name="GridContainer" type="GridContainer" parent="VBoxContainer"]
+unique_name_in_owner = true
 layout_mode = 2
-size_flags_horizontal = 6
-size_flags_vertical = 6
-texture = ExtResource("4_027f0")
-expand_mode = 3
+size_flags_vertical = 3
 
-[node name="TextureRect3" type="TextureRect" parent="GridContainer"]
-custom_minimum_size = Vector2(0, 200)
+[node name="PanelContainer" type="PanelContainer" parent="VBoxContainer/GridContainer"]
 layout_mode = 2
-size_flags_horizontal = 6
-size_flags_vertical = 6
-texture = ExtResource("5_e4u4n")
-expand_mode = 3
+size_flags_horizontal = 3
+size_flags_vertical = 3
 
-[node name="TextureRect4" type="TextureRect" parent="GridContainer"]
-custom_minimum_size = Vector2(0, 200)
+[node name="TextureRect" type="TextureRect" parent="VBoxContainer/GridContainer/PanelContainer"]
 layout_mode = 2
-size_flags_horizontal = 6
-size_flags_vertical = 6
+focus_mode = 1
 texture = ExtResource("6_1dn4l")
-expand_mode = 3
-
-[node name="TextureRect5" type="TextureRect" parent="GridContainer"]
-custom_minimum_size = Vector2(0, 200)
-layout_mode = 2
-size_flags_horizontal = 6
-size_flags_vertical = 6
-texture = ExtResource("7_2i3qh")
-expand_mode = 3
-
-[node name="TextureRect6" type="TextureRect" parent="GridContainer"]
-custom_minimum_size = Vector2(0, 200)
-layout_mode = 2
-size_flags_horizontal = 6
-size_flags_vertical = 6
-texture = ExtResource("8_027f0")
-expand_mode = 3
+expand_mode = 1
+stretch_mode = 5

@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://boysqmu2t2hxh"
-path="res://.godot/imported/copyright.png-a64ddf15daaa139da322c6c2c6b77a7d.ctex"
+uid="uid://diflkkmmp0lnm"
+path="res://.godot/imported/gavel.png-1a19ae3878057579989c1befa74e1fc3.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/collectables/copyright_sign/copyright.png"
-dest_files=["res://.godot/imported/copyright.png-a64ddf15daaa139da322c6c2c6b77a7d.ctex"]
+source_file="res://assets/collectables/gavel/gavel.png"
+dest_files=["res://.godot/imported/gavel.png-1a19ae3878057579989c1befa74e1fc3.ctex"]
 
 [params]
 

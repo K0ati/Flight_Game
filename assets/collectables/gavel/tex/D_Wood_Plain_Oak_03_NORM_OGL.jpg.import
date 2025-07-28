@@ -2,8 +2,8 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://cgmv5wk78ncge"
-path.s3tc="res://.godot/imported/Material.001_baseColor.png-55ade3dc750381b5de6b194983586935.s3tc.ctex"
+uid="uid://5lpd3tmkkvvi"
+path.s3tc="res://.godot/imported/D_Wood_Plain_Oak_03_NORM_OGL.jpg-39323f73888d54f9181fa69f5614d6ad.s3tc.ctex"
 metadata={
 "imported_formats": ["s3tc_bptc"],
 "vram_texture": true
@@ -11,8 +11,8 @@ metadata={
 
 [deps]
 
-source_file="res://assets/collectables/fleckvieh_cow/textures/Material.001_baseColor.png"
-dest_files=["res://.godot/imported/Material.001_baseColor.png-55ade3dc750381b5de6b194983586935.s3tc.ctex"]
+source_file="res://assets/collectables/gavel/tex/D_Wood_Plain_Oak_03_NORM_OGL.jpg"
+dest_files=["res://.godot/imported/D_Wood_Plain_Oak_03_NORM_OGL.jpg-39323f73888d54f9181fa69f5614d6ad.s3tc.ctex"]
 
 [params]
 
@@ -20,12 +20,12 @@ compress/mode=2
 compress/high_quality=false
 compress/lossy_quality=0.7
 compress/hdr_compression=1
-compress/normal_map=0
+compress/normal_map=1
 compress/channel_pack=0
 mipmaps/generate=true
 mipmaps/limit=-1
-roughness/mode=0
-roughness/src_normal=""
+roughness/mode=1
+roughness/src_normal="res://assets/collectables/hammer/tex/D_Wood_Plain_Oak_03_NORM_OGL.jpg"
 process/fix_alpha_border=true
 process/premult_alpha=false
 process/normal_map_invert_y=false

@@ -2,7 +2,7 @@
 
 [ext_resource type="Texture2D" uid="uid://v3c1ydcqbq0q" path="res://assets/details/Aircraft Hangar/aircraft_hangar_0.jpg" id="1_31urf"]
 [ext_resource type="Script" uid="uid://iuo4btutod6d" path="res://scripts/airplane_hangar.gd" id="1_dfknw"]
-[ext_resource type="Script" uid="uid://vaxpv2y5ewro" path="res://scripts/plane_class.gd" id="2_e6e3s"]
+[ext_resource type="Script" uid="uid://vaxpv2y5ewro" path="res://scripts/class_resources/plane_class.gd" id="2_e6e3s"]
 [ext_resource type="Texture2D" uid="uid://ryddxrb44kbq" path="res://assets/details/Aircraft Hangar/aircraft_hangar_1.png" id="2_ts1nk"]
 [ext_resource type="Texture2D" uid="uid://cyql7wu7gm1qh" path="res://assets/details/Aircraft Hangar/aircraft_hangar_2.jpg" id="3_dfknw"]
 [ext_resource type="Resource" uid="uid://c28xjhmsxjsat" path="res://scenes/plane_resources/wright_flyer.tres" id="3_v0k7b"]
@@ -24,7 +24,7 @@
 [ext_resource type="Theme" uid="uid://cvbk4gkbptnk6" path="res://assets/details/themes/game_theme.tres" id="21_ry322"]
 [ext_resource type="FontFile" uid="uid://wfrvdj5l5sjt" path="res://assets/fonts/airstrike/airstrikelaser.ttf" id="22_ie1c1"]
 [ext_resource type="Texture2D" uid="uid://dlspeyt6b6d22" path="res://assets/details/Images/map_icon.png" id="25_0jpbf"]
-[ext_resource type="Script" uid="uid://bw32q3kprive0" path="res://scripts/map_class.gd" id="25_e6e3s"]
+[ext_resource type="Script" uid="uid://bw32q3kprive0" path="res://scripts/class_resources/map_class.gd" id="25_e6e3s"]
 [ext_resource type="Texture2D" uid="uid://dpocflad1oqgg" path="res://assets/details/Images/plane_icon.png" id="25_yntvg"]
 [ext_resource type="Texture2D" uid="uid://dplmjmv8hyppy" path="res://assets/details/Images/arrow_right.png" id="26_hivfo"]
 [ext_resource type="Texture2D" uid="uid://mk1yjglhvoyw" path="res://assets/details/Images/back-angle-arrow-in-square-interface-button-svgrepo-com.png" id="27_0jpbf"]

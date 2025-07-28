@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="Collectable_Class" load_steps=4 format=3 uid="uid://demvpf04syccr"]
+
+[ext_resource type="Script" uid="uid://hhf3daj0gj15" path="res://scripts/class_resources/collectable_class.gd" id="1_71mac"]
+[ext_resource type="Texture2D" uid="uid://diflkkmmp0lnm" path="res://assets/collectables/gavel/gavel.png" id="1_p7a4d"]
+[ext_resource type="PackedScene" uid="uid://d3ew3wmlr4sfh" path="res://assets/collectables/gavel/hammer.tscn" id="2_df2pe"]
+
+[resource]
+script = ExtResource("1_71mac")
+collectable_name = "Gavel"
+mesh = ExtResource("2_df2pe")
+description = "Gavel"
+display_image = ExtResource("1_p7a4d")
+point_value = 6
+fuel_boost = 5.0
+metadata/_custom_type_script = "uid://hhf3daj0gj15"

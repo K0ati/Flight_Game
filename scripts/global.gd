@@ -9,6 +9,7 @@ var front_ray_length: float
 var explosion_radius: float
 var joystick_mode: bool = true
 var fuel_boost: float = 0.0
+var collectable_array: Array[Collectable_Class]
 
 func load_scene(scene: String) -> void:
 	var loadingScreen: Resource = load("res://scenes/loading.tscn")

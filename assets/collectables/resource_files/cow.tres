@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="Collectable_Class" load_steps=4 format=3 uid="uid://ixvrrt8exicj"]
+
+[ext_resource type="Script" uid="uid://hhf3daj0gj15" path="res://scripts/class_resources/collectable_class.gd" id="1_akbqr"]
+[ext_resource type="PackedScene" uid="uid://bfveiq0tondhc" path="res://assets/collectables/cow/cow.tscn" id="1_d6qe6"]
+[ext_resource type="Texture2D" uid="uid://c011qij6w5hmo" path="res://assets/collectables/cow/cow.jpg" id="1_vnl45"]
+
+[resource]
+script = ExtResource("1_akbqr")
+collectable_name = "Cow"
+mesh = ExtResource("1_d6qe6")
+description = "Dolly Madison's Cow"
+display_image = ExtResource("1_vnl45")
+point_value = 8
+fuel_boost = 5.0
+metadata/_custom_type_script = "uid://hhf3daj0gj15"

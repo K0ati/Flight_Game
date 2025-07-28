@@ -8,8 +8,9 @@ extends PanelContainer
 var date : String = Time.get_date_string_from_system()
 var db : SQLite
 var score_entered : bool = false
-var players_displayed : int = 5
 var inputting : bool = false
+
+const PLAYERS_TO_DISPLAY : int = 5
 
 func _ready() -> void: # Make table
 	db = SQLite.new()
@@ -62,7 +63,7 @@ func get_top() -> Array:
 			CAST(SUBSTR(time, 1, 2) AS INTEGER) * 60 + 
 			CAST(SUBSTR(time, 4, 2) AS INTEGER) ASC,
 			name ASC
-		LIMIT """ + str(players_displayed)
+		LIMIT """ + str(PLAYERS_TO_DISPLAY)
 	db.query(query)
 	update_leaderboard(db)
 	

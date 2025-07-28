@@ -1,14 +1,7 @@
-[gd_scene load_steps=14 format=3 uid="uid://dnc36f043b8h0"]
+[gd_scene load_steps=7 format=3 uid="uid://dnc36f043b8h0"]
 
 [ext_resource type="Script" uid="uid://c4tylrukcm0ke" path="res://scripts/collectable.gd" id="1_ti8a4"]
-[ext_resource type="PackedScene" uid="uid://cd8dxk1b1vbkf" path="res://assets/collectables/copyright_sign/CClogo.tscn" id="2_cooh5"]
 [ext_resource type="AudioStream" uid="uid://b5ljhw8mceix3" path="res://assets/audio/badge-coin-win-14675.mp3" id="3_dnya4"]
-[ext_resource type="PackedScene" uid="uid://nwdm234m5868" path="res://assets/collectables/flag/flag.tscn" id="3_uvacn"]
-[ext_resource type="PackedScene" uid="uid://bfveiq0tondhc" path="res://assets/collectables/fleckvieh_cow/cow.tscn" id="4_r08pg"]
-[ext_resource type="PackedScene" uid="uid://d3ew3wmlr4sfh" path="res://assets/collectables/hammer/hammer.tscn" id="5_nx4ax"]
-[ext_resource type="PackedScene" uid="uid://b4kagfq5xe3da" path="res://assets/collectables/lincoln_patent/lincoln_patent.tscn" id="6_eyudh"]
-[ext_resource type="PackedScene" uid="uid://bybe0s3w81isi" path="res://assets/collectables/monkey/monkey.tscn" id="7_jmqx7"]
-[ext_resource type="PackedScene" uid="uid://saxo2uyg38y4" path="res://assets/collectables/coin.tscn" id="8_cidxd"]
 
 [sub_resource type="Animation" id="Animation_dnya4"]
 length = 0.001
@@ -79,7 +72,6 @@ radius = 5.33203
 transform = Transform3D(1.6, 0, 0, 0, 1.6, 0, 0, 0, 1.6, 0, 0, 0)
 collision_layer = 4
 script = ExtResource("1_ti8a4")
-coll_array = Array[PackedScene]([ExtResource("2_cooh5"), ExtResource("3_uvacn"), ExtResource("4_r08pg"), ExtResource("5_nx4ax"), ExtResource("6_eyudh"), ExtResource("7_jmqx7"), ExtResource("8_cidxd")])
 
 [node name="MeshShell" type="MeshInstance3D" parent="."]
 

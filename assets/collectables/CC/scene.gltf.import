@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://bs6ssgvctom6j"
-path="res://.godot/imported/scene.gltf-5508eca1c063d046e9ca4e3ac431f54c.scn"
+path="res://.godot/imported/scene.gltf-c52003a1fd78142f543275d02263b505.scn"
 
 [deps]
 
-source_file="res://assets/collectables/copyright_sign/scene.gltf"
-dest_files=["res://.godot/imported/scene.gltf-5508eca1c063d046e9ca4e3ac431f54c.scn"]
+source_file="res://assets/collectables/CC/scene.gltf"
+dest_files=["res://.godot/imported/scene.gltf-c52003a1fd78142f543275d02263b505.scn"]
 
 [params]
 

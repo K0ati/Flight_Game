@@ -1,49 +1,43 @@
 extends CanvasLayer
 
-@export var plane : Node3D
-@onready var plane_body : CharacterBody3D = plane.plane_scene
+@export var plane: Node3D
+@onready var plane_body: CharacterBody3D = plane.plane_scene
 
 @onready var altimeter: CenterContainer = %Altimeter
 @onready var compass: CenterContainer = %Compass
 @onready var airspeed: CenterContainer = %Airspeed
-
 @onready var fuel_bar: ProgressBar = %FuelBar
 @onready var coin_label: Label = %CoinLabel
+@onready var joystick: Node2D = %Joystick
+@onready var throttle: Node2D = %Throttle
+@onready var time_label: Label = %TimeLabel
+@onready var points_label: Label = %PointsLabel
+@onready var exit_button: Button = %ExitButton
+@onready var bounds_timer: Timer = %BoundsTimer
 
 @onready var bounds_screen: PanelContainer = %BoundsScreen
 @onready var win_screen: PanelContainer = %WinScreen
 @onready var lose_screen: PanelContainer = %LoseScreen
 @onready var tutorial: PanelContainer = %Tutorial
-
-@onready var joystick: Node2D = %Joystick
-@onready var throttle: Node2D = %Throttle
-
-@onready var time_label: Label = %TimeLabel
-@onready var points_label: Label = %PointsLabel
-
-@onready var leaderboard: PanelContainer = %Leaderboard
-@onready var keyboard: PanelContainer = %Keyboard
-@onready var exit_button: Button = %ExitButton
-
-@onready var bounds_timer: Timer = %BoundsTimer
-
 @onready var bounds_anim: AnimationPlayer = %BoundsAnim
 @onready var win_anim: AnimationPlayer = %WinAnim
 @onready var lose_anim: AnimationPlayer = %LoseAnim
+@onready var leaderboard: PanelContainer = %Leaderboard
+@onready var keyboard: PanelContainer = %Keyboard
+@onready var collects: PanelContainer = %Collects
+@onready var artifact_info: MarginContainer = %ArtifactInfo
+@onready var artifact_title: Label = %Title
+@onready var artifact_description: Label = %Description
 
-var max_fuel := 45.0 # length of flight in seconds if at full speed
-var current_fuel : float = max_fuel
-var timer_running := true
-var time := 0.0
-var final_time := ""
-var out_of_bounds := false
+var max_fuel: float = 45.0 # Approx length of flight in seconds
+var current_fuel: float = max_fuel
+var out_of_bounds: bool = false
+var timer_running: bool = true
+var time: float = 0.0
+var final_time: String = ""
 
 func _ready() -> void:
 	joystick.visible = Global.joystick_mode # If joystick mode, then show
-
-func run_timer(delta: float) -> void:
-	time += delta
-	final_time =  ("%02d:" % int(fmod(time, 3600) / 60)) + ("%02d" % int(fmod(time, 60)))
 
 func _process(delta: float) -> void:
 	altimeter.update_altitude(plane_body.position.y)
@@ -60,6 +54,15 @@ func _process(delta: float) -> void:
 		if Global.fuel_boost > 0:
 			current_fuel = clamp(current_fuel + Global.fuel_boost, 0, max_fuel)
 			Global.fuel_boost = 0.0
+	else:
+		artifact_info.visible = collects.collectable_focused
+		if not collects.collectable == null:
+			artifact_title.text = collects.collectable.collectable_name
+			artifact_description.text = collects.collectable.description
+
+func run_timer(delta: float) -> void:
+	time += delta
+	final_time =  ("%02d:" % int(fmod(time, 3600) / 60)) + ("%02d" % int(fmod(time, 60)))
 
 func _on_bounds_body_exited(_body: Node3D) -> void:
 	if not bounds_timer.is_inside_tree():
@@ -80,8 +83,9 @@ func _on_plane_win() -> void:
 
 	time_label.text = "Final Time: " + final_time
 	points_label.text = "Total Points: " + str(Global.points)
-
+	collects.show_display()
 	timer_running = false
+	
 	win_anim.play("fade_to_win")
 	leaderboard.get_top()
 
@@ -102,5 +106,5 @@ func _on_timer_timeout() -> void:
 	bounds_anim.stop()
 	lose_anim.play("fade_in")
 
-func _on_button_pressed() -> void:
+func _on_tutorial_pressed() -> void:
 	tutorial.visible = false

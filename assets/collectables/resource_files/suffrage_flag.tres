@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="Collectable_Class" load_steps=4 format=3 uid="uid://c5y114dqcm7rw"]
+
+[ext_resource type="PackedScene" uid="uid://nwdm234m5868" path="res://assets/collectables/flag/flag.tscn" id="1_c2i7d"]
+[ext_resource type="Texture2D" uid="uid://d38c03fk7hb2d" path="res://assets/collectables/flag/flag.png" id="1_luyii"]
+[ext_resource type="Script" uid="uid://hhf3daj0gj15" path="res://scripts/class_resources/collectable_class.gd" id="1_tmadr"]
+
+[resource]
+script = ExtResource("1_tmadr")
+collectable_name = "Flag"
+mesh = ExtResource("1_c2i7d")
+description = "Suffragist Flag"
+display_image = ExtResource("1_luyii")
+point_value = 9
+fuel_boost = 5.0
+metadata/_custom_type_script = "uid://hhf3daj0gj15"
