@@ -1,10 +1,9 @@
-[gd_scene load_steps=12 format=3 uid="uid://dgfbkfr6w3y1y"]
+[gd_scene load_steps=11 format=3 uid="uid://dgfbkfr6w3y1y"]
 
 [ext_resource type="StyleBox" uid="uid://b8waa36njx0by" path="res://assets/details/themes/bright_theme.tres" id="1_qkphl"]
 [ext_resource type="FontFile" uid="uid://wfrvdj5l5sjt" path="res://assets/fonts/airstrike/airstrikelaser.ttf" id="2_6abaj"]
 [ext_resource type="Script" uid="uid://dxrfrjwx5ef45" path="res://scripts/coll_display.gd" id="3_e4u4n"]
 [ext_resource type="FontFile" uid="uid://bt8vebkv284al" path="res://assets/fonts/airstrike/airstrikechrome.ttf" id="4_0eq8h"]
-[ext_resource type="Texture2D" uid="uid://boysqmu2t2hxh" path="res://assets/collectables/CC/copyright.png" id="6_1dn4l"]
 
 [sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_jhseo"]
 
@@ -83,15 +82,3 @@ horizontal_alignment = 1
 unique_name_in_owner = true
 layout_mode = 2
 size_flags_vertical = 3
-
-[node name="PanelContainer" type="PanelContainer" parent="VBoxContainer/GridContainer"]
-layout_mode = 2
-size_flags_horizontal = 3
-size_flags_vertical = 3
-
-[node name="TextureRect" type="TextureRect" parent="VBoxContainer/GridContainer/PanelContainer"]
-layout_mode = 2
-focus_mode = 1
-texture = ExtResource("6_1dn4l")
-expand_mode = 1
-stretch_mode = 5

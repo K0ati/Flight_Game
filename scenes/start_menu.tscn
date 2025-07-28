@@ -136,7 +136,7 @@ tracks/0/keys = {
 "times": PackedFloat32Array(0),
 "transitions": PackedFloat32Array(1),
 "update": 0,
-"values": [Vector2(1550, 0)]
+"values": [Vector2(2400, 0)]
 }
 tracks/1/type = "value"
 tracks/1/imported = false
@@ -145,10 +145,10 @@ tracks/1/path = NodePath("Diagonal2:position")
 tracks/1/interp = 1
 tracks/1/loop_wrap = true
 tracks/1/keys = {
-"times": PackedFloat32Array(0),
+"times": PackedFloat32Array(0.0333333),
 "transitions": PackedFloat32Array(1),
 "update": 0,
-"values": [Vector2(1900, 0)]
+"values": [Vector2(2400, 0)]
 }
 tracks/2/type = "value"
 tracks/2/imported = false
@@ -208,7 +208,7 @@ tracks/6/keys = {
 "times": PackedFloat32Array(0),
 "transitions": PackedFloat32Array(1),
 "update": 1,
-"values": [true]
+"values": [false]
 }
 tracks/7/type = "value"
 tracks/7/imported = false
@@ -403,10 +403,10 @@ anchor_left = 0.05
 anchor_top = 0.4
 anchor_right = 0.25
 anchor_bottom = 0.45
-offset_left = 29.0
-offset_top = 43.0
-offset_right = 97.0
-offset_bottom = 86.0
+offset_left = 34.0
+offset_top = -52.0
+offset_right = 102.0
+offset_bottom = -9.0
 theme = SubResource("Theme_4v6gu")
 theme_override_constants/icon_max_width = 110
 theme_override_constants/line_spacing = 0
@@ -418,16 +418,17 @@ text = "Start"
 expand_icon = true
 
 [node name="SettingsButton" type="Button" parent="."]
+visible = false
 layout_mode = 1
 anchors_preset = -1
 anchor_left = 0.05
 anchor_top = 0.5
 anchor_right = 0.25
 anchor_bottom = 0.55
-offset_left = 29.0
-offset_top = 60.0
-offset_right = 97.0
-offset_bottom = 104.0
+offset_left = 34.0
+offset_top = -80.0
+offset_right = 102.0
+offset_bottom = -36.0
 theme = SubResource("Theme_nxjfj")
 theme_override_constants/icon_max_width = 70
 theme_override_fonts/font = ExtResource("4_vnuwp")
@@ -445,10 +446,10 @@ anchor_left = 0.05
 anchor_top = 0.6
 anchor_right = 0.25
 anchor_bottom = 0.6
-offset_left = 29.0
-offset_top = 77.0
-offset_right = 97.0
-offset_bottom = 173.0
+offset_left = 69.0
+offset_top = -108.0
+offset_right = 137.0
+offset_bottom = -12.0
 theme = SubResource("Theme_e58y3")
 theme_override_constants/icon_max_width = 80
 theme_override_fonts/font = ExtResource("6_egh8s")
@@ -505,13 +506,13 @@ texture = ExtResource("10_apowk")
 expand_mode = 1
 
 [node name="Diagonal2" type="Polygon2D" parent="."]
-position = Vector2(1900, 0)
+position = Vector2(2400, 0)
 scale = Vector2(1.5, 1.5)
 color = Color(0.403922, 0.713726, 1, 1)
 polygon = PackedVector2Array(100, 0, -80, 720, -200, 720, -20, 0)
 
 [node name="Diagonal1" type="Polygon2D" parent="."]
-position = Vector2(1550, 0)
+position = Vector2(2400, 0)
 scale = Vector2(1.5, 1.5)
 color = Color(0.403922, 1, 1, 1)
 polygon = PackedVector2Array(100, 0, -80, 720, -200, 720, -20, 0)
@@ -522,6 +523,7 @@ libraries = {
 }
 
 [node name="JoystickButton" type="Button" parent="."]
+visible = false
 layout_mode = 1
 anchors_preset = -1
 anchor_left = 0.65

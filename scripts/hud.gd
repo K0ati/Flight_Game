@@ -15,7 +15,6 @@ extends CanvasLayer
 @onready var exit_button: Button = %ExitButton
 @onready var bounds_timer: Timer = %BoundsTimer
 
-@onready var bounds_screen: PanelContainer = %BoundsScreen
 @onready var win_screen: PanelContainer = %WinScreen
 @onready var lose_screen: PanelContainer = %LoseScreen
 @onready var tutorial: PanelContainer = %Tutorial
@@ -28,13 +27,18 @@ extends CanvasLayer
 @onready var artifact_info: MarginContainer = %ArtifactInfo
 @onready var artifact_title: Label = %Title
 @onready var artifact_description: Label = %Description
+@onready var border_anim: AnimationPlayer = %BorderAnim
+@onready var fuel_anim: AnimationPlayer = %FuelAnim
+@onready var fuel_screen: PanelContainer = %FuelScreen
 
-var max_fuel: float = 45.0 # Approx length of flight in seconds
+var max_fuel: float = 15.0 # Approx length of flight in seconds
 var current_fuel: float = max_fuel
 var out_of_bounds: bool = false
 var timer_running: bool = true
 var time: float = 0.0
 var final_time: String = ""
+
+const FUEL_WARNING: float = 5.0
 
 func _ready() -> void:
 	joystick.visible = Global.joystick_mode # If joystick mode, then show
@@ -44,13 +48,18 @@ func _process(delta: float) -> void:
 	compass.update_direction(plane_body.rotation.y)
 	airspeed.update_speed(plane.forward_speed, plane.min_flight_speed, plane.max_flight_speed)
 	coin_label.text = str(Global.points)
-
+	
+	if current_fuel <= FUEL_WARNING:
+		if not fuel_anim.is_playing():
+			fuel_anim.play("blink")
+	else:
+		fuel_anim.stop()
+		
 	if (timer_running):
 		run_timer(delta)
 		current_fuel -= delta * (plane.forward_speed + 5) / plane.max_flight_speed
 		fuel_bar.value = current_fuel / max_fuel * 100
-		if fuel_bar.value <= 0:
-			plane.fuel_empty = true
+		plane.fuel_empty = true if fuel_bar.value <= 0 else false
 		if Global.fuel_boost > 0:
 			current_fuel = clamp(current_fuel + Global.fuel_boost, 0, max_fuel)
 			Global.fuel_boost = 0.0
@@ -59,6 +68,9 @@ func _process(delta: float) -> void:
 		if not collects.collectable == null:
 			artifact_title.text = collects.collectable.collectable_name
 			artifact_description.text = collects.collectable.description
+		fuel_anim.stop()
+		bounds_anim.stop()
+	
 
 func run_timer(delta: float) -> void:
 	time += delta
@@ -108,3 +120,9 @@ func _on_timer_timeout() -> void:
 
 func _on_tutorial_pressed() -> void:
 	tutorial.visible = false
+
+func _on_bounds_2_body_exited(_body: Node3D) -> void:
+	border_anim.play("fade_in")
+
+func _on_bounds_2_body_entered(_body: Node3D) -> void:
+	border_anim.play("fade_out")

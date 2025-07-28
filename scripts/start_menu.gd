@@ -8,13 +8,12 @@ var settings_displayed: bool = false
 var joystick_mode: bool = false
 
 func _ready() -> void:
-	joystick_button.visible = false
 	start_anim.play("start_menu_anim")
 
 func _on_settings_button_pressed() -> void:
 	settings_displayed = not settings_displayed
-	joystick_button.visible = not joystick_button.visible
-	airplane_img.visible = not airplane_img.visible
+	joystick_button.visible = settings_displayed
+	airplane_img.visible = not settings_displayed
 
 func _on_joystick_button_pressed() -> void:
 	joystick_mode = not joystick_mode
