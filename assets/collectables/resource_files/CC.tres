@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="Collectable_Class" load_steps=4 format=3 uid="uid://c0e2qip3t7eel"]
+
+[ext_resource type="Script" uid="uid://hhf3daj0gj15" path="res://scripts/class_resources/collectable_class.gd" id="1_1q63q"]
+[ext_resource type="Texture2D" uid="uid://boysqmu2t2hxh" path="res://assets/collectables/CC/copyright.png" id="1_lfcgf"]
+[ext_resource type="PackedScene" uid="uid://cd8dxk1b1vbkf" path="res://assets/collectables/CC/CClogo.tscn" id="2_ikso3"]
+
+[resource]
+script = ExtResource("1_1q63q")
+collectable_name = "Copyright"
+mesh = ExtResource("2_ikso3")
+description = ""
+display_image = ExtResource("1_lfcgf")
+point_value = 3
+fuel_boost = 5.0
+metadata/_custom_type_script = "uid://hhf3daj0gj15"

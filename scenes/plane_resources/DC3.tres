@@ -1,0 +1,22 @@
+[gd_resource type="Resource" script_class="Plane_Class" load_steps=3 format=3 uid="uid://cr85fmxy563yl"]
+
+[ext_resource type="Script" uid="uid://vaxpv2y5ewro" path="res://scripts/class_resources/plane_class.gd" id="1_0vx1e"]
+[ext_resource type="PackedScene" uid="uid://bvaoj0uu8nxcc" path="res://assets/plane_models/douglas_dc_3/DC3_col.tscn" id="1_m5g4p"]
+
+[resource]
+resource_local_to_scene = true
+script = ExtResource("1_0vx1e")
+plane_name = "DC3"
+description = "Douglass"
+mesh = ExtResource("1_m5g4p")
+zoom = 2.0
+ray_length = 8.0
+explosion_radius = 6.0
+date = "1935"
+inventor = "Douglas Aircraft Company"
+wingspan = "95' 0\""
+speed = "235 mph"
+weight = "26,900 (loaded)"
+story_name = "The Douglas DC-3"
+story = "The Douglas DC-3 was manufactured by the Douglas Aircraft Company, marking a real breakthrough in aviation."
+metadata/_custom_type_script = "uid://vaxpv2y5ewro"

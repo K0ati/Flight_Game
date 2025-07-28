@@ -1,0 +1,19 @@
+[gd_resource type="Resource" script_class="Plane_Class" load_steps=3 format=3 uid="uid://2mkyy2mo0b1q"]
+
+[ext_resource type="PackedScene" uid="uid://dy041ifc61m4r" path="res://assets/plane_models/Spitfire/spitfire_col.tscn" id="1_13eom"]
+[ext_resource type="Script" uid="uid://vaxpv2y5ewro" path="res://scripts/class_resources/plane_class.gd" id="2_13eom"]
+
+[resource]
+script = ExtResource("2_13eom")
+plane_name = "Supermarine Spitfire"
+description = "Spits fire ig"
+mesh = ExtResource("1_13eom")
+zoom = 1.5
+ray_length = 8.0
+explosion_radius = 6.0
+date = "1936"
+inventor = "R. J. Mitchell"
+wingspan = "36' 10\" "
+speed = "330 mph"
+weight = "7,923 lb (loaded)"
+metadata/_custom_type_script = "uid://vaxpv2y5ewro"

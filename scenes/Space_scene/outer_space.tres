@@ -1,6 +1,6 @@
 [gd_resource type="Environment" load_steps=4 format=3 uid="uid://cq7bcuvlo3fcw"]
 
-[ext_resource type="Texture2D" uid="uid://kp7jbc3plsc2" path="res://assets/Images/2k_stars_milky_way.jpg" id="1_0scn0"]
+[ext_resource type="Texture2D" uid="uid://kp7jbc3plsc2" path="res://assets/details/Images/2k_stars_milky_way.jpg" id="1_0scn0"]
 
 [sub_resource type="PanoramaSkyMaterial" id="PanoramaSkyMaterial_6gwg5"]
 panorama = ExtResource("1_0scn0")

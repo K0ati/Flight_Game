@@ -1,16 +1,16 @@
-extends Control
+extends PanelContainer
 
 @export var timer : CanvasLayer
-@export var keyboard : Panel
-@onready var player_name : TextEdit = $MarginContainer/VBoxContainer/HBoxContainer/Name
-@onready var board : VBoxContainer = $MarginContainer/VBoxContainer/Board
-@onready var input_name: TextEdit = $MarginContainer/VBoxContainer/HBoxContainer/Name
+@export var keyboard : PanelContainer
+@onready var player_name: TextEdit = %Name
+@onready var board: VBoxContainer = %Board
 
 var date : String = Time.get_date_string_from_system()
 var db : SQLite
 var score_entered : bool = false
-var players_displayed : int = 5
 var inputting : bool = false
+
+const PLAYERS_TO_DISPLAY : int = 5
 
 func _ready() -> void: # Make table
 	db = SQLite.new()
@@ -27,10 +27,10 @@ func _ready() -> void: # Make table
 	db.create_table("leaderboard", table)
 
 func _process(_delta: float) -> void: # Type
-	if input_name.has_focus():
+	if player_name.has_focus():
 		inputting = true
 		keyboard.visible = true
-	input_name.text = keyboard.output_string
+	player_name.text = keyboard.output_string
 
 func _on_enter_pressed() -> void:
 	keyboard.visible = false
@@ -43,7 +43,7 @@ func _on_enter_pressed() -> void:
 
 	var data := {
 		"name" : player_name.text,
-		"score" : int(Global.coins),
+		"score" : int(Global.points),
 		"time" : timer.final_time,
 		"date" : date
 	}
@@ -63,7 +63,7 @@ func get_top() -> Array:
 			CAST(SUBSTR(time, 1, 2) AS INTEGER) * 60 + 
 			CAST(SUBSTR(time, 4, 2) AS INTEGER) ASC,
 			name ASC
-		LIMIT """ + str(players_displayed)
+		LIMIT """ + str(PLAYERS_TO_DISPLAY)
 	db.query(query)
 	update_leaderboard(db)
 	

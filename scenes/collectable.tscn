@@ -1,7 +1,6 @@
-[gd_scene load_steps=8 format=3 uid="uid://dnc36f043b8h0"]
+[gd_scene load_steps=7 format=3 uid="uid://dnc36f043b8h0"]
 
 [ext_resource type="Script" uid="uid://c4tylrukcm0ke" path="res://scripts/collectable.gd" id="1_ti8a4"]
-[ext_resource type="PackedScene" uid="uid://juyq7pafnsvv" path="res://scenes/circle.tscn" id="2_llfh3"]
 [ext_resource type="AudioStream" uid="uid://b5ljhw8mceix3" path="res://assets/audio/badge-coin-win-14675.mp3" id="3_dnya4"]
 
 [sub_resource type="Animation" id="Animation_dnya4"]
@@ -73,7 +72,6 @@ radius = 5.33203
 transform = Transform3D(1.6, 0, 0, 0, 1.6, 0, 0, 0, 1.6, 0, 0, 0)
 collision_layer = 4
 script = ExtResource("1_ti8a4")
-collectable = ExtResource("2_llfh3")
 
 [node name="MeshShell" type="MeshInstance3D" parent="."]
 

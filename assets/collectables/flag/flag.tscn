@@ -1,6 +1,6 @@
 [gd_scene load_steps=2 format=3 uid="uid://nwdm234m5868"]
 
-[ext_resource type="Texture2D" uid="uid://d38c03fk7hb2d" path="res://assets/collectables/flag/flag-removebg-preview.png" id="1_q4juq"]
+[ext_resource type="Texture2D" uid="uid://d38c03fk7hb2d" path="res://assets/collectables/flag/flag.png" id="1_q4juq"]
 
 [node name="Sprite3D" type="Sprite3D"]
 transform = Transform3D(3.1, 0, 0, 0, 3.1, 0, 0, 0, 3.1, 0, 0, 0)

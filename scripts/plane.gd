@@ -8,14 +8,12 @@ extends Node3D
 @onready var front_ray := $DirectionalRays/FrontRay
 @onready var right_ray := $DirectionalRays/RightRay
 @onready var left_ray  := $DirectionalRays/LeftRay
-
 @onready var central_ray_node := $DirectionalRays
 @onready var camera := $PlaneCamera
 @onready var ray_timer := $RayTimer
 @onready var explosion := $Explosion
-
-@onready var plane_scene: CharacterBody3D = null
 @onready var airplane_sfx: AudioStreamPlayer = $AirplaneSFX
+@onready var plane_scene: CharacterBody3D = null
 
 const GRAVITY: float = 9.8
 const MAX_FALL_SPEED: float = 50.0
@@ -43,12 +41,13 @@ signal win
 signal lose
 
 func _ready() -> void:
-	front_ray.target_position.z = -Global.front_ray_length
-	explosion.rad = Global.explosion_radius
+	var plane_resource: Plane_Class = Global.selected_plane
+	front_ray.target_position.z = -plane_resource.ray_length
+	explosion.rad = plane_resource.explosion_radius
 	explosion.update_explosion()
 	global_position = Global.selected_map.starting_coords
 
-	plane_scene = Global.selected_plane.mesh.instantiate()
+	plane_scene = plane_resource.mesh.instantiate()
 	plane_scene.rotation.y = deg_to_rad(Global.selected_map.starting_rotation)
 	add_child(plane_scene)
 	plane_scene.add_to_group("player")
@@ -103,6 +102,7 @@ func _physics_process(delta: float) -> void: # Flight Implementation
 			airplane_sfx.play() 
 	else:
 		airplane_sfx.stop()
+		
 	# Landing
 	if floor_ray.is_colliding():
 		plane_scene.rotation.x = lerp(plane_scene.rotation.x, floor_ray.get_collision_normal().x, lerp_speed * delta)
@@ -130,17 +130,15 @@ func _physics_process(delta: float) -> void: # Flight Implementation
 	forward_speed = lerpf(forward_speed, target_speed, acceleration * delta)
 	plane_scene.velocity = -plane_scene.basis.z * forward_speed
 	plane_scene.velocity.y = max(plane_scene.velocity.y - 9.8 * weight * delta, -MAX_FALL_SPEED)
-	
+
 	if not flight_over:
 		plane_scene.move_and_slide()
-
-	# Camera alignment
-	var camera_target: Transform3D = plane_scene.global_transform.translated(plane_scene.global_transform.basis * offset)
-	camera.global_transform = camera.global_transform.interpolate_with(camera_target, lerp_speed * delta)
-	camera.look_at(plane_scene.global_transform.origin)
+		
+		var camera_target: Transform3D = plane_scene.global_transform.translated(plane_scene.global_transform.basis * offset)
+		camera.global_transform = camera.global_transform.interpolate_with(camera_target, lerp_speed * delta)
+		camera.look_at(plane_scene.global_transform.origin)
 
 	# Win Conditions
-		
 	if Global.plane_state == 2 and forward_speed < 1 and not flight_over:
 		win.emit()
 		flight_over = true

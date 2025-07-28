@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="Collectable_Class" load_steps=4 format=3 uid="uid://b3w6f3x1847ew"]
+
+[ext_resource type="PackedScene" uid="uid://saxo2uyg38y4" path="res://assets/collectables/coin/coin.tscn" id="1_c01cp"]
+[ext_resource type="Texture2D" uid="uid://dkoa4gsvsqodw" path="res://assets/collectables/coin/USRoundel.jpg" id="1_k4lw0"]
+[ext_resource type="Script" uid="uid://hhf3daj0gj15" path="res://scripts/class_resources/collectable_class.gd" id="1_p616d"]
+
+[resource]
+script = ExtResource("1_p616d")
+collectable_name = "Coin"
+mesh = ExtResource("1_c01cp")
+description = "US Roundel"
+display_image = ExtResource("1_k4lw0")
+point_value = 5
+fuel_boost = 5.0
+metadata/_custom_type_script = "uid://hhf3daj0gj15"

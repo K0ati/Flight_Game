@@ -1,9 +1,9 @@
 [gd_scene load_steps=7 format=3 uid="uid://c7jsgnpohfdtf"]
 
-[ext_resource type="Texture2D" uid="uid://divcyl85t7lg5" path="res://assets/Images/2k_earth_daymap.jpg" id="1_gm122"]
-[ext_resource type="Texture2D" uid="uid://c3ounjactm0py" path="res://assets/Images/2k_earth_clouds.jpg" id="2_mmvfj"]
-[ext_resource type="Texture2D" uid="uid://blmj8avh36kln" path="res://assets/Images/8k_earth_daymap.jpg" id="2_vqc3w"]
-[ext_resource type="Texture2D" uid="uid://s0nx57au4lpt" path="res://assets/Images/2k_earth_normal_map.png" id="3_vqc3w"]
+[ext_resource type="Texture2D" uid="uid://divcyl85t7lg5" path="res://assets/details/Images/2k_earth_daymap.jpg" id="1_gm122"]
+[ext_resource type="Texture2D" uid="uid://c3ounjactm0py" path="res://assets/details/Images/2k_earth_clouds.jpg" id="2_mmvfj"]
+[ext_resource type="Texture2D" uid="uid://blmj8avh36kln" path="res://assets/details/Images/8k_earth_daymap.jpg" id="2_vqc3w"]
+[ext_resource type="Texture2D" uid="uid://s0nx57au4lpt" path="res://assets/details/Images/2k_earth_normal_map.png" id="3_vqc3w"]
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_5686x"]
 albedo_texture = ExtResource("1_gm122")

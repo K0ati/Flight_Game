@@ -1,36 +1,41 @@
-[gd_scene load_steps=98 format=4 uid="uid://n828bus8toqy"]
+[gd_scene load_steps=116 format=4 uid="uid://n828bus8toqy"]
 
-[ext_resource type="Texture2D" uid="uid://v3c1ydcqbq0q" path="res://assets/plane_models/Aircraft Hangar/aircraft_hangar_0.jpg" id="1_31urf"]
+[ext_resource type="Texture2D" uid="uid://v3c1ydcqbq0q" path="res://assets/details/Aircraft Hangar/aircraft_hangar_0.jpg" id="1_31urf"]
 [ext_resource type="Script" uid="uid://iuo4btutod6d" path="res://scripts/airplane_hangar.gd" id="1_dfknw"]
-[ext_resource type="Script" uid="uid://vaxpv2y5ewro" path="res://scripts/plane_resources/plane_class.gd" id="2_e6e3s"]
-[ext_resource type="Texture2D" uid="uid://ryddxrb44kbq" path="res://assets/plane_models/Aircraft Hangar/aircraft_hangar_1.png" id="2_ts1nk"]
-[ext_resource type="Texture2D" uid="uid://cyql7wu7gm1qh" path="res://assets/plane_models/Aircraft Hangar/aircraft_hangar_2.jpg" id="3_dfknw"]
-[ext_resource type="Resource" uid="uid://c28xjhmsxjsat" path="res://scripts/plane_resources/wright_flyer.tres" id="3_v0k7b"]
-[ext_resource type="Resource" uid="uid://cr85fmxy563yl" path="res://scripts/plane_resources/DC3.tres" id="4_0jpbf"]
-[ext_resource type="Texture2D" uid="uid://0plyctbvicvw" path="res://assets/plane_models/Aircraft Hangar/aircraft_hangar_3.png" id="4_r2y1c"]
-[ext_resource type="Texture2D" uid="uid://8hhxkl2d2ofk" path="res://assets/plane_models/Aircraft Hangar/aircraft_hangar_4.png" id="5_airu5"]
-[ext_resource type="Texture2D" uid="uid://6qj7ewtifdfk" path="res://assets/plane_models/Aircraft Hangar/aircraft_hangar_5.jpg" id="6_rj8ej"]
+[ext_resource type="Script" uid="uid://vaxpv2y5ewro" path="res://scripts/class_resources/plane_class.gd" id="2_e6e3s"]
+[ext_resource type="Texture2D" uid="uid://ryddxrb44kbq" path="res://assets/details/Aircraft Hangar/aircraft_hangar_1.png" id="2_ts1nk"]
+[ext_resource type="Texture2D" uid="uid://cyql7wu7gm1qh" path="res://assets/details/Aircraft Hangar/aircraft_hangar_2.jpg" id="3_dfknw"]
+[ext_resource type="Resource" uid="uid://c28xjhmsxjsat" path="res://scenes/plane_resources/wright_flyer.tres" id="3_v0k7b"]
+[ext_resource type="Resource" uid="uid://cr85fmxy563yl" path="res://scenes/plane_resources/DC3.tres" id="4_0jpbf"]
+[ext_resource type="Texture2D" uid="uid://0plyctbvicvw" path="res://assets/details/Aircraft Hangar/aircraft_hangar_3.png" id="4_r2y1c"]
+[ext_resource type="Texture2D" uid="uid://8hhxkl2d2ofk" path="res://assets/details/Aircraft Hangar/aircraft_hangar_4.png" id="5_airu5"]
+[ext_resource type="Texture2D" uid="uid://6qj7ewtifdfk" path="res://assets/details/Aircraft Hangar/aircraft_hangar_5.jpg" id="6_rj8ej"]
 [ext_resource type="Script" uid="uid://dqc05ei1f88hn" path="res://scripts/plane_shell.gd" id="6_tnky0"]
-[ext_resource type="Resource" uid="uid://0rl6cnblt5eg" path="res://scripts/map_resources/map_1.tres" id="7_2srp1"]
-[ext_resource type="Texture2D" uid="uid://bu60suttubs1i" path="res://assets/plane_models/Aircraft Hangar/aircraft_hangar_6.png" id="7_76366"]
-[ext_resource type="Texture2D" uid="uid://bmhomlqvo0tch" path="res://assets/plane_models/Aircraft Hangar/aircraft_hangar_7.png" id="8_p3q0n"]
-[ext_resource type="Texture2D" uid="uid://outj24k5a4f8" path="res://assets/plane_models/Aircraft Hangar/aircraft_hangar_9.jpg" id="9_0wmsk"]
-[ext_resource type="Texture2D" uid="uid://c6mwmtj8ttjov" path="res://assets/plane_models/Aircraft Hangar/aircraft_hangar_10.png" id="10_wqii3"]
-[ext_resource type="Texture2D" uid="uid://crvd073ongy4l" path="res://assets/plane_models/Aircraft Hangar/aircraft_hangar_11.jpg" id="11_q7ynt"]
-[ext_resource type="Texture2D" uid="uid://b3knllsn772o" path="res://assets/plane_models/Aircraft Hangar/aircraft_hangar_12.jpg" id="12_mr74m"]
-[ext_resource type="Texture2D" uid="uid://cqhlw48b6ej0l" path="res://assets/plane_models/Aircraft Hangar/aircraft_hangar_13.png" id="13_lh55x"]
-[ext_resource type="Texture2D" uid="uid://0u0dcgalrtxa" path="res://assets/plane_models/Aircraft Hangar/aircraft_hangar_14.png" id="14_smfqr"]
-[ext_resource type="Texture2D" uid="uid://ddkggm28saa71" path="res://assets/Images/free-arrow-next-icon-2825-thumb.png" id="19_rj8ej"]
+[ext_resource type="Resource" uid="uid://0rl6cnblt5eg" path="res://scenes/map_resources/map_1.tres" id="7_2srp1"]
+[ext_resource type="Texture2D" uid="uid://bu60suttubs1i" path="res://assets/details/Aircraft Hangar/aircraft_hangar_6.png" id="7_76366"]
+[ext_resource type="Texture2D" uid="uid://bmhomlqvo0tch" path="res://assets/details/Aircraft Hangar/aircraft_hangar_7.png" id="8_p3q0n"]
+[ext_resource type="Texture2D" uid="uid://outj24k5a4f8" path="res://assets/details/Aircraft Hangar/aircraft_hangar_9.jpg" id="9_0wmsk"]
+[ext_resource type="Texture2D" uid="uid://c6mwmtj8ttjov" path="res://assets/details/Aircraft Hangar/aircraft_hangar_10.png" id="10_wqii3"]
+[ext_resource type="Texture2D" uid="uid://crvd073ongy4l" path="res://assets/details/Aircraft Hangar/aircraft_hangar_11.jpg" id="11_q7ynt"]
+[ext_resource type="Texture2D" uid="uid://b3knllsn772o" path="res://assets/details/Aircraft Hangar/aircraft_hangar_12.jpg" id="12_mr74m"]
+[ext_resource type="Texture2D" uid="uid://cqhlw48b6ej0l" path="res://assets/details/Aircraft Hangar/aircraft_hangar_13.png" id="13_lh55x"]
+[ext_resource type="Texture2D" uid="uid://0u0dcgalrtxa" path="res://assets/details/Aircraft Hangar/aircraft_hangar_14.png" id="14_smfqr"]
+[ext_resource type="Texture2D" uid="uid://30ce2ydcvlov" path="res://assets/details/Images/arrow_left.png" id="21_hivfo"]
+[ext_resource type="Theme" uid="uid://cvbk4gkbptnk6" path="res://assets/details/themes/game_theme.tres" id="21_ry322"]
 [ext_resource type="FontFile" uid="uid://wfrvdj5l5sjt" path="res://assets/fonts/airstrike/airstrikelaser.ttf" id="22_ie1c1"]
-[ext_resource type="Texture2D" uid="uid://dlspeyt6b6d22" path="res://assets/Images/map_icon.png" id="25_0jpbf"]
-[ext_resource type="Script" uid="uid://bw32q3kprive0" path="res://scripts/map_resources/map_class.gd" id="25_e6e3s"]
-[ext_resource type="Texture2D" uid="uid://dpocflad1oqgg" path="res://assets/Images/plane_icon.png" id="25_yntvg"]
-[ext_resource type="Texture2D" uid="uid://mk1yjglhvoyw" path="res://assets/Images/back-angle-arrow-in-square-interface-button-svgrepo-com.png" id="27_0jpbf"]
+[ext_resource type="Texture2D" uid="uid://dlspeyt6b6d22" path="res://assets/details/Images/map_icon.png" id="25_0jpbf"]
+[ext_resource type="Script" uid="uid://bw32q3kprive0" path="res://scripts/class_resources/map_class.gd" id="25_e6e3s"]
+[ext_resource type="Texture2D" uid="uid://dpocflad1oqgg" path="res://assets/details/Images/plane_icon.png" id="25_yntvg"]
+[ext_resource type="Texture2D" uid="uid://dplmjmv8hyppy" path="res://assets/details/Images/arrow_right.png" id="26_hivfo"]
+[ext_resource type="Texture2D" uid="uid://mk1yjglhvoyw" path="res://assets/details/Images/back-angle-arrow-in-square-interface-button-svgrepo-com.png" id="27_0jpbf"]
 [ext_resource type="Script" uid="uid://6e1tawp5wc24" path="res://scripts/info_display.gd" id="27_v0k7b"]
 [ext_resource type="FontFile" uid="uid://bhlrct4sukfwf" path="res://assets/fonts/airstrike/airstrike.ttf" id="28_2ajv4"]
 [ext_resource type="FontFile" uid="uid://bb4bvo8ad3dkp" path="res://assets/fonts/MotionControl-Bold.otf" id="29_2ajv4"]
-[ext_resource type="Texture2D" uid="uid://bohp2s5k8nd35" path="res://assets/Images/note_take.png" id="30_a1egb"]
-[ext_resource type="Texture2D" uid="uid://dhefugj7qtqun" path="res://assets/Images/exit_icon.png" id="31_ie1c1"]
+[ext_resource type="Script" uid="uid://cntxspe7ve2tt" path="res://scripts/info_display_2.gd" id="29_76yb8"]
+[ext_resource type="Texture2D" uid="uid://bohp2s5k8nd35" path="res://assets/details/Images/note_take.png" id="30_a1egb"]
+[ext_resource type="Texture2D" uid="uid://dhefugj7qtqun" path="res://assets/details/Images/exit_icon.png" id="31_ie1c1"]
+[ext_resource type="Texture2D" uid="uid://cxq3kb8lxhyf2" path="res://assets/details/Images/DC_Whitehouse_map.jpg" id="32_xlbwi"]
+[ext_resource type="Texture2D" uid="uid://bv208dxploasu" path="res://assets/details/Images/arrow2_right.png" id="33_hivfo"]
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_p0n41"]
 resource_name = "Steel_Roughness"
@@ -555,6 +560,22 @@ _surfaces = [{
 blend_shape_mode = 0
 shadow_mesh = SubResource("ArrayMesh_rg0eb")
 
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_7ysa8"]
+content_margin_left = 10.0
+content_margin_right = 30.0
+bg_color = Color(0.290196, 0.662745, 0.709804, 0.392157)
+border_width_bottom = 8
+border_color = Color(0.0980392, 0.376471, 0.396078, 0.392157)
+corner_radius_top_left = 8
+corner_radius_top_right = 8
+corner_radius_bottom_right = 8
+corner_radius_bottom_left = 8
+shadow_color = Color(0, 0, 0, 0.517647)
+shadow_size = 4
+shadow_offset = Vector2(0, 5)
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_jhseo"]
+
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_e6e3s"]
 content_margin_left = 10.0
 content_margin_right = 30.0
@@ -580,8 +601,8 @@ corner_radius_top_right = 8
 corner_radius_bottom_right = 8
 corner_radius_bottom_left = 8
 shadow_color = Color(0, 0, 0, 0.517647)
-shadow_size = 2
-shadow_offset = Vector2(3, 3)
+shadow_size = 4
+shadow_offset = Vector2(0, 5)
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_0jpbf"]
 content_margin_left = 10.0
@@ -595,73 +616,90 @@ corner_radius_bottom_right = 8
 corner_radius_bottom_left = 8
 shadow_color = Color(0, 0, 0, 0.517647)
 shadow_size = 2
-shadow_offset = Vector2(3, 3)
+shadow_offset = Vector2(0, 3)
 
-[sub_resource type="Theme" id="Theme_a1egb"]
-Button/font_sizes/font_size = 24
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_u2hwm"]
+bg_color = Color(0.235294, 0.686275, 0.705882, 0.784314)
+border_width_left = 8
+border_width_top = 8
+border_width_right = 8
+border_width_bottom = 8
+border_color = Color(0.825444, 0.689893, 0, 1)
+corner_radius_top_left = 10
+corner_radius_top_right = 10
+corner_radius_bottom_right = 10
+corner_radius_bottom_left = 10
+expand_margin_left = 8.0
+expand_margin_top = 8.0
+expand_margin_right = 8.0
+expand_margin_bottom = 8.0
+shadow_size = 10
+shadow_offset = Vector2(-8, 8)
+
+[sub_resource type="Theme" id="Theme_500uq"]
+default_font = ExtResource("22_ie1c1")
+Button/font_sizes/font_size = 50
+Button/styles/focus = SubResource("StyleBoxEmpty_jhseo")
 Button/styles/hover = SubResource("StyleBoxFlat_e6e3s")
 Button/styles/normal = SubResource("StyleBoxFlat_v0k7b")
 Button/styles/pressed = SubResource("StyleBoxFlat_0jpbf")
+PanelContainer/styles/panel = SubResource("StyleBoxFlat_u2hwm")
 
-[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_yntvg"]
-bg_color = Color(0.290196, 0.662745, 0.709804, 1)
+[sub_resource type="LabelSettings" id="LabelSettings_rj8ej"]
+font = ExtResource("28_2ajv4")
+font_size = 100
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_gbf8m"]
+bg_color = Color(0.235294, 0.686275, 0.705882, 0.784314)
 border_width_left = 8
-border_color = Color(0.0980392, 0.376471, 0.396078, 1)
-corner_radius_top_left = 50
-corner_radius_top_right = 50
-corner_radius_bottom_right = 50
-corner_radius_bottom_left = 50
-shadow_size = 3
-shadow_offset = Vector2(-3, 3)
+border_width_top = 8
+border_width_right = 8
+border_width_bottom = 8
+border_color = Color(0.825444, 0.689893, 0, 1)
+corner_radius_top_left = 10
+corner_radius_top_right = 10
+corner_radius_bottom_right = 10
+corner_radius_bottom_left = 10
+expand_margin_left = 8.0
+expand_margin_top = 8.0
+expand_margin_right = 8.0
+expand_margin_bottom = 8.0
+shadow_size = 10
+shadow_offset = Vector2(-8, 8)
 
-[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_a1egb"]
-bg_color = Color(0.290196, 0.662745, 0.709804, 1)
+[sub_resource type="Theme" id="Theme_xlbwi"]
+PanelContainer/styles/panel = SubResource("StyleBoxFlat_gbf8m")
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_1sikr"]
+bg_color = Color(0.235294, 0.686275, 0.705882, 0.784314)
 border_width_left = 8
-border_color = Color(0.0980392, 0.376471, 0.396078, 1)
-corner_radius_top_left = 50
-corner_radius_top_right = 50
-corner_radius_bottom_right = 50
-corner_radius_bottom_left = 50
-shadow_size = 3
-shadow_offset = Vector2(-3, 3)
+border_width_top = 8
+border_width_right = 8
+border_width_bottom = 8
+border_color = Color(0.825444, 0.689893, 0, 1)
+corner_radius_top_left = 10
+corner_radius_top_right = 10
+corner_radius_bottom_right = 10
+corner_radius_bottom_left = 10
+expand_margin_left = 8.0
+expand_margin_top = 8.0
+expand_margin_right = 8.0
+expand_margin_bottom = 8.0
+shadow_size = 10
+shadow_offset = Vector2(8, 8)
 
-[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_2ajv4"]
-bg_color = Color(0.290196, 0.662745, 0.709804, 1)
-border_width_left = 4
-border_color = Color(0.0980392, 0.376471, 0.396078, 1)
-corner_radius_top_left = 50
-corner_radius_top_right = 50
-corner_radius_bottom_right = 50
-corner_radius_bottom_left = 50
-shadow_size = 3
-shadow_offset = Vector2(-3, 3)
-
-[sub_resource type="Theme" id="Theme_ry322"]
-Button/styles/hover = SubResource("StyleBoxFlat_yntvg")
-Button/styles/normal = SubResource("StyleBoxFlat_a1egb")
-Button/styles/pressed = SubResource("StyleBoxFlat_2ajv4")
-
-[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_xlbwi"]
-bg_color = Color(0.290196, 0.662745, 0.709804, 1)
-border_width_left = 8
-border_color = Color(0.0980392, 0.376471, 0.396078, 1)
-corner_radius_top_left = 50
-corner_radius_top_right = 50
-corner_radius_bottom_right = 50
-corner_radius_bottom_left = 50
-shadow_size = 3
-shadow_offset = Vector2(-3, -3)
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_76yb8"]
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_hivfo"]
 bg_color = Color(0.290196, 0.662745, 0.709804, 1)
-border_width_left = 8
+border_width_right = 8
 border_color = Color(0.0980392, 0.376471, 0.396078, 1)
 corner_radius_top_left = 50
 corner_radius_top_right = 50
 corner_radius_bottom_right = 50
 corner_radius_bottom_left = 50
-shadow_size = 3
-shadow_offset = Vector2(-3, -3)
+shadow_size = 4
+shadow_offset = Vector2(-2, 4)
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_76yb8"]
 bg_color = Color(0.290196, 0.662745, 0.709804, 1)
@@ -671,28 +709,190 @@ corner_radius_top_left = 50
 corner_radius_top_right = 50
 corner_radius_bottom_right = 50
 corner_radius_bottom_left = 50
-shadow_size = 3
-shadow_offset = Vector2(-3, -3)
+shadow_size = 2
+shadow_offset = Vector2(2, 2)
 
-[sub_resource type="Theme" id="Theme_si8xp"]
-Button/styles/hover = SubResource("StyleBoxFlat_xlbwi")
+[sub_resource type="Theme" id="Theme_hivfo"]
+Button/styles/focus = SubResource("StyleBoxEmpty_76yb8")
+Button/styles/hover = SubResource("StyleBoxFlat_hivfo")
 Button/styles/normal = SubResource("StyleBoxFlat_hivfo")
 Button/styles/pressed = SubResource("StyleBoxFlat_76yb8")
 
-[sub_resource type="LabelSettings" id="LabelSettings_rj8ej"]
-font = ExtResource("28_2ajv4")
-font_size = 100
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_cm6co"]
+bg_color = Color(0.235294, 0.686275, 0.705882, 0.784314)
+border_width_left = 8
+border_width_top = 8
+border_width_right = 8
+border_width_bottom = 8
+border_color = Color(0.825444, 0.689893, 0, 1)
+corner_radius_top_left = 10
+corner_radius_top_right = 10
+corner_radius_bottom_right = 10
+corner_radius_bottom_left = 10
+expand_margin_left = 8.0
+expand_margin_top = 8.0
+expand_margin_right = 8.0
+expand_margin_bottom = 8.0
+shadow_size = 10
+shadow_offset = Vector2(0, 8)
 
-[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_1sikr"]
-bg_color = Color(0.290196, 0.611765, 0.65098, 0.784314)
-border_width_left = 5
-border_width_top = 5
-border_width_right = 5
-border_width_bottom = 5
-border_color = Color(0.874238, 0.621962, 0, 1)
+[sub_resource type="Theme" id="Theme_rmqkf"]
+default_font = ExtResource("22_ie1c1")
+Button/font_sizes/font_size = 100
+Button/styles/focus = SubResource("StyleBoxEmpty_jhseo")
+Button/styles/hover = SubResource("StyleBoxFlat_e6e3s")
+Button/styles/normal = SubResource("StyleBoxFlat_v0k7b")
+Button/styles/pressed = SubResource("StyleBoxFlat_0jpbf")
+PanelContainer/styles/panel = SubResource("StyleBoxFlat_cm6co")
 
-[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_u2hwm"]
-bg_color = Color(0.290196, 0.662745, 0.709804, 0.854902)
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_xjmxp"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_xlbwi"]
+bg_color = Color(0.290196, 0.662745, 0.709804, 1)
+border_width_left = 8
+border_color = Color(0.0980392, 0.376471, 0.396078, 1)
+corner_radius_top_left = 50
+corner_radius_top_right = 50
+corner_radius_bottom_right = 50
+corner_radius_bottom_left = 50
+shadow_size = 4
+shadow_offset = Vector2(2, 4)
+
+[sub_resource type="Theme" id="Theme_76yb8"]
+Button/styles/focus = SubResource("StyleBoxEmpty_xjmxp")
+Button/styles/hover = SubResource("StyleBoxFlat_xlbwi")
+Button/styles/normal = SubResource("StyleBoxFlat_xlbwi")
+Button/styles/pressed = SubResource("StyleBoxFlat_76yb8")
+
+[sub_resource type="Animation" id="Animation_oo6lh"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("%MidUI:modulate")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(1, 1, 1, 1)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("%PlaneRight:modulate")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(1, 1, 1, 1)]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("%PlaneLeft:modulate")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(1, 1, 1, 1)]
+}
+
+[sub_resource type="Animation" id="Animation_si8xp"]
+resource_name = "to_map"
+length = 0.2
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("%MidUI:modulate")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.2),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Color(1, 1, 1, 1), Color(1, 1, 1, 0)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("%PlaneRight:modulate")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 0.2),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Color(1, 1, 1, 1), Color(1, 1, 1, 0)]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("%PlaneLeft:modulate")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0, 0.2),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Color(1, 1, 1, 1), Color(1, 1, 1, 0)]
+}
+
+[sub_resource type="Animation" id="Animation_76yb8"]
+resource_name = "fade_in"
+length = 0.2
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("%MidUI:modulate")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.2),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Color(1, 1, 1, 0), Color(1, 1, 1, 1)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("%PlaneRight:modulate")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 0.2),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Color(1, 1, 1, 0), Color(1, 1, 1, 1)]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("%PlaneLeft:modulate")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0, 0.2),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Color(1, 1, 1, 0), Color(1, 1, 1, 1)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_si8xp"]
+_data = {
+&"RESET": SubResource("Animation_oo6lh"),
+&"to_map": SubResource("Animation_si8xp"),
+&"to_plane": SubResource("Animation_76yb8")
+}
+
+[sub_resource type="LabelSettings" id="LabelSettings_yntvg"]
+font = ExtResource("29_2ajv4")
+font_size = 90
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_ry322"]
 bg_color = Color(1, 1, 1, 1)
@@ -776,9 +976,59 @@ Button/styles/hover = SubResource("StyleBoxFlat_yu71j")
 Button/styles/normal = SubResource("StyleBoxFlat_fe13j")
 Button/styles/pressed = SubResource("StyleBoxFlat_m1rwt")
 
-[sub_resource type="LabelSettings" id="LabelSettings_yntvg"]
-font = ExtResource("29_2ajv4")
-font_size = 100
+[sub_resource type="Animation" id="Animation_7ysa8"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:modulate")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(1, 1, 1, 0)]
+}
+
+[sub_resource type="Animation" id="Animation_w2cem"]
+resource_name = "fade_in"
+length = 0.2
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:modulate")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.2),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Color(1, 1, 1, 0), Color(1, 1, 1, 1)]
+}
+
+[sub_resource type="Animation" id="Animation_hivfo"]
+resource_name = "fade_out"
+length = 0.2
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:modulate")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.2),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Color(1, 1, 1, 1), Color(1, 1, 1, 0)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_gbf8m"]
+_data = {
+&"RESET": SubResource("Animation_7ysa8"),
+&"to_map": SubResource("Animation_w2cem"),
+&"to_plane": SubResource("Animation_hivfo")
+}
 
 [node name="AirplaneHangar" type="Node3D"]
 script = ExtResource("1_dfknw")
@@ -918,256 +1168,300 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 
-[node name="PlayButton" type="Button" parent="MainUI"]
-layout_mode = 1
-anchors_preset = -1
-anchor_left = 0.417708
-anchor_top = 0.852778
-anchor_right = 0.614021
-anchor_bottom = 0.953704
-offset_left = -4.0
-offset_top = -2.0
-offset_right = -20.92
-offset_bottom = -4.99988
-theme = SubResource("Theme_a1egb")
-theme_override_constants/icon_max_width = 100
-theme_override_fonts/font = ExtResource("22_ie1c1")
-theme_override_font_sizes/font_size = 100
-theme_override_icons/icon = ExtResource("25_yntvg")
-text = "Play"
-expand_icon = true
-metadata/_edit_use_anchors_ = true
-
-[node name="ToggleSelect" type="Button" parent="MainUI"]
-layout_mode = 1
-anchors_preset = -1
-anchor_left = 0.015625
-anchor_top = 0.0231481
-anchor_right = 0.252604
-anchor_bottom = 0.0944444
-offset_right = 3.05176e-05
-theme = SubResource("Theme_a1egb")
-theme_override_constants/icon_max_width = 140
-theme_override_fonts/font = ExtResource("29_2ajv4")
-theme_override_font_sizes/font_size = 50
-theme_override_icons/icon = ExtResource("25_0jpbf")
-text = "Map Selector"
-expand_icon = true
-metadata/_edit_use_anchors_ = true
-
-[node name="PlaneRight" type="Button" parent="MainUI"]
-layout_mode = 0
-offset_left = 1188.0
-offset_top = 919.0
-offset_right = 1284.0
-offset_bottom = 1015.0
-theme = SubResource("Theme_ry322")
-icon = ExtResource("19_rj8ej")
-icon_alignment = 1
-expand_icon = true
-
-[node name="PlaneLeft" type="Button" parent="MainUI"]
-layout_mode = 0
-offset_left = 765.0
-offset_top = 915.0
-offset_right = 868.0
-offset_bottom = 1018.0
-rotation = 6.28318
-scale = Vector2(-1, 1)
-theme = SubResource("Theme_si8xp")
-icon = ExtResource("19_rj8ej")
-icon_alignment = 1
-expand_icon = true
-
-[node name="ResetButton" type="Button" parent="MainUI"]
-layout_mode = 1
-anchors_preset = -1
-anchor_left = 0.955729
-anchor_top = 0.0138889
-anchor_right = 0.993074
-anchor_bottom = 0.0791172
-offset_right = 7.29736
-offset_bottom = 8.55342
-grow_horizontal = 0
-rotation = -0.00354666
-scale = Vector2(0.957166, 0.957166)
-tooltip_text = "Back to Hangar"
-icon = ExtResource("31_ie1c1")
-flat = true
-expand_icon = true
-metadata/_edit_use_anchors_ = true
-
-[node name="PlaneLabel" type="Label" parent="MainUI"]
-layout_mode = 1
-anchors_preset = -1
-anchor_left = 0.318229
-anchor_top = 0.133333
-anchor_right = 0.682292
-anchor_bottom = 0.214815
-grow_horizontal = 2
-text = "Wright Flyer"
-label_settings = SubResource("LabelSettings_rj8ej")
-horizontal_alignment = 1
-vertical_alignment = 1
-metadata/_edit_use_anchors_ = true
-
-[node name="InfoDisplay" type="Panel" parent="MainUI" node_paths=PackedStringArray("hangar", "specs_label", "label_1", "label_2", "label_3", "label_4", "label_5")]
-layout_mode = 1
-anchors_preset = -1
-anchor_left = 0.0385417
-anchor_top = 0.115741
-anchor_right = 0.296875
-anchor_bottom = 0.39537
-offset_bottom = -6.10352e-05
-theme_override_styles/panel = SubResource("StyleBoxFlat_1sikr")
-script = ExtResource("27_v0k7b")
-hangar = NodePath("../..")
-specs_label = NodePath("MarginContainer/InfoCointainer/Specs")
-label_1 = NodePath("MarginContainer/InfoCointainer/Date")
-label_2 = NodePath("MarginContainer/InfoCointainer/Inventor")
-label_3 = NodePath("MarginContainer/InfoCointainer/Wingspan")
-label_4 = NodePath("MarginContainer/InfoCointainer/Speed")
-label_5 = NodePath("MarginContainer/InfoCointainer/Weight")
-metadata/_edit_use_anchors_ = true
-
-[node name="NoteIMG" type="Sprite2D" parent="MainUI/InfoDisplay"]
-position = Vector2(489, 11)
-scale = Vector2(0.12561, 0.12993)
-texture = ExtResource("30_a1egb")
-
-[node name="MarginContainer" type="MarginContainer" parent="MainUI/InfoDisplay"]
+[node name="PlaneUI" type="MarginContainer" parent="MainUI"]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
-theme_override_constants/margin_left = 15
-theme_override_constants/margin_top = 15
-theme_override_constants/margin_right = 15
-theme_override_constants/margin_bottom = 15
+theme_override_constants/margin_left = 30
+theme_override_constants/margin_top = 20
+theme_override_constants/margin_right = 30
+theme_override_constants/margin_bottom = 50
 
-[node name="InfoCointainer" type="VBoxContainer" parent="MainUI/InfoDisplay/MarginContainer"]
+[node name="VBoxContainer" type="VBoxContainer" parent="MainUI/PlaneUI"]
+layout_mode = 2
+theme_override_constants/separation = 25
+
+[node name="TopUI" type="HBoxContainer" parent="MainUI/PlaneUI/VBoxContainer"]
+layout_mode = 2
+size_flags_vertical = 0
+
+[node name="ToggleSelect" type="Button" parent="MainUI/PlaneUI/VBoxContainer/TopUI"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(400, 0)
+layout_mode = 2
+theme = ExtResource("21_ry322")
+theme_override_constants/icon_max_width = 50
+theme_override_fonts/font = ExtResource("29_2ajv4")
+text = "Map Selector"
+icon = ExtResource("25_0jpbf")
+expand_icon = true
+metadata/_edit_use_anchors_ = true
+
+[node name="ResetButton" type="Button" parent="MainUI/PlaneUI/VBoxContainer/TopUI"]
+custom_minimum_size = Vector2(70, 70)
+layout_mode = 2
+size_flags_horizontal = 10
+size_flags_vertical = 4
+tooltip_text = "Back to Hangar"
+theme = ExtResource("21_ry322")
+theme_override_styles/normal = SubResource("StyleBoxFlat_7ysa8")
+icon_alignment = 2
+metadata/_edit_use_anchors_ = true
+
+[node name="TextureRect" type="TextureRect" parent="MainUI/PlaneUI/VBoxContainer/TopUI/ResetButton"]
+custom_minimum_size = Vector2(90, 60)
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.2
+anchor_top = 0.114286
+anchor_right = 1.22857
+anchor_bottom = 0.8
+offset_right = 18.0
+offset_bottom = 12.0
+grow_horizontal = 2
+grow_vertical = 2
+scale = Vector2(0.8, 0.8)
+texture = ExtResource("31_ie1c1")
+stretch_mode = 4
+
+[node name="MidUI" type="HBoxContainer" parent="MainUI/PlaneUI/VBoxContainer"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_constants/separation = 10
+
+[node name="InfoDisplay" type="PanelContainer" parent="MainUI/PlaneUI/VBoxContainer/MidUI" node_paths=PackedStringArray("hangar", "specs_label", "label_1", "label_2", "label_3", "label_4", "label_5")]
+layout_mode = 2
+size_flags_horizontal = 3
+theme = SubResource("Theme_500uq")
+script = ExtResource("27_v0k7b")
+hangar = NodePath("../../../../..")
+specs_label = NodePath("InfoCointainer/Specs")
+label_1 = NodePath("InfoCointainer/Date")
+label_2 = NodePath("InfoCointainer/Inventor")
+label_3 = NodePath("InfoCointainer/Wingspan")
+label_4 = NodePath("InfoCointainer/Speed")
+label_5 = NodePath("InfoCointainer/Weight")
+metadata/_edit_use_anchors_ = true
+
+[node name="NoteIMG" type="Sprite2D" parent="MainUI/PlaneUI/VBoxContainer/MidUI/InfoDisplay"]
+position = Vector2(524, 11)
+scale = Vector2(0.12561, 0.12993)
+texture = ExtResource("30_a1egb")
+
+[node name="InfoCointainer" type="VBoxContainer" parent="MainUI/PlaneUI/VBoxContainer/MidUI/InfoDisplay"]
 layout_mode = 2
 
-[node name="Specs" type="Label" parent="MainUI/InfoDisplay/MarginContainer/InfoCointainer"]
+[node name="Specs" type="Label" parent="MainUI/PlaneUI/VBoxContainer/MidUI/InfoDisplay/InfoCointainer"]
 layout_mode = 2
 theme_override_fonts/font = ExtResource("29_2ajv4")
 theme_override_font_sizes/font_size = 50
 text = "Specs:"
 horizontal_alignment = 1
 
-[node name="Date" type="Label" parent="MainUI/InfoDisplay/MarginContainer/InfoCointainer"]
+[node name="Date" type="Label" parent="MainUI/PlaneUI/VBoxContainer/MidUI/InfoDisplay/InfoCointainer"]
 layout_mode = 2
 theme_override_fonts/font = ExtResource("29_2ajv4")
 theme_override_font_sizes/font_size = 35
 text = "Stat:"
 
-[node name="Inventor" type="Label" parent="MainUI/InfoDisplay/MarginContainer/InfoCointainer"]
+[node name="Inventor" type="Label" parent="MainUI/PlaneUI/VBoxContainer/MidUI/InfoDisplay/InfoCointainer"]
 layout_mode = 2
 theme_override_fonts/font = ExtResource("29_2ajv4")
 theme_override_font_sizes/font_size = 35
 text = "Stat:"
 
-[node name="Wingspan" type="Label" parent="MainUI/InfoDisplay/MarginContainer/InfoCointainer"]
+[node name="Wingspan" type="Label" parent="MainUI/PlaneUI/VBoxContainer/MidUI/InfoDisplay/InfoCointainer"]
 layout_mode = 2
 theme_override_fonts/font = ExtResource("29_2ajv4")
 theme_override_font_sizes/font_size = 35
 text = "Stat:"
 
-[node name="Speed" type="Label" parent="MainUI/InfoDisplay/MarginContainer/InfoCointainer"]
+[node name="Speed" type="Label" parent="MainUI/PlaneUI/VBoxContainer/MidUI/InfoDisplay/InfoCointainer"]
 layout_mode = 2
 theme_override_fonts/font = ExtResource("29_2ajv4")
 theme_override_font_sizes/font_size = 35
 text = "Stat:"
 
-[node name="Weight" type="Label" parent="MainUI/InfoDisplay/MarginContainer/InfoCointainer"]
+[node name="Weight" type="Label" parent="MainUI/PlaneUI/VBoxContainer/MidUI/InfoDisplay/InfoCointainer"]
 layout_mode = 2
 theme_override_fonts/font = ExtResource("29_2ajv4")
 theme_override_font_sizes/font_size = 35
 text = "Stat:"
 
-[node name="MapSelect" type="Panel" parent="MainUI"]
-visible = false
+[node name="PlaneLabel" type="Label" parent="MainUI/PlaneUI/VBoxContainer/MidUI"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 0
+size_flags_stretch_ratio = 1.5
+text = "Wright Flyer"
+label_settings = SubResource("LabelSettings_rj8ej")
+horizontal_alignment = 1
+vertical_alignment = 1
+metadata/_edit_use_anchors_ = true
+
+[node name="InfoDisplay2" type="PanelContainer" parent="MainUI/PlaneUI/VBoxContainer/MidUI" node_paths=PackedStringArray("hangar", "story_label", "label_1")]
+layout_mode = 2
+size_flags_horizontal = 3
+theme = SubResource("Theme_xlbwi")
+theme_override_styles/panel = SubResource("StyleBoxFlat_1sikr")
+script = ExtResource("29_76yb8")
+hangar = NodePath("../../../../..")
+story_label = NodePath("InfoCointainer/Name")
+label_1 = NodePath("InfoCointainer/Story")
+metadata/_edit_use_anchors_ = true
+
+[node name="InfoCointainer" type="VBoxContainer" parent="MainUI/PlaneUI/VBoxContainer/MidUI/InfoDisplay2"]
+layout_mode = 2
+
+[node name="Name" type="Label" parent="MainUI/PlaneUI/VBoxContainer/MidUI/InfoDisplay2/InfoCointainer"]
+custom_minimum_size = Vector2(500, 0)
+layout_mode = 2
+theme_override_fonts/font = ExtResource("29_2ajv4")
+theme_override_font_sizes/font_size = 50
+text = "Plane Story"
+horizontal_alignment = 1
+autowrap_mode = 2
+
+[node name="Story" type="Label" parent="MainUI/PlaneUI/VBoxContainer/MidUI/InfoDisplay2/InfoCointainer"]
+custom_minimum_size = Vector2(500, 0)
+layout_mode = 2
+theme_override_fonts/font = ExtResource("29_2ajv4")
+theme_override_font_sizes/font_size = 35
+text = "Wow, this plane is very cool."
+autowrap_mode = 2
+
+[node name="BottomUI" type="CenterContainer" parent="MainUI/PlaneUI/VBoxContainer"]
+layout_mode = 2
+size_flags_vertical = 10
+
+[node name="HBoxContainer" type="HBoxContainer" parent="MainUI/PlaneUI/VBoxContainer/BottomUI"]
+layout_mode = 2
+theme_override_constants/separation = 30
+metadata/_edit_use_anchors_ = true
+
+[node name="PlaneRight" type="Button" parent="MainUI/PlaneUI/VBoxContainer/BottomUI/HBoxContainer"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(105, 100)
+layout_mode = 2
+theme = SubResource("Theme_hivfo")
+icon = ExtResource("21_hivfo")
+icon_alignment = 1
+expand_icon = true
+metadata/_edit_use_anchors_ = true
+
+[node name="PlayButton" type="Button" parent="MainUI/PlaneUI/VBoxContainer/BottomUI/HBoxContainer"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(400, 100)
+layout_mode = 2
+theme = SubResource("Theme_rmqkf")
+theme_override_constants/icon_max_width = 70
+text = "Play"
+icon = ExtResource("25_yntvg")
+expand_icon = true
+metadata/_edit_use_anchors_ = true
+
+[node name="PlaneLeft" type="Button" parent="MainUI/PlaneUI/VBoxContainer/BottomUI/HBoxContainer"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(105, 100)
+layout_mode = 2
+theme = SubResource("Theme_76yb8")
+icon = ExtResource("26_hivfo")
+icon_alignment = 1
+expand_icon = true
+metadata/_edit_use_anchors_ = true
+
+[node name="PlaneUIAnim" type="AnimationPlayer" parent="MainUI/PlaneUI"]
+libraries = {
+&"": SubResource("AnimationLibrary_si8xp")
+}
+
+[node name="MapUI" type="PanelContainer" parent="MainUI"]
+unique_name_in_owner = true
+modulate = Color(1, 1, 1, 0)
+z_index = 2
 layout_mode = 1
 anchors_preset = -1
-anchor_left = 0.235156
-anchor_top = 0.243519
-anchor_right = 0.77526
-anchor_bottom = 0.760648
+anchor_left = 0.186979
+anchor_top = 0.140741
+anchor_right = 0.842708
+anchor_bottom = 0.768519
 offset_bottom = -0.00012207
-theme_override_styles/panel = SubResource("StyleBoxFlat_u2hwm")
+theme = ExtResource("21_ry322")
 metadata/_edit_use_anchors_ = true
 
-[node name="MapDisplay" type="TextureRect" parent="MainUI/MapSelect"]
-layout_mode = 1
-anchors_preset = -1
-anchor_left = 0.154639
-anchor_top = 0.132498
-anchor_right = 0.841924
-anchor_bottom = 0.952917
-metadata/_edit_use_anchors_ = true
+[node name="MarginContainer" type="MarginContainer" parent="MainUI/MapUI"]
+layout_mode = 2
+size_flags_vertical = 3
+theme = ExtResource("21_ry322")
+theme_override_constants/margin_left = 20
+theme_override_constants/margin_top = 2
+theme_override_constants/margin_right = 20
+theme_override_constants/margin_bottom = 20
 
-[node name="MapLeft" type="Button" parent="MainUI/MapSelect"]
-layout_mode = 1
-anchors_preset = -1
-anchor_left = 0.0166912
-anchor_top = 0.419325
-anchor_right = 0.121748
-anchor_bottom = 0.614403
-offset_left = 15.3824
-offset_top = 31.6135
-offset_right = 13.4953
-offset_bottom = 29.712
-theme = SubResource("Theme_1sikr")
-icon = ExtResource("27_0jpbf")
-expand_icon = true
-metadata/_edit_use_anchors_ = true
+[node name="VBoxContainer" type="VBoxContainer" parent="MainUI/MapUI/MarginContainer"]
+layout_mode = 2
 
-[node name="MapRight" type="Button" parent="MainUI/MapSelect"]
-layout_mode = 1
-anchors_preset = -1
-anchor_left = 0.85053
-anchor_top = 0.447628
-anchor_right = 0.955
-anchor_bottom = 0.641
-offset_left = 216.0
-offset_right = 215.33
-offset_bottom = 0.00286865
-scale = Vector2(-1, 1)
-theme = SubResource("Theme_u2hwm")
-icon = ExtResource("27_0jpbf")
-expand_icon = true
-metadata/_edit_use_anchors_ = true
-
-[node name="MapLabel" type="Label" parent="MainUI/MapSelect"]
-layout_mode = 1
-anchors_preset = -1
-anchor_left = 0.465526
-anchor_top = 0.0331244
-anchor_right = 0.534474
-anchor_bottom = 0.123545
-grow_horizontal = 2
-text = "Map"
+[node name="MapLabel" type="Label" parent="MainUI/MapUI/MarginContainer/VBoxContainer"]
+unique_name_in_owner = true
+layout_mode = 2
+text = "Map Name:"
 label_settings = SubResource("LabelSettings_yntvg")
 horizontal_alignment = 1
 vertical_alignment = 1
 metadata/_edit_use_anchors_ = true
 
-[node name="PlaneShell" type="Node3D" parent="."]
+[node name="HBoxContainer" type="HBoxContainer" parent="MainUI/MapUI/MarginContainer/VBoxContainer"]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_constants/separation = 20
+
+[node name="MapLeft" type="Button" parent="MainUI/MapUI/MarginContainer/VBoxContainer/HBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 8
+size_flags_vertical = 4
+theme = SubResource("Theme_1sikr")
+icon = ExtResource("27_0jpbf")
+metadata/_edit_use_anchors_ = true
+
+[node name="MapDisplay" type="TextureRect" parent="MainUI/MapUI/MarginContainer/VBoxContainer/HBoxContainer"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+texture = ExtResource("32_xlbwi")
+metadata/_edit_use_anchors_ = true
+
+[node name="MapRight" type="Button" parent="MainUI/MapUI/MarginContainer/VBoxContainer/HBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 0
+size_flags_vertical = 4
+theme = SubResource("Theme_u2hwm")
+icon = ExtResource("33_hivfo")
+metadata/_edit_use_anchors_ = true
+
+[node name="MapUIAnim" type="AnimationPlayer" parent="MainUI/MapUI"]
+libraries = {
+&"": SubResource("AnimationLibrary_gbf8m")
+}
+
+[node name="PlaneShell" type="Node3D" parent="." node_paths=PackedStringArray("hangar_scene")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.1078, 1.15102, -17.9364)
 script = ExtResource("6_tnky0")
 offset = Vector3(15, 10, 20)
+hangar_scene = NodePath("..")
 
 [node name="HangarCamera" type="Camera3D" parent="PlaneShell"]
 top_level = true
 current = true
 fov = 98.6
 
-[connection signal="pressed" from="MainUI/PlayButton" to="." method="_on_play_button_pressed"]
-[connection signal="pressed" from="MainUI/ToggleSelect" to="." method="_on_toggle_select_pressed"]
-[connection signal="pressed" from="MainUI/PlaneRight" to="." method="_on_plane_right_pressed"]
-[connection signal="pressed" from="MainUI/PlaneLeft" to="." method="_on_plane_left_pressed"]
-[connection signal="pressed" from="MainUI/ResetButton" to="." method="_on_reset_button_pressed"]
-[connection signal="pressed" from="MainUI/MapSelect/MapLeft" to="." method="_on_map_left_pressed"]
-[connection signal="pressed" from="MainUI/MapSelect/MapRight" to="." method="_on_map_right_pressed"]
+[connection signal="pressed" from="MainUI/PlaneUI/VBoxContainer/TopUI/ToggleSelect" to="." method="_on_toggle_select_pressed"]
+[connection signal="pressed" from="MainUI/PlaneUI/VBoxContainer/TopUI/ResetButton" to="." method="_on_reset_button_pressed"]
+[connection signal="pressed" from="MainUI/PlaneUI/VBoxContainer/BottomUI/HBoxContainer/PlaneRight" to="." method="_on_plane_right_pressed"]
+[connection signal="pressed" from="MainUI/PlaneUI/VBoxContainer/BottomUI/HBoxContainer/PlayButton" to="." method="_on_play_button_pressed"]
+[connection signal="pressed" from="MainUI/PlaneUI/VBoxContainer/BottomUI/HBoxContainer/PlaneLeft" to="." method="_on_plane_left_pressed"]
+[connection signal="pressed" from="MainUI/MapUI/MarginContainer/VBoxContainer/HBoxContainer/MapLeft" to="." method="_on_map_left_pressed"]
+[connection signal="pressed" from="MainUI/MapUI/MarginContainer/VBoxContainer/HBoxContainer/MapRight" to="." method="_on_map_right_pressed"]

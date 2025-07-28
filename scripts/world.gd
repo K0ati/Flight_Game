@@ -8,9 +8,8 @@ extends Node3D
 @onready var plane_body : CharacterBody3D = plane.plane_scene
 
 func _ready() -> void:
-	Global.coins = 0 
+	Global.points = 0 
 	environment.add_child(Global.selected_map.scene.instantiate()) # Map
 
-func _on_reset_button_pressed() -> void:
-	plane_body.visible = true
+func _on_exit_button_pressed() -> void:
 	Global.load_scene("res://scenes/airplane_hangar.tscn")

@@ -1,8 +1,8 @@
 [gd_scene load_steps=5 format=3 uid="uid://wvbeknmc1r5a"]
 
-[ext_resource type="Script" uid="uid://dvvxpa48qpl1j" path="res://scripts/throttle.gd" id="1_ihqsr"]
-[ext_resource type="Texture2D" uid="uid://02jwp3w4gcnx" path="res://assets/Images/minus.png" id="2_ihqsr"]
-[ext_resource type="Texture2D" uid="uid://bfin8uctnasab" path="res://assets/Images/scale.png" id="2_sn11w"]
+[ext_resource type="Script" uid="uid://dvvxpa48qpl1j" path="res://scripts/instrument_scripts/throttle.gd" id="1_ihqsr"]
+[ext_resource type="Texture2D" uid="uid://02jwp3w4gcnx" path="res://assets/details/Images/minus.png" id="2_ihqsr"]
+[ext_resource type="Texture2D" uid="uid://bfin8uctnasab" path="res://assets/details/Images/scale.png" id="2_sn11w"]
 
 [sub_resource type="BoxMesh" id="BoxMesh_sn11w"]
 
@@ -73,7 +73,6 @@ rotation = -1.5708
 scale = Vector2(0.0771978, 0.0771978)
 
 [node name="Minus" type="Sprite2D" parent="Lever"]
-z_index = 1
 position = Vector2(-1.30232e-05, 297.936)
 rotation = 1.5708
 scale = Vector2(1.51802, 1.12586)
