@@ -1,14 +1,15 @@
-[gd_scene load_steps=15 format=3 uid="uid://uah7viu8atr"]
+[gd_scene load_steps=16 format=3 uid="uid://uah7viu8atr"]
 
 [ext_resource type="PackedScene" uid="uid://c5ncppguuio2c" path="res://assets/details/runway/runway.tscn" id="1_oht23"]
 [ext_resource type="Terrain3DAssets" uid="uid://bavxqqrir05p1" path="res://scenes/maps/map1_assets.tres" id="2_omllh"]
-[ext_resource type="Resource" uid="uid://c0e2qip3t7eel" path="res://assets/collectables/resource_files/CC.tres" id="4_60vre"]
 [ext_resource type="Resource" uid="uid://b3w6f3x1847ew" path="res://assets/collectables/resource_files/coin.tres" id="5_b7yn4"]
 [ext_resource type="Resource" uid="uid://ixvrrt8exicj" path="res://assets/collectables/resource_files/cow.tres" id="6_sxsnb"]
 [ext_resource type="Resource" uid="uid://demvpf04syccr" path="res://assets/collectables/resource_files/gavel.tres" id="7_172ln"]
-[ext_resource type="Resource" uid="uid://dkqikkeyr4ej4" path="res://assets/collectables/resource_files/lincoln_patent.tres" id="8_kw1iy"]
+[ext_resource type="Resource" uid="uid://bq8b0bddqr2yr" path="res://assets/collectables/resource_files/lincoln_hat.tres" id="8_3b63y"]
+[ext_resource type="Resource" uid="uid://dtt2gqi4lxwjg" path="res://assets/collectables/resource_files/moon_rock.tres" id="9_3b63y"]
 [ext_resource type="Resource" uid="uid://v6e7dqyqvgw3" path="res://assets/collectables/resource_files/monkey.tres" id="9_ail11"]
 [ext_resource type="Resource" uid="uid://c5y114dqcm7rw" path="res://assets/collectables/resource_files/suffrage_flag.tres" id="10_4n10y"]
+[ext_resource type="Resource" uid="uid://bpql7y1who6bq" path="res://assets/collectables/resource_files/lourie.tres" id="11_3b63y"]
 [ext_resource type="PackedScene" uid="uid://dnc36f043b8h0" path="res://scenes/collectable.tscn" id="17_6fryi"]
 
 [sub_resource type="Gradient" id="Gradient_x0ugi"]
@@ -93,7 +94,7 @@ metadata/_edit_lock_ = true
 
 [node name="Collectable2" parent="Node3D" instance=ExtResource("17_6fryi")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 507.978, 29.8836, 25.9659)
-collectable = ExtResource("4_60vre")
+collectable = ExtResource("9_3b63y")
 
 [node name="Collectable3" parent="Node3D" instance=ExtResource("17_6fryi")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 436.033, 22.0183, 167.608)
@@ -109,7 +110,7 @@ collectable = ExtResource("7_172ln")
 
 [node name="Collectable6" parent="Node3D" instance=ExtResource("17_6fryi")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -375.596, 50.3726, 273.277)
-collectable = ExtResource("8_kw1iy")
+collectable = ExtResource("8_3b63y")
 
 [node name="Collectable7" parent="Node3D" instance=ExtResource("17_6fryi")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -355.362, 44.1081, 55.1936)
@@ -121,7 +122,7 @@ collectable = ExtResource("10_4n10y")
 
 [node name="Collectable9" parent="Node3D" instance=ExtResource("17_6fryi")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 172.984, 48.4065, 100.159)
-collectable = ExtResource("4_60vre")
+collectable = ExtResource("9_3b63y")
 
 [node name="Collectable10" parent="Node3D" instance=ExtResource("17_6fryi")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 172.984, 25.0828, -147.588)
@@ -137,12 +138,16 @@ collectable = ExtResource("7_172ln")
 
 [node name="Collectable13" parent="Node3D" instance=ExtResource("17_6fryi")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 29.0944, 28.7763, -387.718)
-collectable = ExtResource("8_kw1iy")
+collectable = ExtResource("8_3b63y")
 
 [node name="Collectable14" parent="Node3D" instance=ExtResource("17_6fryi")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 85.3013, 8.06204, -587.815)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 85.3013, 59.675, -587.815)
 collectable = ExtResource("9_ail11")
 
 [node name="Collectable15" parent="Node3D" instance=ExtResource("17_6fryi")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -177.747, 84.6694, -608.049)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -169.098, 92.07, -582.721)
 collectable = ExtResource("10_4n10y")
+
+[node name="Collectable16" parent="Node3D" instance=ExtResource("17_6fryi")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 521.377, 21.3647, -117.811)
+collectable = ExtResource("11_3b63y")

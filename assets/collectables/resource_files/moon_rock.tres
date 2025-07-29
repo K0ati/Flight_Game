@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="Collectable_Class" load_steps=4 format=3 uid="uid://dtt2gqi4lxwjg"]
+
+[ext_resource type="Texture2D" uid="uid://b361qscigudi2" path="res://assets/collectables/moon_rock/Astromaterials3D_snapshot.png" id="1_eioxk"]
+[ext_resource type="Script" uid="uid://hhf3daj0gj15" path="res://scripts/class_resources/collectable_class.gd" id="1_wd6p2"]
+[ext_resource type="PackedScene" uid="uid://bsa5osdhb1qnt" path="res://assets/collectables/moon_rock/moon_rock.tscn" id="1_xne4j"]
+
+[resource]
+script = ExtResource("1_wd6p2")
+collectable_name = "Moon Rock"
+mesh = ExtResource("1_xne4j")
+description = "Dope moon rock"
+display_image = ExtResource("1_eioxk")
+point_value = 4
+fuel_boost = 5.0
+metadata/_custom_type_script = "uid://hhf3daj0gj15"

@@ -1,18 +1,21 @@
-[gd_scene load_steps=120 format=4 uid="uid://n828bus8toqy"]
+[gd_scene load_steps=123 format=4 uid="uid://n828bus8toqy"]
 
 [ext_resource type="Texture2D" uid="uid://v3c1ydcqbq0q" path="res://assets/details/Aircraft Hangar/aircraft_hangar_0.jpg" id="1_31urf"]
 [ext_resource type="Script" uid="uid://iuo4btutod6d" path="res://scripts/airplane_hangar.gd" id="1_dfknw"]
 [ext_resource type="Script" uid="uid://vaxpv2y5ewro" path="res://scripts/class_resources/plane_class.gd" id="2_e6e3s"]
 [ext_resource type="Texture2D" uid="uid://ryddxrb44kbq" path="res://assets/details/Aircraft Hangar/aircraft_hangar_1.png" id="2_ts1nk"]
 [ext_resource type="Texture2D" uid="uid://cyql7wu7gm1qh" path="res://assets/details/Aircraft Hangar/aircraft_hangar_2.jpg" id="3_dfknw"]
-[ext_resource type="Resource" uid="uid://c28xjhmsxjsat" path="res://scenes/planes/wright_flyer.tres" id="3_v0k7b"]
-[ext_resource type="Resource" uid="uid://cr85fmxy563yl" path="res://scenes/planes/DC3.tres" id="4_0jpbf"]
+[ext_resource type="Resource" uid="uid://c28xjhmsxjsat" path="res://assets/plane_models/resource_files/wright_flyer.tres" id="3_v0k7b"]
+[ext_resource type="Resource" uid="uid://cr85fmxy563yl" path="res://assets/plane_models/resource_files/DC3.tres" id="4_0jpbf"]
+[ext_resource type="Resource" uid="uid://tnoft00gqiyy" path="res://assets/plane_models/resource_files/bleriot.tres" id="4_1sikr"]
 [ext_resource type="Texture2D" uid="uid://0plyctbvicvw" path="res://assets/details/Aircraft Hangar/aircraft_hangar_3.png" id="4_r2y1c"]
 [ext_resource type="Texture2D" uid="uid://8hhxkl2d2ofk" path="res://assets/details/Aircraft Hangar/aircraft_hangar_4.png" id="5_airu5"]
 [ext_resource type="Texture2D" uid="uid://6qj7ewtifdfk" path="res://assets/details/Aircraft Hangar/aircraft_hangar_5.jpg" id="6_rj8ej"]
 [ext_resource type="Script" uid="uid://dqc05ei1f88hn" path="res://scripts/plane_shell.gd" id="6_tnky0"]
+[ext_resource type="Resource" uid="uid://2mkyy2mo0b1q" path="res://assets/plane_models/resource_files/spitfire.tres" id="6_yu71j"]
 [ext_resource type="Resource" uid="uid://0rl6cnblt5eg" path="res://scenes/maps/map_1.tres" id="7_2srp1"]
 [ext_resource type="Texture2D" uid="uid://bu60suttubs1i" path="res://assets/details/Aircraft Hangar/aircraft_hangar_6.png" id="7_76366"]
+[ext_resource type="Resource" uid="uid://ekjopogjw2q" path="res://assets/plane_models/resource_files/blackbird.tres" id="7_fe13j"]
 [ext_resource type="Texture2D" uid="uid://bmhomlqvo0tch" path="res://assets/details/Aircraft Hangar/aircraft_hangar_7.png" id="8_p3q0n"]
 [ext_resource type="Texture2D" uid="uid://outj24k5a4f8" path="res://assets/details/Aircraft Hangar/aircraft_hangar_9.jpg" id="9_0wmsk"]
 [ext_resource type="Texture2D" uid="uid://c6mwmtj8ttjov" path="res://assets/details/Aircraft Hangar/aircraft_hangar_10.png" id="10_wqii3"]
@@ -647,7 +650,7 @@ PanelContainer/styles/panel = SubResource("StyleBoxFlat_u2hwm")
 
 [sub_resource type="LabelSettings" id="LabelSettings_rj8ej"]
 font = ExtResource("28_2ajv4")
-font_size = 100
+font_size = 80
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_gbf8m"]
 bg_color = Color(0.235294, 0.686275, 0.705882, 0.784314)
@@ -813,7 +816,7 @@ length = 0.001
 tracks/0/type = "value"
 tracks/0/imported = false
 tracks/0/enabled = true
-tracks/0/path = NodePath("%MidUI:modulate")
+tracks/0/path = NodePath("VBoxContainer/PlaneDetails:modulate")
 tracks/0/interp = 1
 tracks/0/loop_wrap = true
 tracks/0/keys = {
@@ -825,7 +828,7 @@ tracks/0/keys = {
 tracks/1/type = "value"
 tracks/1/imported = false
 tracks/1/enabled = true
-tracks/1/path = NodePath("VBoxContainer/BottomUI/HBoxContainer/PlaneLeft2:modulate")
+tracks/1/path = NodePath("VBoxContainer/PlaneSelect/HBoxContainer/PlaneLeft:modulate")
 tracks/1/interp = 1
 tracks/1/loop_wrap = true
 tracks/1/keys = {
@@ -837,7 +840,7 @@ tracks/1/keys = {
 tracks/2/type = "value"
 tracks/2/imported = false
 tracks/2/enabled = true
-tracks/2/path = NodePath("VBoxContainer/BottomUI/HBoxContainer/PlaneRight:modulate")
+tracks/2/path = NodePath("VBoxContainer/PlaneSelect/HBoxContainer/PlaneRight:modulate")
 tracks/2/interp = 1
 tracks/2/loop_wrap = true
 tracks/2/keys = {
@@ -853,7 +856,7 @@ length = 0.2
 tracks/0/type = "value"
 tracks/0/imported = false
 tracks/0/enabled = true
-tracks/0/path = NodePath("%MidUI:modulate")
+tracks/0/path = NodePath("VBoxContainer/PlaneDetails:modulate")
 tracks/0/interp = 1
 tracks/0/loop_wrap = true
 tracks/0/keys = {
@@ -865,7 +868,7 @@ tracks/0/keys = {
 tracks/1/type = "value"
 tracks/1/imported = false
 tracks/1/enabled = true
-tracks/1/path = NodePath("VBoxContainer/BottomUI/HBoxContainer/PlaneLeft2:modulate")
+tracks/1/path = NodePath("VBoxContainer/PlaneSelect/HBoxContainer/PlaneLeft:modulate")
 tracks/1/interp = 1
 tracks/1/loop_wrap = true
 tracks/1/keys = {
@@ -877,7 +880,7 @@ tracks/1/keys = {
 tracks/2/type = "value"
 tracks/2/imported = false
 tracks/2/enabled = true
-tracks/2/path = NodePath("VBoxContainer/BottomUI/HBoxContainer/PlaneRight:modulate")
+tracks/2/path = NodePath("VBoxContainer/PlaneSelect/HBoxContainer/PlaneRight:modulate")
 tracks/2/interp = 1
 tracks/2/loop_wrap = true
 tracks/2/keys = {
@@ -893,7 +896,7 @@ length = 0.2
 tracks/0/type = "value"
 tracks/0/imported = false
 tracks/0/enabled = true
-tracks/0/path = NodePath("%MidUI:modulate")
+tracks/0/path = NodePath("VBoxContainer/PlaneDetails:modulate")
 tracks/0/interp = 1
 tracks/0/loop_wrap = true
 tracks/0/keys = {
@@ -905,7 +908,7 @@ tracks/0/keys = {
 tracks/1/type = "value"
 tracks/1/imported = false
 tracks/1/enabled = true
-tracks/1/path = NodePath("VBoxContainer/BottomUI/HBoxContainer/PlaneLeft2:modulate")
+tracks/1/path = NodePath("VBoxContainer/PlaneSelect/HBoxContainer/PlaneLeft:modulate")
 tracks/1/interp = 1
 tracks/1/loop_wrap = true
 tracks/1/keys = {
@@ -917,7 +920,7 @@ tracks/1/keys = {
 tracks/2/type = "value"
 tracks/2/imported = false
 tracks/2/enabled = true
-tracks/2/path = NodePath("VBoxContainer/BottomUI/HBoxContainer/PlaneRight:modulate")
+tracks/2/path = NodePath("VBoxContainer/PlaneSelect/HBoxContainer/PlaneRight:modulate")
 tracks/2/interp = 1
 tracks/2/loop_wrap = true
 tracks/2/keys = {
@@ -1077,7 +1080,7 @@ _data = {
 [node name="AirplaneHangar" type="Node3D"]
 transform = Transform3D(1, 0.000120975, -7.5308e-05, -0.000120975, 1, 6.6089e-05, 7.5308e-05, -6.6089e-05, 1, 0, 0, 0)
 script = ExtResource("1_dfknw")
-plane_options = Array[ExtResource("2_e6e3s")]([ExtResource("3_v0k7b"), ExtResource("4_0jpbf")])
+plane_options = Array[ExtResource("2_e6e3s")]([ExtResource("3_v0k7b"), ExtResource("4_1sikr"), ExtResource("4_0jpbf"), ExtResource("6_yu71j"), ExtResource("7_fe13j")])
 map_options = Array[ExtResource("25_e6e3s")]([ExtResource("7_2srp1")])
 
 [node name="Environment" type="Node" parent="."]
@@ -1085,97 +1088,98 @@ map_options = Array[ExtResource("25_e6e3s")]([ExtResource("7_2srp1")])
 [node name="HangarRoom" type="Node3D" parent="Environment"]
 transform = Transform3D(0.1, 0, 0, 0, 0.1, 0, 0, 0, 0.1, 0, -0.273632, 0)
 
-[node name="Sketchfab_model" type="Node3D" parent="Environment/HangarRoom"]
+[node name="Material2" type="MeshInstance3D" parent="Environment/HangarRoom"]
 transform = Transform3D(1, 0, 0, 0, 2.22045e-16, 1, 0, -1, 2.22045e-16, 0, 0, 0)
-
-[node name="Collada visual scene group" type="Node3D" parent="Environment/HangarRoom/Sketchfab_model"]
-
-[node name="Material2" type="MeshInstance3D" parent="Environment/HangarRoom/Sketchfab_model/Collada visual scene group"]
 cast_shadow = 0
 mesh = SubResource("ArrayMesh_7pnvr")
 skeleton = NodePath("")
 
-[node name="StaticBody3D" type="StaticBody3D" parent="Environment/HangarRoom/Sketchfab_model/Collada visual scene group/Material2"]
+[node name="StaticBody3D" type="StaticBody3D" parent="Environment/HangarRoom/Material2"]
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="Environment/HangarRoom/Sketchfab_model/Collada visual scene group/Material2/StaticBody3D"]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Environment/HangarRoom/Material2/StaticBody3D"]
 shape = SubResource("ConcavePolygonShape3D_jbl64")
 
-[node name="Material22" type="MeshInstance3D" parent="Environment/HangarRoom/Sketchfab_model/Collada visual scene group"]
+[node name="Material22" type="MeshInstance3D" parent="Environment/HangarRoom"]
+transform = Transform3D(1, 0, 0, 0, 2.22045e-16, 1, 0, -1, 2.22045e-16, 0, 0, 0)
 cast_shadow = 0
 mesh = SubResource("ArrayMesh_e7ou1")
 skeleton = NodePath("")
 
-[node name="StaticBody3D" type="StaticBody3D" parent="Environment/HangarRoom/Sketchfab_model/Collada visual scene group/Material22"]
+[node name="StaticBody3D" type="StaticBody3D" parent="Environment/HangarRoom/Material22"]
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="Environment/HangarRoom/Sketchfab_model/Collada visual scene group/Material22/StaticBody3D"]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Environment/HangarRoom/Material22/StaticBody3D"]
 shape = SubResource("ConcavePolygonShape3D_hny1r")
 
-[node name="Material23" type="MeshInstance3D" parent="Environment/HangarRoom/Sketchfab_model/Collada visual scene group"]
+[node name="Material23" type="MeshInstance3D" parent="Environment/HangarRoom"]
+transform = Transform3D(1, 0, 0, 0, 2.22045e-16, 1, 0, -1, 2.22045e-16, 0, 0, 0)
 cast_shadow = 0
 mesh = SubResource("ArrayMesh_t5jgq")
 skeleton = NodePath("")
 
-[node name="StaticBody3D" type="StaticBody3D" parent="Environment/HangarRoom/Sketchfab_model/Collada visual scene group/Material23"]
+[node name="StaticBody3D" type="StaticBody3D" parent="Environment/HangarRoom/Material23"]
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="Environment/HangarRoom/Sketchfab_model/Collada visual scene group/Material23/StaticBody3D"]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Environment/HangarRoom/Material23/StaticBody3D"]
 shape = SubResource("ConcavePolygonShape3D_cmi2x")
 
-[node name="Material28" type="MeshInstance3D" parent="Environment/HangarRoom/Sketchfab_model/Collada visual scene group"]
+[node name="Material28" type="MeshInstance3D" parent="Environment/HangarRoom"]
+transform = Transform3D(1, 0, 0, 0, 2.22045e-16, 1, 0, -1, 2.22045e-16, 0, 0, 0)
 cast_shadow = 0
 mesh = SubResource("ArrayMesh_057fn")
 skeleton = NodePath("")
 
-[node name="Material29" type="MeshInstance3D" parent="Environment/HangarRoom/Sketchfab_model/Collada visual scene group"]
+[node name="Material29" type="MeshInstance3D" parent="Environment/HangarRoom"]
+transform = Transform3D(1, 0, 0, 0, 2.22045e-16, 1, 0, -1, 2.22045e-16, 0, 0, 0)
 cast_shadow = 0
 mesh = SubResource("ArrayMesh_6mdl6")
 skeleton = NodePath("")
 
-[node name="Material210" type="MeshInstance3D" parent="Environment/HangarRoom/Sketchfab_model/Collada visual scene group"]
+[node name="Material210" type="MeshInstance3D" parent="Environment/HangarRoom"]
+transform = Transform3D(1, 0, 0, 0, 2.22045e-16, 1, 0, -1, 2.22045e-16, 0, 0, 0)
 cast_shadow = 0
 mesh = SubResource("ArrayMesh_n3g4t")
 skeleton = NodePath("")
 
-[node name="Material211" type="MeshInstance3D" parent="Environment/HangarRoom/Sketchfab_model/Collada visual scene group"]
+[node name="Material211" type="MeshInstance3D" parent="Environment/HangarRoom"]
+transform = Transform3D(1, 0, 0, 0, 2.22045e-16, 1, 0, -1, 2.22045e-16, 0, 0, 0)
 cast_shadow = 0
 mesh = SubResource("ArrayMesh_35kpb")
 skeleton = NodePath("")
 
-[node name="Material212" type="MeshInstance3D" parent="Environment/HangarRoom/Sketchfab_model/Collada visual scene group"]
+[node name="Material212" type="MeshInstance3D" parent="Environment/HangarRoom"]
+transform = Transform3D(1, 0, 0, 0, 2.22045e-16, 1, 0, -1, 2.22045e-16, 0, 0, 0)
 cast_shadow = 0
 mesh = SubResource("ArrayMesh_hgw3l")
 skeleton = NodePath("")
 
-[node name="Material213" type="MeshInstance3D" parent="Environment/HangarRoom/Sketchfab_model/Collada visual scene group"]
+[node name="Material213" type="MeshInstance3D" parent="Environment/HangarRoom"]
+transform = Transform3D(1, 0, 0, 0, 2.22045e-16, 1, 0, -1, 2.22045e-16, 0, 0, 0)
 cast_shadow = 0
 mesh = SubResource("ArrayMesh_h1hy8")
 skeleton = NodePath("")
 
-[node name="Material3" type="MeshInstance3D" parent="Environment/HangarRoom/Sketchfab_model/Collada visual scene group"]
+[node name="Material3" type="MeshInstance3D" parent="Environment/HangarRoom"]
+transform = Transform3D(1, 0, 0, 0, 2.22045e-16, 1, 0, -1, 2.22045e-16, 0, 0, 0)
 cast_shadow = 0
 mesh = SubResource("ArrayMesh_bfg15")
 skeleton = NodePath("")
 
-[node name="Material214" type="MeshInstance3D" parent="Environment/HangarRoom/Sketchfab_model/Collada visual scene group"]
+[node name="Material214" type="MeshInstance3D" parent="Environment/HangarRoom"]
+transform = Transform3D(1, 0, 0, 0, 2.22045e-16, 1, 0, -1, 2.22045e-16, 0, 0, 0)
 cast_shadow = 0
 mesh = SubResource("ArrayMesh_7hqan")
 skeleton = NodePath("")
 
-[node name="Material215" type="MeshInstance3D" parent="Environment/HangarRoom/Sketchfab_model/Collada visual scene group"]
+[node name="Material215" type="MeshInstance3D" parent="Environment/HangarRoom"]
+transform = Transform3D(1, 0, 0, 0, 2.22045e-16, 1, 0, -1, 2.22045e-16, 0, 0, 0)
 cast_shadow = 0
 mesh = SubResource("ArrayMesh_bhiqh")
 skeleton = NodePath("")
 
-[node name="Material216" type="MeshInstance3D" parent="Environment/HangarRoom/Sketchfab_model/Collada visual scene group"]
+[node name="Material216" type="MeshInstance3D" parent="Environment/HangarRoom"]
+transform = Transform3D(1, 0, 0, 0, 2.22045e-16, 1, 0, -1, 2.22045e-16, 0, 0, 0)
 cast_shadow = 0
 mesh = SubResource("ArrayMesh_qorp4")
 skeleton = NodePath("")
-
-[node name="SketchUp" type="Node3D" parent="Environment/HangarRoom/Sketchfab_model/Collada visual scene group"]
-
-[node name="skp_camera_Last_Saved_SketchUp_View" type="Node3D" parent="Environment/HangarRoom/Sketchfab_model/Collada visual scene group/SketchUp"]
-transform = Transform3D(-0.934229, 0.022477, 0.355965, 0.356674, 0.0588734, 0.932372, -3.46945e-18, 0.998012, -0.0630182, 265.145, 553.043, 81.873)
-
-[node name="ID1" type="Node3D" parent="Environment/HangarRoom/Sketchfab_model/Collada visual scene group/SketchUp/skp_camera_Last_Saved_SketchUp_View"]
 
 [node name="DirectionalLight3D2" type="DirectionalLight3D" parent="Environment"]
 transform = Transform3D(0.748194, 0.64966, -0.134714, -0.181948, 0.396164, 0.899972, 0.638044, -0.648843, 0.414611, -11.1567, 20.7625, 37.9797)
@@ -1229,11 +1233,11 @@ theme_override_constants/margin_bottom = 50
 layout_mode = 2
 theme_override_constants/separation = 25
 
-[node name="TopUI" type="HBoxContainer" parent="MainUI/PlaneUI/VBoxContainer"]
+[node name="SettingButtons" type="HBoxContainer" parent="MainUI/PlaneUI/VBoxContainer"]
 layout_mode = 2
 size_flags_vertical = 0
 
-[node name="ToggleSelect" type="Button" parent="MainUI/PlaneUI/VBoxContainer/TopUI"]
+[node name="ToggleSelect" type="Button" parent="MainUI/PlaneUI/VBoxContainer/SettingButtons"]
 unique_name_in_owner = true
 custom_minimum_size = Vector2(400, 0)
 layout_mode = 2
@@ -1245,7 +1249,7 @@ icon = ExtResource("25_0jpbf")
 expand_icon = true
 metadata/_edit_use_anchors_ = true
 
-[node name="ResetButton" type="Button" parent="MainUI/PlaneUI/VBoxContainer/TopUI"]
+[node name="ResetButton" type="Button" parent="MainUI/PlaneUI/VBoxContainer/SettingButtons"]
 custom_minimum_size = Vector2(70, 70)
 layout_mode = 2
 size_flags_horizontal = 10
@@ -1256,7 +1260,7 @@ theme_override_styles/normal = SubResource("StyleBoxFlat_7ysa8")
 icon_alignment = 2
 metadata/_edit_use_anchors_ = true
 
-[node name="TextureRect" type="TextureRect" parent="MainUI/PlaneUI/VBoxContainer/TopUI/ResetButton"]
+[node name="TextureRect" type="TextureRect" parent="MainUI/PlaneUI/VBoxContainer/SettingButtons/ResetButton"]
 custom_minimum_size = Vector2(90, 60)
 layout_mode = 1
 anchors_preset = -1
@@ -1272,12 +1276,12 @@ scale = Vector2(0.8, 0.8)
 texture = ExtResource("31_ie1c1")
 stretch_mode = 4
 
-[node name="MidUI" type="HBoxContainer" parent="MainUI/PlaneUI/VBoxContainer"]
+[node name="PlaneDetails" type="HBoxContainer" parent="MainUI/PlaneUI/VBoxContainer"]
 unique_name_in_owner = true
 layout_mode = 2
 theme_override_constants/separation = 10
 
-[node name="InfoDisplay" type="PanelContainer" parent="MainUI/PlaneUI/VBoxContainer/MidUI" node_paths=PackedStringArray("hangar", "specs_label", "label_1", "label_2", "label_3", "label_4", "label_5")]
+[node name="InfoDisplay" type="PanelContainer" parent="MainUI/PlaneUI/VBoxContainer/PlaneDetails" node_paths=PackedStringArray("hangar", "specs_label", "label_1", "label_2", "label_3", "label_4", "label_5")]
 layout_mode = 2
 size_flags_horizontal = 3
 theme = SubResource("Theme_500uq")
@@ -1291,64 +1295,65 @@ label_4 = NodePath("InfoCointainer/Speed")
 label_5 = NodePath("InfoCointainer/Weight")
 metadata/_edit_use_anchors_ = true
 
-[node name="NoteIMG" type="Sprite2D" parent="MainUI/PlaneUI/VBoxContainer/MidUI/InfoDisplay"]
-position = Vector2(524, 11)
+[node name="NoteIMG" type="Sprite2D" parent="MainUI/PlaneUI/VBoxContainer/PlaneDetails/InfoDisplay"]
+position = Vector2(539, 11)
 scale = Vector2(0.12561, 0.12993)
 texture = ExtResource("30_a1egb")
 
-[node name="InfoCointainer" type="VBoxContainer" parent="MainUI/PlaneUI/VBoxContainer/MidUI/InfoDisplay"]
+[node name="InfoCointainer" type="VBoxContainer" parent="MainUI/PlaneUI/VBoxContainer/PlaneDetails/InfoDisplay"]
 layout_mode = 2
 
-[node name="Specs" type="Label" parent="MainUI/PlaneUI/VBoxContainer/MidUI/InfoDisplay/InfoCointainer"]
+[node name="Specs" type="Label" parent="MainUI/PlaneUI/VBoxContainer/PlaneDetails/InfoDisplay/InfoCointainer"]
 layout_mode = 2
 theme_override_fonts/font = ExtResource("29_2ajv4")
 theme_override_font_sizes/font_size = 50
 text = "Specs:"
 horizontal_alignment = 1
 
-[node name="Date" type="Label" parent="MainUI/PlaneUI/VBoxContainer/MidUI/InfoDisplay/InfoCointainer"]
+[node name="Date" type="Label" parent="MainUI/PlaneUI/VBoxContainer/PlaneDetails/InfoDisplay/InfoCointainer"]
 layout_mode = 2
 theme_override_fonts/font = ExtResource("29_2ajv4")
 theme_override_font_sizes/font_size = 35
 text = "Stat:"
 
-[node name="Inventor" type="Label" parent="MainUI/PlaneUI/VBoxContainer/MidUI/InfoDisplay/InfoCointainer"]
+[node name="Inventor" type="Label" parent="MainUI/PlaneUI/VBoxContainer/PlaneDetails/InfoDisplay/InfoCointainer"]
 layout_mode = 2
 theme_override_fonts/font = ExtResource("29_2ajv4")
 theme_override_font_sizes/font_size = 35
 text = "Stat:"
 
-[node name="Wingspan" type="Label" parent="MainUI/PlaneUI/VBoxContainer/MidUI/InfoDisplay/InfoCointainer"]
+[node name="Wingspan" type="Label" parent="MainUI/PlaneUI/VBoxContainer/PlaneDetails/InfoDisplay/InfoCointainer"]
 layout_mode = 2
 theme_override_fonts/font = ExtResource("29_2ajv4")
 theme_override_font_sizes/font_size = 35
 text = "Stat:"
 
-[node name="Speed" type="Label" parent="MainUI/PlaneUI/VBoxContainer/MidUI/InfoDisplay/InfoCointainer"]
+[node name="Speed" type="Label" parent="MainUI/PlaneUI/VBoxContainer/PlaneDetails/InfoDisplay/InfoCointainer"]
 layout_mode = 2
 theme_override_fonts/font = ExtResource("29_2ajv4")
 theme_override_font_sizes/font_size = 35
 text = "Stat:"
 
-[node name="Weight" type="Label" parent="MainUI/PlaneUI/VBoxContainer/MidUI/InfoDisplay/InfoCointainer"]
+[node name="Weight" type="Label" parent="MainUI/PlaneUI/VBoxContainer/PlaneDetails/InfoDisplay/InfoCointainer"]
 layout_mode = 2
 theme_override_fonts/font = ExtResource("29_2ajv4")
 theme_override_font_sizes/font_size = 35
 text = "Stat:"
 
-[node name="PlaneLabel" type="Label" parent="MainUI/PlaneUI/VBoxContainer/MidUI"]
+[node name="PlaneLabel" type="Label" parent="MainUI/PlaneUI/VBoxContainer/PlaneDetails"]
 unique_name_in_owner = true
+custom_minimum_size = Vector2(100, 0)
 layout_mode = 2
 size_flags_horizontal = 3
-size_flags_vertical = 0
+size_flags_vertical = 1
 size_flags_stretch_ratio = 1.5
 text = "Wright Flyer"
 label_settings = SubResource("LabelSettings_rj8ej")
 horizontal_alignment = 1
-vertical_alignment = 1
+autowrap_mode = 2
 metadata/_edit_use_anchors_ = true
 
-[node name="InfoDisplay2" type="PanelContainer" parent="MainUI/PlaneUI/VBoxContainer/MidUI" node_paths=PackedStringArray("hangar", "story_label", "label_1")]
+[node name="InfoDisplay2" type="PanelContainer" parent="MainUI/PlaneUI/VBoxContainer/PlaneDetails" node_paths=PackedStringArray("hangar", "story_label", "label_1")]
 layout_mode = 2
 size_flags_horizontal = 3
 theme = SubResource("Theme_xlbwi")
@@ -1359,10 +1364,10 @@ story_label = NodePath("InfoCointainer/Name")
 label_1 = NodePath("InfoCointainer/Story")
 metadata/_edit_use_anchors_ = true
 
-[node name="InfoCointainer" type="VBoxContainer" parent="MainUI/PlaneUI/VBoxContainer/MidUI/InfoDisplay2"]
+[node name="InfoCointainer" type="VBoxContainer" parent="MainUI/PlaneUI/VBoxContainer/PlaneDetails/InfoDisplay2"]
 layout_mode = 2
 
-[node name="Name" type="Label" parent="MainUI/PlaneUI/VBoxContainer/MidUI/InfoDisplay2/InfoCointainer"]
+[node name="Name" type="Label" parent="MainUI/PlaneUI/VBoxContainer/PlaneDetails/InfoDisplay2/InfoCointainer"]
 custom_minimum_size = Vector2(500, 0)
 layout_mode = 2
 theme_override_fonts/font = ExtResource("29_2ajv4")
@@ -1371,7 +1376,7 @@ text = "Plane Story"
 horizontal_alignment = 1
 autowrap_mode = 2
 
-[node name="Story" type="Label" parent="MainUI/PlaneUI/VBoxContainer/MidUI/InfoDisplay2/InfoCointainer"]
+[node name="Story" type="Label" parent="MainUI/PlaneUI/VBoxContainer/PlaneDetails/InfoDisplay2/InfoCointainer"]
 custom_minimum_size = Vector2(500, 0)
 layout_mode = 2
 theme_override_fonts/font = ExtResource("29_2ajv4")
@@ -1379,16 +1384,16 @@ theme_override_font_sizes/font_size = 35
 text = "Wow, this plane is very cool."
 autowrap_mode = 2
 
-[node name="BottomUI" type="CenterContainer" parent="MainUI/PlaneUI/VBoxContainer"]
+[node name="PlaneSelect" type="CenterContainer" parent="MainUI/PlaneUI/VBoxContainer"]
 layout_mode = 2
 size_flags_vertical = 10
 
-[node name="HBoxContainer" type="HBoxContainer" parent="MainUI/PlaneUI/VBoxContainer/BottomUI"]
+[node name="HBoxContainer" type="HBoxContainer" parent="MainUI/PlaneUI/VBoxContainer/PlaneSelect"]
 layout_mode = 2
 theme_override_constants/separation = 30
 metadata/_edit_use_anchors_ = true
 
-[node name="PlaneLeft2" type="Button" parent="MainUI/PlaneUI/VBoxContainer/BottomUI/HBoxContainer"]
+[node name="PlaneLeft" type="Button" parent="MainUI/PlaneUI/VBoxContainer/PlaneSelect/HBoxContainer"]
 unique_name_in_owner = true
 custom_minimum_size = Vector2(105, 100)
 layout_mode = 2
@@ -1398,7 +1403,7 @@ icon_alignment = 1
 expand_icon = true
 metadata/_edit_use_anchors_ = true
 
-[node name="PlayButton" type="Button" parent="MainUI/PlaneUI/VBoxContainer/BottomUI/HBoxContainer"]
+[node name="PlayButton" type="Button" parent="MainUI/PlaneUI/VBoxContainer/PlaneSelect/HBoxContainer"]
 unique_name_in_owner = true
 custom_minimum_size = Vector2(400, 100)
 layout_mode = 2
@@ -1409,7 +1414,7 @@ icon = ExtResource("25_yntvg")
 expand_icon = true
 metadata/_edit_use_anchors_ = true
 
-[node name="PlaneRight" type="Button" parent="MainUI/PlaneUI/VBoxContainer/BottomUI/HBoxContainer"]
+[node name="PlaneRight" type="Button" parent="MainUI/PlaneUI/VBoxContainer/PlaneSelect/HBoxContainer"]
 unique_name_in_owner = true
 custom_minimum_size = Vector2(105, 100)
 layout_mode = 2
@@ -1493,7 +1498,7 @@ libraries = {
 }
 
 [node name="PlaneShell" type="Node3D" parent="." node_paths=PackedStringArray("hangar_scene")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.1078, 1.15102, -17.9364)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.108, 1.07, -17.936)
 script = ExtResource("6_tnky0")
 offset = Vector3(15, 10, 20)
 hangar_scene = NodePath("..")
@@ -1503,10 +1508,10 @@ top_level = true
 current = true
 fov = 98.6
 
-[connection signal="pressed" from="MainUI/PlaneUI/VBoxContainer/TopUI/ToggleSelect" to="." method="_on_toggle_select_pressed"]
-[connection signal="pressed" from="MainUI/PlaneUI/VBoxContainer/TopUI/ResetButton" to="." method="_on_reset_button_pressed"]
-[connection signal="pressed" from="MainUI/PlaneUI/VBoxContainer/BottomUI/HBoxContainer/PlaneLeft2" to="." method="_on_plane_right_pressed"]
-[connection signal="pressed" from="MainUI/PlaneUI/VBoxContainer/BottomUI/HBoxContainer/PlayButton" to="." method="_on_play_button_pressed"]
-[connection signal="pressed" from="MainUI/PlaneUI/VBoxContainer/BottomUI/HBoxContainer/PlaneRight" to="." method="_on_plane_left_pressed"]
+[connection signal="pressed" from="MainUI/PlaneUI/VBoxContainer/SettingButtons/ToggleSelect" to="." method="_on_toggle_select_pressed"]
+[connection signal="pressed" from="MainUI/PlaneUI/VBoxContainer/SettingButtons/ResetButton" to="." method="_on_reset_button_pressed"]
+[connection signal="pressed" from="MainUI/PlaneUI/VBoxContainer/PlaneSelect/HBoxContainer/PlaneLeft" to="." method="_on_plane_left_pressed"]
+[connection signal="pressed" from="MainUI/PlaneUI/VBoxContainer/PlaneSelect/HBoxContainer/PlayButton" to="." method="_on_play_button_pressed"]
+[connection signal="pressed" from="MainUI/PlaneUI/VBoxContainer/PlaneSelect/HBoxContainer/PlaneRight" to="." method="_on_plane_right_pressed"]
 [connection signal="pressed" from="MainUI/MapUI/MarginContainer/VBoxContainer/HBoxContainer/MapLeft" to="." method="_on_map_left_pressed"]
 [connection signal="pressed" from="MainUI/MapUI/MarginContainer/VBoxContainer/HBoxContainer/MapRight" to="." method="_on_map_right_pressed"]

@@ -10,7 +10,7 @@ extends Node3D
 @onready var map_label: Label = %MapLabel
 @onready var display: TextureRect = %MapDisplay
 @onready var map_select: Control = %MapUI
-@onready var plane_info: HBoxContainer = %MidUI
+@onready var plane_info: HBoxContainer = %PlaneDetails
 
 @onready var plane_shell: Node3D = $PlaneShell
 @onready var hangar_camera: Camera3D = $PlaneShell/HangarCamera

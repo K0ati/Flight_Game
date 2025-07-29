@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="Collectable_Class" load_steps=4 format=3 uid="uid://bpql7y1who6bq"]
+
+[ext_resource type="Texture2D" uid="uid://doou5racqgaqn" path="res://assets/collectables/lourie/Lourie_Patent_display.png" id="1_708h0"]
+[ext_resource type="Script" uid="uid://hhf3daj0gj15" path="res://scripts/class_resources/collectable_class.gd" id="1_o3lmh"]
+[ext_resource type="PackedScene" uid="uid://raok18csy5ht" path="res://assets/collectables/lourie/lourie.tscn" id="1_vubew"]
+
+[resource]
+script = ExtResource("1_o3lmh")
+collectable_name = "Judge Lourie's Patent"
+mesh = ExtResource("1_vubew")
+description = "Judge Lourie made a patent"
+display_image = ExtResource("1_708h0")
+point_value = 5
+fuel_boost = 5.0
+metadata/_custom_type_script = "uid://hhf3daj0gj15"

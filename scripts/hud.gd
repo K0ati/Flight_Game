@@ -35,7 +35,7 @@ extends CanvasLayer
 var max_fuel: float = 25.0 # Approx length of flight in seconds
 var current_fuel: float = max_fuel
 var out_of_bounds: bool = false
-var timer_running: bool = true
+var timer_running: bool = false
 var time: float = 0.0
 var final_time: String = ""
 
@@ -120,6 +120,7 @@ func _on_timer_timeout() -> void:
 
 func _on_tutorial_pressed() -> void:
 	tutorial.visible = false
+	timer_running = true
 
 func _on_bounds_2_body_exited(_body: Node3D) -> void:
 	border_anim.play("fade_in")

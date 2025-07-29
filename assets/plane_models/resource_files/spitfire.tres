@@ -1,0 +1,21 @@
+[gd_resource type="Resource" script_class="Plane_Class" load_steps=3 format=3 uid="uid://2mkyy2mo0b1q"]
+
+[ext_resource type="PackedScene" uid="uid://dy041ifc61m4r" path="res://assets/plane_models/spitfire/spitfire_col.tscn" id="1_q8v8f"]
+[ext_resource type="Script" uid="uid://vaxpv2y5ewro" path="res://scripts/class_resources/plane_class.gd" id="2_m2ldh"]
+
+[resource]
+script = ExtResource("2_m2ldh")
+plane_name = "Supermarine Spitfire"
+description = ""
+mesh = ExtResource("1_q8v8f")
+zoom = 2.0
+ray_length = 8.0
+explosion_radius = 6.0
+date = "Mar 5, 1936"
+inventor = "R. J. Mitchell"
+wingspan = "36' 10\" "
+speed = "330 mph"
+weight = "7,923 lb (loaded)"
+story_name = "The Super Supermarine"
+story = "During WWII, the British Royal Air Force used the Supermarine Spitfire as an interceptor aircraft to defend against the German Luftwaffe in critical battles like the Battle of Britain."
+metadata/_custom_type_script = "uid://vaxpv2y5ewro"

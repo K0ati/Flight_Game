@@ -1,8 +1,8 @@
 [gd_resource type="Resource" script_class="Collectable_Class" load_steps=4 format=3 uid="uid://dkqikkeyr4ej4"]
 
 [ext_resource type="Script" uid="uid://hhf3daj0gj15" path="res://scripts/class_resources/collectable_class.gd" id="1_hjvfc"]
-[ext_resource type="Texture2D" uid="uid://b3ks8rliijxpc" path="res://assets/collectables/lincoln_patent/lincoln_patent.jpg" id="1_sa0ui"]
-[ext_resource type="PackedScene" uid="uid://b4kagfq5xe3da" path="res://assets/collectables/lincoln_patent/lincoln_patent.tscn" id="2_pkulx"]
+[ext_resource type="Texture2D" uid="uid://b3ks8rliijxpc" path="res://assets/collectables/lincoln/lincoln_patent.jpg" id="1_sa0ui"]
+[ext_resource type="PackedScene" uid="uid://b4kagfq5xe3da" path="res://assets/collectables/lincoln/lincoln_patent.tscn" id="2_pkulx"]
 
 [resource]
 script = ExtResource("1_hjvfc")

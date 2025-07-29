@@ -3,6 +3,7 @@ extends Node3D
 @export var offset := Vector3.ZERO
 @export var joystick := Node2D
 @export var throttle := Node2D
+@export var hud := CanvasLayer
 
 @onready var floor_ray := $FloorRay
 @onready var front_ray := $DirectionalRays/FrontRay
@@ -14,6 +15,7 @@ extends Node3D
 @onready var explosion := $Explosion
 @onready var airplane_sfx: AudioStreamPlayer = $AirplaneSFX
 @onready var plane: CharacterBody3D = null
+@onready var mini_map_mesh: MeshInstance3D = $MiniMapMesh
 
 const GRAVITY: float = 9.8
 const MAX_FALL_SPEED: float = 50.0
@@ -53,7 +55,8 @@ func _ready() -> void:
 	plane.add_to_group("player")
 
 func get_input(delta: float) -> void: # Flight Controls
-	
+	if hud.tutorial.visible:
+		return
 	if flight_over:
 		return
 	pitch_input = 0 # Default leveling
@@ -136,8 +139,9 @@ func _physics_process(delta: float) -> void: # Flight Implementation
 	
 	if not flight_over:
 		plane.move_and_slide()
-		
-		var camera_target: Transform3D = plane.global_transform.translated(plane.global_transform.basis * offset)
+		var camera_offset: Vector3 = plane.global_transform.basis * offset * Global.selected_plane.zoom / 2
+		var camera_target: Transform3D = plane.global_transform.translated(camera_offset)
+		mini_map_mesh.global_position = plane.global_position + Vector3(0,50,0)
 		camera.global_transform = camera.global_transform.interpolate_with(camera_target, lerp_speed * delta)
 		camera.look_at(plane.global_transform.origin)
 

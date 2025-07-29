@@ -1,16 +1,19 @@
-[gd_scene load_steps=9 format=3 uid="uid://dnc36f043b8h0"]
+[gd_scene load_steps=11 format=3 uid="uid://dnc36f043b8h0"]
 
 [ext_resource type="Script" uid="uid://c4tylrukcm0ke" path="res://scripts/collectable.gd" id="1_ti8a4"]
 [ext_resource type="AudioStream" uid="uid://b5ljhw8mceix3" path="res://assets/audio/badge-coin-win-14675.mp3" id="3_dnya4"]
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_llfh3"]
 transparency = 1
-albedo_color = Color(1, 1, 0, 0.588235)
-roughness = 0.0
+albedo_color = Color(0, 0.596078, 0.945098, 0.705882)
+metallic_specular = 1.0
+roughness = 0.1
 
 [sub_resource type="CylinderMesh" id="CylinderMesh_llfh3"]
 material = SubResource("StandardMaterial3D_llfh3")
-top_radius = 8.0
+top_radius = 9.0
+bottom_radius = 9.0
+height = 0.001
 
 [sub_resource type="CylinderShape3D" id="CylinderShape3D_d5gmh"]
 height = 2.26855
@@ -50,7 +53,7 @@ tracks/0/type = "value"
 tracks/0/imported = false
 tracks/0/enabled = true
 tracks/0/path = NodePath(".:position")
-tracks/0/interp = 1
+tracks/0/interp = 2
 tracks/0/loop_wrap = true
 tracks/0/keys = {
 "times": PackedFloat32Array(0, 0.2, 0.4),
@@ -62,10 +65,10 @@ tracks/1/type = "value"
 tracks/1/imported = false
 tracks/1/enabled = true
 tracks/1/path = NodePath(".:scale")
-tracks/1/interp = 1
+tracks/1/interp = 2
 tracks/1/loop_wrap = true
 tracks/1/keys = {
-"times": PackedFloat32Array(0.4, 0.8),
+"times": PackedFloat32Array(0.3, 0.8),
 "transitions": PackedFloat32Array(1, 1),
 "update": 0,
 "values": [Vector3(1, 1, 1), Vector3(0, 0, 0)]
@@ -77,6 +80,17 @@ _data = {
 &"collect": SubResource("Animation_llfh3")
 }
 
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_dnya4"]
+transparency = 1
+emission_enabled = true
+emission = Color(1, 1, 0, 1)
+emission_energy_multiplier = 2.0
+
+[sub_resource type="TorusMesh" id="TorusMesh_i8gcc"]
+material = SubResource("StandardMaterial3D_dnya4")
+inner_radius = 4.0
+outer_radius = 6.0
+
 [node name="Collectable" type="Area3D"]
 transform = Transform3D(1.6, 0, 0, 0, 1.6, 0, 0, 0, 1.6, 0, 0, 0)
 collision_layer = 4
@@ -84,7 +98,7 @@ script = ExtResource("1_ti8a4")
 
 [node name="MapMesh" type="MeshInstance3D" parent="."]
 unique_name_in_owner = true
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 8.09235, 0)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 200, 0)
 layers = 2
 mesh = SubResource("CylinderMesh_llfh3")
 
@@ -105,6 +119,10 @@ root_node = NodePath("../MeshShell")
 libraries = {
 &"": SubResource("AnimationLibrary_i8gcc")
 }
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 0.0703452, 0, 0, 0, 1, 0, -4.25505, 0)
+mesh = SubResource("TorusMesh_i8gcc")
 
 [connection signal="body_entered" from="." to="." method="_on_body_entered"]
 [connection signal="animation_finished" from="CollectAnim" to="." method="_on_animation_player_animation_finished"]

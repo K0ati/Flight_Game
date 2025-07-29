@@ -32,7 +32,8 @@ func _on_body_entered(_body: CharacterBody3D) -> void:
 	else:
 		print("Collectable Type Already Collected")
 	collect_sfx.play()
-	map_mesh.queue_free()
+	if map_mesh:
+		map_mesh.queue_free()
 	collect_anim.play("collect")
 
 func _on_animation_player_animation_finished(_anim_name: StringName) -> void:

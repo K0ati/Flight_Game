@@ -1,0 +1,7 @@
+[gd_scene load_steps=2 format=3 uid="uid://raok18csy5ht"]
+
+[ext_resource type="Texture2D" uid="uid://dxk4uco60dpr8" path="res://assets/collectables/lourie/Lourie_Patent.png" id="1_ao5m3"]
+
+[node name="Node2D" type="Sprite3D"]
+transform = Transform3D(0.8, 0, 0, 0, 0.8, 0, 0, 0, 0.8, 0, 0, 0)
+texture = ExtResource("1_ao5m3")

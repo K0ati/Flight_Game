@@ -6,8 +6,10 @@ extends Node3D
 
 @onready var environment: Node = $Environment
 @onready var plane_body : CharacterBody3D = plane_shell.plane
+@onready var tutorial: PanelContainer = %Tutorial
 
 func _ready() -> void:
+	tutorial.visible = true
 	Global.points = 0 
 	environment.add_child(Global.selected_map.scene.instantiate()) # Map
 

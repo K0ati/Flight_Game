@@ -20,7 +20,7 @@
 [ext_resource type="PackedScene" uid="uid://c6whwjbniug0i" path="res://scenes/instrument_scenes/fuel_bar.tscn" id="12_q5onr"]
 [ext_resource type="PackedScene" uid="uid://dm6q0abakck7u" path="res://scenes/instrument_scenes/joystick.tscn" id="13_jhx03"]
 [ext_resource type="PackedScene" uid="uid://c6gmob85vy0jw" path="res://scenes/leaderboard.tscn" id="16_dss4m"]
-[ext_resource type="Shader" uid="uid://w3neurgd762d" path="res://assets/circle_mesh.gdshader" id="21_7iits"]
+[ext_resource type="Shader" uid="uid://w3neurgd762d" path="res://assets/shaders/circle_mesh.gdshader" id="21_7iits"]
 [ext_resource type="Texture2D" uid="uid://dv64q2pxnnydo" path="res://assets/details/Images/plane_icon (2).png" id="22_oo54l"]
 
 [sub_resource type="PanoramaSkyMaterial" id="PanoramaSkyMaterial_76liy"]
@@ -120,6 +120,30 @@ _data = {
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_2lf6f"]
 size = Vector3(1450, 225, 1450)
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_oo54l"]
+shader = ExtResource("21_7iits")
+
+[sub_resource type="ViewportTexture" id="ViewportTexture_2lf6f"]
+viewport_path = NodePath("HUD/Indicators/MiniMap/SubViewport")
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_xo05s"]
+bg_color = Color(0.75859, 0.587548, 3.85046e-07, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(1, 1, 1, 1)
+corner_radius_top_right = 100
+corner_radius_bottom_left = 100
+
+[sub_resource type="LabelSettings" id="LabelSettings_jhx03"]
+font = ExtResource("12_o8fc1")
+font_size = 25
+
+[sub_resource type="LabelSettings" id="LabelSettings_o8fc1"]
+font = ExtResource("7_q5onr")
+font_size = 11
 
 [sub_resource type="Theme" id="Theme_ts3gi"]
 
@@ -496,24 +520,6 @@ Button/styles/normal = SubResource("StyleBoxFlat_xgqkh")
 Button/styles/pressed = SubResource("StyleBoxFlat_munwf")
 PanelContainer/styles/panel = SubResource("StyleBoxFlat_ts3gi")
 
-[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_xo05s"]
-bg_color = Color(0.75859, 0.587548, 3.85046e-07, 1)
-border_width_left = 2
-border_width_top = 2
-border_width_right = 2
-border_width_bottom = 2
-border_color = Color(1, 1, 1, 1)
-corner_radius_top_right = 100
-corner_radius_bottom_left = 100
-
-[sub_resource type="LabelSettings" id="LabelSettings_jhx03"]
-font = ExtResource("12_o8fc1")
-font_size = 25
-
-[sub_resource type="LabelSettings" id="LabelSettings_o8fc1"]
-font = ExtResource("7_q5onr")
-font_size = 11
-
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_7iits"]
 content_margin_left = 10.0
 content_margin_right = 30.0
@@ -710,7 +716,7 @@ tracks/13/keys = {
 tracks/14/type = "value"
 tracks/14/imported = false
 tracks/14/enabled = true
-tracks/14/path = NodePath("%Keyboard:visible")
+tracks/14/path = NodePath("GameScreens/WinScreen/Keyboard:visible")
 tracks/14/interp = 1
 tracks/14/loop_wrap = true
 tracks/14/keys = {
@@ -722,7 +728,7 @@ tracks/14/keys = {
 tracks/15/type = "value"
 tracks/15/imported = false
 tracks/15/enabled = true
-tracks/15/path = NodePath("%WinScreen:visible")
+tracks/15/path = NodePath("GameScreens/WinScreen:visible")
 tracks/15/interp = 1
 tracks/15/loop_wrap = true
 tracks/15/keys = {
@@ -734,7 +740,7 @@ tracks/15/keys = {
 tracks/16/type = "value"
 tracks/16/imported = false
 tracks/16/enabled = true
-tracks/16/path = NodePath("%WinScreen:modulate")
+tracks/16/path = NodePath("GameScreens/WinScreen:modulate")
 tracks/16/interp = 1
 tracks/16/loop_wrap = true
 tracks/16/keys = {
@@ -917,7 +923,7 @@ tracks/13/keys = {
 tracks/14/type = "value"
 tracks/14/imported = false
 tracks/14/enabled = true
-tracks/14/path = NodePath("%Keyboard:visible")
+tracks/14/path = NodePath("GameScreens/WinScreen/Keyboard:visible")
 tracks/14/interp = 1
 tracks/14/loop_wrap = true
 tracks/14/keys = {
@@ -929,7 +935,7 @@ tracks/14/keys = {
 tracks/15/type = "value"
 tracks/15/imported = false
 tracks/15/enabled = true
-tracks/15/path = NodePath("%WinScreen:visible")
+tracks/15/path = NodePath("GameScreens/WinScreen:visible")
 tracks/15/interp = 1
 tracks/15/loop_wrap = true
 tracks/15/keys = {
@@ -941,7 +947,7 @@ tracks/15/keys = {
 tracks/16/type = "value"
 tracks/16/imported = false
 tracks/16/enabled = true
-tracks/16/path = NodePath("%WinScreen:modulate")
+tracks/16/path = NodePath("GameScreens/WinScreen:modulate")
 tracks/16/interp = 1
 tracks/16/loop_wrap = true
 tracks/16/keys = {
@@ -957,21 +963,16 @@ _data = {
 &"fade_to_win": SubResource("Animation_xgqkh")
 }
 
-[sub_resource type="ShaderMaterial" id="ShaderMaterial_oo54l"]
-shader = ExtResource("21_7iits")
-
-[sub_resource type="ViewportTexture" id="ViewportTexture_2lf6f"]
-viewport_path = NodePath("MiniMap/SubViewport")
-
 [node name="World" type="Node3D" node_paths=PackedStringArray("plane_shell")]
 script = ExtResource("1_4mrxx")
 plane_shell = NodePath("PlaneShell")
 
-[node name="PlaneShell" parent="." node_paths=PackedStringArray("joystick", "throttle") instance=ExtResource("3_7r4gi")]
+[node name="PlaneShell" parent="." node_paths=PackedStringArray("joystick", "throttle", "hud") instance=ExtResource("3_7r4gi")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 30, 172.551)
-offset = Vector3(0, 10, 20)
+offset = Vector3(0, 12, 25)
 joystick = NodePath("../HUD/Indicators/Joystick")
 throttle = NodePath("../HUD/Indicators/Throttle")
+hud = NodePath("../HUD")
 
 [node name="Environment" type="Node" parent="."]
 
@@ -1014,15 +1015,145 @@ shape = SubResource("BoxShape3D_2lf6f")
 script = ExtResource("4_o8fc1")
 plane_shell = NodePath("../PlaneShell")
 
+[node name="Indicators" type="Node" parent="HUD"]
+
+[node name="MiniMap" type="TextureRect" parent="HUD/Indicators"]
+material = SubResource("ShaderMaterial_oo54l")
+offset_left = 1575.0
+offset_top = 782.0
+offset_right = 1845.0
+offset_bottom = 1052.0
+texture = SubResource("ViewportTexture_2lf6f")
+expand_mode = 1
+
+[node name="SubViewport" type="SubViewport" parent="HUD/Indicators/MiniMap"]
+handle_input_locally = false
+size_2d_override_stretch = true
+render_target_update_mode = 4
+
+[node name="MiniMapCamera" type="Camera3D" parent="HUD/Indicators/MiniMap/SubViewport"]
+unique_name_in_owner = true
+transform = Transform3D(-1, 3.82137e-15, 8.74228e-08, 8.74228e-08, 4.37114e-08, 1, 0, 1, -4.37114e-08, 0, 25.4434, 0)
+cull_mask = 1048571
+projection = 1
+size = 500.0
+
+[node name="Sprite2D" type="Sprite2D" parent="HUD/Indicators/MiniMap"]
+position = Vector2(135, 135)
+scale = Vector2(0.0676574, 0.0676574)
+texture = ExtResource("22_oo54l")
+
+[node name="FuelBar" parent="HUD/Indicators" instance=ExtResource("12_q5onr")]
+unique_name_in_owner = true
+z_index = 0
+anchors_preset = -1
+anchor_left = 0.293229
+anchor_top = 0.850926
+anchor_right = 0.669545
+anchor_bottom = 0.884376
+offset_right = -422.526
+offset_bottom = -21.1263
+scale = Vector2(2.40842, 2.40842)
+metadata/_edit_use_anchors_ = true
+
+[node name="CoinCounter" type="Panel" parent="HUD/Indicators"]
+anchors_preset = -1
+anchor_left = 0.0177083
+anchor_top = 0.582407
+anchor_right = 0.193855
+anchor_bottom = 0.71426
+offset_right = -243.201
+offset_bottom = -102.4
+grow_horizontal = 2
+grow_vertical = 2
+scale = Vector2(3.56, 3.56)
+theme_override_styles/panel = SubResource("StyleBoxFlat_xo05s")
+metadata/_edit_use_anchors_ = true
+
+[node name="CoinLabel" type="Label" parent="HUD/Indicators/CoinCounter"]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.42874
+anchor_top = 0.365169
+anchor_right = 0.810558
+anchor_bottom = 0.965169
+text = "0"
+label_settings = SubResource("LabelSettings_jhx03")
+horizontal_alignment = 2
+vertical_alignment = 1
+metadata/_edit_use_anchors_ = true
+
+[node name="Label" type="Label" parent="HUD/Indicators/CoinCounter"]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.0752925
+anchor_top = 0.119382
+anchor_right = 0.966597
+anchor_bottom = 0.477591
+text = "Points Collected:"
+label_settings = SubResource("LabelSettings_o8fc1")
+metadata/_edit_use_anchors_ = true
+
+[node name="Altimeter" parent="HUD/Indicators" instance=ExtResource("6_7r4gi")]
+unique_name_in_owner = true
+anchors_preset = -1
+anchor_left = 0.871354
+anchor_top = 0.524074
+anchor_right = 0.991937
+anchor_bottom = 0.737576
+offset_left = 1.00049
+offset_top = -11.9999
+offset_right = 269.481
+offset_bottom = 257.418
+scale = Vector2(0.463039, 0.461165)
+metadata/_edit_use_anchors_ = true
+
+[node name="Compass" parent="HUD/Indicators" instance=ExtResource("7_w7kh3")]
+unique_name_in_owner = true
+anchors_preset = -1
+anchor_left = 0.81875
+anchor_top = 0.722222
+anchor_right = 0.961979
+anchor_bottom = 0.976852
+offset_left = -1.0
+offset_top = -3.99976
+offset_right = 224.0
+offset_bottom = 221.0
+scale = Vector2(0.56098, 0.56098)
+metadata/_edit_use_anchors_ = true
+
+[node name="Airspeed" parent="HUD/Indicators" instance=ExtResource("8_e3hyu")]
+unique_name_in_owner = true
+anchors_preset = -1
+anchor_left = 0.0078125
+anchor_top = 0.723148
+anchor_right = 0.156212
+anchor_bottom = 0.986969
+offset_right = 235.074
+offset_bottom = 235.074
+scale = Vector2(0.547935, 0.547935)
+metadata/_edit_use_anchors_ = true
+
+[node name="Joystick" parent="HUD/Indicators" instance=ExtResource("13_jhx03")]
+unique_name_in_owner = true
+position = Vector2(1440, 943)
+
+[node name="Throttle" parent="HUD/Indicators" instance=ExtResource("10_xo05s")]
+unique_name_in_owner = true
+position = Vector2(389, 931)
+scale = Vector2(1.5, 1.5)
+
 [node name="GameScreens" type="Node" parent="HUD"]
 
 [node name="Tutorial" type="PanelContainer" parent="HUD/GameScreens"]
 unique_name_in_owner = true
+visible = false
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
 offset_left = -17.0
-offset_top = -23.0
+offset_top = -237.0
 offset_right = 17.0
 offset_bottom = 36.0
 grow_horizontal = 2
@@ -1294,109 +1425,6 @@ size_flags_vertical = 3
 expand_mode = 1
 stretch_mode = 5
 
-[node name="Indicators" type="Node" parent="HUD"]
-
-[node name="FuelBar" parent="HUD/Indicators" instance=ExtResource("12_q5onr")]
-unique_name_in_owner = true
-z_index = 0
-anchors_preset = -1
-anchor_left = 0.293229
-anchor_top = 0.850926
-anchor_right = 0.669545
-anchor_bottom = 0.884376
-offset_right = -422.526
-offset_bottom = -21.1263
-scale = Vector2(2.40842, 2.40842)
-metadata/_edit_use_anchors_ = true
-
-[node name="CoinCounter" type="Panel" parent="HUD/Indicators"]
-anchors_preset = -1
-anchor_left = 0.0177083
-anchor_top = 0.582407
-anchor_right = 0.193855
-anchor_bottom = 0.71426
-offset_right = -243.201
-offset_bottom = -102.4
-grow_horizontal = 2
-grow_vertical = 2
-scale = Vector2(3.56, 3.56)
-theme_override_styles/panel = SubResource("StyleBoxFlat_xo05s")
-metadata/_edit_use_anchors_ = true
-
-[node name="CoinLabel" type="Label" parent="HUD/Indicators/CoinCounter"]
-unique_name_in_owner = true
-layout_mode = 1
-anchors_preset = -1
-anchor_left = 0.42874
-anchor_top = 0.365169
-anchor_right = 0.810558
-anchor_bottom = 0.965169
-text = "0"
-label_settings = SubResource("LabelSettings_jhx03")
-horizontal_alignment = 2
-vertical_alignment = 1
-metadata/_edit_use_anchors_ = true
-
-[node name="Label" type="Label" parent="HUD/Indicators/CoinCounter"]
-layout_mode = 1
-anchors_preset = -1
-anchor_left = 0.0752925
-anchor_top = 0.119382
-anchor_right = 0.966597
-anchor_bottom = 0.477591
-text = "Points Collected:"
-label_settings = SubResource("LabelSettings_o8fc1")
-metadata/_edit_use_anchors_ = true
-
-[node name="Altimeter" parent="HUD/Indicators" instance=ExtResource("6_7r4gi")]
-unique_name_in_owner = true
-anchors_preset = -1
-anchor_left = 0.871354
-anchor_top = 0.524074
-anchor_right = 0.991937
-anchor_bottom = 0.737576
-offset_left = 1.00049
-offset_top = -11.9999
-offset_right = 269.481
-offset_bottom = 257.418
-scale = Vector2(0.463039, 0.461165)
-metadata/_edit_use_anchors_ = true
-
-[node name="Compass" parent="HUD/Indicators" instance=ExtResource("7_w7kh3")]
-unique_name_in_owner = true
-anchors_preset = -1
-anchor_left = 0.81875
-anchor_top = 0.722222
-anchor_right = 0.961979
-anchor_bottom = 0.976852
-offset_left = -1.0
-offset_top = -3.99976
-offset_right = 224.0
-offset_bottom = 221.0
-scale = Vector2(0.56098, 0.56098)
-metadata/_edit_use_anchors_ = true
-
-[node name="Airspeed" parent="HUD/Indicators" instance=ExtResource("8_e3hyu")]
-unique_name_in_owner = true
-anchors_preset = -1
-anchor_left = 0.0078125
-anchor_top = 0.723148
-anchor_right = 0.156212
-anchor_bottom = 0.986969
-offset_right = 235.074
-offset_bottom = 235.074
-scale = Vector2(0.547935, 0.547935)
-metadata/_edit_use_anchors_ = true
-
-[node name="Joystick" parent="HUD/Indicators" instance=ExtResource("13_jhx03")]
-unique_name_in_owner = true
-position = Vector2(1440, 943)
-
-[node name="Throttle" parent="HUD/Indicators" instance=ExtResource("10_xo05s")]
-unique_name_in_owner = true
-position = Vector2(389, 931)
-scale = Vector2(1.5, 1.5)
-
 [node name="ExitButton" type="Button" parent="HUD"]
 unique_name_in_owner = true
 custom_minimum_size = Vector2(70, 70)
@@ -1434,31 +1462,6 @@ unique_name_in_owner = true
 libraries = {
 &"": SubResource("AnimationLibrary_ts3gi")
 }
-
-[node name="MiniMap" type="TextureRect" parent="."]
-material = SubResource("ShaderMaterial_oo54l")
-offset_left = 1575.0
-offset_top = 782.0
-offset_right = 1845.0
-offset_bottom = 1052.0
-texture = SubResource("ViewportTexture_2lf6f")
-expand_mode = 1
-
-[node name="SubViewport" type="SubViewport" parent="MiniMap"]
-handle_input_locally = false
-size_2d_override_stretch = true
-render_target_update_mode = 4
-
-[node name="MiniMapCamera" type="Camera3D" parent="MiniMap/SubViewport"]
-unique_name_in_owner = true
-transform = Transform3D(-1, 3.82137e-15, 8.74228e-08, 8.74228e-08, 4.37114e-08, 1, 0, 1, -4.37114e-08, 0, 25.4434, 0)
-projection = 1
-size = 500.0
-
-[node name="Sprite2D" type="Sprite2D" parent="MiniMap"]
-position = Vector2(136, 137)
-scale = Vector2(0.118164, 0.118164)
-texture = ExtResource("22_oo54l")
 
 [connection signal="lose" from="PlaneShell" to="HUD" method="_on_plane_lose"]
 [connection signal="win" from="PlaneShell" to="HUD" method="_on_plane_win"]

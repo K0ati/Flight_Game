@@ -1,8 +1,18 @@
-[gd_scene load_steps=4 format=3 uid="uid://j2s3jh5d6uca"]
+[gd_scene load_steps=6 format=3 uid="uid://j2s3jh5d6uca"]
 
 [ext_resource type="Script" uid="uid://dpg7cgugh1hh6" path="res://scripts/plane.gd" id="1_206p1"]
 [ext_resource type="PackedScene" uid="uid://dog5v8qydekxq" path="res://scenes/explosion.tscn" id="2_206p1"]
 [ext_resource type="AudioStream" uid="uid://b35pru1ojeck2" path="res://assets/audio/airplane-sound-67522.mp3" id="3_md2q8"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_md2q8"]
+transparency = 1
+albedo_color = Color(0.862745, 0.85098, 0.0823529, 1)
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_n0b6s"]
+material = SubResource("StandardMaterial3D_md2q8")
+top_radius = 15.0
+bottom_radius = 15.0
+height = 0.001
 
 [node name="Plane" type="Node3D"]
 script = ExtResource("1_206p1")
@@ -48,3 +58,8 @@ current = true
 [node name="AirplaneSFX" type="AudioStreamPlayer" parent="."]
 stream = ExtResource("3_md2q8")
 volume_db = -20.0
+
+[node name="MiniMapMesh" type="MeshInstance3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 35.7316, 0)
+layers = 2
+mesh = SubResource("CylinderMesh_n0b6s")

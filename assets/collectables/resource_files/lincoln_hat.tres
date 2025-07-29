@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="Collectable_Class" load_steps=4 format=3 uid="uid://bq8b0bddqr2yr"]
+
+[ext_resource type="Script" uid="uid://hhf3daj0gj15" path="res://scripts/class_resources/collectable_class.gd" id="1_lselk"]
+[ext_resource type="Texture2D" uid="uid://cst5ssbjoyeaw" path="res://assets/collectables/lincoln/lincoln_hat.jpg" id="1_rjfls"]
+[ext_resource type="PackedScene" uid="uid://c3554umo30fwv" path="res://assets/collectables/lincoln/top_hat.tscn" id="2_ogwcu"]
+
+[resource]
+script = ExtResource("1_lselk")
+collectable_name = "Lincoln's Top Hat"
+mesh = ExtResource("2_ogwcu")
+description = "Lincoln's Top Hat"
+display_image = ExtResource("1_rjfls")
+point_value = 6
+fuel_boost = 5.0
+metadata/_custom_type_script = "uid://hhf3daj0gj15"
