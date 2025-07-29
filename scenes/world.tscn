@@ -1,4 +1,4 @@
-[gd_scene load_steps=71 format=3 uid="uid://7tbicgx57fhd"]
+[gd_scene load_steps=75 format=3 uid="uid://7tbicgx57fhd"]
 
 [ext_resource type="Script" uid="uid://dss06axru46nm" path="res://scripts/world.gd" id="1_4mrxx"]
 [ext_resource type="Texture2D" uid="uid://b14mltgipglul" path="res://assets/details/Images/styled_sky.hdr" id="2_7r4gi"]
@@ -20,6 +20,8 @@
 [ext_resource type="PackedScene" uid="uid://c6whwjbniug0i" path="res://scenes/instrument_scenes/fuel_bar.tscn" id="12_q5onr"]
 [ext_resource type="PackedScene" uid="uid://dm6q0abakck7u" path="res://scenes/instrument_scenes/joystick.tscn" id="13_jhx03"]
 [ext_resource type="PackedScene" uid="uid://c6gmob85vy0jw" path="res://scenes/leaderboard.tscn" id="16_dss4m"]
+[ext_resource type="Shader" uid="uid://w3neurgd762d" path="res://assets/circle_mesh.gdshader" id="21_7iits"]
+[ext_resource type="Texture2D" uid="uid://dv64q2pxnnydo" path="res://assets/details/Images/plane_icon (2).png" id="22_oo54l"]
 
 [sub_resource type="PanoramaSkyMaterial" id="PanoramaSkyMaterial_76liy"]
 panorama = ExtResource("2_7r4gi")
@@ -63,22 +65,6 @@ emission = Color(1, 0, 0, 1)
 [sub_resource type="BoxMesh" id="BoxMesh_7iits"]
 size = Vector3(1500, 300, 1500)
 
-[sub_resource type="Animation" id="Animation_oo54l"]
-resource_name = "fade_out"
-length = 0.4
-tracks/0/type = "value"
-tracks/0/imported = false
-tracks/0/enabled = true
-tracks/0/path = NodePath("%Border:transparency")
-tracks/0/interp = 1
-tracks/0/loop_wrap = true
-tracks/0/keys = {
-"times": PackedFloat32Array(0, 0.4),
-"transitions": PackedFloat32Array(1, 1),
-"update": 0,
-"values": [0.5, 1.0]
-}
-
 [sub_resource type="Animation" id="Animation_kpybi"]
 length = 0.001
 tracks/0/type = "value"
@@ -107,6 +93,22 @@ tracks/0/keys = {
 "transitions": PackedFloat32Array(1, 1),
 "update": 0,
 "values": [1.0, 0.5]
+}
+
+[sub_resource type="Animation" id="Animation_oo54l"]
+resource_name = "fade_out"
+length = 0.4
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("%Border:transparency")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.4),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [0.5, 1.0]
 }
 
 [sub_resource type="AnimationLibrary" id="AnimationLibrary_ctatt"]
@@ -955,11 +957,17 @@ _data = {
 &"fade_to_win": SubResource("Animation_xgqkh")
 }
 
-[node name="World" type="Node3D" node_paths=PackedStringArray("plane")]
-script = ExtResource("1_4mrxx")
-plane = NodePath("Plane")
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_oo54l"]
+shader = ExtResource("21_7iits")
 
-[node name="Plane" parent="." node_paths=PackedStringArray("joystick", "throttle") instance=ExtResource("3_7r4gi")]
+[sub_resource type="ViewportTexture" id="ViewportTexture_2lf6f"]
+viewport_path = NodePath("MiniMap/SubViewport")
+
+[node name="World" type="Node3D" node_paths=PackedStringArray("plane_shell")]
+script = ExtResource("1_4mrxx")
+plane_shell = NodePath("PlaneShell")
+
+[node name="PlaneShell" parent="." node_paths=PackedStringArray("joystick", "throttle") instance=ExtResource("3_7r4gi")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 30, 172.551)
 offset = Vector3(0, 10, 20)
 joystick = NodePath("../HUD/Indicators/Joystick")
@@ -1002,15 +1010,14 @@ libraries = {
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 50, 0)
 shape = SubResource("BoxShape3D_2lf6f")
 
-[node name="HUD" type="CanvasLayer" parent="." node_paths=PackedStringArray("plane")]
+[node name="HUD" type="CanvasLayer" parent="." node_paths=PackedStringArray("plane_shell")]
 script = ExtResource("4_o8fc1")
-plane = NodePath("../Plane")
+plane_shell = NodePath("../PlaneShell")
 
 [node name="GameScreens" type="Node" parent="HUD"]
 
 [node name="Tutorial" type="PanelContainer" parent="HUD/GameScreens"]
 unique_name_in_owner = true
-visible = false
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
@@ -1084,7 +1091,7 @@ libraries = {
 
 [node name="BoundsTimer" type="Timer" parent="HUD/GameScreens/BoundsScreen"]
 unique_name_in_owner = true
-wait_time = 6.0
+wait_time = 4.0
 one_shot = true
 
 [node name="FuelScreen" type="PanelContainer" parent="HUD/GameScreens"]
@@ -1348,8 +1355,10 @@ anchor_left = 0.871354
 anchor_top = 0.524074
 anchor_right = 0.991937
 anchor_bottom = 0.737576
-offset_right = 268.48
-offset_bottom = 269.417
+offset_left = 1.00049
+offset_top = -11.9999
+offset_right = 269.481
+offset_bottom = 257.418
 scale = Vector2(0.463039, 0.461165)
 metadata/_edit_use_anchors_ = true
 
@@ -1360,10 +1369,11 @@ anchor_left = 0.81875
 anchor_top = 0.722222
 anchor_right = 0.961979
 anchor_bottom = 0.976852
-offset_top = 0.0
-offset_right = 225.0
-offset_bottom = 225.0
-scale = Vector2(0.55, 0.55)
+offset_left = -1.0
+offset_top = -3.99976
+offset_right = 224.0
+offset_bottom = 221.0
+scale = Vector2(0.56098, 0.56098)
 metadata/_edit_use_anchors_ = true
 
 [node name="Airspeed" parent="HUD/Indicators" instance=ExtResource("8_e3hyu")]
@@ -1425,8 +1435,33 @@ libraries = {
 &"": SubResource("AnimationLibrary_ts3gi")
 }
 
-[connection signal="lose" from="Plane" to="HUD" method="_on_plane_lose"]
-[connection signal="win" from="Plane" to="HUD" method="_on_plane_win"]
+[node name="MiniMap" type="TextureRect" parent="."]
+material = SubResource("ShaderMaterial_oo54l")
+offset_left = 1575.0
+offset_top = 782.0
+offset_right = 1845.0
+offset_bottom = 1052.0
+texture = SubResource("ViewportTexture_2lf6f")
+expand_mode = 1
+
+[node name="SubViewport" type="SubViewport" parent="MiniMap"]
+handle_input_locally = false
+size_2d_override_stretch = true
+render_target_update_mode = 4
+
+[node name="MiniMapCamera" type="Camera3D" parent="MiniMap/SubViewport"]
+unique_name_in_owner = true
+transform = Transform3D(-1, 3.82137e-15, 8.74228e-08, 8.74228e-08, 4.37114e-08, 1, 0, 1, -4.37114e-08, 0, 25.4434, 0)
+projection = 1
+size = 500.0
+
+[node name="Sprite2D" type="Sprite2D" parent="MiniMap"]
+position = Vector2(136, 137)
+scale = Vector2(0.118164, 0.118164)
+texture = ExtResource("22_oo54l")
+
+[connection signal="lose" from="PlaneShell" to="HUD" method="_on_plane_lose"]
+[connection signal="win" from="PlaneShell" to="HUD" method="_on_plane_win"]
 [connection signal="body_entered" from="Environment/Bounds" to="HUD" method="_on_bounds_body_entered"]
 [connection signal="body_exited" from="Environment/Bounds" to="HUD" method="_on_bounds_body_exited"]
 [connection signal="body_entered" from="Environment/Bounds2" to="HUD" method="_on_bounds_2_body_entered"]

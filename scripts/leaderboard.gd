@@ -2,6 +2,8 @@ extends PanelContainer
 
 @export var timer : CanvasLayer
 @export var keyboard : PanelContainer
+
+@onready var map_number : int = Global.selected_map.number
 @onready var player_name: TextEdit = %Name
 @onready var board: VBoxContainer = %Board
 
@@ -21,10 +23,11 @@ func _ready() -> void: # Make table
 "not_null" : true, "auto_increment" : true},
 		"name" : {"data_type" : "text"},
 		"score" : {"data_type" : "int"},
-		"time" : {"data_type" : "String"}, # Flight time
+		"time" : {"data_type" : "String"},
 		"date" : {"data_type" : "String"},
 	}
-	db.create_table("leaderboard", table)
+	var table_name := "leaderboard_%d" % map_number
+	db.create_table(table_name, table)
 
 func _process(_delta: float) -> void: # Type
 	if player_name.has_focus():
@@ -48,26 +51,28 @@ func _on_enter_pressed() -> void:
 		"date" : date
 	}
 
+	var table_name := "leaderboard_%d" % map_number
 	db.query("BEGIN")
-	db.insert_row("leaderboard", data)
+	db.insert_row(table_name, data)
 	db.query("COMMIT")
 	get_top()
 	
-	print("New Score Inserted: ", data)
+	print("New Score Inserted in Map ", map_number, data)
 
 func get_top() -> Array:
+	var table_name := "leaderboard_%d" % map_number
 	var query : String = """
-		SELECT * FROM leaderboard
+		SELECT * FROM %s
 		ORDER BY 
 			score DESC,
 			CAST(SUBSTR(time, 1, 2) AS INTEGER) * 60 + 
 			CAST(SUBSTR(time, 4, 2) AS INTEGER) ASC,
 			name ASC
-		LIMIT """ + str(PLAYERS_TO_DISPLAY)
+		LIMIT %d""" % [table_name, PLAYERS_TO_DISPLAY]
 	db.query(query)
 	update_leaderboard(db)
 	
-	print("Leaderboard Updated")
+	print("Leaderboard %d Updated" % map_number)
 
 	return db.query_result
 

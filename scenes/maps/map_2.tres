@@ -8,7 +8,7 @@
 [resource]
 script = ExtResource("3_0jdgq")
 name = "Sandy Map"
-description = "Sandy"
+number = 1
 display_image = SubResource("CompressedTexture2D_qps8f")
 scene = ExtResource("2_axbqg")
 starting_coords = Vector3(0, 30, 0)

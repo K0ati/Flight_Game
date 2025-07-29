@@ -7,7 +7,7 @@
 [resource]
 script = ExtResource("3_8yphr")
 name = "Hilly Map"
-description = "Hills"
+description = "0"
 display_image = ExtResource("1_8yphr")
 scene = ExtResource("2_8yphr")
 starting_coords = Vector3(520, 0, -250)

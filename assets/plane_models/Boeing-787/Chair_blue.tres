@@ -1,8 +1,0 @@
-[gd_resource type="StandardMaterial3D" format=3 uid="uid://fy11tto1ir60"]
-
-[resource]
-resource_name = "Chair_blue"
-cull_mode = 2
-albedo_color = Color(0, 0.0707965, 1, 1)
-metallic = 1.0
-roughness = 0.6
