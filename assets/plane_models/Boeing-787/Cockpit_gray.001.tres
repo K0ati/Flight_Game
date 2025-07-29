@@ -1,8 +1,0 @@
-[gd_resource type="StandardMaterial3D" format=3 uid="uid://bkru4ujlr5b6j"]
-
-[resource]
-resource_name = "Cockpit_gray.001"
-cull_mode = 2
-albedo_color = Color(0.867257, 0.736784, 0.736784, 1)
-metallic = 1.0
-roughness = 0.6

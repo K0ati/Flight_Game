@@ -66,6 +66,7 @@ shadow_offset = Vector2(0, 8)
 
 [resource]
 default_font = ExtResource("1_usxpp")
+default_font_size = 35
 Button/font_sizes/font_size = 50
 Button/styles/focus = SubResource("StyleBoxEmpty_jhseo")
 Button/styles/hover = SubResource("StyleBoxFlat_e6e3s")

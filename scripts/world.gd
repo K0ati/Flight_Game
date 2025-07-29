@@ -1,11 +1,11 @@
 # res://world.gd
 extends Node3D
 
-@export var plane : Node3D
+@export var plane_shell : Node3D
 @export var map_array : Array[Map_Class]
 
 @onready var environment: Node = $Environment
-@onready var plane_body : CharacterBody3D = plane.plane_scene
+@onready var plane_body : CharacterBody3D = plane_shell.plane
 
 func _ready() -> void:
 	Global.points = 0 

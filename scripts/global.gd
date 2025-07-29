@@ -7,7 +7,6 @@ var plane_state: int = 0
 var scene_path_to_load: String
 var front_ray_length: float
 var explosion_radius: float
-var joystick_mode: bool = true
 var fuel_boost: float = 0.0
 var collectable_array: Array[Collectable_Class]
 

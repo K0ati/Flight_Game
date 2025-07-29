@@ -1,10 +1,10 @@
 extends Area3D
 
 @export var collectable: Collectable_Class
-
-@onready var animation_player: AnimationPlayer = $MeshShell/AnimationPlayer
-@onready var mesh_shell: Node3D = $MeshShell
-@onready var coll_sfx: AudioStreamPlayer = $CollectSFX
+@onready var map_mesh: MeshInstance3D = %MapMesh
+@onready var mesh_shell: MeshInstance3D = %MeshShell
+@onready var collect_sfx: AudioStreamPlayer = %CollectSFX
+@onready var collect_anim: AnimationPlayer = %CollectAnim
 
 const ROT_SPEED = 0.05
 
@@ -20,22 +20,21 @@ func _process(_delta: float) -> void:
 	rotate_y(ROT_SPEED)
 
 func _on_body_entered(_body: CharacterBody3D) -> void:
-	if animation_player.is_playing(): # Prevent multiple collects
+	if collect_anim.is_playing(): # Prevent multiple collects
 		print("Repeat Entry")
 		return
-	print("Successful Collection")
 	
 	Global.fuel_boost += collectable.fuel_boost
 	Global.points += collectable.point_value
-
 	if collectable not in Global.collectable_array:
 		Global.collectable_array.append(collectable)
 		print("New Collectable Type Added")
 	else:
 		print("Collectable Type Already Collected")
-	coll_sfx.play()
-	animation_player.play("collect")
+	collect_sfx.play()
+	map_mesh.queue_free()
+	collect_anim.play("collect")
 
 func _on_animation_player_animation_finished(_anim_name: StringName) -> void:
-	await coll_sfx.finished # Sound
+	await collect_sfx.finished # Sound
 	queue_free()

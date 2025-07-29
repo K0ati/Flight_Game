@@ -1,7 +1,7 @@
 extends CanvasLayer
 
-@export var plane: Node3D
-@onready var plane_body: CharacterBody3D = plane.plane_scene
+@export var plane_shell: Node3D
+@onready var plane: CharacterBody3D = plane_shell.plane
 
 @onready var altimeter: CenterContainer = %Altimeter
 @onready var compass: CenterContainer = %Compass
@@ -30,8 +30,9 @@ extends CanvasLayer
 @onready var border_anim: AnimationPlayer = %BorderAnim
 @onready var fuel_anim: AnimationPlayer = %FuelAnim
 @onready var fuel_screen: PanelContainer = %FuelScreen
+@onready var mm_camera: Camera3D = %MiniMapCamera
 
-var max_fuel: float = 15.0 # Approx length of flight in seconds
+var max_fuel: float = 25.0 # Approx length of flight in seconds
 var current_fuel: float = max_fuel
 var out_of_bounds: bool = false
 var timer_running: bool = true
@@ -40,13 +41,10 @@ var final_time: String = ""
 
 const FUEL_WARNING: float = 5.0
 
-func _ready() -> void:
-	joystick.visible = Global.joystick_mode # If joystick mode, then show
-
 func _process(delta: float) -> void:
-	altimeter.update_altitude(plane_body.position.y)
-	compass.update_direction(plane_body.rotation.y)
-	airspeed.update_speed(plane.forward_speed, plane.min_flight_speed, plane.max_flight_speed)
+	altimeter.update_altitude(plane.position.y)
+	compass.update_direction(plane.rotation.y)
+	airspeed.update_speed(plane_shell.forward_speed, plane_shell.min_flight_speed, plane_shell.max_flight_speed)
 	coin_label.text = str(Global.points)
 	
 	if current_fuel <= FUEL_WARNING:
@@ -57,9 +55,9 @@ func _process(delta: float) -> void:
 		
 	if (timer_running):
 		run_timer(delta)
-		current_fuel -= delta * (plane.forward_speed + 5) / plane.max_flight_speed
+		current_fuel -= delta * (plane_shell.forward_speed + 5) / plane_shell.max_flight_speed
 		fuel_bar.value = current_fuel / max_fuel * 100
-		plane.fuel_empty = true if fuel_bar.value <= 0 else false
+		plane_shell.fuel_empty = true if fuel_bar.value <= 0 else false
 		if Global.fuel_boost > 0:
 			current_fuel = clamp(current_fuel + Global.fuel_boost, 0, max_fuel)
 			Global.fuel_boost = 0.0
@@ -70,7 +68,9 @@ func _process(delta: float) -> void:
 			artifact_description.text = collects.collectable.description
 		fuel_anim.stop()
 		bounds_anim.stop()
-	
+
+	mm_camera.global_position = plane.global_position + Vector3(0, 300, 0)
+	mm_camera.rotation.y = lerp_angle(mm_camera.rotation.y, plane.rotation.y, 0.1)
 
 func run_timer(delta: float) -> void:
 	time += delta
@@ -91,7 +91,7 @@ func _on_bounds_body_entered(_body: Node3D) -> void:
 		out_of_bounds = false
 
 func _on_plane_win() -> void:
-	print("Plane Landed Successfully")
+	print("plane_shell Landed Successfully")
 
 	time_label.text = "Final Time: " + final_time
 	points_label.text = "Total Points: " + str(Global.points)
@@ -105,15 +105,15 @@ func _on_plane_lose() -> void:
 	print("Crashed")
 
 	timer_running = false
-	plane_body.visible = false
+	plane.visible = false
 
 	lose_anim.play("fade_in")
 
 func _on_timer_timeout() -> void:
-	if not plane.flight_over:
-		plane.explosion.explode()
-		plane.flight_over = true
-		plane_body.visible = false
+	if not plane_shell.flight_over:
+		plane_shell.explosion.explode()
+		plane_shell.flight_over = true
+		plane.visible = false
 
 	bounds_anim.stop()
 	lose_anim.play("fade_in")

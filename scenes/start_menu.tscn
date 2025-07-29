@@ -1,4 +1,4 @@
-[gd_scene load_steps=27 format=3 uid="uid://dxdgpsm5of6w0"]
+[gd_scene load_steps=39 format=3 uid="uid://dxdgpsm5of6w0"]
 
 [ext_resource type="Script" uid="uid://bnsl5o0lbkb8t" path="res://scripts/start_menu.gd" id="1_fcv5n"]
 [ext_resource type="FontFile" uid="uid://bj67hab822wlt" path="res://assets/fonts/airstrike/airstrikeacad.ttf" id="2_apowk"]
@@ -11,6 +11,10 @@
 [ext_resource type="FontFile" uid="uid://conkhcc77sqhs" path="res://assets/fonts/airstrike/airstrikehalf.ttf" id="6_egh8s"]
 [ext_resource type="Texture2D" uid="uid://ncb2u7wiebaw" path="res://assets/details/Images/cropped_plane.jpg" id="10_apowk"]
 [ext_resource type="FontFile" uid="uid://bt8vebkv284al" path="res://assets/fonts/airstrike/airstrikechrome.ttf" id="11_vnuwp"]
+[ext_resource type="Theme" uid="uid://cvbk4gkbptnk6" path="res://assets/details/themes/game_theme.tres" id="12_egh8s"]
+[ext_resource type="Script" uid="uid://dksfjh2y5tdpx" path="res://scripts/panel_container.gd" id="12_vnuwp"]
+[ext_resource type="Texture2D" uid="uid://30ce2ydcvlov" path="res://assets/details/Images/arrow_left.png" id="14_s0oe1"]
+[ext_resource type="Texture2D" uid="uid://dplmjmv8hyppy" path="res://assets/details/Images/arrow_right.png" id="17_hntex"]
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_m7x51"]
 content_margin_left = 10.0
@@ -189,7 +193,7 @@ tracks/4/keys = {
 tracks/5/type = "value"
 tracks/5/imported = false
 tracks/5/enabled = true
-tracks/5/path = NodePath("SettingsButton:position")
+tracks/5/path = NodePath("LBButton:position")
 tracks/5/interp = 1
 tracks/5/loop_wrap = true
 tracks/5/keys = {
@@ -201,7 +205,7 @@ tracks/5/keys = {
 tracks/6/type = "value"
 tracks/6/imported = false
 tracks/6/enabled = true
-tracks/6/path = NodePath("SettingsButton:visible")
+tracks/6/path = NodePath("LBButton:visible")
 tracks/6/interp = 1
 tracks/6/loop_wrap = true
 tracks/6/keys = {
@@ -313,7 +317,7 @@ tracks/4/keys = {
 tracks/5/type = "value"
 tracks/5/imported = false
 tracks/5/enabled = true
-tracks/5/path = NodePath("SettingsButton:position")
+tracks/5/path = NodePath("LBButton:position")
 tracks/5/interp = 1
 tracks/5/loop_wrap = true
 tracks/5/keys = {
@@ -325,7 +329,7 @@ tracks/5/keys = {
 tracks/6/type = "value"
 tracks/6/imported = false
 tracks/6/enabled = true
-tracks/6/path = NodePath("SettingsButton:visible")
+tracks/6/path = NodePath("LBButton:visible")
 tracks/6/interp = 1
 tracks/6/loop_wrap = true
 tracks/6/keys = {
@@ -377,6 +381,58 @@ _data = {
 &"start_menu_anim": SubResource("Animation_4v6gu")
 }
 
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_76yb8"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_hivfo"]
+bg_color = Color(0.290196, 0.662745, 0.709804, 1)
+border_width_right = 8
+border_color = Color(0.0980392, 0.376471, 0.396078, 1)
+corner_radius_top_left = 50
+corner_radius_top_right = 50
+corner_radius_bottom_right = 50
+corner_radius_bottom_left = 50
+shadow_size = 4
+shadow_offset = Vector2(-2, 4)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_76yb8"]
+bg_color = Color(0.290196, 0.662745, 0.709804, 1)
+border_width_left = 4
+border_color = Color(0.0980392, 0.376471, 0.396078, 1)
+corner_radius_top_left = 50
+corner_radius_top_right = 50
+corner_radius_bottom_right = 50
+corner_radius_bottom_left = 50
+shadow_size = 2
+shadow_offset = Vector2(2, 2)
+
+[sub_resource type="Theme" id="Theme_mroui"]
+Button/styles/focus = SubResource("StyleBoxEmpty_76yb8")
+Button/styles/hover = SubResource("StyleBoxFlat_hivfo")
+Button/styles/normal = SubResource("StyleBoxFlat_hivfo")
+Button/styles/pressed = SubResource("StyleBoxFlat_76yb8")
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_xjmxp"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_xlbwi"]
+bg_color = Color(0.290196, 0.662745, 0.709804, 1)
+border_width_left = 8
+border_color = Color(0.0980392, 0.376471, 0.396078, 1)
+corner_radius_top_left = 50
+corner_radius_top_right = 50
+corner_radius_bottom_right = 50
+corner_radius_bottom_left = 50
+shadow_size = 4
+shadow_offset = Vector2(2, 4)
+
+[sub_resource type="Theme" id="Theme_2o8dr"]
+Button/styles/focus = SubResource("StyleBoxEmpty_xjmxp")
+Button/styles/hover = SubResource("StyleBoxFlat_xlbwi")
+Button/styles/normal = SubResource("StyleBoxFlat_xlbwi")
+Button/styles/pressed = SubResource("StyleBoxFlat_76yb8")
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_b1kog"]
+bg_color = Color(0, 0, 0, 1)
+
 [node name="StartMenu" type="Control"]
 layout_mode = 3
 anchors_preset = 15
@@ -417,7 +473,7 @@ theme_override_styles/focus = SubResource("StyleBoxFlat_4v6gu")
 text = "Start"
 expand_icon = true
 
-[node name="SettingsButton" type="Button" parent="."]
+[node name="LBButton" type="Button" parent="."]
 visible = false
 layout_mode = 1
 anchors_preset = -1
@@ -427,15 +483,15 @@ anchor_right = 0.25
 anchor_bottom = 0.55
 offset_left = 34.0
 offset_top = -80.0
-offset_right = 102.0
+offset_right = 100.0
 offset_bottom = -36.0
 theme = SubResource("Theme_nxjfj")
 theme_override_constants/icon_max_width = 70
 theme_override_fonts/font = ExtResource("4_vnuwp")
-theme_override_font_sizes/font_size = 80
-theme_override_icons/icon = ExtResource("3_h61rw")
+theme_override_font_sizes/font_size = 50
 theme_override_styles/focus = SubResource("StyleBoxFlat_4v6gu")
-text = "Settings"
+text = "Leaderboard"
+icon = ExtResource("3_h61rw")
 expand_icon = true
 
 [node name="ExitButton" type="Button" parent="."]
@@ -539,7 +595,87 @@ theme_override_font_sizes/font_size = 80
 theme_override_styles/focus = SubResource("StyleBoxFlat_4v6gu")
 text = "Keyboard Mode"
 
+[node name="PanelContainer" type="PanelContainer" parent="."]
+visible = false
+layout_mode = 0
+offset_left = 1015.0
+offset_top = 194.0
+offset_right = 1782.0
+offset_bottom = 961.0
+theme = ExtResource("12_egh8s")
+script = ExtResource("12_vnuwp")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="PanelContainer"]
+layout_mode = 2
+theme_override_constants/separation = 20
+
+[node name="HBoxContainer" type="HBoxContainer" parent="PanelContainer/VBoxContainer"]
+layout_mode = 2
+
+[node name="LBLeft" type="Button" parent="PanelContainer/VBoxContainer/HBoxContainer"]
+custom_minimum_size = Vector2(105, 100)
+layout_mode = 2
+size_flags_horizontal = 0
+theme = SubResource("Theme_mroui")
+icon = ExtResource("14_s0oe1")
+icon_alignment = 1
+expand_icon = true
+metadata/_edit_use_anchors_ = true
+
+[node name="LB" type="Label" parent="PanelContainer/VBoxContainer/HBoxContainer"]
+custom_minimum_size = Vector2(400, 100)
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Leaderboard"
+horizontal_alignment = 1
+vertical_alignment = 1
+metadata/_edit_use_anchors_ = true
+
+[node name="LBRight" type="Button" parent="PanelContainer/VBoxContainer/HBoxContainer"]
+custom_minimum_size = Vector2(105, 100)
+layout_mode = 2
+size_flags_horizontal = 8
+theme = SubResource("Theme_2o8dr")
+icon = ExtResource("17_hntex")
+icon_alignment = 1
+expand_icon = true
+metadata/_edit_use_anchors_ = true
+
+[node name="Labels" type="HBoxContainer" parent="PanelContainer/VBoxContainer"]
+custom_minimum_size = Vector2(0, 30)
+layout_mode = 2
+
+[node name="Player" type="Label" parent="PanelContainer/VBoxContainer/Labels"]
+custom_minimum_size = Vector2(50, 0)
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_stretch_ratio = 2.5
+text = "Pilot:"
+
+[node name="Score" type="Label" parent="PanelContainer/VBoxContainer/Labels"]
+custom_minimum_size = Vector2(30, 0)
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Score:"
+
+[node name="Time" type="Label" parent="PanelContainer/VBoxContainer/Labels"]
+custom_minimum_size = Vector2(30, 0)
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Time:"
+
+[node name="Panel" type="Panel" parent="PanelContainer/VBoxContainer"]
+custom_minimum_size = Vector2(0, 2)
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_b1kog")
+
+[node name="Board" type="VBoxContainer" parent="PanelContainer/VBoxContainer"]
+layout_mode = 2
+size_flags_vertical = 3
+
 [connection signal="pressed" from="StartButton" to="." method="_on_start_button_pressed"]
-[connection signal="pressed" from="SettingsButton" to="." method="_on_settings_button_pressed"]
+[connection signal="pressed" from="LBButton" to="." method="_on_lb_button_pressed"]
 [connection signal="pressed" from="ExitButton" to="." method="_on_exit_button_pressed"]
 [connection signal="pressed" from="JoystickButton" to="." method="_on_joystick_button_pressed"]
+[connection signal="pressed" from="PanelContainer/VBoxContainer/HBoxContainer/LBLeft" to="PanelContainer" method="_on_lb_left_pressed"]
+[connection signal="pressed" from="PanelContainer/VBoxContainer/HBoxContainer/LBRight" to="PanelContainer" method="_on_lb_right_pressed"]

@@ -1,8 +1,0 @@
-[gd_resource type="StandardMaterial3D" format=3 uid="uid://dpvxiltsk0gx3"]
-
-[resource]
-resource_name = "BMD_Rubber_0004.002"
-cull_mode = 2
-albedo_color = Color(0, 0, 0, 1)
-metallic = 0.03
-roughness = 0.205602

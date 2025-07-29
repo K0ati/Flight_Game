@@ -1,8 +1,0 @@
-[gd_resource type="StandardMaterial3D" format=3 uid="uid://yp3834cjdeua"]
-
-[resource]
-resource_name = "Interior_wight"
-cull_mode = 2
-albedo_color = Color(0.858407, 0.858407, 0.858407, 1)
-metallic = 0.812691
-roughness = 0.794398

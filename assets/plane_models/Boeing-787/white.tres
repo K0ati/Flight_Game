@@ -1,7 +1,0 @@
-[gd_resource type="StandardMaterial3D" format=3 uid="uid://by26a6b7um4pi"]
-
-[resource]
-resource_name = "white"
-cull_mode = 2
-metallic = 1.0
-roughness = 0.6

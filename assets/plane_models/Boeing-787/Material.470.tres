@@ -1,7 +1,0 @@
-[gd_resource type="StandardMaterial3D" format=3 uid="uid://bwco3vhsj3tgd"]
-
-[resource]
-resource_name = "Material.470"
-cull_mode = 2
-metallic = 1.0
-roughness = 0.278773

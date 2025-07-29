@@ -3338,358 +3338,438 @@ size = Vector3(28.5784, 3.24846, 1.51782)
 transform = Transform3D(0.72156, 0, 0, 0, 0.72156, 0, 0, 0, 0.72156, 0, 0, 0)
 collision_mask = 7
 
-[node name="Sketchfab_Scene" type="Node3D" parent="."]
-
-[node name="Sketchfab_model" type="Node3D" parent="Sketchfab_Scene"]
+[node name="Object_2" type="MeshInstance3D" parent="."]
 transform = Transform3D(-2.15345e-07, 1, -3.33621e-08, -0.190809, -8.34052e-09, 0.981628, 0.981628, 2.17754e-07, 0.190809, 0, 2.6, 0)
-
-[node name="dc3_obj_cleaner_gles" type="Node3D" parent="Sketchfab_Scene/Sketchfab_model"]
-
-[node name="Object_2" type="MeshInstance3D" parent="Sketchfab_Scene/Sketchfab_model/dc3_obj_cleaner_gles"]
 mesh = SubResource("ArrayMesh_7gq3l")
 skeleton = NodePath("")
 
-[node name="Object_3" type="MeshInstance3D" parent="Sketchfab_Scene/Sketchfab_model/dc3_obj_cleaner_gles"]
+[node name="Object_3" type="MeshInstance3D" parent="."]
+transform = Transform3D(-2.15345e-07, 1, -3.33621e-08, -0.190809, -8.34052e-09, 0.981628, 0.981628, 2.17754e-07, 0.190809, 0, 2.6, 0)
 mesh = SubResource("ArrayMesh_2yyyn")
 skeleton = NodePath("")
 
-[node name="Object_4" type="MeshInstance3D" parent="Sketchfab_Scene/Sketchfab_model/dc3_obj_cleaner_gles"]
+[node name="Object_4" type="MeshInstance3D" parent="."]
+transform = Transform3D(-2.15345e-07, 1, -3.33621e-08, -0.190809, -8.34052e-09, 0.981628, 0.981628, 2.17754e-07, 0.190809, 0, 2.6, 0)
 mesh = SubResource("ArrayMesh_lbvm1")
 skeleton = NodePath("")
 
-[node name="Object_5" type="MeshInstance3D" parent="Sketchfab_Scene/Sketchfab_model/dc3_obj_cleaner_gles"]
+[node name="Object_5" type="MeshInstance3D" parent="."]
+transform = Transform3D(-2.15345e-07, 1, -3.33621e-08, -0.190809, -8.34052e-09, 0.981628, 0.981628, 2.17754e-07, 0.190809, 0, 2.6, 0)
 mesh = SubResource("ArrayMesh_v516h")
 skeleton = NodePath("")
 
-[node name="Object_6" type="MeshInstance3D" parent="Sketchfab_Scene/Sketchfab_model/dc3_obj_cleaner_gles"]
+[node name="Object_6" type="MeshInstance3D" parent="."]
+transform = Transform3D(-2.15345e-07, 1, -3.33621e-08, -0.190809, -8.34052e-09, 0.981628, 0.981628, 2.17754e-07, 0.190809, 0, 2.6, 0)
 mesh = SubResource("ArrayMesh_n8n34")
 skeleton = NodePath("")
 
-[node name="Object_7" type="MeshInstance3D" parent="Sketchfab_Scene/Sketchfab_model/dc3_obj_cleaner_gles"]
+[node name="Object_7" type="MeshInstance3D" parent="."]
+transform = Transform3D(-2.15345e-07, 1, -3.33621e-08, -0.190809, -8.34052e-09, 0.981628, 0.981628, 2.17754e-07, 0.190809, 0, 2.6, 0)
 mesh = SubResource("ArrayMesh_u0umg")
 skeleton = NodePath("")
 
-[node name="Object_8" type="MeshInstance3D" parent="Sketchfab_Scene/Sketchfab_model/dc3_obj_cleaner_gles"]
+[node name="Object_8" type="MeshInstance3D" parent="."]
+transform = Transform3D(-2.15345e-07, 1, -3.33621e-08, -0.190809, -8.34052e-09, 0.981628, 0.981628, 2.17754e-07, 0.190809, 0, 2.6, 0)
 mesh = SubResource("ArrayMesh_ul56e")
 skeleton = NodePath("")
 
-[node name="Object_9" type="MeshInstance3D" parent="Sketchfab_Scene/Sketchfab_model/dc3_obj_cleaner_gles"]
+[node name="Object_9" type="MeshInstance3D" parent="."]
+transform = Transform3D(-2.15345e-07, 1, -3.33621e-08, -0.190809, -8.34052e-09, 0.981628, 0.981628, 2.17754e-07, 0.190809, 0, 2.6, 0)
 mesh = SubResource("ArrayMesh_2q5tn")
 skeleton = NodePath("")
 
-[node name="Object_10" type="MeshInstance3D" parent="Sketchfab_Scene/Sketchfab_model/dc3_obj_cleaner_gles"]
+[node name="Object_10" type="MeshInstance3D" parent="."]
+transform = Transform3D(-2.15345e-07, 1, -3.33621e-08, -0.190809, -8.34052e-09, 0.981628, 0.981628, 2.17754e-07, 0.190809, 0, 2.6, 0)
 mesh = SubResource("ArrayMesh_87cki")
 skeleton = NodePath("")
 
-[node name="Object_11" type="MeshInstance3D" parent="Sketchfab_Scene/Sketchfab_model/dc3_obj_cleaner_gles"]
+[node name="Object_11" type="MeshInstance3D" parent="."]
+transform = Transform3D(-2.15345e-07, 1, -3.33621e-08, -0.190809, -8.34052e-09, 0.981628, 0.981628, 2.17754e-07, 0.190809, 0, 2.6, 0)
 mesh = SubResource("ArrayMesh_06041")
 skeleton = NodePath("")
 
-[node name="Object_12" type="MeshInstance3D" parent="Sketchfab_Scene/Sketchfab_model/dc3_obj_cleaner_gles"]
+[node name="Object_12" type="MeshInstance3D" parent="."]
+transform = Transform3D(-2.15345e-07, 1, -3.33621e-08, -0.190809, -8.34052e-09, 0.981628, 0.981628, 2.17754e-07, 0.190809, 0, 2.6, 0)
 mesh = SubResource("ArrayMesh_m8yxq")
 skeleton = NodePath("")
 
-[node name="Object_13" type="MeshInstance3D" parent="Sketchfab_Scene/Sketchfab_model/dc3_obj_cleaner_gles"]
+[node name="Object_13" type="MeshInstance3D" parent="."]
+transform = Transform3D(-2.15345e-07, 1, -3.33621e-08, -0.190809, -8.34052e-09, 0.981628, 0.981628, 2.17754e-07, 0.190809, 0, 2.6, 0)
 mesh = SubResource("ArrayMesh_at4b7")
 skeleton = NodePath("")
 
-[node name="Object_14" type="MeshInstance3D" parent="Sketchfab_Scene/Sketchfab_model/dc3_obj_cleaner_gles"]
+[node name="Object_14" type="MeshInstance3D" parent="."]
+transform = Transform3D(-2.15345e-07, 1, -3.33621e-08, -0.190809, -8.34052e-09, 0.981628, 0.981628, 2.17754e-07, 0.190809, 0, 2.6, 0)
 mesh = SubResource("ArrayMesh_iyvyq")
 skeleton = NodePath("")
 
-[node name="Object_15" type="MeshInstance3D" parent="Sketchfab_Scene/Sketchfab_model/dc3_obj_cleaner_gles"]
+[node name="Object_15" type="MeshInstance3D" parent="."]
+transform = Transform3D(-2.15345e-07, 1, -3.33621e-08, -0.190809, -8.34052e-09, 0.981628, 0.981628, 2.17754e-07, 0.190809, 0, 2.6, 0)
 mesh = SubResource("ArrayMesh_jauqq")
 skeleton = NodePath("")
 
-[node name="Object_16" type="MeshInstance3D" parent="Sketchfab_Scene/Sketchfab_model/dc3_obj_cleaner_gles"]
+[node name="Object_16" type="MeshInstance3D" parent="."]
+transform = Transform3D(-2.15345e-07, 1, -3.33621e-08, -0.190809, -8.34052e-09, 0.981628, 0.981628, 2.17754e-07, 0.190809, 0, 2.6, 0)
 mesh = SubResource("ArrayMesh_m48rt")
 skeleton = NodePath("")
 
-[node name="Object_17" type="MeshInstance3D" parent="Sketchfab_Scene/Sketchfab_model/dc3_obj_cleaner_gles"]
+[node name="Object_17" type="MeshInstance3D" parent="."]
+transform = Transform3D(-2.15345e-07, 1, -3.33621e-08, -0.190809, -8.34052e-09, 0.981628, 0.981628, 2.17754e-07, 0.190809, 0, 2.6, 0)
 mesh = SubResource("ArrayMesh_fo5i5")
 skeleton = NodePath("")
 
-[node name="Object_18" type="MeshInstance3D" parent="Sketchfab_Scene/Sketchfab_model/dc3_obj_cleaner_gles"]
+[node name="Object_18" type="MeshInstance3D" parent="."]
+transform = Transform3D(-2.15345e-07, 1, -3.33621e-08, -0.190809, -8.34052e-09, 0.981628, 0.981628, 2.17754e-07, 0.190809, 0, 2.6, 0)
 mesh = SubResource("ArrayMesh_uqwv1")
 skeleton = NodePath("")
 
-[node name="Object_19" type="MeshInstance3D" parent="Sketchfab_Scene/Sketchfab_model/dc3_obj_cleaner_gles"]
+[node name="Object_19" type="MeshInstance3D" parent="."]
+transform = Transform3D(-2.15345e-07, 1, -3.33621e-08, -0.190809, -8.34052e-09, 0.981628, 0.981628, 2.17754e-07, 0.190809, 0, 2.6, 0)
 mesh = SubResource("ArrayMesh_buyoc")
 skeleton = NodePath("")
 
-[node name="Object_20" type="MeshInstance3D" parent="Sketchfab_Scene/Sketchfab_model/dc3_obj_cleaner_gles"]
+[node name="Object_20" type="MeshInstance3D" parent="."]
+transform = Transform3D(-2.15345e-07, 1, -3.33621e-08, -0.190809, -8.34052e-09, 0.981628, 0.981628, 2.17754e-07, 0.190809, 0, 2.6, 0)
 mesh = SubResource("ArrayMesh_jmet0")
 skeleton = NodePath("")
 
-[node name="Object_21" type="MeshInstance3D" parent="Sketchfab_Scene/Sketchfab_model/dc3_obj_cleaner_gles"]
+[node name="Object_21" type="MeshInstance3D" parent="."]
+transform = Transform3D(-2.15345e-07, 1, -3.33621e-08, -0.190809, -8.34052e-09, 0.981628, 0.981628, 2.17754e-07, 0.190809, 0, 2.6, 0)
 mesh = SubResource("ArrayMesh_ku7sb")
 skeleton = NodePath("")
 
-[node name="Object_22" type="MeshInstance3D" parent="Sketchfab_Scene/Sketchfab_model/dc3_obj_cleaner_gles"]
+[node name="Object_22" type="MeshInstance3D" parent="."]
+transform = Transform3D(-2.15345e-07, 1, -3.33621e-08, -0.190809, -8.34052e-09, 0.981628, 0.981628, 2.17754e-07, 0.190809, 0, 2.6, 0)
 mesh = SubResource("ArrayMesh_se61j")
 skeleton = NodePath("")
 
-[node name="Object_23" type="MeshInstance3D" parent="Sketchfab_Scene/Sketchfab_model/dc3_obj_cleaner_gles"]
+[node name="Object_23" type="MeshInstance3D" parent="."]
+transform = Transform3D(-2.15345e-07, 1, -3.33621e-08, -0.190809, -8.34052e-09, 0.981628, 0.981628, 2.17754e-07, 0.190809, 0, 2.6, 0)
 mesh = SubResource("ArrayMesh_j5tnh")
 skeleton = NodePath("")
 
-[node name="Object_24" type="MeshInstance3D" parent="Sketchfab_Scene/Sketchfab_model/dc3_obj_cleaner_gles"]
+[node name="Object_24" type="MeshInstance3D" parent="."]
+transform = Transform3D(-2.15345e-07, 1, -3.33621e-08, -0.190809, -8.34052e-09, 0.981628, 0.981628, 2.17754e-07, 0.190809, 0, 2.6, 0)
 mesh = SubResource("ArrayMesh_r8ku6")
 skeleton = NodePath("")
 
-[node name="Object_25" type="MeshInstance3D" parent="Sketchfab_Scene/Sketchfab_model/dc3_obj_cleaner_gles"]
+[node name="Object_25" type="MeshInstance3D" parent="."]
+transform = Transform3D(-2.15345e-07, 1, -3.33621e-08, -0.190809, -8.34052e-09, 0.981628, 0.981628, 2.17754e-07, 0.190809, 0, 2.6, 0)
 mesh = SubResource("ArrayMesh_g0ruj")
 skeleton = NodePath("")
 
-[node name="Object_26" type="MeshInstance3D" parent="Sketchfab_Scene/Sketchfab_model/dc3_obj_cleaner_gles"]
+[node name="Object_26" type="MeshInstance3D" parent="."]
+transform = Transform3D(-2.15345e-07, 1, -3.33621e-08, -0.190809, -8.34052e-09, 0.981628, 0.981628, 2.17754e-07, 0.190809, 0, 2.6, 0)
 mesh = SubResource("ArrayMesh_r583k")
 skeleton = NodePath("")
 
-[node name="Object_27" type="MeshInstance3D" parent="Sketchfab_Scene/Sketchfab_model/dc3_obj_cleaner_gles"]
+[node name="Object_27" type="MeshInstance3D" parent="."]
+transform = Transform3D(-2.15345e-07, 1, -3.33621e-08, -0.190809, -8.34052e-09, 0.981628, 0.981628, 2.17754e-07, 0.190809, 0, 2.6, 0)
 mesh = SubResource("ArrayMesh_3ictu")
 skeleton = NodePath("")
 
-[node name="Object_28" type="MeshInstance3D" parent="Sketchfab_Scene/Sketchfab_model/dc3_obj_cleaner_gles"]
+[node name="Object_28" type="MeshInstance3D" parent="."]
+transform = Transform3D(-2.15345e-07, 1, -3.33621e-08, -0.190809, -8.34052e-09, 0.981628, 0.981628, 2.17754e-07, 0.190809, 0, 2.6, 0)
 mesh = SubResource("ArrayMesh_wy6pa")
 skeleton = NodePath("")
 
-[node name="Object_29" type="MeshInstance3D" parent="Sketchfab_Scene/Sketchfab_model/dc3_obj_cleaner_gles"]
+[node name="Object_29" type="MeshInstance3D" parent="."]
+transform = Transform3D(-2.15345e-07, 1, -3.33621e-08, -0.190809, -8.34052e-09, 0.981628, 0.981628, 2.17754e-07, 0.190809, 0, 2.6, 0)
 mesh = SubResource("ArrayMesh_20oan")
 skeleton = NodePath("")
 
-[node name="Object_30" type="MeshInstance3D" parent="Sketchfab_Scene/Sketchfab_model/dc3_obj_cleaner_gles"]
+[node name="Object_30" type="MeshInstance3D" parent="."]
+transform = Transform3D(-2.15345e-07, 1, -3.33621e-08, -0.190809, -8.34052e-09, 0.981628, 0.981628, 2.17754e-07, 0.190809, 0, 2.6, 0)
 mesh = SubResource("ArrayMesh_5wlib")
 skeleton = NodePath("")
 
-[node name="Object_31" type="MeshInstance3D" parent="Sketchfab_Scene/Sketchfab_model/dc3_obj_cleaner_gles"]
+[node name="Object_31" type="MeshInstance3D" parent="."]
+transform = Transform3D(-2.15345e-07, 1, -3.33621e-08, -0.190809, -8.34052e-09, 0.981628, 0.981628, 2.17754e-07, 0.190809, 0, 2.6, 0)
 mesh = SubResource("ArrayMesh_wh8kk")
 skeleton = NodePath("")
 
-[node name="Object_32" type="MeshInstance3D" parent="Sketchfab_Scene/Sketchfab_model/dc3_obj_cleaner_gles"]
+[node name="Object_32" type="MeshInstance3D" parent="."]
+transform = Transform3D(-2.15345e-07, 1, -3.33621e-08, -0.190809, -8.34052e-09, 0.981628, 0.981628, 2.17754e-07, 0.190809, 0, 2.6, 0)
 mesh = SubResource("ArrayMesh_gr5gy")
 skeleton = NodePath("")
 
-[node name="Object_33" type="MeshInstance3D" parent="Sketchfab_Scene/Sketchfab_model/dc3_obj_cleaner_gles"]
+[node name="Object_33" type="MeshInstance3D" parent="."]
+transform = Transform3D(-2.15345e-07, 1, -3.33621e-08, -0.190809, -8.34052e-09, 0.981628, 0.981628, 2.17754e-07, 0.190809, 0, 2.6, 0)
 mesh = SubResource("ArrayMesh_gt1mo")
 skeleton = NodePath("")
 
-[node name="Object_34" type="MeshInstance3D" parent="Sketchfab_Scene/Sketchfab_model/dc3_obj_cleaner_gles"]
+[node name="Object_34" type="MeshInstance3D" parent="."]
+transform = Transform3D(-2.15345e-07, 1, -3.33621e-08, -0.190809, -8.34052e-09, 0.981628, 0.981628, 2.17754e-07, 0.190809, 0, 2.6, 0)
 mesh = SubResource("ArrayMesh_q7gip")
 skeleton = NodePath("")
 
-[node name="Object_35" type="MeshInstance3D" parent="Sketchfab_Scene/Sketchfab_model/dc3_obj_cleaner_gles"]
+[node name="Object_35" type="MeshInstance3D" parent="."]
+transform = Transform3D(-2.15345e-07, 1, -3.33621e-08, -0.190809, -8.34052e-09, 0.981628, 0.981628, 2.17754e-07, 0.190809, 0, 2.6, 0)
 mesh = SubResource("ArrayMesh_abfkv")
 skeleton = NodePath("")
 
-[node name="Object_36" type="MeshInstance3D" parent="Sketchfab_Scene/Sketchfab_model/dc3_obj_cleaner_gles"]
+[node name="Object_36" type="MeshInstance3D" parent="."]
+transform = Transform3D(-2.15345e-07, 1, -3.33621e-08, -0.190809, -8.34052e-09, 0.981628, 0.981628, 2.17754e-07, 0.190809, 0, 2.6, 0)
 mesh = SubResource("ArrayMesh_fuvpg")
 skeleton = NodePath("")
 
-[node name="Object_37" type="MeshInstance3D" parent="Sketchfab_Scene/Sketchfab_model/dc3_obj_cleaner_gles"]
+[node name="Object_37" type="MeshInstance3D" parent="."]
+transform = Transform3D(-2.15345e-07, 1, -3.33621e-08, -0.190809, -8.34052e-09, 0.981628, 0.981628, 2.17754e-07, 0.190809, 0, 2.6, 0)
 mesh = SubResource("ArrayMesh_84ogl")
 skeleton = NodePath("")
 
-[node name="Object_38" type="MeshInstance3D" parent="Sketchfab_Scene/Sketchfab_model/dc3_obj_cleaner_gles"]
+[node name="Object_38" type="MeshInstance3D" parent="."]
+transform = Transform3D(-2.15345e-07, 1, -3.33621e-08, -0.190809, -8.34052e-09, 0.981628, 0.981628, 2.17754e-07, 0.190809, 0, 2.6, 0)
 mesh = SubResource("ArrayMesh_7jpyy")
 skeleton = NodePath("")
 
-[node name="Object_39" type="MeshInstance3D" parent="Sketchfab_Scene/Sketchfab_model/dc3_obj_cleaner_gles"]
+[node name="Object_39" type="MeshInstance3D" parent="."]
+transform = Transform3D(-2.15345e-07, 1, -3.33621e-08, -0.190809, -8.34052e-09, 0.981628, 0.981628, 2.17754e-07, 0.190809, 0, 2.6, 0)
 mesh = SubResource("ArrayMesh_ay1oq")
 skeleton = NodePath("")
 
-[node name="Object_40" type="MeshInstance3D" parent="Sketchfab_Scene/Sketchfab_model/dc3_obj_cleaner_gles"]
+[node name="Object_40" type="MeshInstance3D" parent="."]
+transform = Transform3D(-2.15345e-07, 1, -3.33621e-08, -0.190809, -8.34052e-09, 0.981628, 0.981628, 2.17754e-07, 0.190809, 0, 2.6, 0)
 mesh = SubResource("ArrayMesh_3738p")
 skeleton = NodePath("")
 
-[node name="Object_41" type="MeshInstance3D" parent="Sketchfab_Scene/Sketchfab_model/dc3_obj_cleaner_gles"]
+[node name="Object_41" type="MeshInstance3D" parent="."]
+transform = Transform3D(-2.15345e-07, 1, -3.33621e-08, -0.190809, -8.34052e-09, 0.981628, 0.981628, 2.17754e-07, 0.190809, 0, 2.6, 0)
 mesh = SubResource("ArrayMesh_x0v3p")
 skeleton = NodePath("")
 
-[node name="Object_42" type="MeshInstance3D" parent="Sketchfab_Scene/Sketchfab_model/dc3_obj_cleaner_gles"]
+[node name="Object_42" type="MeshInstance3D" parent="."]
+transform = Transform3D(-2.15345e-07, 1, -3.33621e-08, -0.190809, -8.34052e-09, 0.981628, 0.981628, 2.17754e-07, 0.190809, 0, 2.6, 0)
 mesh = SubResource("ArrayMesh_nx7wf")
 skeleton = NodePath("")
 
-[node name="Object_43" type="MeshInstance3D" parent="Sketchfab_Scene/Sketchfab_model/dc3_obj_cleaner_gles"]
+[node name="Object_43" type="MeshInstance3D" parent="."]
+transform = Transform3D(-2.15345e-07, 1, -3.33621e-08, -0.190809, -8.34052e-09, 0.981628, 0.981628, 2.17754e-07, 0.190809, 0, 2.6, 0)
 mesh = SubResource("ArrayMesh_g57iw")
 skeleton = NodePath("")
 
-[node name="Object_44" type="MeshInstance3D" parent="Sketchfab_Scene/Sketchfab_model/dc3_obj_cleaner_gles"]
+[node name="Object_44" type="MeshInstance3D" parent="."]
+transform = Transform3D(-2.15345e-07, 1, -3.33621e-08, -0.190809, -8.34052e-09, 0.981628, 0.981628, 2.17754e-07, 0.190809, 0, 2.6, 0)
 mesh = SubResource("ArrayMesh_uci3t")
 skeleton = NodePath("")
 
-[node name="Object_45" type="MeshInstance3D" parent="Sketchfab_Scene/Sketchfab_model/dc3_obj_cleaner_gles"]
+[node name="Object_45" type="MeshInstance3D" parent="."]
+transform = Transform3D(-2.15345e-07, 1, -3.33621e-08, -0.190809, -8.34052e-09, 0.981628, 0.981628, 2.17754e-07, 0.190809, 0, 2.6, 0)
 mesh = SubResource("ArrayMesh_cm2mh")
 skeleton = NodePath("")
 
-[node name="Object_46" type="MeshInstance3D" parent="Sketchfab_Scene/Sketchfab_model/dc3_obj_cleaner_gles"]
+[node name="Object_46" type="MeshInstance3D" parent="."]
+transform = Transform3D(-2.15345e-07, 1, -3.33621e-08, -0.190809, -8.34052e-09, 0.981628, 0.981628, 2.17754e-07, 0.190809, 0, 2.6, 0)
 mesh = SubResource("ArrayMesh_mroba")
 skeleton = NodePath("")
 
-[node name="Object_47" type="MeshInstance3D" parent="Sketchfab_Scene/Sketchfab_model/dc3_obj_cleaner_gles"]
+[node name="Object_47" type="MeshInstance3D" parent="."]
+transform = Transform3D(-2.15345e-07, 1, -3.33621e-08, -0.190809, -8.34052e-09, 0.981628, 0.981628, 2.17754e-07, 0.190809, 0, 2.6, 0)
 mesh = SubResource("ArrayMesh_vt5kp")
 skeleton = NodePath("")
 
-[node name="Object_48" type="MeshInstance3D" parent="Sketchfab_Scene/Sketchfab_model/dc3_obj_cleaner_gles"]
+[node name="Object_48" type="MeshInstance3D" parent="."]
+transform = Transform3D(-2.15345e-07, 1, -3.33621e-08, -0.190809, -8.34052e-09, 0.981628, 0.981628, 2.17754e-07, 0.190809, 0, 2.6, 0)
 mesh = SubResource("ArrayMesh_v0wtw")
 skeleton = NodePath("")
 
-[node name="Object_49" type="MeshInstance3D" parent="Sketchfab_Scene/Sketchfab_model/dc3_obj_cleaner_gles"]
+[node name="Object_49" type="MeshInstance3D" parent="."]
+transform = Transform3D(-2.15345e-07, 1, -3.33621e-08, -0.190809, -8.34052e-09, 0.981628, 0.981628, 2.17754e-07, 0.190809, 0, 2.6, 0)
 mesh = SubResource("ArrayMesh_4hk2b")
 skeleton = NodePath("")
 
-[node name="Object_50" type="MeshInstance3D" parent="Sketchfab_Scene/Sketchfab_model/dc3_obj_cleaner_gles"]
+[node name="Object_50" type="MeshInstance3D" parent="."]
+transform = Transform3D(-2.15345e-07, 1, -3.33621e-08, -0.190809, -8.34052e-09, 0.981628, 0.981628, 2.17754e-07, 0.190809, 0, 2.6, 0)
 mesh = SubResource("ArrayMesh_x62xu")
 skeleton = NodePath("")
 
-[node name="Object_51" type="MeshInstance3D" parent="Sketchfab_Scene/Sketchfab_model/dc3_obj_cleaner_gles"]
+[node name="Object_51" type="MeshInstance3D" parent="."]
+transform = Transform3D(-2.15345e-07, 1, -3.33621e-08, -0.190809, -8.34052e-09, 0.981628, 0.981628, 2.17754e-07, 0.190809, 0, 2.6, 0)
 mesh = SubResource("ArrayMesh_wifdk")
 skeleton = NodePath("")
 
-[node name="Object_52" type="MeshInstance3D" parent="Sketchfab_Scene/Sketchfab_model/dc3_obj_cleaner_gles"]
+[node name="Object_52" type="MeshInstance3D" parent="."]
+transform = Transform3D(-2.15345e-07, 1, -3.33621e-08, -0.190809, -8.34052e-09, 0.981628, 0.981628, 2.17754e-07, 0.190809, 0, 2.6, 0)
 mesh = SubResource("ArrayMesh_eu6od")
 skeleton = NodePath("")
 
-[node name="Object_53" type="MeshInstance3D" parent="Sketchfab_Scene/Sketchfab_model/dc3_obj_cleaner_gles"]
+[node name="Object_53" type="MeshInstance3D" parent="."]
+transform = Transform3D(-2.15345e-07, 1, -3.33621e-08, -0.190809, -8.34052e-09, 0.981628, 0.981628, 2.17754e-07, 0.190809, 0, 2.6, 0)
 mesh = SubResource("ArrayMesh_n1hmg")
 skeleton = NodePath("")
 
-[node name="Object_54" type="MeshInstance3D" parent="Sketchfab_Scene/Sketchfab_model/dc3_obj_cleaner_gles"]
+[node name="Object_54" type="MeshInstance3D" parent="."]
+transform = Transform3D(-2.15345e-07, 1, -3.33621e-08, -0.190809, -8.34052e-09, 0.981628, 0.981628, 2.17754e-07, 0.190809, 0, 2.6, 0)
 mesh = SubResource("ArrayMesh_whub1")
 skeleton = NodePath("")
 
-[node name="Object_55" type="MeshInstance3D" parent="Sketchfab_Scene/Sketchfab_model/dc3_obj_cleaner_gles"]
+[node name="Object_55" type="MeshInstance3D" parent="."]
+transform = Transform3D(-2.15345e-07, 1, -3.33621e-08, -0.190809, -8.34052e-09, 0.981628, 0.981628, 2.17754e-07, 0.190809, 0, 2.6, 0)
 mesh = SubResource("ArrayMesh_uyl56")
 skeleton = NodePath("")
 
-[node name="Object_56" type="MeshInstance3D" parent="Sketchfab_Scene/Sketchfab_model/dc3_obj_cleaner_gles"]
+[node name="Object_56" type="MeshInstance3D" parent="."]
+transform = Transform3D(-2.15345e-07, 1, -3.33621e-08, -0.190809, -8.34052e-09, 0.981628, 0.981628, 2.17754e-07, 0.190809, 0, 2.6, 0)
 mesh = SubResource("ArrayMesh_kq31q")
 skeleton = NodePath("")
 
-[node name="Object_57" type="MeshInstance3D" parent="Sketchfab_Scene/Sketchfab_model/dc3_obj_cleaner_gles"]
+[node name="Object_57" type="MeshInstance3D" parent="."]
+transform = Transform3D(-2.15345e-07, 1, -3.33621e-08, -0.190809, -8.34052e-09, 0.981628, 0.981628, 2.17754e-07, 0.190809, 0, 2.6, 0)
 mesh = SubResource("ArrayMesh_tcchq")
 skeleton = NodePath("")
 
-[node name="Object_58" type="MeshInstance3D" parent="Sketchfab_Scene/Sketchfab_model/dc3_obj_cleaner_gles"]
+[node name="Object_58" type="MeshInstance3D" parent="."]
+transform = Transform3D(-2.15345e-07, 1, -3.33621e-08, -0.190809, -8.34052e-09, 0.981628, 0.981628, 2.17754e-07, 0.190809, 0, 2.6, 0)
 mesh = SubResource("ArrayMesh_oo3h2")
 skeleton = NodePath("")
 
-[node name="Object_59" type="MeshInstance3D" parent="Sketchfab_Scene/Sketchfab_model/dc3_obj_cleaner_gles"]
+[node name="Object_59" type="MeshInstance3D" parent="."]
+transform = Transform3D(-2.15345e-07, 1, -3.33621e-08, -0.190809, -8.34052e-09, 0.981628, 0.981628, 2.17754e-07, 0.190809, 0, 2.6, 0)
 mesh = SubResource("ArrayMesh_e6c7r")
 skeleton = NodePath("")
 
-[node name="Object_60" type="MeshInstance3D" parent="Sketchfab_Scene/Sketchfab_model/dc3_obj_cleaner_gles"]
+[node name="Object_60" type="MeshInstance3D" parent="."]
+transform = Transform3D(-2.15345e-07, 1, -3.33621e-08, -0.190809, -8.34052e-09, 0.981628, 0.981628, 2.17754e-07, 0.190809, 0, 2.6, 0)
 mesh = SubResource("ArrayMesh_cinhq")
 skeleton = NodePath("")
 
-[node name="Object_61" type="MeshInstance3D" parent="Sketchfab_Scene/Sketchfab_model/dc3_obj_cleaner_gles"]
+[node name="Object_61" type="MeshInstance3D" parent="."]
+transform = Transform3D(-2.15345e-07, 1, -3.33621e-08, -0.190809, -8.34052e-09, 0.981628, 0.981628, 2.17754e-07, 0.190809, 0, 2.6, 0)
 mesh = SubResource("ArrayMesh_q6mq5")
 skeleton = NodePath("")
 
-[node name="Object_62" type="MeshInstance3D" parent="Sketchfab_Scene/Sketchfab_model/dc3_obj_cleaner_gles"]
+[node name="Object_62" type="MeshInstance3D" parent="."]
+transform = Transform3D(-2.15345e-07, 1, -3.33621e-08, -0.190809, -8.34052e-09, 0.981628, 0.981628, 2.17754e-07, 0.190809, 0, 2.6, 0)
 mesh = SubResource("ArrayMesh_7n7b1")
 skeleton = NodePath("")
 
-[node name="Object_63" type="MeshInstance3D" parent="Sketchfab_Scene/Sketchfab_model/dc3_obj_cleaner_gles"]
+[node name="Object_63" type="MeshInstance3D" parent="."]
+transform = Transform3D(-2.15345e-07, 1, -3.33621e-08, -0.190809, -8.34052e-09, 0.981628, 0.981628, 2.17754e-07, 0.190809, 0, 2.6, 0)
 mesh = SubResource("ArrayMesh_yvlcn")
 skeleton = NodePath("")
 
-[node name="Object_64" type="MeshInstance3D" parent="Sketchfab_Scene/Sketchfab_model/dc3_obj_cleaner_gles"]
+[node name="Object_64" type="MeshInstance3D" parent="."]
+transform = Transform3D(-2.15345e-07, 1, -3.33621e-08, -0.190809, -8.34052e-09, 0.981628, 0.981628, 2.17754e-07, 0.190809, 0, 2.6, 0)
 mesh = SubResource("ArrayMesh_kmgjq")
 skeleton = NodePath("")
 
-[node name="Object_65" type="MeshInstance3D" parent="Sketchfab_Scene/Sketchfab_model/dc3_obj_cleaner_gles"]
+[node name="Object_65" type="MeshInstance3D" parent="."]
+transform = Transform3D(-2.15345e-07, 1, -3.33621e-08, -0.190809, -8.34052e-09, 0.981628, 0.981628, 2.17754e-07, 0.190809, 0, 2.6, 0)
 mesh = SubResource("ArrayMesh_gaqfx")
 skeleton = NodePath("")
 
-[node name="Object_66" type="MeshInstance3D" parent="Sketchfab_Scene/Sketchfab_model/dc3_obj_cleaner_gles"]
+[node name="Object_66" type="MeshInstance3D" parent="."]
+transform = Transform3D(-2.15345e-07, 1, -3.33621e-08, -0.190809, -8.34052e-09, 0.981628, 0.981628, 2.17754e-07, 0.190809, 0, 2.6, 0)
 mesh = SubResource("ArrayMesh_xhukl")
 skeleton = NodePath("")
 
-[node name="Object_67" type="MeshInstance3D" parent="Sketchfab_Scene/Sketchfab_model/dc3_obj_cleaner_gles"]
+[node name="Object_67" type="MeshInstance3D" parent="."]
+transform = Transform3D(-2.15345e-07, 1, -3.33621e-08, -0.190809, -8.34052e-09, 0.981628, 0.981628, 2.17754e-07, 0.190809, 0, 2.6, 0)
 mesh = SubResource("ArrayMesh_feyuw")
 skeleton = NodePath("")
 
-[node name="Object_68" type="MeshInstance3D" parent="Sketchfab_Scene/Sketchfab_model/dc3_obj_cleaner_gles"]
+[node name="Object_68" type="MeshInstance3D" parent="."]
+transform = Transform3D(-2.15345e-07, 1, -3.33621e-08, -0.190809, -8.34052e-09, 0.981628, 0.981628, 2.17754e-07, 0.190809, 0, 2.6, 0)
 mesh = SubResource("ArrayMesh_ox1bs")
 skeleton = NodePath("")
 
-[node name="Object_69" type="MeshInstance3D" parent="Sketchfab_Scene/Sketchfab_model/dc3_obj_cleaner_gles"]
+[node name="Object_69" type="MeshInstance3D" parent="."]
+transform = Transform3D(-2.15345e-07, 1, -3.33621e-08, -0.190809, -8.34052e-09, 0.981628, 0.981628, 2.17754e-07, 0.190809, 0, 2.6, 0)
 mesh = SubResource("ArrayMesh_st5iw")
 skeleton = NodePath("")
 
-[node name="Object_70" type="MeshInstance3D" parent="Sketchfab_Scene/Sketchfab_model/dc3_obj_cleaner_gles"]
+[node name="Object_70" type="MeshInstance3D" parent="."]
+transform = Transform3D(-2.15345e-07, 1, -3.33621e-08, -0.190809, -8.34052e-09, 0.981628, 0.981628, 2.17754e-07, 0.190809, 0, 2.6, 0)
 mesh = SubResource("ArrayMesh_ipfnc")
 skeleton = NodePath("")
 
-[node name="Object_71" type="MeshInstance3D" parent="Sketchfab_Scene/Sketchfab_model/dc3_obj_cleaner_gles"]
+[node name="Object_71" type="MeshInstance3D" parent="."]
+transform = Transform3D(-2.15345e-07, 1, -3.33621e-08, -0.190809, -8.34052e-09, 0.981628, 0.981628, 2.17754e-07, 0.190809, 0, 2.6, 0)
 mesh = SubResource("ArrayMesh_r77y3")
 skeleton = NodePath("")
 
-[node name="Object_72" type="MeshInstance3D" parent="Sketchfab_Scene/Sketchfab_model/dc3_obj_cleaner_gles"]
+[node name="Object_72" type="MeshInstance3D" parent="."]
+transform = Transform3D(-2.15345e-07, 1, -3.33621e-08, -0.190809, -8.34052e-09, 0.981628, 0.981628, 2.17754e-07, 0.190809, 0, 2.6, 0)
 mesh = SubResource("ArrayMesh_160vw")
 skeleton = NodePath("")
 
-[node name="Object_73" type="MeshInstance3D" parent="Sketchfab_Scene/Sketchfab_model/dc3_obj_cleaner_gles"]
+[node name="Object_73" type="MeshInstance3D" parent="."]
+transform = Transform3D(-2.15345e-07, 1, -3.33621e-08, -0.190809, -8.34052e-09, 0.981628, 0.981628, 2.17754e-07, 0.190809, 0, 2.6, 0)
 mesh = SubResource("ArrayMesh_ej7jf")
 skeleton = NodePath("")
 
-[node name="Object_74" type="MeshInstance3D" parent="Sketchfab_Scene/Sketchfab_model/dc3_obj_cleaner_gles"]
+[node name="Object_74" type="MeshInstance3D" parent="."]
+transform = Transform3D(-2.15345e-07, 1, -3.33621e-08, -0.190809, -8.34052e-09, 0.981628, 0.981628, 2.17754e-07, 0.190809, 0, 2.6, 0)
 mesh = SubResource("ArrayMesh_mqnp0")
 skeleton = NodePath("")
 
-[node name="Object_75" type="MeshInstance3D" parent="Sketchfab_Scene/Sketchfab_model/dc3_obj_cleaner_gles"]
+[node name="Object_75" type="MeshInstance3D" parent="."]
+transform = Transform3D(-2.15345e-07, 1, -3.33621e-08, -0.190809, -8.34052e-09, 0.981628, 0.981628, 2.17754e-07, 0.190809, 0, 2.6, 0)
 mesh = SubResource("ArrayMesh_g2oiq")
 skeleton = NodePath("")
 
-[node name="Object_76" type="MeshInstance3D" parent="Sketchfab_Scene/Sketchfab_model/dc3_obj_cleaner_gles"]
+[node name="Object_76" type="MeshInstance3D" parent="."]
+transform = Transform3D(-2.15345e-07, 1, -3.33621e-08, -0.190809, -8.34052e-09, 0.981628, 0.981628, 2.17754e-07, 0.190809, 0, 2.6, 0)
 mesh = SubResource("ArrayMesh_n3bxb")
 skeleton = NodePath("")
 
-[node name="Object_77" type="MeshInstance3D" parent="Sketchfab_Scene/Sketchfab_model/dc3_obj_cleaner_gles"]
+[node name="Object_77" type="MeshInstance3D" parent="."]
+transform = Transform3D(-2.15345e-07, 1, -3.33621e-08, -0.190809, -8.34052e-09, 0.981628, 0.981628, 2.17754e-07, 0.190809, 0, 2.6, 0)
 mesh = SubResource("ArrayMesh_i0co5")
 skeleton = NodePath("")
 
-[node name="Object_78" type="MeshInstance3D" parent="Sketchfab_Scene/Sketchfab_model/dc3_obj_cleaner_gles"]
+[node name="Object_78" type="MeshInstance3D" parent="."]
+transform = Transform3D(-2.15345e-07, 1, -3.33621e-08, -0.190809, -8.34052e-09, 0.981628, 0.981628, 2.17754e-07, 0.190809, 0, 2.6, 0)
 mesh = SubResource("ArrayMesh_tl4ry")
 skeleton = NodePath("")
 
-[node name="Object_79" type="MeshInstance3D" parent="Sketchfab_Scene/Sketchfab_model/dc3_obj_cleaner_gles"]
+[node name="Object_79" type="MeshInstance3D" parent="."]
+transform = Transform3D(-2.15345e-07, 1, -3.33621e-08, -0.190809, -8.34052e-09, 0.981628, 0.981628, 2.17754e-07, 0.190809, 0, 2.6, 0)
 mesh = SubResource("ArrayMesh_4jqw8")
 skeleton = NodePath("")
 
-[node name="Object_80" type="MeshInstance3D" parent="Sketchfab_Scene/Sketchfab_model/dc3_obj_cleaner_gles"]
+[node name="Object_80" type="MeshInstance3D" parent="."]
+transform = Transform3D(-2.15345e-07, 1, -3.33621e-08, -0.190809, -8.34052e-09, 0.981628, 0.981628, 2.17754e-07, 0.190809, 0, 2.6, 0)
 mesh = SubResource("ArrayMesh_53jk2")
 skeleton = NodePath("")
 
-[node name="Object_81" type="MeshInstance3D" parent="Sketchfab_Scene/Sketchfab_model/dc3_obj_cleaner_gles"]
+[node name="Object_81" type="MeshInstance3D" parent="."]
+transform = Transform3D(-2.15345e-07, 1, -3.33621e-08, -0.190809, -8.34052e-09, 0.981628, 0.981628, 2.17754e-07, 0.190809, 0, 2.6, 0)
 mesh = SubResource("ArrayMesh_6f28l")
 skeleton = NodePath("")
 
-[node name="Object_82" type="MeshInstance3D" parent="Sketchfab_Scene/Sketchfab_model/dc3_obj_cleaner_gles"]
+[node name="Object_82" type="MeshInstance3D" parent="."]
+transform = Transform3D(-2.15345e-07, 1, -3.33621e-08, -0.190809, -8.34052e-09, 0.981628, 0.981628, 2.17754e-07, 0.190809, 0, 2.6, 0)
 mesh = SubResource("ArrayMesh_fltln")
 skeleton = NodePath("")
 
-[node name="Object_83" type="MeshInstance3D" parent="Sketchfab_Scene/Sketchfab_model/dc3_obj_cleaner_gles"]
+[node name="Object_83" type="MeshInstance3D" parent="."]
+transform = Transform3D(-2.15345e-07, 1, -3.33621e-08, -0.190809, -8.34052e-09, 0.981628, 0.981628, 2.17754e-07, 0.190809, 0, 2.6, 0)
 mesh = SubResource("ArrayMesh_neypa")
 skeleton = NodePath("")
 
-[node name="Object_84" type="MeshInstance3D" parent="Sketchfab_Scene/Sketchfab_model/dc3_obj_cleaner_gles"]
+[node name="Object_84" type="MeshInstance3D" parent="."]
+transform = Transform3D(-2.15345e-07, 1, -3.33621e-08, -0.190809, -8.34052e-09, 0.981628, 0.981628, 2.17754e-07, 0.190809, 0, 2.6, 0)
 mesh = SubResource("ArrayMesh_unoaq")
 skeleton = NodePath("")
 
-[node name="Object_85" type="MeshInstance3D" parent="Sketchfab_Scene/Sketchfab_model/dc3_obj_cleaner_gles"]
+[node name="Object_85" type="MeshInstance3D" parent="."]
+transform = Transform3D(-2.15345e-07, 1, -3.33621e-08, -0.190809, -8.34052e-09, 0.981628, 0.981628, 2.17754e-07, 0.190809, 0, 2.6, 0)
 mesh = SubResource("ArrayMesh_lkwv8")
 skeleton = NodePath("")
 
-[node name="Object_86" type="MeshInstance3D" parent="Sketchfab_Scene/Sketchfab_model/dc3_obj_cleaner_gles"]
+[node name="Object_86" type="MeshInstance3D" parent="."]
+transform = Transform3D(-2.15345e-07, 1, -3.33621e-08, -0.190809, -8.34052e-09, 0.981628, 0.981628, 2.17754e-07, 0.190809, 0, 2.6, 0)
 mesh = SubResource("ArrayMesh_adkvx")
 skeleton = NodePath("")
 
-[node name="Object_87" type="MeshInstance3D" parent="Sketchfab_Scene/Sketchfab_model/dc3_obj_cleaner_gles"]
+[node name="Object_87" type="MeshInstance3D" parent="."]
+transform = Transform3D(-2.15345e-07, 1, -3.33621e-08, -0.190809, -8.34052e-09, 0.981628, 0.981628, 2.17754e-07, 0.190809, 0, 2.6, 0)
 mesh = SubResource("ArrayMesh_o35fg")
 skeleton = NodePath("")
 
-[node name="Object_88" type="MeshInstance3D" parent="Sketchfab_Scene/Sketchfab_model/dc3_obj_cleaner_gles"]
+[node name="Object_88" type="MeshInstance3D" parent="."]
+transform = Transform3D(-2.15345e-07, 1, -3.33621e-08, -0.190809, -8.34052e-09, 0.981628, 0.981628, 2.17754e-07, 0.190809, 0, 2.6, 0)
 mesh = SubResource("ArrayMesh_eyjie")
 skeleton = NodePath("")
 

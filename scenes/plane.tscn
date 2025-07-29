@@ -42,6 +42,7 @@ autostart = true
 
 [node name="PlaneCamera" type="Camera3D" parent="."]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 10, 20)
+cull_mask = 1048573
 current = true
 
 [node name="AirplaneSFX" type="AudioStreamPlayer" parent="."]

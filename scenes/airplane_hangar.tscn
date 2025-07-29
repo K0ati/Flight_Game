@@ -1,4 +1,4 @@
-[gd_scene load_steps=116 format=4 uid="uid://n828bus8toqy"]
+[gd_scene load_steps=120 format=4 uid="uid://n828bus8toqy"]
 
 [ext_resource type="Texture2D" uid="uid://v3c1ydcqbq0q" path="res://assets/details/Aircraft Hangar/aircraft_hangar_0.jpg" id="1_31urf"]
 [ext_resource type="Script" uid="uid://iuo4btutod6d" path="res://scripts/airplane_hangar.gd" id="1_dfknw"]
@@ -690,7 +690,7 @@ shadow_offset = Vector2(8, 8)
 
 [sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_76yb8"]
 
-[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_hivfo"]
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_500uq"]
 bg_color = Color(0.290196, 0.662745, 0.709804, 1)
 border_width_right = 8
 border_color = Color(0.0980392, 0.376471, 0.396078, 1)
@@ -701,7 +701,7 @@ corner_radius_bottom_left = 50
 shadow_size = 4
 shadow_offset = Vector2(-2, 4)
 
-[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_76yb8"]
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_w2cem"]
 bg_color = Color(0.290196, 0.662745, 0.709804, 1)
 border_width_left = 4
 border_color = Color(0.0980392, 0.376471, 0.396078, 1)
@@ -714,11 +714,55 @@ shadow_offset = Vector2(2, 2)
 
 [sub_resource type="Theme" id="Theme_hivfo"]
 Button/styles/focus = SubResource("StyleBoxEmpty_76yb8")
-Button/styles/hover = SubResource("StyleBoxFlat_hivfo")
-Button/styles/normal = SubResource("StyleBoxFlat_hivfo")
-Button/styles/pressed = SubResource("StyleBoxFlat_76yb8")
+Button/styles/hover = SubResource("StyleBoxFlat_500uq")
+Button/styles/normal = SubResource("StyleBoxFlat_500uq")
+Button/styles/pressed = SubResource("StyleBoxFlat_w2cem")
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_7ysa8"]
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_cm6co"]
+content_margin_left = 10.0
+content_margin_right = 30.0
+bg_color = Color(0.288634, 0.662869, 0.711369, 1)
+border_width_bottom = 8
+border_color = Color(0.0966374, 0.376498, 0.396891, 1)
+corner_radius_top_left = 8
+corner_radius_top_right = 8
+corner_radius_bottom_right = 8
+corner_radius_bottom_left = 8
+shadow_color = Color(0, 0, 0, 0.517647)
+shadow_size = 2
+shadow_offset = Vector2(3, 3)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_rmqkf"]
+content_margin_left = 10.0
+content_margin_right = 30.0
+bg_color = Color(0.288634, 0.662869, 0.711369, 1)
+border_width_bottom = 8
+border_color = Color(0.0966374, 0.376498, 0.396891, 1)
+corner_radius_top_left = 8
+corner_radius_top_right = 8
+corner_radius_bottom_right = 8
+corner_radius_bottom_left = 8
+shadow_color = Color(0, 0, 0, 0.517647)
+shadow_size = 4
+shadow_offset = Vector2(0, 5)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_qcqs0"]
+content_margin_left = 10.0
+content_margin_right = 30.0
+bg_color = Color(0.288634, 0.662869, 0.711369, 1)
+border_width_bottom = 4
+border_color = Color(0.0966374, 0.376498, 0.396891, 1)
+corner_radius_top_left = 8
+corner_radius_top_right = 8
+corner_radius_bottom_right = 8
+corner_radius_bottom_left = 8
+shadow_color = Color(0, 0, 0, 0.517647)
+shadow_size = 2
+shadow_offset = Vector2(0, 3)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_tjcr6"]
 bg_color = Color(0.235294, 0.686275, 0.705882, 0.784314)
 border_width_left = 8
 border_width_top = 8
@@ -739,15 +783,15 @@ shadow_offset = Vector2(0, 8)
 [sub_resource type="Theme" id="Theme_rmqkf"]
 default_font = ExtResource("22_ie1c1")
 Button/font_sizes/font_size = 100
-Button/styles/focus = SubResource("StyleBoxEmpty_jhseo")
-Button/styles/hover = SubResource("StyleBoxFlat_e6e3s")
-Button/styles/normal = SubResource("StyleBoxFlat_v0k7b")
-Button/styles/pressed = SubResource("StyleBoxFlat_0jpbf")
-PanelContainer/styles/panel = SubResource("StyleBoxFlat_cm6co")
+Button/styles/focus = SubResource("StyleBoxEmpty_7ysa8")
+Button/styles/hover = SubResource("StyleBoxFlat_cm6co")
+Button/styles/normal = SubResource("StyleBoxFlat_rmqkf")
+Button/styles/pressed = SubResource("StyleBoxFlat_qcqs0")
+PanelContainer/styles/panel = SubResource("StyleBoxFlat_tjcr6")
 
-[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_xjmxp"]
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_eexr1"]
 
-[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_xlbwi"]
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_coyuw"]
 bg_color = Color(0.290196, 0.662745, 0.709804, 1)
 border_width_left = 8
 border_color = Color(0.0980392, 0.376471, 0.396078, 1)
@@ -759,10 +803,10 @@ shadow_size = 4
 shadow_offset = Vector2(2, 4)
 
 [sub_resource type="Theme" id="Theme_76yb8"]
-Button/styles/focus = SubResource("StyleBoxEmpty_xjmxp")
-Button/styles/hover = SubResource("StyleBoxFlat_xlbwi")
-Button/styles/normal = SubResource("StyleBoxFlat_xlbwi")
-Button/styles/pressed = SubResource("StyleBoxFlat_76yb8")
+Button/styles/focus = SubResource("StyleBoxEmpty_eexr1")
+Button/styles/hover = SubResource("StyleBoxFlat_coyuw")
+Button/styles/normal = SubResource("StyleBoxFlat_coyuw")
+Button/styles/pressed = SubResource("StyleBoxFlat_w2cem")
 
 [sub_resource type="Animation" id="Animation_oo6lh"]
 length = 0.001
@@ -781,7 +825,7 @@ tracks/0/keys = {
 tracks/1/type = "value"
 tracks/1/imported = false
 tracks/1/enabled = true
-tracks/1/path = NodePath("%PlaneRight:modulate")
+tracks/1/path = NodePath("VBoxContainer/BottomUI/HBoxContainer/PlaneLeft2:modulate")
 tracks/1/interp = 1
 tracks/1/loop_wrap = true
 tracks/1/keys = {
@@ -793,7 +837,7 @@ tracks/1/keys = {
 tracks/2/type = "value"
 tracks/2/imported = false
 tracks/2/enabled = true
-tracks/2/path = NodePath("%PlaneLeft:modulate")
+tracks/2/path = NodePath("VBoxContainer/BottomUI/HBoxContainer/PlaneRight:modulate")
 tracks/2/interp = 1
 tracks/2/loop_wrap = true
 tracks/2/keys = {
@@ -821,7 +865,7 @@ tracks/0/keys = {
 tracks/1/type = "value"
 tracks/1/imported = false
 tracks/1/enabled = true
-tracks/1/path = NodePath("%PlaneRight:modulate")
+tracks/1/path = NodePath("VBoxContainer/BottomUI/HBoxContainer/PlaneLeft2:modulate")
 tracks/1/interp = 1
 tracks/1/loop_wrap = true
 tracks/1/keys = {
@@ -833,7 +877,7 @@ tracks/1/keys = {
 tracks/2/type = "value"
 tracks/2/imported = false
 tracks/2/enabled = true
-tracks/2/path = NodePath("%PlaneLeft:modulate")
+tracks/2/path = NodePath("VBoxContainer/BottomUI/HBoxContainer/PlaneRight:modulate")
 tracks/2/interp = 1
 tracks/2/loop_wrap = true
 tracks/2/keys = {
@@ -861,7 +905,7 @@ tracks/0/keys = {
 tracks/1/type = "value"
 tracks/1/imported = false
 tracks/1/enabled = true
-tracks/1/path = NodePath("%PlaneRight:modulate")
+tracks/1/path = NodePath("VBoxContainer/BottomUI/HBoxContainer/PlaneLeft2:modulate")
 tracks/1/interp = 1
 tracks/1/loop_wrap = true
 tracks/1/keys = {
@@ -873,7 +917,7 @@ tracks/1/keys = {
 tracks/2/type = "value"
 tracks/2/imported = false
 tracks/2/enabled = true
-tracks/2/path = NodePath("%PlaneLeft:modulate")
+tracks/2/path = NodePath("VBoxContainer/BottomUI/HBoxContainer/PlaneRight:modulate")
 tracks/2/interp = 1
 tracks/2/loop_wrap = true
 tracks/2/keys = {
@@ -1344,7 +1388,7 @@ layout_mode = 2
 theme_override_constants/separation = 30
 metadata/_edit_use_anchors_ = true
 
-[node name="PlaneRight" type="Button" parent="MainUI/PlaneUI/VBoxContainer/BottomUI/HBoxContainer"]
+[node name="PlaneLeft2" type="Button" parent="MainUI/PlaneUI/VBoxContainer/BottomUI/HBoxContainer"]
 unique_name_in_owner = true
 custom_minimum_size = Vector2(105, 100)
 layout_mode = 2
@@ -1365,7 +1409,7 @@ icon = ExtResource("25_yntvg")
 expand_icon = true
 metadata/_edit_use_anchors_ = true
 
-[node name="PlaneLeft" type="Button" parent="MainUI/PlaneUI/VBoxContainer/BottomUI/HBoxContainer"]
+[node name="PlaneRight" type="Button" parent="MainUI/PlaneUI/VBoxContainer/BottomUI/HBoxContainer"]
 unique_name_in_owner = true
 custom_minimum_size = Vector2(105, 100)
 layout_mode = 2
@@ -1461,8 +1505,8 @@ fov = 98.6
 
 [connection signal="pressed" from="MainUI/PlaneUI/VBoxContainer/TopUI/ToggleSelect" to="." method="_on_toggle_select_pressed"]
 [connection signal="pressed" from="MainUI/PlaneUI/VBoxContainer/TopUI/ResetButton" to="." method="_on_reset_button_pressed"]
-[connection signal="pressed" from="MainUI/PlaneUI/VBoxContainer/BottomUI/HBoxContainer/PlaneRight" to="." method="_on_plane_right_pressed"]
+[connection signal="pressed" from="MainUI/PlaneUI/VBoxContainer/BottomUI/HBoxContainer/PlaneLeft2" to="." method="_on_plane_right_pressed"]
 [connection signal="pressed" from="MainUI/PlaneUI/VBoxContainer/BottomUI/HBoxContainer/PlayButton" to="." method="_on_play_button_pressed"]
-[connection signal="pressed" from="MainUI/PlaneUI/VBoxContainer/BottomUI/HBoxContainer/PlaneLeft" to="." method="_on_plane_left_pressed"]
+[connection signal="pressed" from="MainUI/PlaneUI/VBoxContainer/BottomUI/HBoxContainer/PlaneRight" to="." method="_on_plane_left_pressed"]
 [connection signal="pressed" from="MainUI/MapUI/MarginContainer/VBoxContainer/HBoxContainer/MapLeft" to="." method="_on_map_left_pressed"]
 [connection signal="pressed" from="MainUI/MapUI/MarginContainer/VBoxContainer/HBoxContainer/MapRight" to="." method="_on_map_right_pressed"]
