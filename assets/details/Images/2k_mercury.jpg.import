@@ -3,7 +3,7 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://chnw4n5qyewnm"
-path.s3tc="res://.godot/imported/2k_mercury.jpg-553d556ba2ea84223f41c461d6242de8.s3tc.ctex"
+path.s3tc="res://.godot/imported/2k_mercury.jpg-3943915a0f1571d558ba637ae97d567f.s3tc.ctex"
 metadata={
 "imported_formats": ["s3tc_bptc"],
 "vram_texture": true
@@ -11,8 +11,8 @@ metadata={
 
 [deps]
 
-source_file="res://assets/details/Images/2k_mercury.jpg"
-dest_files=["res://.godot/imported/2k_mercury.jpg-553d556ba2ea84223f41c461d6242de8.s3tc.ctex"]
+source_file="res://assets/details/images/2k_mercury.jpg"
+dest_files=["res://.godot/imported/2k_mercury.jpg-3943915a0f1571d558ba637ae97d567f.s3tc.ctex"]
 
 [params]
 

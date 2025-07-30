@@ -3,7 +3,7 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://s0nx57au4lpt"
-path.s3tc="res://.godot/imported/2k_earth_normal_map.png-9b2ef44a055a1c7a167e101a3d9dd87b.s3tc.ctex"
+path.s3tc="res://.godot/imported/2k_earth_normal_map.png-a414830a2ab40ec321228633172e1694.s3tc.ctex"
 metadata={
 "imported_formats": ["s3tc_bptc"],
 "vram_texture": true
@@ -11,8 +11,8 @@ metadata={
 
 [deps]
 
-source_file="res://assets/details/Images/2k_earth_normal_map.png"
-dest_files=["res://.godot/imported/2k_earth_normal_map.png-9b2ef44a055a1c7a167e101a3d9dd87b.s3tc.ctex"]
+source_file="res://assets/details/images/2k_earth_normal_map.png"
+dest_files=["res://.godot/imported/2k_earth_normal_map.png-a414830a2ab40ec321228633172e1694.s3tc.ctex"]
 
 [params]
 

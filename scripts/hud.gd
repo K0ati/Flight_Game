@@ -32,27 +32,27 @@ extends CanvasLayer
 @onready var fuel_screen: PanelContainer = %FuelScreen
 @onready var mm_camera: Camera3D = %MiniMapCamera
 
-var max_fuel: float = 25.0 # Approx length of flight in seconds
+var max_fuel: float = 40.0 # Approx length of flight in seconds
 var current_fuel: float = max_fuel
 var out_of_bounds: bool = false
 var timer_running: bool = false
 var time: float = 0.0
 var final_time: String = ""
 
-const FUEL_WARNING: float = 5.0
+const FUEL_WARNING: float = 5.0 # How much fuel to trigger warning
 
 func _process(delta: float) -> void:
 	altimeter.update_altitude(plane.position.y)
 	compass.update_direction(plane.rotation.y)
 	airspeed.update_speed(plane_shell.forward_speed, plane_shell.min_flight_speed, plane_shell.max_flight_speed)
 	coin_label.text = str(Global.points)
-	
+
 	if current_fuel <= FUEL_WARNING:
 		if not fuel_anim.is_playing():
 			fuel_anim.play("blink")
 	else:
 		fuel_anim.stop()
-		
+
 	if (timer_running):
 		run_timer(delta)
 		current_fuel -= delta * (plane_shell.forward_speed + 5) / plane_shell.max_flight_speed
@@ -80,6 +80,7 @@ func _on_bounds_body_exited(_body: Node3D) -> void:
 	if not bounds_timer.is_inside_tree():
 		print("Scene exited before bounds timer end")
 		return
+	print("Plane Out of Bounds")
 	out_of_bounds = true
 	bounds_timer.start()
 	bounds_anim.play("blink")
@@ -90,27 +91,14 @@ func _on_bounds_body_entered(_body: Node3D) -> void:
 		bounds_anim.stop()
 		out_of_bounds = false
 
-func _on_plane_win() -> void:
-	print("plane_shell Landed Successfully")
+func _on_bounds_2_body_exited(_body: Node3D) -> void: # Zone to show border
+	border_anim.play("fade_in")
 
-	time_label.text = "Final Time: " + final_time
-	points_label.text = "Total Points: " + str(Global.points)
-	collects.show_display()
-	timer_running = false
-	
-	win_anim.play("fade_to_win")
-	leaderboard.get_top()
-
-func _on_plane_lose() -> void:
-	print("Crashed")
-
-	timer_running = false
-	plane.visible = false
-
-	lose_anim.play("fade_in")
+func _on_bounds_2_body_entered(_body: Node3D) -> void:
+	border_anim.play("fade_out")
 
 func _on_timer_timeout() -> void:
-	if not plane_shell.flight_over:
+	if not plane_shell.flight_over and out_of_bounds:
 		plane_shell.explosion.explode()
 		plane_shell.flight_over = true
 		plane.visible = false
@@ -122,8 +110,19 @@ func _on_tutorial_pressed() -> void:
 	tutorial.visible = false
 	timer_running = true
 
-func _on_bounds_2_body_exited(_body: Node3D) -> void:
-	border_anim.play("fade_in")
+func _on_plane_lose() -> void:
+	print("Crashed")
+	timer_running = false
+	plane.visible = false
+	lose_anim.play("fade_in")
 
-func _on_bounds_2_body_entered(_body: Node3D) -> void:
-	border_anim.play("fade_out")
+func _on_plane_win() -> void:
+	print("Plane Landed Successfully")
+
+	time_label.text = "Final Time: " + final_time
+	points_label.text = "Total Points: " + str(Global.points)
+	collects.show_display()
+	timer_running = false
+	
+	win_anim.play("fade_to_win")
+	leaderboard.get_top()

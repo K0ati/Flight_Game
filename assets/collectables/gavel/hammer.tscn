@@ -289,43 +289,43 @@ roughness = 0.2
 transform = Transform3D(3.40956, 0, 0, 0, 3.40956, 0, 0, 0, 3.40956, 0, 0, 0)
 
 [node name="Cylinder" type="MeshInstance3D" parent="."]
-transform = Transform3D(0.726691, 0.328492, 0.603335, -0.0705385, 0.909301, -0.410117, -0.683333, 0.25547, 0.683952, -0.488128, 2.6479, 0.253093)
+transform = Transform3D(0.523218, 0.236514, 0.434401, -0.0507877, 0.654697, -0.295284, -0.492, 0.183938, 0.492445, -0.364905, 1.85459, 0.333012)
 mesh = SubResource("ArrayMesh_7mj7p")
 skeleton = NodePath("")
 surface_material_override/0 = SubResource("StandardMaterial3D_04fmq")
 
 [node name="Sphere" type="MeshInstance3D" parent="."]
-transform = Transform3D(0.726691, 0.328492, 0.603335, -0.0705384, 0.909301, -0.410117, -0.683333, 0.25547, 0.683952, -0.288727, 3.18967, 0.407288)
+transform = Transform3D(0.523218, 0.236514, 0.434401, -0.0507876, 0.654697, -0.295284, -0.492, 0.183938, 0.492445, -0.221336, 2.24467, 0.444032)
 mesh = SubResource("ArrayMesh_v4yb8")
 skeleton = NodePath("")
 surface_material_override/0 = SubResource("StandardMaterial3D_ohx1w")
 
 [node name="Lathe" type="MeshInstance3D" parent="."]
-transform = Transform3D(0.726691, 0.328492, 0.603335, -0.0705384, 0.909301, -0.410117, -0.683333, 0.25547, 0.683952, -0.406414, 2.8639, 0.315761)
+transform = Transform3D(0.523218, 0.236514, 0.434401, -0.0507876, 0.654697, -0.295284, -0.492, 0.183938, 0.492445, -0.306071, 2.01011, 0.378133)
 mesh = SubResource("ArrayMesh_cc6j2")
 skeleton = NodePath("")
 surface_material_override/0 = SubResource("StandardMaterial3D_wsnpa")
 
 [node name="Lathe_2" type="MeshInstance3D" parent="."]
-transform = Transform3D(0.757929, -0.577562, 0.303257, -0.0532731, 0.408524, 0.911191, -0.650158, -0.706774, 0.278864, -0.42479, 2.54907, 0.358705)
+transform = Transform3D(0.545709, -0.415845, 0.218345, -0.0383566, 0.294137, 0.656057, -0.468114, -0.508877, 0.200782, -0.319302, 1.78344, 0.409053)
 mesh = SubResource("ArrayMesh_b6ven")
 skeleton = NodePath("")
 surface_material_override/0 = SubResource("StandardMaterial3D_03jtn")
 
 [node name="Sphere_2" type="MeshInstance3D" parent="."]
-transform = Transform3D(0.757929, -0.577562, 0.303257, -0.0532731, 0.408524, 0.911191, -0.650158, -0.706774, 0.278864, 1.27174, 1.34908, 2.43478)
+transform = Transform3D(0.545709, -0.415845, 0.218345, -0.0383566, 0.294137, 0.656057, -0.468114, -0.508877, 0.200782, 0.9022, 0.919444, 1.90383)
 mesh = SubResource("ArrayMesh_w0m8q")
 skeleton = NodePath("")
 surface_material_override/0 = SubResource("StandardMaterial3D_pnq7j")
 
 [node name="Cylinder_2" type="MeshInstance3D" parent="."]
-transform = Transform3D(0.864, 0, 0, 0, 0.864, 0, 0, 0, 0.864, 0, 0.289048, 0)
+transform = Transform3D(0.62208, 0, 0, 0, 0.62208, 0, 0, 0, 0.62208, -0.0134528, 0.156221, 0.150785)
 mesh = SubResource("ArrayMesh_vti76")
 skeleton = NodePath("")
 surface_material_override/0 = SubResource("StandardMaterial3D_fpfh5")
 
 [node name="Cylinder_3" type="MeshInstance3D" parent="."]
-transform = Transform3D(-3.77666e-08, 0, -0.864, 0, 0.864, 0, 0.864, 0, -3.77666e-08, 0, 0.575598, 0)
+transform = Transform3D(-2.71919e-08, 0, -0.62208, 0, 0.62208, 0, 0.62208, 0, -2.71919e-08, -0.0134528, 0.362537, 0.150785)
 mesh = SubResource("ArrayMesh_0i3p1")
 skeleton = NodePath("")
 surface_material_override/0 = SubResource("StandardMaterial3D_pnwhl")

@@ -1,0 +1,237 @@
+[gd_scene load_steps=31 format=3 uid="uid://dafrina4ghgp4"]
+
+[ext_resource type="Texture2D" uid="uid://b36ksa54m03gq" path="res://assets/details/Ground080_1K-PNG/Ground080_1K-PNG_Color.png" id="1_7rfe7"]
+[ext_resource type="Texture2D" uid="uid://06kkjqkunk3o" path="res://assets/details/Ground080_1K-PNG/Ground080_1K-PNG_NormalGL.png" id="2_lyn70"]
+[ext_resource type="PackedScene" uid="uid://c5ncppguuio2c" path="res://assets/details/runway/runway.tscn" id="3_lyn70"]
+[ext_resource type="Shader" uid="uid://du3arssigf8ii" path="res://assets/shaders/water.gdshader" id="4_b84n0"]
+[ext_resource type="PackedScene" uid="uid://dnc36f043b8h0" path="res://scenes/collectable.tscn" id="5_doxyn"]
+[ext_resource type="Resource" uid="uid://dtt2gqi4lxwjg" path="res://assets/collectables/resource_files/moon_rock.tres" id="6_nigg3"]
+[ext_resource type="Resource" uid="uid://b3w6f3x1847ew" path="res://assets/collectables/resource_files/coin.tres" id="7_smdct"]
+[ext_resource type="Resource" uid="uid://ixvrrt8exicj" path="res://assets/collectables/resource_files/cow.tres" id="8_2rdlg"]
+[ext_resource type="Resource" uid="uid://demvpf04syccr" path="res://assets/collectables/resource_files/gavel.tres" id="9_us006"]
+[ext_resource type="Resource" uid="uid://bq8b0bddqr2yr" path="res://assets/collectables/resource_files/lincoln_hat.tres" id="10_v3nfs"]
+[ext_resource type="Resource" uid="uid://v6e7dqyqvgw3" path="res://assets/collectables/resource_files/monkey.tres" id="11_dwfqr"]
+[ext_resource type="Resource" uid="uid://c5y114dqcm7rw" path="res://assets/collectables/resource_files/suffrage_flag.tres" id="12_upgbm"]
+[ext_resource type="Resource" uid="uid://bpql7y1who6bq" path="res://assets/collectables/resource_files/lourie.tres" id="13_600sb"]
+
+[sub_resource type="Gradient" id="Gradient_267pg"]
+offsets = PackedFloat32Array(0.2, 1)
+colors = PackedColorArray(1, 1, 1, 1, 0, 0, 0, 1)
+
+[sub_resource type="FastNoiseLite" id="FastNoiseLite_1crdl"]
+noise_type = 2
+frequency = 0.03
+cellular_jitter = 3.0
+cellular_return_type = 0
+domain_warp_enabled = true
+domain_warp_type = 1
+domain_warp_amplitude = 50.0
+domain_warp_fractal_type = 2
+domain_warp_fractal_lacunarity = 1.5
+domain_warp_fractal_gain = 1.0
+
+[sub_resource type="NoiseTexture2D" id="NoiseTexture2D_7rfe7"]
+seamless = true
+color_ramp = SubResource("Gradient_267pg")
+noise = SubResource("FastNoiseLite_1crdl")
+
+[sub_resource type="Terrain3DMaterial" id="Terrain3DMaterial_lyn70"]
+_shader_parameters = {
+&"bias_distance": 512.0,
+&"blend_sharpness": 0.5,
+&"depth_blur": 0.0,
+&"enable_macro_variation": true,
+&"enable_projection": true,
+&"flat_terrain_normals": false,
+&"macro_variation1": Color(1, 1, 1, 1),
+&"macro_variation2": Color(1, 1, 1, 1),
+&"macro_variation_slope": 0.333,
+&"mipmap_bias": 1.0,
+&"noise1_angle": 0.0,
+&"noise1_offset": Vector2(0.5, 0.5),
+&"noise1_scale": 0.04,
+&"noise2_scale": 0.076,
+&"noise_texture": SubResource("NoiseTexture2D_7rfe7"),
+&"projection_threshold": 0.8
+}
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_b84n0"]
+transparency = 4
+cull_mode = 2
+vertex_color_use_as_albedo = true
+backlight_enabled = true
+backlight = Color(0.5, 0.5, 0.5, 1)
+distance_fade_mode = 1
+distance_fade_min_distance = 128.0
+distance_fade_max_distance = 96.0
+
+[sub_resource type="Terrain3DMeshAsset" id="Terrain3DMeshAsset_j3bpy"]
+generated_type = 1
+height_offset = 0.5
+material_override = SubResource("StandardMaterial3D_b84n0")
+last_lod = 0
+last_shadow_lod = 0
+lod0_range = 128.0
+
+[sub_resource type="Terrain3DTextureAsset" id="Terrain3DTextureAsset_b84n0"]
+name = "Ground080_1K-PNG_Color"
+albedo_color = Color(1, 0.943227, 0.868717, 1)
+albedo_texture = ExtResource("1_7rfe7")
+normal_texture = ExtResource("2_lyn70")
+
+[sub_resource type="Terrain3DAssets" id="Terrain3DAssets_bbj3u"]
+mesh_list = Array[Terrain3DMeshAsset]([SubResource("Terrain3DMeshAsset_j3bpy")])
+texture_list = Array[Terrain3DTextureAsset]([SubResource("Terrain3DTextureAsset_b84n0")])
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_doxyn"]
+size = Vector3(3000, 1, 3000)
+
+[sub_resource type="QuadMesh" id="QuadMesh_j3bpy"]
+size = Vector2(10000, 10000)
+subdivide_width = 40
+subdivide_depth = 40
+orientation = 1
+
+[sub_resource type="FastNoiseLite" id="FastNoiseLite_b84n0"]
+noise_type = 3
+
+[sub_resource type="NoiseTexture2D" id="NoiseTexture2D_j3bpy"]
+seamless = true
+as_normal_map = true
+noise = SubResource("FastNoiseLite_b84n0")
+
+[sub_resource type="FastNoiseLite" id="FastNoiseLite_j3bpy"]
+seed = 1
+frequency = 0.0236
+
+[sub_resource type="NoiseTexture2D" id="NoiseTexture2D_bbj3u"]
+seamless = true
+as_normal_map = true
+noise = SubResource("FastNoiseLite_j3bpy")
+
+[sub_resource type="FastNoiseLite" id="FastNoiseLite_bbj3u"]
+frequency = 0.0195
+
+[sub_resource type="NoiseTexture2D" id="NoiseTexture2D_5713s"]
+seamless = true
+seamless_blend_skirt = 0.4
+bump_strength = 20.0
+noise = SubResource("FastNoiseLite_bbj3u")
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_rjjdx"]
+render_priority = 0
+shader = ExtResource("4_b84n0")
+shader_parameter/albedo = Color(0.101595, 0.288875, 0.701679, 1)
+shader_parameter/albedo2 = Color(0.663268, 0.299071, 4.81307e-07, 1)
+shader_parameter/metallic = 0.0
+shader_parameter/roughness = 0.02
+shader_parameter/wave = SubResource("NoiseTexture2D_5713s")
+shader_parameter/texture_normal = SubResource("NoiseTexture2D_j3bpy")
+shader_parameter/texture_normal2 = SubResource("NoiseTexture2D_bbj3u")
+shader_parameter/wave_direction = Vector2(2000, 0)
+shader_parameter/wave_direction2 = Vector2(1000, 1000)
+shader_parameter/time_scale = 0.01
+shader_parameter/noise_scale = 1.0
+shader_parameter/height_scale = 50.0
+shader_parameter/uv_scale = 0.005
+shader_parameter/color_deep = Color(0, 0, 0, 1)
+shader_parameter/color_shallow = Color(0.201527, 0.201527, 0.201527, 1)
+shader_parameter/beers_law = 2.0
+shader_parameter/depth_offset = -0.75
+shader_parameter/edge_scale = 20.0
+shader_parameter/near = 1.0
+shader_parameter/far = 10000.0
+shader_parameter/edge_color = Color(0.878431, 0.705882, 0.564706, 1)
+
+[node name="Map2" type="Node3D"]
+
+[node name="Terrain3D" type="Terrain3D" parent="."]
+data_directory = "res://scenes/maps/map2_data"
+material = SubResource("Terrain3DMaterial_lyn70")
+assets = SubResource("Terrain3DAssets_bbj3u")
+collision_layer = 2
+top_level = true
+metadata/_edit_lock_ = true
+
+[node name="Runway" parent="." instance=ExtResource("3_lyn70")]
+transform = Transform3D(-0.707107, 0, -0.707107, 0, 1, 0, 0.707107, 0, -0.707107, 515, 140, -545)
+
+[node name="Runway2" parent="." instance=ExtResource("3_lyn70")]
+transform = Transform3D(0.707107, 0, 0.707107, 0, 1, 0, -0.707107, 0, 0.707107, -397.495, 59.3699, 320.652)
+runway_type = 1
+
+[node name="Node3D" type="Node3D" parent="."]
+
+[node name="Collectable2" parent="Node3D" instance=ExtResource("5_doxyn")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 328.283, 75, -406.953)
+collectable = ExtResource("6_nigg3")
+
+[node name="Collectable3" parent="Node3D" instance=ExtResource("5_doxyn")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 407.792, 124, 45.171)
+collectable = ExtResource("7_smdct")
+
+[node name="Collectable4" parent="Node3D" instance=ExtResource("5_doxyn")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -425.696, -53, -150.118)
+collectable = ExtResource("8_2rdlg")
+
+[node name="Collectable5" parent="Node3D" instance=ExtResource("5_doxyn")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 436.441, 32, 522.031)
+collectable = ExtResource("9_us006")
+
+[node name="Collectable6" parent="Node3D" instance=ExtResource("5_doxyn")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -375.596, 15.2248, 273.277)
+collectable = ExtResource("10_v3nfs")
+
+[node name="Collectable7" parent="Node3D" instance=ExtResource("5_doxyn")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -355.362, 10.3331, 55.1936)
+collectable = ExtResource("11_dwfqr")
+
+[node name="Collectable8" parent="Node3D" instance=ExtResource("5_doxyn")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -105.803, -13.7189, 82.1729)
+collectable = ExtResource("12_upgbm")
+
+[node name="Collectable9" parent="Node3D" instance=ExtResource("5_doxyn")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 207.266, 126.25, 247.083)
+collectable = ExtResource("6_nigg3")
+
+[node name="Collectable10" parent="Node3D" instance=ExtResource("5_doxyn")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 172.984, 53.0538, -147.588)
+collectable = ExtResource("7_smdct")
+
+[node name="Collectable11" parent="Node3D" instance=ExtResource("5_doxyn")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -31.2899, 107.771, -156.145)
+collectable = ExtResource("8_2rdlg")
+
+[node name="Collectable12" parent="Node3D" instance=ExtResource("5_doxyn")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -212.101, 25.0748, -342.09)
+collectable = ExtResource("9_us006")
+
+[node name="Collectable13" parent="Node3D" instance=ExtResource("5_doxyn")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.290365, 65.2485, -537.091)
+collectable = ExtResource("10_v3nfs")
+
+[node name="Collectable14" parent="Node3D" instance=ExtResource("5_doxyn")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 124.481, 34.2255, 506.771)
+collectable = ExtResource("11_dwfqr")
+
+[node name="Collectable15" parent="Node3D" instance=ExtResource("5_doxyn")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -487.434, 102.121, -509.259)
+collectable = ExtResource("12_upgbm")
+
+[node name="Collectable16" parent="Node3D" instance=ExtResource("5_doxyn")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 521.377, 42.7365, -117.811)
+collectable = ExtResource("13_600sb")
+
+[node name="Water" type="StaticBody3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.47728, -0.584534, 0)
+collision_layer = 2
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Water"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 24.9553, 0)
+shape = SubResource("BoxShape3D_doxyn")
+
+[node name="MeshInstance3D2" type="MeshInstance3D" parent="Water"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 8.63251, 0)
+mesh = SubResource("QuadMesh_j3bpy")
+skeleton = NodePath("")
+surface_material_override/0 = SubResource("ShaderMaterial_rjjdx")

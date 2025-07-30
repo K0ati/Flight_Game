@@ -3,7 +3,7 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://v5bh4mijohso"
-path.s3tc="res://.godot/imported/2k_sun.jpg-84b18cdb05e928282170e5a4b1f3669d.s3tc.ctex"
+path.s3tc="res://.godot/imported/2k_sun.jpg-8d532f5bb55133211a14d954e3a10bbd.s3tc.ctex"
 metadata={
 "imported_formats": ["s3tc_bptc"],
 "vram_texture": true
@@ -11,8 +11,8 @@ metadata={
 
 [deps]
 
-source_file="res://assets/details/Images/2k_sun.jpg"
-dest_files=["res://.godot/imported/2k_sun.jpg-84b18cdb05e928282170e5a4b1f3669d.s3tc.ctex"]
+source_file="res://assets/details/images/2k_sun.jpg"
+dest_files=["res://.godot/imported/2k_sun.jpg-8d532f5bb55133211a14d954e3a10bbd.s3tc.ctex"]
 
 [params]
 

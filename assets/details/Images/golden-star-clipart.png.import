@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://5v5y8v8yoy7w"
-path="res://.godot/imported/golden-star-clipart.png-159feb9fe08c49d59b65cd96b74c6e37.ctex"
+path="res://.godot/imported/golden-star-clipart.png-ef04f3f5a270c8ad4f8266868ff06c14.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/details/Images/golden-star-clipart.png"
-dest_files=["res://.godot/imported/golden-star-clipart.png-159feb9fe08c49d59b65cd96b74c6e37.ctex"]
+source_file="res://assets/details/images/golden-star-clipart.png"
+dest_files=["res://.godot/imported/golden-star-clipart.png-ef04f3f5a270c8ad4f8266868ff06c14.ctex"]
 
 [params]
 

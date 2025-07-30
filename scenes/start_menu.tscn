@@ -1,20 +1,19 @@
-[gd_scene load_steps=39 format=3 uid="uid://dxdgpsm5of6w0"]
+[gd_scene load_steps=38 format=3 uid="uid://dxdgpsm5of6w0"]
 
 [ext_resource type="Script" uid="uid://bnsl5o0lbkb8t" path="res://scripts/start_menu.gd" id="1_fcv5n"]
 [ext_resource type="FontFile" uid="uid://bj67hab822wlt" path="res://assets/fonts/airstrike/airstrikeacad.ttf" id="2_apowk"]
-[ext_resource type="Texture2D" uid="uid://cihprv1hxj0f3" path="res://assets/details/Images/play_icon.png" id="2_thu50"]
-[ext_resource type="Texture2D" uid="uid://cl7iprdp81373" path="res://assets/details/Images/settings_icon.png" id="3_h61rw"]
-[ext_resource type="Texture2D" uid="uid://dhefugj7qtqun" path="res://assets/details/Images/exit_icon.png" id="4_fcv5n"]
+[ext_resource type="Texture2D" uid="uid://cihprv1hxj0f3" path="res://assets/details/images/play_icon.png" id="2_thu50"]
+[ext_resource type="Texture2D" uid="uid://cl7iprdp81373" path="res://assets/details/images/settings_icon.png" id="3_h61rw"]
+[ext_resource type="Texture2D" uid="uid://dhefugj7qtqun" path="res://assets/details/images/exit_icon.png" id="4_fcv5n"]
 [ext_resource type="FontFile" uid="uid://bmvuln0hot322" path="res://assets/fonts/airstrike/airstrikeout.ttf" id="4_vnuwp"]
 [ext_resource type="FontFile" uid="uid://bb4bvo8ad3dkp" path="res://assets/fonts/MotionControl-Bold.otf" id="5_4v6gu"]
-[ext_resource type="Texture2D" uid="uid://jg2x6b1vkm5a" path="res://assets/details/Images/FCCInnovationLaw_WordmarkGraphics_Color-1 (4).png" id="5_nxjfj"]
+[ext_resource type="Texture2D" uid="uid://jg2x6b1vkm5a" path="res://assets/details/images/FCCInnovationLaw_WordmarkGraphics_Color-1 (4).png" id="5_nxjfj"]
 [ext_resource type="FontFile" uid="uid://conkhcc77sqhs" path="res://assets/fonts/airstrike/airstrikehalf.ttf" id="6_egh8s"]
-[ext_resource type="Texture2D" uid="uid://ncb2u7wiebaw" path="res://assets/details/Images/cropped_plane.jpg" id="10_apowk"]
+[ext_resource type="Texture2D" uid="uid://ncb2u7wiebaw" path="res://assets/details/images/cropped_plane.jpg" id="10_apowk"]
 [ext_resource type="FontFile" uid="uid://bt8vebkv284al" path="res://assets/fonts/airstrike/airstrikechrome.ttf" id="11_vnuwp"]
 [ext_resource type="Theme" uid="uid://cvbk4gkbptnk6" path="res://assets/details/themes/game_theme.tres" id="12_egh8s"]
-[ext_resource type="Script" uid="uid://dksfjh2y5tdpx" path="res://scripts/panel_container.gd" id="12_vnuwp"]
-[ext_resource type="Texture2D" uid="uid://30ce2ydcvlov" path="res://assets/details/Images/arrow_left.png" id="14_s0oe1"]
-[ext_resource type="Texture2D" uid="uid://dplmjmv8hyppy" path="res://assets/details/Images/arrow_right.png" id="17_hntex"]
+[ext_resource type="Texture2D" uid="uid://30ce2ydcvlov" path="res://assets/details/images/arrow_left.png" id="14_s0oe1"]
+[ext_resource type="Texture2D" uid="uid://dplmjmv8hyppy" path="res://assets/details/images/arrow_right.png" id="17_hntex"]
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_m7x51"]
 content_margin_left = 10.0
@@ -603,7 +602,6 @@ offset_top = 194.0
 offset_right = 1782.0
 offset_bottom = 961.0
 theme = ExtResource("12_egh8s")
-script = ExtResource("12_vnuwp")
 
 [node name="VBoxContainer" type="VBoxContainer" parent="PanelContainer"]
 layout_mode = 2

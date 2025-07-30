@@ -3,5 +3,5 @@
 [ext_resource type="Texture2D" uid="uid://b3hrdboy1xfb8" path="res://assets/collectables/monkey/monkeytime3_copy-removebg-preview.png" id="1_odtfl"]
 
 [node name="Monkey" type="Sprite3D"]
-transform = Transform3D(2.55, 0, 0, 0, 2.55, 0, 0, 0, 2.55, 0, 0, 0)
+transform = Transform3D(2.55, 0, 0, 0, 2.55, 0, 0, 0, 2.55, 0, 4.89201, 0)
 texture = ExtResource("1_odtfl")

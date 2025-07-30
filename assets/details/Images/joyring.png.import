@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://bf8d1dmlueowi"
-path="res://.godot/imported/joyring.png-89873966e680f33bd6371b054701ac66.ctex"
+path="res://.godot/imported/joyring.png-785b1f47112417b90426a31c497c4c8d.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/details/Images/joyring.png"
-dest_files=["res://.godot/imported/joyring.png-89873966e680f33bd6371b054701ac66.ctex"]
+source_file="res://assets/details/images/joyring.png"
+dest_files=["res://.godot/imported/joyring.png-785b1f47112417b90426a31c497c4c8d.ctex"]
 
 [params]
 

@@ -14,4 +14,6 @@ func _ready() -> void:
 	environment.add_child(Global.selected_map.scene.instantiate()) # Map
 
 func _on_exit_button_pressed() -> void:
+	TransitionScreen.transition()
+	await TransitionScreen.on_transition_finished
 	Global.load_scene("res://scenes/airplane_hangar.tscn")

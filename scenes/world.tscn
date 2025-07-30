@@ -1,9 +1,9 @@
 [gd_scene load_steps=75 format=3 uid="uid://7tbicgx57fhd"]
 
 [ext_resource type="Script" uid="uid://dss06axru46nm" path="res://scripts/world.gd" id="1_4mrxx"]
-[ext_resource type="Texture2D" uid="uid://b14mltgipglul" path="res://assets/details/Images/styled_sky.hdr" id="2_7r4gi"]
+[ext_resource type="Texture2D" uid="uid://b14mltgipglul" path="res://assets/details/images/styled_sky.hdr" id="2_7r4gi"]
 [ext_resource type="PackedScene" uid="uid://j2s3jh5d6uca" path="res://scenes/plane.tscn" id="3_7r4gi"]
-[ext_resource type="Texture2D" uid="uid://dhefugj7qtqun" path="res://assets/details/Images/exit_icon.png" id="4_71j4m"]
+[ext_resource type="Texture2D" uid="uid://dhefugj7qtqun" path="res://assets/details/images/exit_icon.png" id="4_71j4m"]
 [ext_resource type="Script" uid="uid://bnt3xsbj2wbva" path="res://scripts/hud.gd" id="4_o8fc1"]
 [ext_resource type="FontFile" uid="uid://bhlrct4sukfwf" path="res://assets/fonts/airstrike/airstrike.ttf" id="5_xo05s"]
 [ext_resource type="PackedScene" uid="uid://doqkkyjmpnhxn" path="res://scenes/instrument_scenes/altimeter.tscn" id="6_7r4gi"]
@@ -21,7 +21,7 @@
 [ext_resource type="PackedScene" uid="uid://dm6q0abakck7u" path="res://scenes/instrument_scenes/joystick.tscn" id="13_jhx03"]
 [ext_resource type="PackedScene" uid="uid://c6gmob85vy0jw" path="res://scenes/leaderboard.tscn" id="16_dss4m"]
 [ext_resource type="Shader" uid="uid://w3neurgd762d" path="res://assets/shaders/circle_mesh.gdshader" id="21_7iits"]
-[ext_resource type="Texture2D" uid="uid://dv64q2pxnnydo" path="res://assets/details/Images/plane_icon (2).png" id="22_oo54l"]
+[ext_resource type="Texture2D" uid="uid://dv64q2pxnnydo" path="res://assets/details/images/plane_icon (2).png" id="22_oo54l"]
 
 [sub_resource type="PanoramaSkyMaterial" id="PanoramaSkyMaterial_76liy"]
 panorama = ExtResource("2_7r4gi")

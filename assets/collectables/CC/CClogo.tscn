@@ -39,9 +39,9 @@ _surfaces = [{
 blend_shape_mode = 0
 shadow_mesh = SubResource("ArrayMesh_c0y6j")
 
-[node name="Sketchfab_Scene" type="Node3D"]
+[node name="CCLogo" type="Node3D"]
 
 [node name="Object_4" type="MeshInstance3D" parent="."]
-transform = Transform3D(5, 0, 0, 0, -2.18557e-07, -5, 0, 5, -2.18557e-07, 0.00315806, 1.21586, -0.00529012)
+transform = Transform3D(7, 0, 0, 0, -3.0598e-07, -7, 0, 7, -3.0598e-07, 0.00315806, 2.69447, -0.00529012)
 mesh = SubResource("ArrayMesh_lanx3")
 skeleton = NodePath("")

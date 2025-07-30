@@ -3,7 +3,7 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://bhb173p88awq1"
-path.s3tc="res://.godot/imported/2k_saturn.jpg-3a7cefb41b2739d92bda27843cd59324.s3tc.ctex"
+path.s3tc="res://.godot/imported/2k_saturn.jpg-e3a7c18e565f8365f20003d43bb60f6e.s3tc.ctex"
 metadata={
 "imported_formats": ["s3tc_bptc"],
 "vram_texture": true
@@ -11,8 +11,8 @@ metadata={
 
 [deps]
 
-source_file="res://assets/details/Images/2k_saturn.jpg"
-dest_files=["res://.godot/imported/2k_saturn.jpg-3a7cefb41b2739d92bda27843cd59324.s3tc.ctex"]
+source_file="res://assets/details/images/2k_saturn.jpg"
+dest_files=["res://.godot/imported/2k_saturn.jpg-e3a7c18e565f8365f20003d43bb60f6e.s3tc.ctex"]
 
 [params]
 

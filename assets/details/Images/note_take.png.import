@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://bohp2s5k8nd35"
-path="res://.godot/imported/note_take.png-7d29dd1a181c1b65ddd6ed441b6dafe4.ctex"
+path="res://.godot/imported/note_take.png-dc9c56c269f99109c6c2a190707a1b6a.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/details/Images/note_take.png"
-dest_files=["res://.godot/imported/note_take.png-7d29dd1a181c1b65ddd6ed441b6dafe4.ctex"]
+source_file="res://assets/details/images/note_take.png"
+dest_files=["res://.godot/imported/note_take.png-dc9c56c269f99109c6c2a190707a1b6a.ctex"]
 
 [params]
 

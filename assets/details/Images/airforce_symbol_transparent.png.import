@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://bee7c477mddkl"
-path="res://.godot/imported/airforce_symbol_transparent.png-7e1be556e5d87a03988d7413ce91b9e3.ctex"
+path="res://.godot/imported/airforce_symbol_transparent.png-41b556a7ac300cba67b442a3ebb6c970.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/details/Images/airforce_symbol_transparent.png"
-dest_files=["res://.godot/imported/airforce_symbol_transparent.png-7e1be556e5d87a03988d7413ce91b9e3.ctex"]
+source_file="res://assets/details/images/airforce_symbol_transparent.png"
+dest_files=["res://.godot/imported/airforce_symbol_transparent.png-41b556a7ac300cba67b442a3ebb6c970.ctex"]
 
 [params]
 

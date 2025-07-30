@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://jg2x6b1vkm5a"
-path="res://.godot/imported/FCCInnovationLaw_WordmarkGraphics_Color-1 (4).png-fdca1dffcb927ceb98972dd28aab1405.ctex"
+path="res://.godot/imported/FCCInnovationLaw_WordmarkGraphics_Color-1 (4).png-72ddbe01c97262026b690cb12c9bc285.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/details/Images/FCCInnovationLaw_WordmarkGraphics_Color-1 (4).png"
-dest_files=["res://.godot/imported/FCCInnovationLaw_WordmarkGraphics_Color-1 (4).png-fdca1dffcb927ceb98972dd28aab1405.ctex"]
+source_file="res://assets/details/images/FCCInnovationLaw_WordmarkGraphics_Color-1 (4).png"
+dest_files=["res://.godot/imported/FCCInnovationLaw_WordmarkGraphics_Color-1 (4).png-72ddbe01c97262026b690cb12c9bc285.ctex"]
 
 [params]
 

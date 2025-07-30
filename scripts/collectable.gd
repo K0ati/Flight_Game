@@ -5,8 +5,9 @@ extends Area3D
 @onready var mesh_shell: MeshInstance3D = %MeshShell
 @onready var collect_sfx: AudioStreamPlayer = %CollectSFX
 @onready var collect_anim: AnimationPlayer = %CollectAnim
+@onready var glow_mesh: MeshInstance3D = $GlowMesh
 
-const ROT_SPEED = 0.05
+const ROT_SPEED = 0.02
 
 func _ready() -> void:
 	if collectable == null:
@@ -18,6 +19,7 @@ func _ready() -> void:
 
 func _process(_delta: float) -> void:
 	rotate_y(ROT_SPEED)
+	glow_mesh.rotate_y(-ROT_SPEED * 3)
 
 func _on_body_entered(_body: CharacterBody3D) -> void:
 	if collect_anim.is_playing(): # Prevent multiple collects

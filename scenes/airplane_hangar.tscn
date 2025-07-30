@@ -1,4 +1,4 @@
-[gd_scene load_steps=123 format=4 uid="uid://n828bus8toqy"]
+[gd_scene load_steps=124 format=4 uid="uid://n828bus8toqy"]
 
 [ext_resource type="Texture2D" uid="uid://v3c1ydcqbq0q" path="res://assets/details/Aircraft Hangar/aircraft_hangar_0.jpg" id="1_31urf"]
 [ext_resource type="Script" uid="uid://iuo4btutod6d" path="res://scripts/airplane_hangar.gd" id="1_dfknw"]
@@ -19,26 +19,27 @@
 [ext_resource type="Texture2D" uid="uid://bmhomlqvo0tch" path="res://assets/details/Aircraft Hangar/aircraft_hangar_7.png" id="8_p3q0n"]
 [ext_resource type="Texture2D" uid="uid://outj24k5a4f8" path="res://assets/details/Aircraft Hangar/aircraft_hangar_9.jpg" id="9_0wmsk"]
 [ext_resource type="Texture2D" uid="uid://c6mwmtj8ttjov" path="res://assets/details/Aircraft Hangar/aircraft_hangar_10.png" id="10_wqii3"]
+[ext_resource type="Resource" uid="uid://cc8ub4vhk6ws8" path="res://scenes/maps/map_2.tres" id="10_yu71j"]
 [ext_resource type="Texture2D" uid="uid://crvd073ongy4l" path="res://assets/details/Aircraft Hangar/aircraft_hangar_11.jpg" id="11_q7ynt"]
 [ext_resource type="Texture2D" uid="uid://b3knllsn772o" path="res://assets/details/Aircraft Hangar/aircraft_hangar_12.jpg" id="12_mr74m"]
 [ext_resource type="Texture2D" uid="uid://cqhlw48b6ej0l" path="res://assets/details/Aircraft Hangar/aircraft_hangar_13.png" id="13_lh55x"]
 [ext_resource type="Texture2D" uid="uid://0u0dcgalrtxa" path="res://assets/details/Aircraft Hangar/aircraft_hangar_14.png" id="14_smfqr"]
-[ext_resource type="Texture2D" uid="uid://30ce2ydcvlov" path="res://assets/details/Images/arrow_left.png" id="21_hivfo"]
+[ext_resource type="Texture2D" uid="uid://30ce2ydcvlov" path="res://assets/details/images/arrow_left.png" id="21_hivfo"]
 [ext_resource type="Theme" uid="uid://cvbk4gkbptnk6" path="res://assets/details/themes/game_theme.tres" id="21_ry322"]
 [ext_resource type="FontFile" uid="uid://wfrvdj5l5sjt" path="res://assets/fonts/airstrike/airstrikelaser.ttf" id="22_ie1c1"]
-[ext_resource type="Texture2D" uid="uid://dlspeyt6b6d22" path="res://assets/details/Images/map_icon.png" id="25_0jpbf"]
+[ext_resource type="Texture2D" uid="uid://dlspeyt6b6d22" path="res://assets/details/images/map_icon.png" id="25_0jpbf"]
 [ext_resource type="Script" uid="uid://bw32q3kprive0" path="res://scripts/class_resources/map_class.gd" id="25_e6e3s"]
-[ext_resource type="Texture2D" uid="uid://dpocflad1oqgg" path="res://assets/details/Images/plane_icon.png" id="25_yntvg"]
-[ext_resource type="Texture2D" uid="uid://dplmjmv8hyppy" path="res://assets/details/Images/arrow_right.png" id="26_hivfo"]
-[ext_resource type="Texture2D" uid="uid://b5ej631ok2jk6" path="res://assets/details/Images/arrow2_left.png" id="27_0jpbf"]
+[ext_resource type="Texture2D" uid="uid://dpocflad1oqgg" path="res://assets/details/images/plane_icon.png" id="25_yntvg"]
+[ext_resource type="Texture2D" uid="uid://dplmjmv8hyppy" path="res://assets/details/images/arrow_right.png" id="26_hivfo"]
+[ext_resource type="Texture2D" uid="uid://b5ej631ok2jk6" path="res://assets/details/images/arrow2_left.png" id="27_0jpbf"]
 [ext_resource type="Script" uid="uid://6e1tawp5wc24" path="res://scripts/info_display.gd" id="27_v0k7b"]
 [ext_resource type="FontFile" uid="uid://bhlrct4sukfwf" path="res://assets/fonts/airstrike/airstrike.ttf" id="28_2ajv4"]
 [ext_resource type="FontFile" uid="uid://bb4bvo8ad3dkp" path="res://assets/fonts/MotionControl-Bold.otf" id="29_2ajv4"]
 [ext_resource type="Script" uid="uid://cntxspe7ve2tt" path="res://scripts/info_display_2.gd" id="29_76yb8"]
-[ext_resource type="Texture2D" uid="uid://bohp2s5k8nd35" path="res://assets/details/Images/note_take.png" id="30_a1egb"]
-[ext_resource type="Texture2D" uid="uid://dhefugj7qtqun" path="res://assets/details/Images/exit_icon.png" id="31_ie1c1"]
-[ext_resource type="Texture2D" uid="uid://cxq3kb8lxhyf2" path="res://assets/details/Images/DC_Whitehouse_map.jpg" id="32_xlbwi"]
-[ext_resource type="Texture2D" uid="uid://bv208dxploasu" path="res://assets/details/Images/arrow2_right.png" id="33_hivfo"]
+[ext_resource type="Texture2D" uid="uid://bohp2s5k8nd35" path="res://assets/details/images/note_take.png" id="30_a1egb"]
+[ext_resource type="Texture2D" uid="uid://dhefugj7qtqun" path="res://assets/details/images/exit_icon.png" id="31_ie1c1"]
+[ext_resource type="Texture2D" uid="uid://cxq3kb8lxhyf2" path="res://assets/details/images/DC_Whitehouse_map.jpg" id="32_xlbwi"]
+[ext_resource type="Texture2D" uid="uid://bv208dxploasu" path="res://assets/details/images/arrow2_right.png" id="33_hivfo"]
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_p0n41"]
 resource_name = "Steel_Roughness"
@@ -1081,7 +1082,7 @@ _data = {
 transform = Transform3D(1, 0.000120975, -7.5308e-05, -0.000120975, 1, 6.6089e-05, 7.5308e-05, -6.6089e-05, 1, 0, 0, 0)
 script = ExtResource("1_dfknw")
 plane_options = Array[ExtResource("2_e6e3s")]([ExtResource("3_v0k7b"), ExtResource("4_1sikr"), ExtResource("4_0jpbf"), ExtResource("6_yu71j"), ExtResource("7_fe13j")])
-map_options = Array[ExtResource("25_e6e3s")]([ExtResource("7_2srp1")])
+map_options = Array[ExtResource("25_e6e3s")]([ExtResource("7_2srp1"), ExtResource("10_yu71j")])
 
 [node name="Environment" type="Node" parent="."]
 
@@ -1482,6 +1483,7 @@ unique_name_in_owner = true
 layout_mode = 2
 size_flags_horizontal = 3
 texture = ExtResource("32_xlbwi")
+expand_mode = 3
 metadata/_edit_use_anchors_ = true
 
 [node name="MapRight" type="Button" parent="MainUI/MapUI/MarginContainer/VBoxContainer/HBoxContainer"]
@@ -1498,7 +1500,7 @@ libraries = {
 }
 
 [node name="PlaneShell" type="Node3D" parent="." node_paths=PackedStringArray("hangar_scene")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.108, 1.07, -17.936)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.108, 0.4, -17.936)
 script = ExtResource("6_tnky0")
 offset = Vector3(15, 10, 20)
 hangar_scene = NodePath("..")

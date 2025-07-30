@@ -19,6 +19,20 @@ height = 0.001
 height = 2.26855
 radius = 5.33203
 
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_dnya4"]
+transparency = 1
+blend_mode = 1
+cull_mode = 2
+albedo_color = Color(1, 1, 1, 0.196078)
+emission_enabled = true
+emission = Color(1, 1, 0, 1)
+emission_energy_multiplier = 5.0
+
+[sub_resource type="TorusMesh" id="TorusMesh_i8gcc"]
+material = SubResource("StandardMaterial3D_dnya4")
+inner_radius = 3.5
+outer_radius = 4.5
+
 [sub_resource type="Animation" id="Animation_dnya4"]
 length = 0.001
 tracks/0/type = "value"
@@ -44,6 +58,18 @@ tracks/1/keys = {
 "transitions": PackedFloat32Array(1),
 "update": 0,
 "values": [Vector3(1, 1, 1)]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("../GlowMesh:transparency")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [0.0]
 }
 
 [sub_resource type="Animation" id="Animation_llfh3"]
@@ -73,23 +99,24 @@ tracks/1/keys = {
 "update": 0,
 "values": [Vector3(1, 1, 1), Vector3(0, 0, 0)]
 }
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("../GlowMesh:transparency")
+tracks/2/interp = 2
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0, 0.3),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [0.0, 1.0]
+}
 
 [sub_resource type="AnimationLibrary" id="AnimationLibrary_i8gcc"]
 _data = {
 &"RESET": SubResource("Animation_dnya4"),
 &"collect": SubResource("Animation_llfh3")
 }
-
-[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_dnya4"]
-transparency = 1
-emission_enabled = true
-emission = Color(1, 1, 0, 1)
-emission_energy_multiplier = 2.0
-
-[sub_resource type="TorusMesh" id="TorusMesh_i8gcc"]
-material = SubResource("StandardMaterial3D_dnya4")
-inner_radius = 4.0
-outer_radius = 6.0
 
 [node name="Collectable" type="Area3D"]
 transform = Transform3D(1.6, 0, 0, 0, 1.6, 0, 0, 0, 1.6, 0, 0, 0)
@@ -106,12 +133,16 @@ mesh = SubResource("CylinderMesh_llfh3")
 unique_name_in_owner = true
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="."]
-transform = Transform3D(1, 0, 0, 0, -4.37114e-08, 1, 0, -1, -4.37114e-08, 0, 0, 0.35)
+transform = Transform3D(1, 0, 0, 0, -4.37114e-08, 1, 0, -1, -4.37114e-08, 0, 5, 0.35)
 shape = SubResource("CylinderShape3D_d5gmh")
 
 [node name="CollectSFX" type="AudioStreamPlayer" parent="."]
 unique_name_in_owner = true
 stream = ExtResource("3_dnya4")
+
+[node name="GlowMesh" type="MeshInstance3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 0.297589, 0.126528, 0, -0.0379584, 0.991963, 0, -1.95323, 0)
+mesh = SubResource("TorusMesh_i8gcc")
 
 [node name="CollectAnim" type="AnimationPlayer" parent="."]
 unique_name_in_owner = true
@@ -119,10 +150,6 @@ root_node = NodePath("../MeshShell")
 libraries = {
 &"": SubResource("AnimationLibrary_i8gcc")
 }
-
-[node name="MeshInstance3D" type="MeshInstance3D" parent="."]
-transform = Transform3D(1, 0, 0, 0, 0.0703452, 0, 0, 0, 1, 0, -4.25505, 0)
-mesh = SubResource("TorusMesh_i8gcc")
 
 [connection signal="body_entered" from="." to="." method="_on_body_entered"]
 [connection signal="animation_finished" from="CollectAnim" to="." method="_on_animation_player_animation_finished"]

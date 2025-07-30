@@ -1,6 +1,6 @@
 [gd_scene load_steps=4 format=3 uid="uid://c6whwjbniug0i"]
 
-[ext_resource type="Texture2D" uid="uid://c6a00lxogwm1a" path="res://assets/details/Images/fuel.png" id="1_yt211"]
+[ext_resource type="Texture2D" uid="uid://c6a00lxogwm1a" path="res://assets/details/images/fuel.png" id="1_yt211"]
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_muvye"]
 bg_color = Color(0.19919, 0.00387716, 0, 1)

@@ -21,4 +21,6 @@ func _process(_delta: float) -> void:
 	progress_bar.value = floor(progress[0]*100)
 	if scene_load_status == ResourceLoader.THREAD_LOAD_LOADED:
 		var new_scene := ResourceLoader.load_threaded_get(scene_path)
+		TransitionScreen.transition()
+		await TransitionScreen.on_transition_finished
 		get_tree().change_scene_to_packed(new_scene)

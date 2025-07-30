@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://6m020ckni7jb"
-path="res://.godot/imported/joyknobpng.png-799a6085296cda49c89630eb2a735263.ctex"
+path="res://.godot/imported/joyknobpng.png-ff266ad782bc4e1816ca6f76c1b33615.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/details/Images/joyknobpng.png"
-dest_files=["res://.godot/imported/joyknobpng.png-799a6085296cda49c89630eb2a735263.ctex"]
+source_file="res://assets/details/images/joyknobpng.png"
+dest_files=["res://.godot/imported/joyknobpng.png-ff266ad782bc4e1816ca6f76c1b33615.ctex"]
 
 [params]
 

@@ -107,19 +107,19 @@ _surfaces = [{
 blend_shape_mode = 0
 shadow_mesh = SubResource("ArrayMesh_f5cpk")
 
-[node name="Sketchfab_Scene" type="Node3D"]
+[node name="MoonRock" type="Node3D"]
 
 [node name="Object_2" type="MeshInstance3D" parent="."]
-transform = Transform3D(63.504, 0, 0, 0, 1.41007e-14, 63.504, 0, -63.504, 1.41007e-14, 0, 0, 0)
+transform = Transform3D(63.504, 0, 0, 0, 1.41007e-14, 63.504, 0, -63.504, 1.41007e-14, 0, 1.644, 0)
 mesh = SubResource("ArrayMesh_lfb7h")
 skeleton = NodePath("")
 
 [node name="Object_3" type="MeshInstance3D" parent="."]
-transform = Transform3D(63.504, 0, 0, 0, 1.41007e-14, 63.504, 0, -63.504, 1.41007e-14, 0, 0, 0)
+transform = Transform3D(63.504, 0, 0, 0, 1.41007e-14, 63.504, 0, -63.504, 1.41007e-14, 0, 1.644, 0)
 mesh = SubResource("ArrayMesh_mpext")
 skeleton = NodePath("")
 
 [node name="Object_4" type="MeshInstance3D" parent="."]
-transform = Transform3D(63.504, 0, 0, 0, 1.41007e-14, 63.504, 0, -63.504, 1.41007e-14, 0, 0, 0)
+transform = Transform3D(63.504, 0, 0, 0, 1.41007e-14, 63.504, 0, -63.504, 1.41007e-14, 0, 1.644, 0)
 mesh = SubResource("ArrayMesh_bvcm2")
 skeleton = NodePath("")

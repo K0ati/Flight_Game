@@ -77,13 +77,14 @@ blend_shape_mode = 0
 shadow_mesh = SubResource("ArrayMesh_f731w")
 
 [node name="Sketchfab_Scene" type="Node3D"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.51453, 0)
 
 [node name="Object_4" type="MeshInstance3D" parent="."]
-transform = Transform3D(4, 0, 0, 0, -1.3487e-06, -4, 0, 4, -1.3487e-06, 0, 0, 0)
+transform = Transform3D(4, 0, 0, 0, -1.3487e-06, -4, 0, 4, -1.3487e-06, 0, -2.51563, 0.580275)
 mesh = SubResource("ArrayMesh_gmhsd")
 skeleton = NodePath("")
 
 [node name="Object_5" type="MeshInstance3D" parent="."]
-transform = Transform3D(4, 0, 0, 0, -1.3487e-06, -4, 0, 4, -1.3487e-06, 0, 0, 0)
+transform = Transform3D(4, 0, 0, 0, -1.3487e-06, -4, 0, 4, -1.3487e-06, 0, -2.51563, 0.580275)
 mesh = SubResource("ArrayMesh_vh4sq")
 skeleton = NodePath("")
