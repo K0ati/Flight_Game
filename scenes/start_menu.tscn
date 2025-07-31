@@ -1,9 +1,12 @@
-[gd_scene load_steps=38 format=3 uid="uid://dxdgpsm5of6w0"]
+[gd_scene load_steps=42 format=3 uid="uid://dxdgpsm5of6w0"]
 
 [ext_resource type="Script" uid="uid://bnsl5o0lbkb8t" path="res://scripts/start_menu.gd" id="1_fcv5n"]
 [ext_resource type="FontFile" uid="uid://bj67hab822wlt" path="res://assets/fonts/airstrike/airstrikeacad.ttf" id="2_apowk"]
+[ext_resource type="Script" uid="uid://bw32q3kprive0" path="res://scripts/class_resources/map_class.gd" id="2_gqu1h"]
 [ext_resource type="Texture2D" uid="uid://cihprv1hxj0f3" path="res://assets/details/images/play_icon.png" id="2_thu50"]
 [ext_resource type="Texture2D" uid="uid://cl7iprdp81373" path="res://assets/details/images/settings_icon.png" id="3_h61rw"]
+[ext_resource type="Resource" uid="uid://0rl6cnblt5eg" path="res://scenes/maps/map_1.tres" id="3_trkcg"]
+[ext_resource type="Resource" uid="uid://cc8ub4vhk6ws8" path="res://scenes/maps/map_2.tres" id="4_fbjtm"]
 [ext_resource type="Texture2D" uid="uid://dhefugj7qtqun" path="res://assets/details/images/exit_icon.png" id="4_fcv5n"]
 [ext_resource type="FontFile" uid="uid://bmvuln0hot322" path="res://assets/fonts/airstrike/airstrikeout.ttf" id="4_vnuwp"]
 [ext_resource type="FontFile" uid="uid://bb4bvo8ad3dkp" path="res://assets/fonts/MotionControl-Bold.otf" id="5_4v6gu"]
@@ -12,6 +15,7 @@
 [ext_resource type="Texture2D" uid="uid://ncb2u7wiebaw" path="res://assets/details/images/cropped_plane.jpg" id="10_apowk"]
 [ext_resource type="FontFile" uid="uid://bt8vebkv284al" path="res://assets/fonts/airstrike/airstrikechrome.ttf" id="11_vnuwp"]
 [ext_resource type="Theme" uid="uid://cvbk4gkbptnk6" path="res://assets/details/themes/game_theme.tres" id="12_egh8s"]
+[ext_resource type="Script" uid="uid://dksfjh2y5tdpx" path="res://scripts/start_lb.gd" id="13_ruo1u"]
 [ext_resource type="Texture2D" uid="uid://30ce2ydcvlov" path="res://assets/details/images/arrow_left.png" id="14_s0oe1"]
 [ext_resource type="Texture2D" uid="uid://dplmjmv8hyppy" path="res://assets/details/images/arrow_right.png" id="17_hntex"]
 
@@ -594,23 +598,25 @@ theme_override_font_sizes/font_size = 80
 theme_override_styles/focus = SubResource("StyleBoxFlat_4v6gu")
 text = "Keyboard Mode"
 
-[node name="PanelContainer" type="PanelContainer" parent="."]
+[node name="StartLeaderboard" type="PanelContainer" parent="."]
 visible = false
 layout_mode = 0
 offset_left = 1015.0
-offset_top = 194.0
-offset_right = 1782.0
-offset_bottom = 961.0
+offset_top = 123.0
+offset_right = 1885.0
+offset_bottom = 993.0
 theme = ExtResource("12_egh8s")
+script = ExtResource("13_ruo1u")
+map_array_init = Array[ExtResource("2_gqu1h")]([ExtResource("3_trkcg"), ExtResource("4_fbjtm")])
 
-[node name="VBoxContainer" type="VBoxContainer" parent="PanelContainer"]
+[node name="VBoxContainer" type="VBoxContainer" parent="StartLeaderboard"]
 layout_mode = 2
 theme_override_constants/separation = 20
 
-[node name="HBoxContainer" type="HBoxContainer" parent="PanelContainer/VBoxContainer"]
+[node name="HBoxContainer" type="HBoxContainer" parent="StartLeaderboard/VBoxContainer"]
 layout_mode = 2
 
-[node name="LBLeft" type="Button" parent="PanelContainer/VBoxContainer/HBoxContainer"]
+[node name="LBLeft" type="Button" parent="StartLeaderboard/VBoxContainer/HBoxContainer"]
 custom_minimum_size = Vector2(105, 100)
 layout_mode = 2
 size_flags_horizontal = 0
@@ -620,7 +626,8 @@ icon_alignment = 1
 expand_icon = true
 metadata/_edit_use_anchors_ = true
 
-[node name="LB" type="Label" parent="PanelContainer/VBoxContainer/HBoxContainer"]
+[node name="LB" type="Label" parent="StartLeaderboard/VBoxContainer/HBoxContainer"]
+unique_name_in_owner = true
 custom_minimum_size = Vector2(400, 100)
 layout_mode = 2
 size_flags_horizontal = 3
@@ -629,7 +636,7 @@ horizontal_alignment = 1
 vertical_alignment = 1
 metadata/_edit_use_anchors_ = true
 
-[node name="LBRight" type="Button" parent="PanelContainer/VBoxContainer/HBoxContainer"]
+[node name="LBRight" type="Button" parent="StartLeaderboard/VBoxContainer/HBoxContainer"]
 custom_minimum_size = Vector2(105, 100)
 layout_mode = 2
 size_flags_horizontal = 8
@@ -639,41 +646,52 @@ icon_alignment = 1
 expand_icon = true
 metadata/_edit_use_anchors_ = true
 
-[node name="Labels" type="HBoxContainer" parent="PanelContainer/VBoxContainer"]
+[node name="Labels" type="HBoxContainer" parent="StartLeaderboard/VBoxContainer"]
 custom_minimum_size = Vector2(0, 30)
 layout_mode = 2
 
-[node name="Player" type="Label" parent="PanelContainer/VBoxContainer/Labels"]
+[node name="Player" type="Label" parent="StartLeaderboard/VBoxContainer/Labels"]
 custom_minimum_size = Vector2(50, 0)
 layout_mode = 2
 size_flags_horizontal = 3
-size_flags_stretch_ratio = 2.5
+size_flags_stretch_ratio = 2.0
 text = "Pilot:"
 
-[node name="Score" type="Label" parent="PanelContainer/VBoxContainer/Labels"]
+[node name="Score" type="Label" parent="StartLeaderboard/VBoxContainer/Labels"]
 custom_minimum_size = Vector2(30, 0)
 layout_mode = 2
 size_flags_horizontal = 3
 text = "Score:"
 
-[node name="Time" type="Label" parent="PanelContainer/VBoxContainer/Labels"]
+[node name="Time" type="Label" parent="StartLeaderboard/VBoxContainer/Labels"]
 custom_minimum_size = Vector2(30, 0)
 layout_mode = 2
 size_flags_horizontal = 3
 text = "Time:"
 
-[node name="Panel" type="Panel" parent="PanelContainer/VBoxContainer"]
+[node name="Date" type="Label" parent="StartLeaderboard/VBoxContainer/Labels"]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Date: "
+
+[node name="Panel" type="Panel" parent="StartLeaderboard/VBoxContainer"]
 custom_minimum_size = Vector2(0, 2)
 layout_mode = 2
 theme_override_styles/panel = SubResource("StyleBoxFlat_b1kog")
 
-[node name="Board" type="VBoxContainer" parent="PanelContainer/VBoxContainer"]
+[node name="ScrollContainer" type="ScrollContainer" parent="StartLeaderboard/VBoxContainer"]
 layout_mode = 2
+size_flags_vertical = 3
+
+[node name="Board" type="VBoxContainer" parent="StartLeaderboard/VBoxContainer/ScrollContainer"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
 size_flags_vertical = 3
 
 [connection signal="pressed" from="StartButton" to="." method="_on_start_button_pressed"]
 [connection signal="pressed" from="LBButton" to="." method="_on_lb_button_pressed"]
 [connection signal="pressed" from="ExitButton" to="." method="_on_exit_button_pressed"]
 [connection signal="pressed" from="JoystickButton" to="." method="_on_joystick_button_pressed"]
-[connection signal="pressed" from="PanelContainer/VBoxContainer/HBoxContainer/LBLeft" to="PanelContainer" method="_on_lb_left_pressed"]
-[connection signal="pressed" from="PanelContainer/VBoxContainer/HBoxContainer/LBRight" to="PanelContainer" method="_on_lb_right_pressed"]
+[connection signal="pressed" from="StartLeaderboard/VBoxContainer/HBoxContainer/LBLeft" to="StartLeaderboard" method="_on_lb_left_pressed"]
+[connection signal="pressed" from="StartLeaderboard/VBoxContainer/HBoxContainer/LBRight" to="StartLeaderboard" method="_on_lb_right_pressed"]

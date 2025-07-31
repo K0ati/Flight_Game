@@ -2,7 +2,8 @@ extends Control
 
 @onready var airplane_img: TextureRect = $AirplaneIMG
 @onready var start_anim: AnimationPlayer = $StartAnim
-@onready var lb: PanelContainer = $PanelContainer
+@onready var lb: PanelContainer = $StartLeaderboard
+
 
 func _ready() -> void:
 	start_anim.play("start_menu_anim")

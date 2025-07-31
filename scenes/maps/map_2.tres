@@ -11,5 +11,5 @@ number = 1
 display_image = ExtResource("1_wealw")
 scene = ExtResource("2_he34e")
 starting_coords = Vector3(515, 141, -545)
-starting_rotation = -45.0
+starting_rotation = 135.0
 metadata/_custom_type_script = "uid://bw32q3kprive0"

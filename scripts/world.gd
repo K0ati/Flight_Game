@@ -11,7 +11,7 @@ extends Node3D
 func _ready() -> void:
 	tutorial.visible = true
 	Global.points = 0 
-	environment.add_child(Global.selected_map.scene.instantiate()) # Map
+	environment.add_child(Global.map_array[Global.map_i].scene.instantiate()) # Map
 
 func _on_exit_button_pressed() -> void:
 	TransitionScreen.transition()

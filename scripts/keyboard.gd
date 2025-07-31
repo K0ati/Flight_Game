@@ -10,7 +10,7 @@ var output_string: String
 var shift_on: bool = true
 var button_pressed: bool = false
 var button_array: Array
-const MAX_STRING_LENGTH = 15
+const MAX_STRING_LENGTH = 18
 
 func _ready() -> void:
 	button_array.append_array(row_1.get_children())

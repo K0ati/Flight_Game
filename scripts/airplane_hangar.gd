@@ -76,7 +76,7 @@ func _on_toggle_select_pressed() -> void:
 
 func _on_play_button_pressed() -> void:
 	Global.selected_plane = selected_plane
-	Global.selected_map = selected_map
+	Global.map_i = map_index
 	TransitionScreen.transition()
 	await TransitionScreen.on_transition_finished
 	Global.load_scene("res://scenes/world.tscn")

@@ -3,7 +3,7 @@ extends PanelContainer
 @export var timer : CanvasLayer
 @export var keyboard : PanelContainer
 
-@onready var map_number : int = Global.selected_map.number
+@onready var map_number : int = Global.map_array[Global.map_i].number
 @onready var player_name: TextEdit = %Name
 @onready var board: VBoxContainer = %Board
 
@@ -36,6 +36,10 @@ func _process(_delta: float) -> void: # Type
 	player_name.text = keyboard.output_string
 
 func _on_enter_pressed() -> void:
+	if keyboard.output_string.length() == 0:
+		print("Name Too Short")
+		return
+
 	keyboard.visible = false
 
 	if score_entered: # Prevent double entries

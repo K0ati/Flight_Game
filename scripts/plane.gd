@@ -47,10 +47,10 @@ func _ready() -> void:
 	front_ray.target_position.z = -plane_resource.ray_length
 	explosion.rad = plane_resource.explosion_radius
 	explosion.update_explosion()
-	global_position = Global.selected_map.starting_coords
+	global_position = Global.map_array[Global.map_i].starting_coords
 
 	plane = plane_resource.mesh.instantiate()
-	plane.rotation.y = deg_to_rad(Global.selected_map.starting_rotation)
+	plane.rotation.y = deg_to_rad(Global.map_array[Global.map_i].starting_rotation)
 	add_child(plane)
 	plane.add_to_group("player")
 
