@@ -1,7 +1,7 @@
 [gd_resource type="Resource" script_class="Map_Class" load_steps=4 format=3 uid="uid://cc8ub4vhk6ws8"]
 
 [ext_resource type="Texture2D" uid="uid://dv013o4qwq127" path="res://assets/details/images/beach_img.jpg" id="1_wealw"]
-[ext_resource type="PackedScene" uid="uid://dafrina4ghgp4" path="res://scenes/maps/map_2.tscn" id="2_he34e"]
+[ext_resource type="PackedScene" uid="uid://dafrina4ghgp4" path="res://scenes/maps/map2.tscn" id="2_he34e"]
 [ext_resource type="Script" uid="uid://bw32q3kprive0" path="res://scripts/class_resources/map_class.gd" id="3_0jdgq"]
 
 [resource]

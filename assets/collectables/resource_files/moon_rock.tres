@@ -8,7 +8,7 @@
 script = ExtResource("1_wd6p2")
 collectable_name = "Moon Rock"
 mesh = ExtResource("1_xne4j")
-description = "Dope moon rock"
+description = "Six Apollo missions collected 2,200 samples of material weighing 381 kilograms (840 lb), processed into more than 110,000 individually cataloged samples. The court owns one of them!"
 display_image = ExtResource("1_eioxk")
 point_value = 4
 fuel_boost = 5.0

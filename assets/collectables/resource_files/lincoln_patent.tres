@@ -8,7 +8,7 @@
 script = ExtResource("1_hjvfc")
 collectable_name = "Lincoln Patent"
 mesh = ExtResource("2_pkulx")
-description = "Boat Thing"
+description = "Abraham Lincoln is the only U.S. President to have been granted a patent. Abraham Lincoln's patent relates to an invention to buoy and lift boats over shoals and obstructions in a river. Abraham Lincoln conceived the invention when on two occasions the boat on which he traveled got hung up on obstructions. Lincoln's device was composed of large bellows attached to the sides of a boat that were expandable due to air chambers."
 display_image = ExtResource("1_sa0ui")
 point_value = 3
 fuel_boost = 5.0

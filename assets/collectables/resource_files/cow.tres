@@ -8,7 +8,7 @@
 script = ExtResource("1_akbqr")
 collectable_name = "Cow"
 mesh = ExtResource("1_d6qe6")
-description = "Dolly Madison's Cow"
+description = "After the War of 1812, Dolley Madison donated $20 and a cow to the Washington City Orphans Asylum, and sewed clothing for the children there. She also promoted the cause in hopes of getting other citizens to help out as well."
 display_image = ExtResource("1_vnl45")
 point_value = 8
 fuel_boost = 5.0

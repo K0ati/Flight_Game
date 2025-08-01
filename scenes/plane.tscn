@@ -16,6 +16,7 @@ height = 0.001
 
 [node name="Plane" type="Node3D"]
 script = ExtResource("1_206p1")
+offset = null
 
 [node name="FloorRay" type="RayCast3D" parent="."]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.503403, -3)

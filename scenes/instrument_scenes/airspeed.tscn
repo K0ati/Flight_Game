@@ -1,9 +1,86 @@
-[gd_scene load_steps=5 format=3 uid="uid://d38f66notlgoq"]
+[gd_scene load_steps=14 format=3 uid="uid://d38f66notlgoq"]
 
 [ext_resource type="Script" uid="uid://b61i1s002xpej" path="res://scripts/instrument_scripts/airspeed.gd" id="1_hvesa"]
 [ext_resource type="Texture2D" uid="uid://c6snx2snaqagc" path="res://assets/details/gauges/alt_ring.png" id="2_0e7b1"]
 [ext_resource type="Texture2D" uid="uid://eifdmyie8cmf" path="res://assets/details/gauges/airspeed_face.png" id="3_el62u"]
+[ext_resource type="FontFile" uid="uid://wfrvdj5l5sjt" path="res://assets/fonts/airstrike/airstrikelaser.ttf" id="4_0e7b1"]
 [ext_resource type="Texture2D" uid="uid://cq3ddhfigp3em" path="res://assets/details/gauges/alt_hand_lg.png" id="4_s8uw7"]
+[ext_resource type="FontFile" uid="uid://bhlrct4sukfwf" path="res://assets/fonts/airstrike/airstrike.ttf" id="5_el62u"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_jhseo"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_e6e3s"]
+content_margin_left = 10.0
+content_margin_right = 30.0
+bg_color = Color(0.288634, 0.662869, 0.711369, 1)
+border_width_bottom = 8
+border_color = Color(0.0966374, 0.376498, 0.396891, 1)
+corner_radius_top_left = 8
+corner_radius_top_right = 8
+corner_radius_bottom_right = 8
+corner_radius_bottom_left = 8
+shadow_color = Color(0, 0, 0, 0.517647)
+shadow_size = 2
+shadow_offset = Vector2(3, 3)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_v0k7b"]
+content_margin_left = 10.0
+content_margin_right = 30.0
+bg_color = Color(0.288634, 0.662869, 0.711369, 1)
+border_width_bottom = 8
+border_color = Color(0.0966374, 0.376498, 0.396891, 1)
+corner_radius_top_left = 8
+corner_radius_top_right = 8
+corner_radius_bottom_right = 8
+corner_radius_bottom_left = 8
+shadow_color = Color(0, 0, 0, 0.517647)
+shadow_size = 4
+shadow_offset = Vector2(0, 5)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_0jpbf"]
+content_margin_left = 10.0
+content_margin_right = 30.0
+bg_color = Color(0.288634, 0.662869, 0.711369, 1)
+border_width_bottom = 4
+border_color = Color(0.0966374, 0.376498, 0.396891, 1)
+corner_radius_top_left = 8
+corner_radius_top_right = 8
+corner_radius_bottom_right = 8
+corner_radius_bottom_left = 8
+shadow_color = Color(0, 0, 0, 0.517647)
+shadow_size = 2
+shadow_offset = Vector2(0, 3)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_usxpp"]
+bg_color = Color(0.235294, 0.686275, 0.705882, 0.784314)
+border_width_left = 8
+border_width_top = 8
+border_width_right = 8
+border_width_bottom = 8
+border_color = Color(0.825444, 0.689893, 0, 1)
+corner_radius_top_left = 10
+corner_radius_top_right = 10
+corner_radius_bottom_right = 10
+corner_radius_bottom_left = 10
+expand_margin_left = 8.0
+expand_margin_top = 8.0
+expand_margin_right = 8.0
+expand_margin_bottom = 8.0
+shadow_size = 10
+shadow_offset = Vector2(0, 8)
+
+[sub_resource type="Theme" id="Theme_el62u"]
+default_font = ExtResource("4_0e7b1")
+default_font_size = 100
+Button/font_sizes/font_size = 50
+Button/styles/focus = SubResource("StyleBoxEmpty_jhseo")
+Button/styles/hover = SubResource("StyleBoxFlat_e6e3s")
+Button/styles/normal = SubResource("StyleBoxFlat_v0k7b")
+Button/styles/pressed = SubResource("StyleBoxFlat_0jpbf")
+PanelContainer/styles/panel = SubResource("StyleBoxFlat_usxpp")
+
+[sub_resource type="LabelSettings" id="LabelSettings_s8uw7"]
+font = ExtResource("5_el62u")
 
 [node name="Airspeed" type="CenterContainer"]
 custom_minimum_size = Vector2(500, 500)
@@ -18,6 +95,25 @@ texture = ExtResource("2_0e7b1")
 [node name="Face" type="TextureRect" parent="."]
 layout_mode = 2
 texture = ExtResource("3_el62u")
+
+[node name="Label" type="Label" parent="Face"]
+layout_mode = 2
+offset_left = 111.0
+offset_top = 259.0
+offset_right = 341.0
+offset_bottom = 347.0
+theme = SubResource("Theme_el62u")
+text = "123"
+horizontal_alignment = 1
+
+[node name="Label2" type="Label" parent="Face"]
+layout_mode = 0
+offset_left = 326.0
+offset_top = 321.0
+offset_right = 366.0
+offset_bottom = 344.0
+text = "mph"
+label_settings = SubResource("LabelSettings_s8uw7")
 
 [node name="Control" type="Control" parent="."]
 layout_mode = 2

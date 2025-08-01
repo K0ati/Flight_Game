@@ -9,7 +9,8 @@ var map_number: int = 0
 var db: SQLite
 var entries: Array = []
 
-func _ready() -> void:
+func _ready() -> void: 
+	# This inits here b/c first use 0
 	Global.map_array = map_array_init
 
 	db = SQLite.new()
@@ -24,7 +25,7 @@ func check_table_exists(table_name: String) -> bool:
 	return db.query_result.size() > 0
 
 func get_leaderboard() -> Array:
-	# Naming Convention for maps in SQL yea, sorry
+	# Naming Convention for maps in SQL, yes arbitrary and bad
 	var table_name := "leaderboard_%d" % Global.map_array.find(Global.map_array[map_number])
 
 	if not check_table_exists(table_name):

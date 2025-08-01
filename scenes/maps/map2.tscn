@@ -1,18 +1,17 @@
-[gd_scene load_steps=31 format=3 uid="uid://dafrina4ghgp4"]
+[gd_scene load_steps=26 format=3 uid="uid://dafrina4ghgp4"]
 
-[ext_resource type="Texture2D" uid="uid://b36ksa54m03gq" path="res://assets/details/Ground080_1K-PNG/Ground080_1K-PNG_Color.png" id="1_7rfe7"]
-[ext_resource type="Texture2D" uid="uid://06kkjqkunk3o" path="res://assets/details/Ground080_1K-PNG/Ground080_1K-PNG_NormalGL.png" id="2_lyn70"]
-[ext_resource type="PackedScene" uid="uid://c5ncppguuio2c" path="res://assets/details/runway/runway.tscn" id="3_lyn70"]
-[ext_resource type="Shader" uid="uid://du3arssigf8ii" path="res://assets/shaders/water.gdshader" id="4_b84n0"]
-[ext_resource type="PackedScene" uid="uid://dnc36f043b8h0" path="res://scenes/collectable.tscn" id="5_doxyn"]
-[ext_resource type="Resource" uid="uid://dtt2gqi4lxwjg" path="res://assets/collectables/resource_files/moon_rock.tres" id="6_nigg3"]
-[ext_resource type="Resource" uid="uid://b3w6f3x1847ew" path="res://assets/collectables/resource_files/coin.tres" id="7_smdct"]
-[ext_resource type="Resource" uid="uid://ixvrrt8exicj" path="res://assets/collectables/resource_files/cow.tres" id="8_2rdlg"]
-[ext_resource type="Resource" uid="uid://demvpf04syccr" path="res://assets/collectables/resource_files/gavel.tres" id="9_us006"]
-[ext_resource type="Resource" uid="uid://bq8b0bddqr2yr" path="res://assets/collectables/resource_files/lincoln_hat.tres" id="10_v3nfs"]
-[ext_resource type="Resource" uid="uid://v6e7dqyqvgw3" path="res://assets/collectables/resource_files/monkey.tres" id="11_dwfqr"]
-[ext_resource type="Resource" uid="uid://c5y114dqcm7rw" path="res://assets/collectables/resource_files/suffrage_flag.tres" id="12_upgbm"]
-[ext_resource type="Resource" uid="uid://bpql7y1who6bq" path="res://assets/collectables/resource_files/lourie.tres" id="13_600sb"]
+[ext_resource type="PackedScene" uid="uid://c5ncppguuio2c" path="res://assets/details/runway/runway.tscn" id="1_4wl6s"]
+[ext_resource type="Terrain3DAssets" uid="uid://cvjiv66oj0oqj" path="res://scenes/maps/map_2_assets.tres" id="1_km7pc"]
+[ext_resource type="Shader" uid="uid://du3arssigf8ii" path="res://assets/shaders/water.gdshader" id="2_m0brp"]
+[ext_resource type="PackedScene" uid="uid://dnc36f043b8h0" path="res://scenes/collectable.tscn" id="5_qqq38"]
+[ext_resource type="Resource" uid="uid://dtt2gqi4lxwjg" path="res://assets/collectables/resource_files/moon_rock.tres" id="6_0iyio"]
+[ext_resource type="Resource" uid="uid://b3w6f3x1847ew" path="res://assets/collectables/resource_files/coin.tres" id="7_4w88u"]
+[ext_resource type="Resource" uid="uid://ixvrrt8exicj" path="res://assets/collectables/resource_files/cow.tres" id="8_jqu4e"]
+[ext_resource type="Resource" uid="uid://demvpf04syccr" path="res://assets/collectables/resource_files/gavel.tres" id="9_7vi4l"]
+[ext_resource type="Resource" uid="uid://bq8b0bddqr2yr" path="res://assets/collectables/resource_files/lincoln_hat.tres" id="10_htlv4"]
+[ext_resource type="Resource" uid="uid://v6e7dqyqvgw3" path="res://assets/collectables/resource_files/monkey.tres" id="11_ykpx8"]
+[ext_resource type="Resource" uid="uid://c5y114dqcm7rw" path="res://assets/collectables/resource_files/suffrage_flag.tres" id="12_klvnr"]
+[ext_resource type="Resource" uid="uid://bpql7y1who6bq" path="res://assets/collectables/resource_files/lourie.tres" id="13_xbt70"]
 
 [sub_resource type="Gradient" id="Gradient_267pg"]
 offsets = PackedFloat32Array(0.2, 1)
@@ -55,34 +54,6 @@ _shader_parameters = {
 &"projection_threshold": 0.8
 }
 
-[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_b84n0"]
-transparency = 4
-cull_mode = 2
-vertex_color_use_as_albedo = true
-backlight_enabled = true
-backlight = Color(0.5, 0.5, 0.5, 1)
-distance_fade_mode = 1
-distance_fade_min_distance = 128.0
-distance_fade_max_distance = 96.0
-
-[sub_resource type="Terrain3DMeshAsset" id="Terrain3DMeshAsset_j3bpy"]
-generated_type = 1
-height_offset = 0.5
-material_override = SubResource("StandardMaterial3D_b84n0")
-last_lod = 0
-last_shadow_lod = 0
-lod0_range = 128.0
-
-[sub_resource type="Terrain3DTextureAsset" id="Terrain3DTextureAsset_b84n0"]
-name = "Ground080_1K-PNG_Color"
-albedo_color = Color(1, 0.943227, 0.868717, 1)
-albedo_texture = ExtResource("1_7rfe7")
-normal_texture = ExtResource("2_lyn70")
-
-[sub_resource type="Terrain3DAssets" id="Terrain3DAssets_bbj3u"]
-mesh_list = Array[Terrain3DMeshAsset]([SubResource("Terrain3DMeshAsset_j3bpy")])
-texture_list = Array[Terrain3DTextureAsset]([SubResource("Terrain3DTextureAsset_b84n0")])
-
 [sub_resource type="BoxShape3D" id="BoxShape3D_doxyn"]
 size = Vector3(3000, 1, 3000)
 
@@ -120,7 +91,7 @@ noise = SubResource("FastNoiseLite_bbj3u")
 
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_rjjdx"]
 render_priority = 0
-shader = ExtResource("4_b84n0")
+shader = ExtResource("2_m0brp")
 shader_parameter/albedo = Color(0.101595, 0.288875, 0.701679, 1)
 shader_parameter/albedo2 = Color(0.663268, 0.299071, 4.81307e-07, 1)
 shader_parameter/metallic = 0.0
@@ -148,79 +119,79 @@ shader_parameter/edge_color = Color(0.878431, 0.705882, 0.564706, 1)
 [node name="Terrain3D" type="Terrain3D" parent="."]
 data_directory = "res://scenes/maps/map2_data"
 material = SubResource("Terrain3DMaterial_lyn70")
-assets = SubResource("Terrain3DAssets_bbj3u")
+assets = ExtResource("1_km7pc")
 collision_layer = 2
 top_level = true
 metadata/_edit_lock_ = true
 
-[node name="Runway" parent="." instance=ExtResource("3_lyn70")]
+[node name="Runway" parent="." instance=ExtResource("1_4wl6s")]
 transform = Transform3D(-0.707107, 0, -0.707107, 0, 1, 0, 0.707107, 0, -0.707107, 515, 140, -545)
 
-[node name="Runway2" parent="." instance=ExtResource("3_lyn70")]
+[node name="Runway2" parent="." instance=ExtResource("1_4wl6s")]
 transform = Transform3D(0.707107, 0, 0.707107, 0, 1, 0, -0.707107, 0, 0.707107, -397.495, 59.3699, 320.652)
 runway_type = 1
 
 [node name="Node3D" type="Node3D" parent="."]
 
-[node name="Collectable2" parent="Node3D" instance=ExtResource("5_doxyn")]
+[node name="Collectable2" parent="Node3D" instance=ExtResource("5_qqq38")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 328.283, 75, -406.953)
-collectable = ExtResource("6_nigg3")
+collectable = ExtResource("6_0iyio")
 
-[node name="Collectable3" parent="Node3D" instance=ExtResource("5_doxyn")]
+[node name="Collectable3" parent="Node3D" instance=ExtResource("5_qqq38")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 407.792, 124, 45.171)
-collectable = ExtResource("7_smdct")
+collectable = ExtResource("7_4w88u")
 
-[node name="Collectable4" parent="Node3D" instance=ExtResource("5_doxyn")]
+[node name="Collectable4" parent="Node3D" instance=ExtResource("5_qqq38")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -425.696, -53, -150.118)
-collectable = ExtResource("8_2rdlg")
+collectable = ExtResource("8_jqu4e")
 
-[node name="Collectable5" parent="Node3D" instance=ExtResource("5_doxyn")]
+[node name="Collectable5" parent="Node3D" instance=ExtResource("5_qqq38")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 436.441, 32, 522.031)
-collectable = ExtResource("9_us006")
+collectable = ExtResource("9_7vi4l")
 
-[node name="Collectable6" parent="Node3D" instance=ExtResource("5_doxyn")]
+[node name="Collectable6" parent="Node3D" instance=ExtResource("5_qqq38")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -375.596, 15.2248, 273.277)
-collectable = ExtResource("10_v3nfs")
+collectable = ExtResource("10_htlv4")
 
-[node name="Collectable7" parent="Node3D" instance=ExtResource("5_doxyn")]
+[node name="Collectable7" parent="Node3D" instance=ExtResource("5_qqq38")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -355.362, 10.3331, 55.1936)
-collectable = ExtResource("11_dwfqr")
+collectable = ExtResource("11_ykpx8")
 
-[node name="Collectable8" parent="Node3D" instance=ExtResource("5_doxyn")]
+[node name="Collectable8" parent="Node3D" instance=ExtResource("5_qqq38")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -105.803, -13.7189, 82.1729)
-collectable = ExtResource("12_upgbm")
+collectable = ExtResource("12_klvnr")
 
-[node name="Collectable9" parent="Node3D" instance=ExtResource("5_doxyn")]
+[node name="Collectable9" parent="Node3D" instance=ExtResource("5_qqq38")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 207.266, 126.25, 247.083)
-collectable = ExtResource("6_nigg3")
+collectable = ExtResource("6_0iyio")
 
-[node name="Collectable10" parent="Node3D" instance=ExtResource("5_doxyn")]
+[node name="Collectable10" parent="Node3D" instance=ExtResource("5_qqq38")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 172.984, 53.0538, -147.588)
-collectable = ExtResource("7_smdct")
+collectable = ExtResource("7_4w88u")
 
-[node name="Collectable11" parent="Node3D" instance=ExtResource("5_doxyn")]
+[node name="Collectable11" parent="Node3D" instance=ExtResource("5_qqq38")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -31.2899, 107.771, -156.145)
-collectable = ExtResource("8_2rdlg")
+collectable = ExtResource("8_jqu4e")
 
-[node name="Collectable12" parent="Node3D" instance=ExtResource("5_doxyn")]
+[node name="Collectable12" parent="Node3D" instance=ExtResource("5_qqq38")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -212.101, 25.0748, -342.09)
-collectable = ExtResource("9_us006")
+collectable = ExtResource("9_7vi4l")
 
-[node name="Collectable13" parent="Node3D" instance=ExtResource("5_doxyn")]
+[node name="Collectable13" parent="Node3D" instance=ExtResource("5_qqq38")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.290365, 65.2485, -537.091)
-collectable = ExtResource("10_v3nfs")
+collectable = ExtResource("10_htlv4")
 
-[node name="Collectable14" parent="Node3D" instance=ExtResource("5_doxyn")]
+[node name="Collectable14" parent="Node3D" instance=ExtResource("5_qqq38")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 124.481, 34.2255, 506.771)
-collectable = ExtResource("11_dwfqr")
+collectable = ExtResource("11_ykpx8")
 
-[node name="Collectable15" parent="Node3D" instance=ExtResource("5_doxyn")]
+[node name="Collectable15" parent="Node3D" instance=ExtResource("5_qqq38")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -487.434, 102.121, -509.259)
-collectable = ExtResource("12_upgbm")
+collectable = ExtResource("12_klvnr")
 
-[node name="Collectable16" parent="Node3D" instance=ExtResource("5_doxyn")]
+[node name="Collectable16" parent="Node3D" instance=ExtResource("5_qqq38")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 521.377, 42.7365, -117.811)
-collectable = ExtResource("13_600sb")
+collectable = ExtResource("13_xbt70")
 
 [node name="Water" type="StaticBody3D" parent="."]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.47728, -0.584534, 0)

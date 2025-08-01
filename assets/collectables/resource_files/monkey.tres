@@ -8,7 +8,7 @@
 script = ExtResource("1_eub7w")
 collectable_name = "Monkey"
 mesh = ExtResource("2_ecgn6")
-description = "Ms. Baker"
+description = "Miss Baker (1957 – November 29, 1984) was a squirrel monkey who in 1959 became, along with female rhesus macaque Able, one of the first two animals launched into space by the United States who safely returned."
 display_image = ExtResource("1_xly70")
 point_value = 7
 fuel_boost = 5.0

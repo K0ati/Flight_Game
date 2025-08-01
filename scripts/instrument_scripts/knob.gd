@@ -5,6 +5,7 @@ extends Sprite2D
 
 var pressing: bool = false
 var deadzone: int = 15
+const LERP_SPEED = 10
 
 func _ready() -> void:
 	deadzone = parent.deadzone
@@ -13,14 +14,14 @@ func _ready() -> void:
 func _process(delta: float) -> void:
 	if pressing:
 		if get_global_mouse_position().distance_to(parent.global_position) <= maxLength:
-			global_position = get_global_mouse_position()
+			global_position = lerp(global_position, get_global_mouse_position(), delta * LERP_SPEED)
 		else:
 			var angle : float = parent.global_position.angle_to_point(get_global_mouse_position())
-			global_position.x = parent.global_position.x + cos(angle)*maxLength
-			global_position.y = parent.global_position.y + sin(angle)*maxLength
+			global_position.x = lerp(global_position.x, parent.global_position.x + cos(angle)*maxLength, delta * LERP_SPEED)
+			global_position.y = lerp(global_position.y, parent.global_position.y + sin(angle)*maxLength, delta * LERP_SPEED)
 		calculateVector()
 	else:
-		global_position = lerp(global_position, parent.global_position, delta*50)
+		global_position = lerp(global_position, parent.global_position, delta * LERP_SPEED / 2)
 		parent.posVector = Vector2(0,0)
 		
 func calculateVector() -> void:

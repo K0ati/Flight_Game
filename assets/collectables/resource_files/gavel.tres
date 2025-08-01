@@ -8,7 +8,7 @@
 script = ExtResource("1_71mac")
 collectable_name = "Gavel"
 mesh = ExtResource("2_df2pe")
-description = "Gavel"
+description = "According to tradition, Vice President of the United States John Adams used a gavel as a call to order in the first U.S. Senate in New York in 1789. Since then, it has remained customary to tap the gavel against a lectern or desk to indicate the opening and closing of proceedings and, in the United States, to indicate that a judge's decision is final."
 display_image = ExtResource("1_p7a4d")
 point_value = 6
 fuel_boost = 5.0

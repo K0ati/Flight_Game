@@ -8,7 +8,7 @@
 script = ExtResource("1_o3lmh")
 collectable_name = "Judge Lourie's Patent"
 mesh = ExtResource("1_vubew")
-description = "Judge Lourie made a patent"
+description = "Judge Lourie made a patent! Judge Alan D. Lourie is a prominent figure in patent law, serving as a Circuit Judge on the U.S. Court of Appeals for the Federal Circuit, a court with national jurisdiction over patent cases. Before his judicial appointment in 1990 by President George H. W. Bush, Lourie had a distinguished career as a scientist, and he patented this compound."
 display_image = ExtResource("1_708h0")
 point_value = 5
 fuel_boost = 5.0

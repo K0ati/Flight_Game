@@ -7,11 +7,11 @@
 resource_local_to_scene = true
 script = ExtResource("2_4uwcr")
 plane_name = "DC3"
-description = "Douglass"
 mesh = ExtResource("1_wfx8d")
 zoom = 2.5
 ray_length = 8.0
 explosion_radius = 6.0
+speed_boost = 10.0
 date = "Dec 17, 1935"
 inventor = "Douglas Aircraft Company"
 wingspan = "95' 0\""

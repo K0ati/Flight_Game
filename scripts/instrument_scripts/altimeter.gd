@@ -2,9 +2,12 @@ extends CenterContainer
 
 @onready var hand_large := $Control/HandLarge
 @onready var hand_small := $Control/HandSmall
+@onready var label: Label = $Face/Label
 
 func update_altitude(value: float) -> void:
-	var h := fmod(value, 1000) / 1000
-	var t := value / 1000.0 / 10.0
-	hand_large.rotation = 360 * h
-	hand_small.rotation = 360 * t
+	var height := value * 3
+	var h := fmod(height, 100) / 100
+	var t := height / 1000.0
+	hand_large.rotation = deg_to_rad(360 * h)
+	hand_small.rotation = deg_to_rad(360 * t)
+	label.text = str(int(height))

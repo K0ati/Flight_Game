@@ -46,13 +46,11 @@ func _process(delta: float) -> void:
 	compass.update_direction(plane.rotation.y)
 	airspeed.update_speed(plane_shell.forward_speed, plane_shell.min_flight_speed, plane_shell.max_flight_speed)
 	coin_label.text = str(Global.points)
-
 	if current_fuel <= FUEL_WARNING:
 		if not fuel_anim.is_playing():
 			fuel_anim.play("blink")
 	else:
 		fuel_anim.stop()
-
 	if (timer_running):
 		run_timer(delta)
 		current_fuel -= delta * (plane_shell.forward_speed + 5) / plane_shell.max_flight_speed
@@ -103,6 +101,7 @@ func _on_timer_timeout() -> void:
 		plane_shell.flight_over = true
 		plane.visible = false
 
+	timer_running = false
 	bounds_anim.stop()
 	lose_anim.play("fade_in")
 

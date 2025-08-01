@@ -8,7 +8,7 @@
 script = ExtResource("1_p616d")
 collectable_name = "Coin"
 mesh = ExtResource("1_c01cp")
-description = "US Roundel"
+description = "In May 1917 the US adopted a red circle-centered white star in a dark blue circular field for all United States military aircraft. "
 display_image = ExtResource("1_k4lw0")
 point_value = 5
 fuel_boost = 5.0

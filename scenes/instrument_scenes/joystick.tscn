@@ -1,22 +1,32 @@
-[gd_scene load_steps=5 format=3 uid="uid://dm6q0abakck7u"]
+[gd_scene load_steps=6 format=3 uid="uid://dm6q0abakck7u"]
 
 [ext_resource type="Script" uid="uid://csrj6jm0vbq5c" path="res://scripts/instrument_scripts/joystick.gd" id="1_ii2vn"]
 [ext_resource type="Texture2D" uid="uid://bf8d1dmlueowi" path="res://assets/details/images/joyring.png" id="2_w2jn3"]
 [ext_resource type="Texture2D" uid="uid://6m020ckni7jb" path="res://assets/details/images/joyknobpng.png" id="3_voruw"]
 [ext_resource type="Script" uid="uid://dhc08jsub0t60" path="res://scripts/instrument_scripts/knob.gd" id="4_luu5j"]
+[ext_resource type="Texture2D" uid="uid://ya4dom1tdajp" path="res://assets/details/images/button.png" id="5_eaapg"]
 
 [node name="Joystick" type="Node2D"]
 scale = Vector2(1.5, 1.5)
 script = ExtResource("1_ii2vn")
 
 [node name="Ring" type="Sprite2D" parent="."]
+modulate = Color(0, 0, 0, 1)
 scale = Vector2(0.055, 0.055)
 texture = ExtResource("2_w2jn3")
 
 [node name="Knob" type="Sprite2D" parent="."]
-scale = Vector2(0.02, 0.02)
+modulate = Color(0.151276, 0.151276, 0.151276, 1)
+position = Vector2(2.38419e-07, -2.38419e-07)
+scale = Vector2(0.0176389, 0.0176389)
 texture = ExtResource("3_voruw")
 script = ExtResource("4_luu5j")
+
+[node name="Sprite2D" type="Sprite2D" parent="Knob"]
+position = Vector2(-7.62939e-06, 7.62939e-06)
+rotation = 1.5708
+scale = Vector2(4.30318, 4.30318)
+texture = ExtResource("5_eaapg")
 
 [node name="Button" type="Button" parent="."]
 self_modulate = Color(1, 1, 1, 0)

@@ -6,11 +6,11 @@
 [resource]
 script = ExtResource("2_eu0a3")
 plane_name = "Blackbird SR-71"
-description = "This bird is black"
 mesh = ExtResource("1_q1fku")
 zoom = 4.0
 ray_length = 10.0
 explosion_radius = 8.0
+speed_boost = 25.0
 date = "Dec 22, 1964"
 inventor = "Lockheed Corporation"
 wingspan = "55' 7\""

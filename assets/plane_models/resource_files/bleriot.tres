@@ -6,11 +6,11 @@
 [resource]
 script = ExtResource("2_hqjc2")
 plane_name = "Blériot XI"
-description = ""
 mesh = ExtResource("1_m8d7g")
 zoom = 1.5
 ray_length = 5.0
 explosion_radius = 5.0
+speed_boost = 5.0
 date = "Jan 23, 1909"
 inventor = "Louis Blériot"
 wingspan = "23' 0\""

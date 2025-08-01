@@ -8,7 +8,7 @@
 script = ExtResource("1_tmadr")
 collectable_name = "Flag"
 mesh = ExtResource("1_c2i7d")
-description = "Suffragist Flag"
+description = "The National Woman’s Party in the United States described the meaning of these colors in a newsletter published December 6, 1913: “Purple is the color of loyalty, constancy to purpose, unswerving steadfastness to a cause. White, the emblem of purity, symbolizes the quality of our purpose; and gold, the color of light and life, is as the torch that guides our purpose, pure and unswerving.”"
 display_image = ExtResource("1_luyii")
 point_value = 9
 fuel_boost = 5.0

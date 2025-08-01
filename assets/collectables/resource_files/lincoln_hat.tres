@@ -8,7 +8,7 @@
 script = ExtResource("1_lselk")
 collectable_name = "Lincoln's Top Hat"
 mesh = ExtResource("2_ogwcu")
-description = "Lincoln's Top Hat"
+description = "At six feet four inches tall, Lincoln towered over most of his contemporaries. He chose to stand out even more by wearing high top hats. He acquired this hat from J. Y. Davis, a Washington hat maker. Lincoln had the black silk mourning band added in remembrance of his son Willie. No one knows when he obtained the hat, or how often he wore it. The last time he put it on was to go to Ford’s Theatre on April 14, 1865."
 display_image = ExtResource("1_rjfls")
 point_value = 6
 fuel_boost = 5.0

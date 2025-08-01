@@ -8,7 +8,7 @@
 script = ExtResource("1_1q63q")
 collectable_name = "Copyright"
 mesh = ExtResource("2_ikso3")
-description = ""
+description = "The copyright symbol, or copyright sign, © (a circled capital letter C for copyright), is the symbol used in copyright notices for works other than sound recordings. In the United States, the Berne Convention Implementation Act of 1988, effective March 1, 1989, removed the requirement for the copyright symbol from U.S. copyright law, but its presence or absence is legally significant on works published before that date, and it continues to affect remedies available to a copyright holder whose work is infringed."
 display_image = ExtResource("1_lfcgf")
 point_value = 3
 fuel_boost = 5.0

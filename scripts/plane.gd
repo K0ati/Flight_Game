@@ -21,7 +21,7 @@ const GRAVITY: float = 9.8
 const MAX_FALL_SPEED: float = 50.0
 
 var min_flight_speed := 20.0 # While in Air
-var max_flight_speed := 60.0
+var max_flight_speed := 45.0 + Global.selected_plane.speed_boost
 var turn_speed := 0.75
 var turn_input := 0.0
 var pitch_speed := 0.7

@@ -3,7 +3,7 @@ extends PanelContainer
 @export var timer : CanvasLayer
 @export var keyboard : PanelContainer
 
-@onready var map_number : int = Global.map_array[Global.map_i].number
+@onready var map_number : int = Global.map_array.find(Global.map_array[Global.map_i])
 @onready var player_name: TextEdit = %Name
 @onready var board: VBoxContainer = %Board
 
